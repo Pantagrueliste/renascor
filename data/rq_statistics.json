@@ -1,7 +1,7 @@
 {
-  "snapshot": "v2026.11",
-  "source": "https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md#snapshot-v202611",
-  "database_sha256": "f827bf4171aabb11b88e61a50265f32648dba8267daa40c670b5a21ca3831ab0",
+  "snapshot": "v2026.11b",
+  "source": "https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md",
+  "database_sha256": "d9da33fcf2036f11b48fb66819cfa120ca83ffb3d568e159d9b1d58a29582fb1",
   "scope": [
     1450,
     1700
@@ -8423,6 +8423,20 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_alice-thornton-books": {
+      "texts": 4,
+      "words": 274638,
+      "corpus_texts": 4,
+      "corpus_words": 274638,
+      "languages": [
+        "English"
+      ],
+      "years": [
+        1450
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_apw-acta-pacis-westphalicae": {
       "texts": 3185,
       "words": 2789605,
@@ -9612,6 +9626,37 @@
         1688,
         1689,
         1691
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_court-depositions-sw-england": {
+      "texts": 22,
+      "words": 67049,
+      "corpus_texts": 22,
+      "corpus_words": 67049,
+      "languages": [
+        "English"
+      ],
+      "years": [
+        1556,
+        1569,
+        1584,
+        1585,
+        1592,
+        1598,
+        1607,
+        1619,
+        1620,
+        1622,
+        1634,
+        1639,
+        1650,
+        1671,
+        1673,
+        1681,
+        1692,
+        1694
       ],
       "restored_texts": 0,
       "restored_words": 0
@@ -11770,10 +11815,10 @@
       "restored_words": 0
     },
     "Renascor_marinelives": {
-      "texts": 46,
-      "words": 3505787,
-      "corpus_texts": 46,
-      "corpus_words": 3505787,
+      "texts": 419,
+      "words": 3625699,
+      "corpus_texts": 419,
+      "corpus_words": 3625699,
       "languages": [
         "English"
       ],
@@ -12379,6 +12424,69 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_power-of-petitioning": {
+      "texts": 447,
+      "words": 18835,
+      "corpus_texts": 447,
+      "corpus_words": 18835,
+      "languages": [
+        "English"
+      ],
+      "years": [
+        1597,
+        1599,
+        1601,
+        1603,
+        1604,
+        1609,
+        1610,
+        1613,
+        1614,
+        1615,
+        1616,
+        1617,
+        1619,
+        1620,
+        1621,
+        1623,
+        1624,
+        1625,
+        1628,
+        1632,
+        1638,
+        1640,
+        1648,
+        1649,
+        1650,
+        1655,
+        1656,
+        1661,
+        1665,
+        1666,
+        1670,
+        1671,
+        1675,
+        1677,
+        1678,
+        1679,
+        1680,
+        1681,
+        1682,
+        1683,
+        1684,
+        1685,
+        1688,
+        1689,
+        1690,
+        1695,
+        1696,
+        1697,
+        1698,
+        1700
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_progetto-pico": {
       "texts": 1,
       "words": 7702,
@@ -12404,6 +12512,18 @@
       "years": [
         1585
       ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_pulter-project": {
+      "texts": 121,
+      "words": 47503,
+      "corpus_texts": 121,
+      "corpus_words": 47503,
+      "languages": [
+        "English"
+      ],
+      "years": [],
       "restored_texts": 0,
       "restored_words": 0
     },

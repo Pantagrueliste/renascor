@@ -91,7 +91,8 @@ FAQ_ITEMS = [
 SCOPE = (1450, 1700)
 SNAPSHOTS = {"v2026.06": {"frozen": "2026-06-26"},      # add a line for each new RQ snapshot
              "v2026.10": {"frozen": "2026-10-13"},
-             "v2026.11": {"frozen": "2026-11-05"}}
+             "v2026.11": {"frozen": "2026-11-05"},
+             "v2026.11b": {"frozen": "2026-11-28"}}
 SNAPSHOT_NAME = "Renascor Corpus"
 SNAPSHOT_SCOPE = "texts harvested from each resource, duplicates included"
 PSEUDO_LANGUAGES = {"Multilingual", "Romance (other)"}

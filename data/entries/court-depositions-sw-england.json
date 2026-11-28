@@ -10,5 +10,14 @@
   "date_added": "2026-11-28",
   "period": "1500-1700",
   "region": "England",
-  "notes": "A digital edition of 80 fully transcribed depositions relating to 20 cases heard in church courts and Quarter Sessions 1556-1694. women work Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+  "notes": "A digital edition of 80 fully transcribed depositions relating to 20 cases heard in church courts and Quarter Sessions 1556-1694. women work Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+  "words": 67049,
+  "texts": 22,
+  "corpus_statistics": {
+    "snapshot": "v2026.11b",
+    "words": 67049,
+    "texts": 22
+  },
+  "count_basis": "rq-retained-rows",
+  "license": "Not stated"
 }

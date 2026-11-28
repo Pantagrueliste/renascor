@@ -36,3 +36,26 @@ Then refresh the catalogue as described in [docs/MAINTENANCE.md](../docs/MAINTEN
 Six records have no harvested count: 1641 Depositions (reCAPTCHA), Briefwisseling Constantijn Huygens and the Divisiekroniek (the Huygens server refuses automated clients), The Chymistry of Isaac Newton (robots.txt disallows the manuscript pages), CODEA+ 2022 (its licence forbids reuse in a corpus) and the Rostock matriculation portal (short name records, under the 20-word filter). Some other harvests are partial; `reports.json` and the record notes say which. The Records of the Parliaments of Scotland were harvested at the 20-second crawl delay of robots.txt, then at a faster rate agreed with the RPS team.
 
 The Rostocker Urgichten repository puts its file downloads behind a bot check. Their 50 TEI files, listed through its open OAI-PMH interface, were downloaded once in a browser with `scripts/rostocker-urgichten.download.js` (pasted in the browser console on the repository page); `scripts/rostocker-urgichten.py` stages the saved file. The letter pages of Zwingli's correspondence, which the server refuses to scripted requests although its robots.txt allows them, were fetched the same way with `scripts/zwingli-briefe.download.js`. No bot check is bypassed by the harvest code.
+
+## Standing rule: a renewed catalogue means a renewed corpus
+
+Whenever new entries are added to `data/entries/`, their texts are harvested into the corpus in the same change set (tag `renascor_YYYY-MMx`), deduplicated, and a new snapshot is built, so the catalogue, the corpus and the Atlas never drift apart. Resources without a machine-readable source (bot walls, page-crawl only, auth-gated) stay catalogued but are recorded as "not counted" in the harvest reports, like the six records above.
+
+## Batch renascor_2026-11b (2026-11-28)
+
+Second November harvest: the 54 entries imported from the EMR (earlymodernweb.org) primary-sources list. Harvested with verified bulk sources: alice-thornton-books (GitHub edition branch, TEI), camenae-latin-texts (GitHub, TEI), pulter-project (GitHub, TEI, first rdg of each app), court-depositions-sw-england (verified zip), power-of-petitioning (TPOP CSV, GitHub/Zenodo), letters-of-philip-ii (CONTENTdm API), marinelives (MediaWiki API). Not harvested this pass (no verified bulk source): making-and-knowing-project, cullen-project (moved to data/rejected.json: 18th-century scope), and the page-crawl/bot-wall resources. Reports: `$RQ_ROOT/data/raw/renascor_2026-11b/<id>/report.json`.
+
+```bash
+RQ_HARVEST_TAG=renascor_2026-11b python3 harvest/scripts/<id>.py     # per resource
+RQ_INDEX_DB=$RQ_ROOT/data/backups/corpus_master.2026-11-05.v2026.11.sqlite \
+RQ_SKIP_TAGS=renascor_2026-10,renascor_2026-11 \
+python3 harvest/fingerprint.py index-rq rq_index_v2026.11.sqlite
+RQ_SKIP_TAGS=renascor_2026-10,renascor_2026-11 python3 harvest/fingerprint.py index-dirs rq_index_v2026.11.sqlite
+python3 harvest/dedup.py rq_index_v2026.11.sqlite duplicates_2026-11b.json
+RQ_BASE_DB=$RQ_ROOT/data/backups/corpus_master.2026-11-05.v2026.11.sqlite \
+RQ_HARVEST_TAG=renascor_2026-11b python3 harvest/build_snapshot.py duplicates_2026-11b.json corpus_master.2026-11-28.v2026.11b.sqlite
+python3 scripts/rq_statistics.py --db $RQ_ROOT/data/backups/corpus_master.2026-11-28.v2026.11b.sqlite --rq-root $RQ_ROOT --snapshot v2026.11b --source https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md
+python3 scripts/language_breakdown.py --db ...   # same db
+python3 scripts/corpus_timeline.py --db ...       # same db
+python3 scripts/build_site.py
+```

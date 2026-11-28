@@ -10,5 +10,14 @@
   "date_added": "2026-11-28",
   "period": "17th century",
   "region": "England",
-  "notes": "collaborative transcription, linkage and enrichment of primary manuscripts from the High Court of Admiralty, London, 1650-1669 courts maritime Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+  "notes": "collaborative transcription, linkage and enrichment of primary manuscripts from the High Court of Admiralty, London, 1650-1669 courts maritime Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+  "words": 3625699,
+  "texts": 419,
+  "corpus_statistics": {
+    "snapshot": "v2026.11b",
+    "words": 3625699,
+    "texts": 419
+  },
+  "count_basis": "rq-retained-rows",
+  "license": "Not stated"
 }
