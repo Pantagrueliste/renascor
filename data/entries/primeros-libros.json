@@ -1,0 +1,16 @@
+{
+  "title": "Primeros Libros",
+  "url": "http://primeroslibros.org/",
+  "languages": [
+    "Spanish",
+    "Nahuatl",
+    "other indigenous languages"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "1543-1700",
+  "region": "Americas",
+  "notes": "a digital collection of the first books printed in Mexico before 1601 americas books Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+}

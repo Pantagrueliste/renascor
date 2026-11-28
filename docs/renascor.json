@@ -20,7 +20,7 @@
       "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/rq_statistics.json",
       "database_sha256": "f827bf4171aabb11b88e61a50265f32648dba8267daa40c670b5a21ca3831ab0"
     },
-    "records": 342,
+    "records": 394,
     "fields": [
       "id",
       "title",
@@ -267,6 +267,21 @@
       "notes": "The full text of the legislation passed into law during the Interregnum (1642-1660), over 900 acts and ordinances, from the edition by C. H. Firth and R. S. Rait (London, 1911, three volumes). British History Online presents the three volumes together, with tables of acts for each year and the editors' introduction. The text was digitised by double rekeying and is free to read on the site. British History Online is a not-for-profit digital library run by the Institute of Historical Research, University of London. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "adams-family-papers",
+      "title": "Adams Family Papers: An Electronic Archive",
+      "url": "https://www.masshist.org/digitaladams/archive/",
+      "languages": [
+        "English"
+      ],
+      "period": "1607-1700 (colonial core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "North America (English colonies)",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "This electronic archive presents images of manuscripts and digital transcriptions from the Adams Family Papers. americas Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "adl-danish",
       "title": "ADL Danish",
       "url": "https://github.com/kb-dk/public-adl-text-sources",
@@ -372,6 +387,21 @@
       "notes": "Transcribed archival documents from the 13th to the 19th century from archives of the Comunidad de Madrid (Archivo Regional, Archivo de la Villa, municipal, ecclesiastical and private archives), with paleographic and critical presentation and facsimiles, searchable and mappable without login. Same search engine as CODEA+ 2022; about a third of the regestos coincide with CODEA+ 2022 documents. No bulk download found. About a third of its document summaries coincide with CODEA+ 2022. Twelve documents without a date and three without paleographic text are not in the counts. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "alice-thornton-books",
+      "title": "Alice Thornton's Books",
+      "url": "https://thornton.kdl.kcl.ac.uk/",
+      "languages": [
+        "English"
+      ],
+      "period": "17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "an edition of the four autobiographical books written by Alice Thornton, a Yorkshire gentlewoman, in the second half of the seventeenth century biographical britain women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "amadiscorpus-gh",
       "title": "Amadis in Translation (Digital Amadis)",
       "url": "http://amadis.newtfire.org/",
@@ -408,6 +438,26 @@
         "print"
       ],
       "notes": "Digital study of the transformation of Montalvo's Amadís de Gaula across editions and translations (Spanish, French, English, from the 1500s to the early 1800s). The corpus files are the 35 TEI XML chapters of the 1547 Sevilla printing of Montalvo's Amadís (facsimile source: Biblioteca Virtual de Andalucía), used to align Garci Rodríguez de Montalvo's text with Robert Southey's 1803 translation and study translation shifts. Project team: Stacey Triplette, Elisa Beshero-Bondar, Helena Bermúdez Sabel; maintained by Beshero-Bondar since 2015. Code and TEI data are on GitHub (AGPL-3.0), with an archived release on Zenodo. Project documentation and a 1533 frontispiece facsimile on the project site. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "annotated-books-online",
+      "title": "Annotated Books Online",
+      "url": "https://www.annotatedbooksonline.com/",
+      "languages": [
+        "English",
+        "French",
+        "German",
+        "Italian",
+        "Latin",
+        "Dutch"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "a digital archive of early modern annotated books and virtual research environment for scholars of historical reading practices. books print Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "balkanslavic-damaskini",
@@ -518,6 +568,25 @@
         "manuscript"
       ],
       "notes": "Archivio Tommaso Campanella (ATC), part of the ILIESI 'Archivio dei filosofi del Rinascimento' (with the Bruno and Vanini archives). It gathers the writings of Tommaso Campanella (1568-1639) in text-with-facsimile form, mostly following modern critical editions (for example by Luigi Firpo and Germana Ernst), together with a detailed chronology, a census of early Campanella prints in Italian and foreign libraries, documents, bibliographic notes, studies, images and an ethical-political lexicon. The texts are also available as TEI XML files. Run by ILIESI-CNR (Rome) under the scientific direction of Eugenio Canone; the site is dedicated to Germana Ernst and its pages carry copyright dates 2009-2020. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "art-of-travel",
+      "title": "Art of Travel, 1500-1850",
+      "url": "https://artoftravel.universityofgalway.ie/",
+      "languages": [
+        "English",
+        "French",
+        "German",
+        "Italian",
+        "Latin"
+      ],
+      "period": "1500-1700 (core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "a database of European travel advice literature (Ars apodemica) from the 16th to the 19th centuries c18th europe literature travel Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "kircher-briefe-herzog-august",
@@ -746,6 +815,21 @@
       ],
       "modernised": true,
       "notes": "Digitised edition of Ludovico Bertonio's Vocabulario de la Lengua Aymara (Juli, 1612), distributed as a StarDict dictionary in the native-dics repository of Amos Batto. The text is not a diplomatic transcription: the orthography was modernised by Radio San Gabriel, and the dictionary was digitised by ILLA-A. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "bess-of-hardwicks-letters",
+      "title": "Bess of Hardwick's Letters",
+      "url": "https://www.bessofhardwick.org/",
+      "languages": [
+        "English"
+      ],
+      "period": "1550s-1600s",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A digital edition of the correspondence of Bess of Hardwick. correspondence women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "bess-of-hardwick-letters",
@@ -1003,6 +1087,21 @@
       "notes": "Bibliotheca Augustana, a collection of electronic texts in Latin and in Greek, German, English, French, Italian, Spanish, Polish, Russian, Portuguese, Czech and Yiddish, with a chronological and an alphabetical index for each language section. It is the personal project of Ulrich Harsch (professor emeritus, Augsburg University of Applied Sciences), online since 1 March 1996 and still hosted on the university's web space. Texts are plain HTML pages for reading online; the imprint states that images from other sources are either below the threshold of protection or released by their authors. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "bibliotheque-bleue-online",
+      "title": "Bibliothèque Bleue Online",
+      "url": "https://artfl-project.uchicago.edu/bibliotheque-bleue",
+      "languages": [
+        "French"
+      ],
+      "period": "17th-18th century (in-window core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "France",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "digitized versions of cheap popular French books books france print Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "epistemon",
       "title": "Bibliothèques Virtuelles Humanistes — Épistémon",
       "url": "https://www.bvh.univ-tours.fr/",
@@ -1075,6 +1174,22 @@
         "manuscript"
       ],
       "notes": "Edition of the first surviving catalogue of the imperial court library (ÖNB Cod. 13525, 'pars posterior', M-Z, compiled 1575/76), shown beside the facsimile with registers of places, persons and works. Only part is transcribed: the page states that letters N to U are not transcribed at the moment. Published 2019 (TEI header 'lastChanged 2019-04-29'); no later update found, so it is listed as archived. The inventory (656 entries) is counted as one text, and only the transcribed part is included. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "bodin-project",
+      "title": "The Bodin Project",
+      "url": "https://bodinproject.hsites.harvard.edu/",
+      "languages": [
+        "French",
+        "Latin"
+      ],
+      "period": "16th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "France",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "project to make available online materials to enhance knowledge and understanding of Jean Bodin france ideas philosophy Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "bodleian-first-folio",
@@ -1224,6 +1339,22 @@
         "print"
       ],
       "notes": "Database of 939 entries (the home page says almost 1,000) about Bosch, his family, patrons and works: mostly handwritten court records, accounts and inventories of 's-Hertogenbosch, plus some early printed works and Spanish manuscripts, each with facsimile, transcription, remarks and translation. The site was published for the 2016 Bosch anniversary and its data files date from 2021, with no later change seen. The counts cover the entries that have a transcription, and the 56 entries without one are left out. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "breadalbane-collection",
+      "title": "The Breadalbane Collection",
+      "url": "http://www.ed.ac.uk/schools-departments/divinity/research/resources/breadalbane",
+      "languages": [
+        "Gaelic",
+        "English"
+      ],
+      "period": "17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "Scotland",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "an eclectic gathering of 16th century documents of the Campbells of Glenorchy which provides unique insight into early modern Scottish life scotland society Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "briefe-adeliger-frauen",
@@ -1613,6 +1744,22 @@
       "notes": "Digital edition of the medical casebooks of the astrologers Simon Forman and Richard Napier (1596-1634), whose consultation records are held by the Bodleian Library, Oxford. Each case is transcribed in XML and published with page images, name, place and treatment directories, critical introductions and selected cases in full. It was produced by the Casebooks Project, a team at the University of Cambridge led by Professor Lauren Kassell, with Wellcome Trust funding from 2008 (pilot, programme and strategic awards, 2008-2019); since 2019 the project is in an archiving and preservation phase. The raw XML transcriptions and authority lists are published in the CasebooksProject/casebooks-data GitHub repository, and the images are at the Cambridge Digital Library. The site's pages returned errors when checked on 2026-10-13, so the details come from archived copies. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "cause-papers-york",
+      "title": "Cause Papers in the Church Courts of the diocese of York",
+      "url": "https://www.dhi.ac.uk/causepapers/",
+      "languages": [
+        "English",
+        "Latin"
+      ],
+      "period": "14th-19th century (in-window core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "a searchable catalogue and scanned images of more than 14,000 cause papers relating to cases heard in the Church Courts of the diocese of York britain courts local government voxpop Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "celt",
       "title": "CELT Corpus of Electronic Texts",
       "url": "https://celt.ucc.ie/",
@@ -1778,6 +1925,21 @@
         "manuscript"
       ],
       "notes": "Online edition of Newton's alchemical manuscripts from Cambridge and other libraries, each shown in a normalised and a diplomatic transcription (encoded in TEI/XML, but the XML is not offered for download), with English translations of non-English passages, glossary and analysis tools. Newton wrote and copied about one million words on alchemy; the site's browse list holds 73 manuscripts, which is the count given, some of them Newton's copies of older texts. The Oxford Newton Project is a separate resource. Pages show an update stamp of 2025-07-03. The count of 73 manuscripts comes from the browse list, and the texts themselves could not be read to count words: the site does not allow automated access to the transcriptions, and the TEI files are not published."
+    },
+    {
+      "id": "civil-war-petitions",
+      "title": "Civil War Petitions",
+      "url": "https://www.civilwarpetitions.ac.uk/",
+      "languages": [
+        "English"
+      ],
+      "period": "1640s",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Petitions to the state from veterans and their families for welfare payments as a result of injuries and bereavement sustained during the English Civil Wars. medicine voxpop war Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "earlymoderngreek-clarinel",
@@ -2477,6 +2639,23 @@
       "notes": "Digital version of the printed Briefwisseling van Hugo de Groot (letters written and received by Grotius from 1597 to 1645), with an introduction, name and quotation indices and the editors' Dutch notes. Every letter is readable online without login and can be browsed by year, sender or recipient. The site states 'basic digital version, October 2009'; its newest style file is dated 2023-07-04 and nothing newer was found, so it is marked archived. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "correspondence-william-of-orange",
+      "title": "Correspondence of William of Orange 1549-1584",
+      "url": "https://resources.huygens.knaw.nl/wvo/en",
+      "languages": [
+        "Dutch",
+        "English",
+        "French"
+      ],
+      "period": "1549-1584",
+      "encoding": "html",
+      "status": "active",
+      "region": "Netherlands",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "all the surviving correspondence associated with William of Orange, including letters, commissions, petitions, instructions and speeches netherlands politics Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "cosuiza",
       "title": "COSUIZA — Corpus de documentos hispánicos de Suiza",
       "url": "https://grafila.unil.ch/cosuiza/",
@@ -2516,6 +2695,36 @@
         "manuscript"
       ],
       "notes": "123 TEITOK documents (stats page 'action=stats', checked 2026-10-12): non-literary manuscripts edited following the CHARTA criteria (palaeographic and critical presentation, TEI XML with lemma/POS). Raw TEI XML is served per document. Part of the CHARTA network. The counts cover the 27 documents dated within 1450-1700, but 70 of the 123 documents have no date in their TEI header, so the period share is understated, and the corpus is under construction. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "court-depositions-sw-england",
+      "title": "Court Depositions of South West England, 1500-1700",
+      "url": "http://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
+      "languages": [
+        "English"
+      ],
+      "period": "1500-1700",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A digital edition of 80 fully transcribed depositions relating to 20 cases heard in church courts and Quarter Sessions 1556-1694. women work Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "court-of-chivalry",
+      "title": "The Court of Chivalry 1634-1640",
+      "url": "https://www.british-history.ac.uk/no-series/court-of-chivalry",
+      "languages": [
+        "English"
+      ],
+      "period": "1634-1640",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "records of the Court of Chivalry during its heyday between 1634 and 1640, covering a wide variety of topics relating to the social, political and cultural history of the period britain courts government Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "elan-crenum",
@@ -2629,6 +2838,37 @@
         "manuscript"
       ],
       "notes": "Online paleographic editions of texts originally written in Portuguese or translated into Portuguese up to 1525, published in the TEITOK platform (project page: https://clul.ulisboa.pt/en/projeto/corpus-ancient-texts; ISLRN 192-137-552-657-9). Goals include reliable data for linguistic analysis, transcriptions as a first stage for critical editions, and making available unedited or rarely edited texts. Size (34 docs, 761k tokens, period 1200-1600) is the indicative whole-corpus figure from the TEITOK projects list (checked 2026-11-05); the corpus runs to 1525, so nearly all of it falls within or at the start of the catalogue window. Part of the historical Portuguese corpora surveyed in Language Resources and Evaluation (2024). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "cullen-project",
+      "title": "The Cullen Project",
+      "url": "http://cullenproject.ac.uk/",
+      "languages": [
+        "English"
+      ],
+      "period": "17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "Scotland",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "The Consultation Letters of Dr William Cullen (1710-1790) at the Royal College of Physicians of Edinburgh c18th correspondence medicine Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "curious-travellers",
+      "title": "Curious Travellers",
+      "url": "https://editions.curioustravellers.ac.uk/",
+      "languages": [
+        "English",
+        "Latin"
+      ],
+      "period": "17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "a selection of letters from the Correspondence of Thomas Pennant and of Tours of Wales and Scotland 1760-1830 by a range of travellers britain c18th correspondence travel Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "cidtc",
@@ -3436,6 +3676,21 @@
       "notes": "Charters and records of the Königsfelden convent and the later Bernese Hofmeisterei: about 1,000 single documents and three copy books, transcribed and tagged for persons, places and organisations, with a standardised and a diplomatic view. The Zenodo data dump (version of 9 April 2024, 1,557 TEI document files) lists 459 documents dated within or overlapping 1450-1700, in Early New High German (428) and Latin (18 marked; the rest unmarked). Moved to the Sources Online server (TEI Publisher) in early 2024. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "digiberichte",
+      "title": "digiberichte.de",
+      "url": "https://digiberichte.de/",
+      "languages": [
+        "German"
+      ],
+      "period": "16th-17th century (core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "German-speaking Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Digitized travel accounts of late medieval and early modern Europe europe travel Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "digilib-armenian",
       "title": "DIGILIB Armenian",
       "url": "https://digilib.aua.am/en",
@@ -3485,6 +3740,21 @@
       "provenance": "discovered",
       "date_added": "2026-11-16",
       "notes": "Corpus of 403 plays first professionally performed in London 1576-1642 and printed before 1660 (count per EMED/Folgerpedia documentation): 343 plays transcribed from EEBO-TCP texts (via Martin Mueller's Shakespeare His Contemporaries corpus) plus about 30 consistently encoded in TEI P5 as documentary editions; TEI XML files downloadable from the project data page. Coverage of full TEI encoding is partial, so the 403 count covers the whole corpus, not only the TEI-encoded subset. First-publication year not verified; project documentation consulted 2026.\n\nJustification: A freely accessible TEI digital anthology of early modern English drama with downloadable XML, within 1450-1700 and not in the catalogue (EEBO-TCP and the Folger Shakespeare are catalogued separately). Found via Folgerpedia's listing of early modern drama projects and the EMED data page.\nFound at: https://folgerpedia.folger.edu/A_Digital_Anthology_of_Early_Modern_English_Drama"
+    },
+    {
+      "id": "digital-cavendish",
+      "title": "Digital Cavendish",
+      "url": "http://digitalcavendish.org/",
+      "languages": [
+        "English"
+      ],
+      "period": "17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Scholarly editions of the works of Margaret Cavendish, and other resources for research. literature women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names",
@@ -3620,6 +3890,21 @@
         "print"
       ],
       "notes": "Annika Rockenberger's GitHub project holds the TEI P5 transcriptions and analysis code for her digital scholarly edition of the 17th-c. German etiquette prints of the Ethica Complementoria tradition, part of the Greflinger digital edition project (https://greflinger.hypotheses.org/). The texts counted here are A3 (1648), C3 (1665), Complementierbüchlein (B6, 1660), Cochleatio Novissima (1656) and Klag und Trost (1652). The Herzog August Bibliothek Wolfenbüttel published the accompanying bibliographical study (2017); the edition of the 1643 print is published at the Deutsches Textarchiv (https://www.deutschestextarchiv.de/nn_ethica_1643). The project has moved to the companion repository https://github.com/greflinger-dse/EthicaComplementoria; data on GitHub under CC-BY. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "digital-quaker-collection",
+      "title": "Digital Quaker Collection",
+      "url": "http://esr.earlham.edu/dqc/",
+      "languages": [
+        "English"
+      ],
+      "period": "17th-18th century (in-window core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "England and North America",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "DQC is a digital library containing full text and page images of over 500 individual Quaker works from the 17th and 18th centuries. religion Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "digital-renaissance-editions",
@@ -4152,6 +4437,21 @@
       "notes": "The Neo-Latin plays (NeoLatDraCor, 21 of the texts) are not on the production platform dracor.org; they are served at staging.dracor.org and in the GitHub repository dracor-org/neolatdracor (https://github.com/dracor-org/neolatdracor). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "dulwich-manor-court-rolls",
+      "title": "Dulwich Manor Court Rolls",
+      "url": "https://www.dulwichsociety.com/courtrolls",
+      "languages": [
+        "English"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "images, transcriptions and translations of the court rolls, covering issues like tenancies, disputes and minor criminal acts britain courts society Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "dutchdracor-kb-corpus-of-180-early-modern-dutch-plays-tei-xml",
       "title": "DutchDraCor — KB corpus of 180 early modern Dutch plays (TEI XML)",
       "url": "https://lab.kb.nl/about-us/blog/presenting-dutchdracor-new-kb-dataset-computational-approaches-early-modern-dutch",
@@ -4337,6 +4637,36 @@
         "manuscript"
       ],
       "notes": "Online library of colonial Nahuatl manuscripts with transcriptions and analytic translations; this entry counts a selection of 16 documents. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "early-print",
+      "title": "Early Print",
+      "url": "https://earlyprint.org/",
+      "languages": [
+        "English"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "developing a digital library of English books published before 1700 and a range of tools for computational exploration and analysis. books print Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "early-stuart-libels",
+      "title": "Early Stuart Libels",
+      "url": "http://www.earlystuartlibels.net/",
+      "languages": [
+        "English"
+      ],
+      "period": "1618-1620s",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A web-based edition of early seventeenth-century political poetry from manuscript sources. poetry politics Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "ferdinand-i-familienkorrespondenz",
@@ -4646,6 +4976,21 @@
         "print"
       ],
       "notes": "Transcription of Luther's Sermon von dem Ablass und Gnade (Leipzig print of 1518), with a facsimile, an English translation, linguistic notes and an introduction, and a note on the variant Basel print. Part of the Taylor Editions 'Reformation' pamphlet collection. The edition is dated 2018 (TEI change date 2018-02-14); the Taylor Editions site is online. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "elizabethan-star-chamber",
+      "title": "Elizabethan Star Chamber Project",
+      "url": "https://uh.edu/waalt/index.php/Elizabethan_Star_Chamber_Project",
+      "languages": [
+        "English"
+      ],
+      "period": "1550s-1603",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "indexes and some transcriptions of Elizabethan Star Chamber cases (work in progress) courts crime Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "emblem-project-utrecht",
@@ -5540,6 +5885,21 @@
         "print"
       ],
       "notes": "FreEM (Early Modern French corpora) is a project led by Simon Gabay (University of Geneva) with Inria Paris colleagues, building corpora and NLP models for French of the 16th-18th centuries. The text corpus is FreEMmax, a large collection of historical French texts assembled to train language models (it underlies D'AlemBERT, presented at LREC 2022); the open-access version, FreEMmax_OA, was published on GitHub and Zenodo in April 2022 (v1.0.0, later 1.0.2). It contains source documents in mixed formats plus minimal TEI/XML transcriptions and cleaned plain text built by a script, with teiHeaders carrying metadata. A non-open version exists that cannot be distributed. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "french-emblems-glasgow",
+      "title": "French Emblems at Glasgow",
+      "url": "http://www.emblems.arts.gla.ac.uk/french/",
+      "languages": [
+        "French"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "France",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "French Emblem Books of the 16th century, along with their Latin versions when appropriate. books france Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "fuerstinnenkorrespondenz",
@@ -6727,6 +7087,21 @@
       "notes": "Open-access site with diplomatic old-spelling transcriptions of all 37 plays and the poems (quarto and folio versions) and, for 22 plays and most poems, modern-spelling editions prepared for the web, with facsimiles, performance and 'Life and Times' sections. The home page was last modified on 8 December 2022 and other pages date from 2015-2018 ('Accessed on 2019-01-11'); the publisher's follow-up work is on the Linked Early Modern Drama Online platform (lemdo.uvic.ca), which is a separate resource. This is the same resource as the old address http://internetshakespeare.uvic.ca/ (candidate 346). The counts cover the 67 old-spelling quarto and folio witnesses listed on the Texts index, not the modern-spelling editions. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "intoxicants-early-modernity",
+      "title": "Intoxicants and Early Modernity, England 1580-1740",
+      "url": "https://www.dhi.ac.uk/intoxicants/",
+      "languages": [
+        "English"
+      ],
+      "period": "1580-1700 (core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Intoxicants and Early Modernity explores the period between the introduction of tobacco in the 1570s and the ‘Gin Craze’ of the early eighteenth century. consumption material culture Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "izbornyk-ukrainian",
       "title": "Izbornyk Ukrainian",
       "url": "http://litopys.org.ua",
@@ -6966,6 +7341,21 @@
       "notes": "New critical edition of the Latin treatises of Johannes Tinctoris (c. 1435-1511) with full English translations and commentary, based on three principal manuscripts (Valencia 835, Bologna 2573, Brussels II 4147). Eleven treatises are online as edited text (with variant readings and music examples); Expositio manus, De natura et proprietate tonorum and the Diffinitorium musice are still listed as placeholders. The site describes itself as in its initial stages of development. Everything is dated 1470s-1480s. The home page says it was last updated on 17 December 2020 and the treatise pages date from 2015; the whole site was re-uploaded to its server in July 2026 (all files carry the same date), so it is listed as active but the content has not changed since 2020. The counts cover the 11 treatises online, which are not dated individually (the site dates all to the 1470s-1480s). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "foxe-acts-monuments-online",
+      "title": "John Foxe's Acts and Monuments Online",
+      "url": "https://www.dhi.ac.uk/foxe/",
+      "languages": [
+        "English"
+      ],
+      "period": "1563-1684",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Digital edition of the 16th-century editions of John Foxe’s protestant martyrology. britain religion Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "milton-reading-room",
       "title": "The John Milton Reading Room",
       "url": "https://www.milton.host.dartmouth.edu/reading_room/contents/text.shtml",
@@ -7008,6 +7398,21 @@
         "print"
       ],
       "notes": "Complete poetry (Paradise Lost, Paradise Regain'd, Samson Agonistes, the 1645 and 1673 volumes, sonnets and the Latin and Italian poems) and about 20 prose works from Of Reformation (1641) to Prolusions (1674), in the original spelling of the seventeenth-century printings, with introductions and hyperlinked annotations. Editing is stated to be still in progress for some prose works. Treated as active because the site is maintained and still carries a copyright line up to 2026; no dated changelog was found. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "journeys-of-george-fox",
+      "title": "The Journeys of George Fox 1652-53",
+      "url": "https://www.lancaster.ac.uk/quakers/01_quakers_home.html",
+      "languages": [
+        "English"
+      ],
+      "period": "1652-1653",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "an edition of Fox's Journals relating to his travels in 1652-53 britain religion travel Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "lipsius-de-bibliothecis-syntagma-hab",
@@ -7578,6 +7983,21 @@
       "notes": "Online collection of Latin texts from antiquity to the modern period, kept by a single webmaster (contact latinlibrary@mac.com) as plain HTML pages, with no translations, morphological help or apparatus. The Neo-Latin section lists about 60 authors and works (for example Erasmus, Melanchthon, Buchanan, Kepler, Galileo, Newton, Milton, Spinoza, Pontano, Sannazaro and Vida), only part of it dated 1450-1700. Texts were scanned from public-domain editions, taken from other websites or submitted by contributors; a Credits page names the edition and submitter where known, and many are from unidentified editions. The site says the texts are not meant for research or as substitutes for critical editions and may contain scanner errors. The Neo-Latin index page was last changed in January 2022 and the home page in August 2025. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "camenae-latin-texts",
+      "title": "Latin Texts of Early Modern Europe (Camenae)",
+      "url": "http://www.uni-mannheim.de/mateo/camenahtdocs/camena_e.html",
+      "languages": [
+        "Latin"
+      ],
+      "period": "15th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Latin Texts of Early Modern Europe projects are dedicated to building a digital library of the humanistic Respublica Litterarum europe language learning Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "lazarraga-manuscript",
       "title": "Lazarraga Eskuizkribua: edizioa eta azterketa / The Lazarraga Manuscript: edition and study",
       "url": "https://www.ehu.eus/monumenta/lazarraga/",
@@ -7841,6 +8261,21 @@
         "manuscript"
       ],
       "notes": "Manuscript letters and other documents written by women (queens, nobles, nuns, 19th-century writers such as Gertrudis Gómez de Avellaneda), with paleographic, transcribed and critical presentations, metadata on the women involved and map/search tools; TEITOK platform; per-document TEI at corpora.uah.es/letradas/xmlfiles/<id>.xml, no bulk download page. The whole corpus has 270 documents, and 21 of them carry no date. 'Corpus histórico en desarrollo'. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "letters-of-philip-ii",
+      "title": "Letters of Philip II, King of Spain, 1592-1597",
+      "url": "https://digitalcollections.lib.byu.edu/",
+      "languages": [
+        "Spanish"
+      ],
+      "period": "1592-1597",
+      "encoding": "html",
+      "status": "active",
+      "region": "Spain",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "174 letters of Philip II, King of Spain, from the time of naval war against England and France, 1592 - 1597. spain war Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html\n(Original EMR link http://lib.byu.edu/digital/phil2/ now 404; project moved to BYU Digital Collections.)"
     },
     {
       "id": "letters-of-william-herle",
@@ -8160,6 +8595,21 @@
       "notes": "Searchable transcriptions of over 240,000 manuscript and printed pages from eight London archives (criminal justice, poor relief, parish, hospital and guild records), with linked datasets, covering 1690 to 1800. The part dating from 1450-1700 is limited to the first decade, 1690-1700; the rest is eighteenth-century. The in-period share was not established. Free, no login. The site is now a JavaScript application (assets rebuilt 2026-05-08). The project's XML transcriptions (in its own Plebeian Lives XML schema, not TEI) are downloadable from figshare under CC BY-NC 4.0; the licensing guide permits non-commercial and linguistic analysis but not the training of generative AI. The counts cover the pages dated 1690-1700 in that download (8,778 pages from 144 files). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "machyn-chronicle",
+      "title": "A London Provisioner's Chronicle, 1550-1563",
+      "url": "http://www.hti.umich.edu/m/machyn/",
+      "languages": [
+        "English"
+      ],
+      "period": "1550-1563",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "searchable scholarly edition of this diary of a turbulent period in British history as seen by a London merchant britain politics Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "machyn-provisioners-chronicle",
       "title": "A London Provisioner's Chronicle, 1550-1563, by Henry Machyn: Manuscript, Transcription, and Modernization",
       "url": "https://quod.lib.umich.edu/m/machyn/",
@@ -8354,6 +8804,21 @@
       "notes": "Hungarian Electronic Library (MEK), the digital library of the National Széchényi Library. Most of the texts come from MEK; three poems (Gyöngyösi's Murányi Vénus and Phoenix, Esterházy's Egy csudálatos ének) were taken from the Syrena site of the Department of Old Hungarian Literature, ELTE (magyar-irodalom.elte.hu/syrena). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "making-and-knowing-project",
+      "title": "The Making and Knowing Project",
+      "url": "http://www.makingandknowing.org",
+      "languages": [
+        "French"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "France",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Reconstructing the 16th-century workshop of BNF MS FR 640 at Columbia University material culture work Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "malory-project",
       "title": "The Malory Project: Winchester Manuscript and Caxton's Morte Darthur (1485)",
       "url": "http://www.maloryproject.com/",
@@ -8424,6 +8889,21 @@
       "notes": "The poem Il-Kantilena by Pietru Caxaro (15th century), the oldest known literary text in Maltese, as transcribed on Wikisource (original-orthography column, 135 words; https://en.wikipedia.org/wiki/Il-Kantilena). The Wikisource page cites no source edition. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "mpese",
+      "title": "Manuscript Pamphleteering in Early Stuart England",
+      "url": "https://mpese.ac.uk/",
+      "languages": [
+        "English"
+      ],
+      "period": "1570s-1620s",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A database of early Stuart manuscript pamphlet literature. literature manuscript politics Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "map-of-early-modern-london",
       "title": "The Map of Early Modern London",
       "url": "https://mapoflondon.uvic.ca/",
@@ -8464,36 +8944,79 @@
       "notes": "A digital scholarly edition of early modern London, combining a gazetteer, an anthology of TEI-encoded texts, and a map. Includes links between places, people, and texts. The site is a static release (version 7.0, May 2022); the mayoral shows strand continues separately in LEMDO. The counts cover the primary-source documents, not the gazetteer, personography or encyclopedia entries, and a few very small primary texts may be missed. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "cavendish-poems-fancies",
+      "title": "Margaret Cavendish's Poems and Fancies",
+      "url": "https://library2.utm.utoronto.ca/poemsandfancies/",
+      "languages": [
+        "English"
+      ],
+      "period": "c. 1653-1668",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "a scholarly critical edition of Cavendish’s Poems and Fancies, with annotation of variant readings of the three published editions poetry women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "marinelives",
-      "title": "MarineLives: transcribed High Court of Admiralty depositions and related records",
-      "url": "https://www.marinelives.org/wiki/MarineLives",
-      "institution": "MarineLives (Colin Greenstreet and volunteer transcribers)",
+      "title": "MarineLives",
+      "url": "http://www.marinelives.org/wiki/MarineLives",
       "languages": [
         "English"
       ],
       "period": "17th century",
-      "words": 3505787,
-      "texts": 46,
-      "corpus_statistics": {
-        "snapshot": "v2026.11",
-        "words": 3505787,
-        "texts": 46
-      },
-      "count_basis": "rq-retained-rows",
       "encoding": "html",
-      "license": "CC-BY-3.0",
-      "license_url": "http://creativecommons.org/licenses/by/3.0/",
       "status": "active",
-      "region": "England (London, Admiralty Court)",
-      "countries": [
-        "GB-ENG"
-      ],
+      "region": "England",
       "provenance": "discovered",
-      "date_added": "2026-10-12",
-      "document_types": [
-        "manuscript"
+      "date_added": "2026-11-28",
+      "notes": "collaborative transcription, linkage and enrichment of primary manuscripts from the High Court of Admiralty, London, 1650-1669 courts maritime Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "marprelate-press",
+      "title": "The Martin Marprelate Press: A Documentary History",
+      "url": "http://people.umass.edu/marprelate/index.html",
+      "languages": [
+        "English"
       ],
-      "notes": "Wiki with page-by-page transcriptions, beside images, of Admiralty Court deposition books (HCA 13) and other records at The National Archives, Kew, such as customs port books (E 190) and Chancery cases (C 5). The wiki lists 102 volume pages, but many are empty or only partly transcribed (for example HCA 13/46 and 13/129 are empty, HCA 13/70, 1654-1656, has 1,506 pages, mostly transcribed 2013-2015). The front page, last edited 2024-04-10, presents the SOLM-2024 database of 24,000 deponents. Reading is free without login (some deeper pages answer slowly or ask for a browser check). Licence: the wiki footer says CC BY 3.0 unless otherwise noted. The counts cover the 8,427 transcribed folio pages in 56 volumes, and volumes without start and end dates are not counted in the period. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+      "period": "1588-1589",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "primary documents connected with the hunt for the press that produced the Martin Marprelate tracts (1588-89) print religion Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "mary-wroth-poetry",
+      "title": "Mary Wroth's Poetry: An Electronic Edition",
+      "url": "http://wroth.latrobe.edu.au/",
+      "languages": [
+        "English"
+      ],
+      "period": "c. 1620",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Electronic edition of Mary Wroth's poetry. poetry women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "material-cultures-womens-writing",
+      "title": "The Material Cultures of Early Modern Women's Writing",
+      "url": "https://c21ch.newcastle.edu.au/emwrn/digitalarchive",
+      "languages": [
+        "English"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Online editions of women’s writing that circulated in a variety of forms in the sixteenth and seventeenth centuries literature women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "mazarinades",
@@ -8744,6 +9267,21 @@
         "manuscript"
       ],
       "notes": "Electronic edition of four autobiographical texts of the Thirty Years' War, with transcriptions of the originals, digital facsimiles, commentary and indexes: the chronicle of Volkmar Happe (1587-1647/59), the notes of Michael Heubel (1605-1684), Hans Krafft (1589-1665) and Caspar Heinrich Marx (1600-1635). The original address (mdsz.thulb.uni-jena.de) now serves an unrelated Shlink page; the Internet Archive holds copies of the site as it was in 2022. The portal 'Thirty Years War Online' (hosted by the ThULB since 2024) still links to the old address. The counts cover 735 of about 2,600 manuscript pages recovered from Internet Archive copies, so they are a lower bound. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "montaigne-project",
+      "title": "The Montaigne Project",
+      "url": "http://www.lib.uchicago.edu/efts/ARTFL/projects/montaigne/",
+      "languages": [
+        "French"
+      ],
+      "period": "1580-1595",
+      "encoding": "html",
+      "status": "active",
+      "region": "France",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "searchable edition of the Essais with corresponding digital page images from the Bordeaux copy. literature philosophy Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "vallerius-music-theory",
@@ -9391,6 +9929,21 @@
       "notes": "The counts cover the Dutch and German Bibles of the public subset (12 within 1450-1700), not the English and Swedish Bibles in the archive. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "opening-the-geese-book",
+      "title": "Opening the Geese Book",
+      "url": "http://geesebook.asu.edu/",
+      "languages": [
+        "Dutch"
+      ],
+      "period": "c. 1505",
+      "encoding": "html",
+      "status": "active",
+      "region": "Netherlands",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A multimedia resource presenting the pre-Reformation mass liturgy sung by choir boys in Nuremberg music religion Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "openiti",
       "title": "OpenITI",
       "url": "https://github.com/OpenITI",
@@ -9881,6 +10434,21 @@
       "notes": "Free hypertext editions of Neo-Latin works, mostly British, with introductions, notes and English translations: poetry, drama (including Jesuit plays), history, letters, treatises and speeches by authors such as Buchanan, Camden, Alabaster, Cowley and Bacon. The library page lists about 265 works. Of these, about 219 carry a date between 1459 and 1700 in their title, 9 are dated after 1700 (for example Addison, Bentley, Anstey), and 37 give no date (mostly 16th-17th-century authors). The University of Birmingham states a commitment to keep the site free online. The library page was last modified on 5 August 2025. The counts cover 187 of the 258 linked works, those whose Latin text could be identified, and works without a year in their title are not counted in the period. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "plymouth-colony-archive",
+      "title": "Plymouth colony archive",
+      "url": "http://www.histarch.illinois.edu/plymouth/index.html",
+      "languages": [
+        "English"
+      ],
+      "period": "1620-1691",
+      "encoding": "html",
+      "status": "active",
+      "region": "North America (English colonies)",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "a searchable collection of texts including court records, wills, maps, town and fort plans, architectural and material culture studies americas manuscript society Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "poeti-d-italia-in-lingua-latina",
       "title": "Poeti d'Italia in lingua latina (MQDQ)",
       "url": "https://www.poetiditalia.it/",
@@ -9982,37 +10550,18 @@
     },
     {
       "id": "poly-olbion-project",
-      "title": "The Poly-Olbion Project (Michael Drayton, Poly-Olbion)",
-      "url": "https://poly-olbion.exeter.ac.uk/",
-      "institution": "University of Exeter (AHRC-funded Poly-Olbion Project)",
+      "title": "The Poly-Olbion Project",
+      "url": "http://poly-olbion.exeter.ac.uk/",
       "languages": [
         "English"
       ],
-      "period": "1612-1622",
-      "words": 142903,
-      "texts": 30,
-      "corpus_statistics": {
-        "snapshot": "v2026.11",
-        "words": 142903,
-        "texts": 30
-      },
-      "count_basis": "rq-retained-rows",
+      "period": "1577 and 1673 editions",
       "encoding": "html",
-      "license": "Not stated",
-      "license_note": "No licence or copyright notice for the text on the home page, the-text, full-text Song 1 or about pages, or in the footer (only a privacy policy and image credits, e.g. a Folger map under CC BY-NC 3.0); checked 2026-10-13. The full-text transcription is unmodernised.",
       "status": "active",
-      "region": "England and Wales",
-      "countries": [
-        "GB-ENG",
-        "GB-WLS"
-      ],
-      "author": "Michael Drayton",
+      "region": "England",
       "provenance": "discovered",
-      "date_added": "2026-10-13",
-      "document_types": [
-        "print"
-      ],
-      "notes": "Full, unmodernised electronic copy of Drayton's 15,000-line topographical poem in the two parts published in 1612 and 1622 (songs 1-18 and 19-30), plus modernised extracts and a word list; John Selden's Illustrations are not included. All the text dates from 1450-1700. The site announces a forthcoming scholarly edition. Status: latest blog post is January 2019 but the site feed was rebuilt on 2024-04-11, so it is kept as active. No licence stated for the text; the CC BY-NC 3.0 mention on the home page concerns images. robots.txt blocks only /wp-admin/. The counts cover the thirty songs; the modernised extracts are not counted. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+      "date_added": "2026-11-28",
+      "notes": "Poly-Olbion is an expansive poetic journey through the landscape, history, traditions and customs of early modern England and Wales. britain place poetry Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "wolfenbuettelpostil-lithuanian",
@@ -10046,6 +10595,21 @@
       "notes": "PosTiMe (DFG, Frankfurt/Cologne, 2021+) produces the language-historically annotated TEI edition and reference corpus of the Old Lithuanian Lutheran postilles; its core object is the Wolfenbüttel Postille of 1573 (Cod. Guelf. 11.2 Aug. 2, Herzog August Bibliothek), the first Lithuanian collection of sermons. The Renascor Corpus text ('Wolfenbüttel Postil (1573), Old Lithuanian', source 'WP1573-TEI (postime, TITUS-derived)') is the WP1573-TEI layer derived from the earlier TITUS transcription associated with the Gelumbeckaite/HAB 1573 Postille edition project; the HAB project page describes the underlying critical edition. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "power-of-petitioning",
+      "title": "The Power of Petitioning in 17th-Century England",
+      "url": "https://petitioning.history.ac.uk/",
+      "languages": [
+        "English"
+      ],
+      "period": "17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A research project and corpus of petitions from seventeenth-century England. local government politics voxpop Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "ppchy-yiddish",
       "title": "PPCHY Yiddish",
       "url": "https://github.com/beatrice57/penn-parsed-corpus-of-historical-yiddish",
@@ -10077,6 +10641,23 @@
         "print"
       ],
       "notes": "Penn Parsed Corpus of Historical Yiddish: a syntactically parsed corpus of about 200,000 words of Yiddish, begun as examples collected for research on the syntax of subordinate clauses. Most of the text comes from two 20th-century works; the repository also holds reference material (Olsvanger's 1947 glossary, transliterated chapters of Zaretski's 1929 grammar). It is maintained by Beatrice Santorini (University of Pennsylvania) and published on GitHub as version 1.0 (2021) for use with CorpusSearch; it is not a diplomatic edition of early modern documents. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "primeros-libros",
+      "title": "Primeros Libros",
+      "url": "http://primeroslibros.org/",
+      "languages": [
+        "Spanish",
+        "Nahuatl",
+        "other indigenous languages"
+      ],
+      "period": "1543-1700",
+      "encoding": "html",
+      "status": "active",
+      "region": "Americas",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "a digital collection of the first books printed in Mexico before 1601 americas books Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "old-bailey-online",
@@ -10346,6 +10927,21 @@
       "notes": "Transcription of the minutes of the religious colloquy held in Vilnius on 14 June 1585, from a manuscript in the HAB, with a German translation, introduction, manuscript description and digital facsimile. The TEI file was last modified on 7 May 2006 and there is no sign of later changes. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "pulter-project",
+      "title": "The Pulter Project: Poet in the Making",
+      "url": "https://pulterproject.northwestern.edu/",
+      "languages": [
+        "English"
+      ],
+      "period": "1620s-1650s",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "digital edition of the poetry of Hester Pulter, featuring multiple versions and extensive contextualisation manuscript poetry women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "qhod",
       "title": "QhoD — Quellen zur habsburgisch-osmanischen Diplomatie (Digital Scholarly Edition of Habsburg-Ottoman Diplomatic Sources 1500-1918) — edition-data release 2.0",
       "url": "https://qhod.net/",
@@ -10436,6 +11032,51 @@
         "print"
       ],
       "notes": "Online editions of plays associated with the Queen's Men: The Famous Victories of Henry V, Friar Bacon and Friar Bungay, King Leir, Selimus and The True Tragedy of Richard III, each in a modern-spelling and an old-spelling text from the early quarto, with introductions, collations, performance materials and videos. The Old Wives' Tale is announced in the menu but its edition page returns an error. The TEI source of each text is downloadable under /qme/xml/source/ (for example emdFV_Q1.xml); the index file is given as data address. The old address qme.internetshakespeare.uvic.ca redirects here. The counts cover the five old-spelling texts only, not the modern-spelling versions or The Old Wives' Tale. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "recirc",
+      "title": "The Reception and Circulation of Early Modern Women's Writing, 1550-1700",
+      "url": "https://recirc.universityofgalway.ie/",
+      "languages": [
+        "English"
+      ],
+      "period": "1550-1700",
+      "encoding": "html",
+      "status": "active",
+      "region": "Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A database about which female authors were read, by whom, and how texts by women circulated in the 16th and 17th centuries. literature women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "earls-colne-records",
+      "title": "Records of Earl's Colne",
+      "url": "https://wwwe.lib.cam.ac.uk/earls_colne/",
+      "languages": [
+        "English"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "database of a wide range of surviving records relating to the village of Earl's Colne, Essex britain local government society Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
+      "id": "rollco",
+      "title": "The Records of London's Livery Companies Online (ROLLCO)",
+      "url": "http://www.londonroll.org/",
+      "languages": [
+        "English"
+      ],
+      "period": "15th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "website providing records of Apprentices and Freemen in the City of London Livery Companies between 1400 and 1900 urban work Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "records-parliaments-scotland",
@@ -10866,6 +11507,21 @@
       "notes": "Critical edition of religious peace treaties, edicts and diets, with diplomatic and modernised transcriptions side by side, links to facsimiles at the HAB and notes. The edition covers 1485-1788; 39 source texts (Quellentexte) are dated 1485-1689. The TEI files are served per document at /g/pa000001-00NN (the example data_url is the Speyer Reichsabschied of 1526). Languages include German, French, Latin, Czech, Italian, English, Polish and Dutch. The edition was published in 2020; the site was last modified on 31 July 2022. The counts cover the original-language source texts only, not the German translations or the texts of 1712-1788. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "renaissance-cultural-crossroads",
+      "title": "Renaissance Cultural Crossroads",
+      "url": "https://www.dhi.ac.uk/rcc/",
+      "languages": [
+        "English"
+      ],
+      "period": "16th-17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "A list of all translations out of and into all languages printed in England, Scotland, and Ireland before 1641 books language Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "translatoscope-neolat",
       "title": "RenArD — Renaissance Aristophanes Digital (Translatoscope / ELAN)",
       "url": "https://renard.elan-numerique.fr/",
@@ -11218,6 +11874,22 @@
         "manuscript"
       ],
       "notes": "The collection is the single-text digitisation of Gerald Taylor's 1987 IEP/IFEA edition of the Huarochiri manuscript (Quechua, ca. 1608), held on the Biblioteca Digital Curt Nimuendaju at etnolinguistica.org (PDF verified live: https://etnolinguistica.wdfiles.com/local--files/biblio%3Ataylor-1987-ritos/TaylorG_1987_RitosYTradicionesDeHuarochiri.pdf). The Renascor Corpus has only the reconstituted quechua text as plain text-derived 'keyed' material. Publicly downloadable; not a TEI project. Origin verbatim: Taylor (ed.) 1987 via Biblioteca Digital Curt Nimuendaju / etnolinguistica.org. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "hookes-books",
+      "title": "Robert Hooke's Books",
+      "url": "http://www.hookesbooks.com/",
+      "languages": [
+        "English",
+        "Latin"
+      ],
+      "period": "17th century",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "An online source on the library of the 17th-century virtuoso Robert Hooke (1635-1703). books learning science Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "ropsalt-romanian",
@@ -11749,6 +12421,21 @@
         "print"
       ],
       "notes": "SERMO is an SNSF project (2015-2018) at Neuchâtel that produced a corpus of 62 French Protestant sermons (about 600,000 tokens, mostly printed in Geneva, 1555-1750). The complete TEI texts are on the project site (served over http only); the Zenodo deposit (DOI 10.5281/zenodo.14620210, CC BY 4.0) is only a partial copy. The annotation (lemmas, parts of speech) is available only through the project's CQPweb interface, which needs a login. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "sloane-letters-project",
+      "title": "The Sloane Letters Project",
+      "url": "http://sloaneletters.com/",
+      "languages": [
+        "English"
+      ],
+      "period": "17th-18th century (in-window core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Descriptions and metadata for the correspondence of Sir Hans Sloane (1660-1753) correspondence medicine science Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "russian-ulozhenie1649",
@@ -12600,6 +13287,21 @@
       "notes": "Plain-text transcription of the Nahuatl text of Bernardino de Sahagun's Florentine Codex (General History of the Things of New Spain, Biblioteca Medicea Laurenziana, Florence), edited and deposited on Zenodo by Valery A. Berthoud F. The deposit has twelve text files, one per book, plus a readme; some special characters, such as the tilde, are missing. Version 1.0 was published on 16 October 2022 and the record was last modified in June 2025. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "travel-journal-martin-lister",
+      "title": "The Travel Journal of Dr Martin Lister (1639-1712)",
+      "url": "http://lister.history.ox.ac.uk/",
+      "languages": [
+        "English"
+      ],
+      "period": "1639-1700",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "Lister's journal of his three years studying medicine in France, enhanced by information about people and places he visited learning medicine travel Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "tychobrahe-portuguese",
       "title": "TychoBrahe Portuguese",
       "url": "https://www.tycho.iel.unicamp.br/corpus/en/",
@@ -12855,6 +13557,21 @@
       "notes": "Digital edition (Knowledge Site 3.0, 2020) of the letters of Vespasiano da Bisticci (Florentine book dealer, 1444-1497), a semantic/RDF-based faceted edition with philological apparatus (nota filologica, authorities, tavola sinottica), built at /DH.arc Bologna. The harvested origin 'Vespasiano da Bisticci, Letters (15th c.)' with source '(DHARC, digital edition)' refers to this site; the edition is stable but no longer actively developed. Site code CC BY 4.0 on GitHub (dharc-org/vespasiano-da-bisticci-letters-de). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this edition, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "virtual-jamestown",
+      "title": "Virtual Jamestown",
+      "url": "http://www.virtualjamestown.org/page2.html",
+      "languages": [
+        "English"
+      ],
+      "period": "1607-1699",
+      "encoding": "html",
+      "status": "active",
+      "region": "North America (English colonies)",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "The Virtual Jamestown Archive is a digital research, teaching and learning project that explores the legacies of the Jamestown settlement and the Virginia experiment americas Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "vks-oldliteraryfinnish",
       "title": "VKS OldLiteraryFinnish",
       "url": "https://www.kielipankki.fi/corpora/vks",
@@ -13018,6 +13735,21 @@
         "manuscript"
       ],
       "notes": "Network critical edition of the songbook ('Enekes könyv') of Ferenc Wathay, written while he was held in the Black Tower at Constantinople: title page, preface and 28 songs in a letter-faithful transcription, with facsimile pages and an afterword. Status archived: pages date from 1999-2000 and the site's files show no change after September 2023. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "wide-wandring-weemen",
+      "title": "Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630",
+      "url": "https://travellers.thedevroom.co.uk/#",
+      "languages": [
+        "English"
+      ],
+      "period": "1558-1630",
+      "encoding": "html",
+      "status": "active",
+      "region": "Europe",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "database that aims to collate all documented instances of travel to Europe by English women during the late sixteenth and early seventeenth centuries europe travel women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "wikisource",
@@ -13282,6 +14014,22 @@
       "notes": "Digitised volumes of the Winthrop Papers documentary edition (letters, diaries, memoranda, legal documents and John Winthrop's journal), with the editors' markup of uncertain readings, deletions and gaps. The documents are dated 1544-1644 (plus 1682), and the browse list also holds a few items dated outside the period (1265, 1274, 1927). Only volumes 1-4 are online. No licence is stated beyond the MHS copyright line (2026). Status active: the site carries a 2026 copyright notice. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
+      "id": "witches-of-lorraine",
+      "title": "Witches of Lorraine",
+      "url": "https://witchcraft.history.ox.ac.uk/",
+      "languages": [
+        "Latin",
+        "French"
+      ],
+      "period": "1580s-1630s",
+      "encoding": "html",
+      "status": "active",
+      "region": "Lorraine (France)",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "abstracts of around 400 witchcraft trials from the Duchy of Lorraine, and other material including a bibliography courts france manuscript Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
+    },
+    {
       "id": "wolnelektury",
       "title": "Wolne Lektury",
       "url": "https://wolnelektury.pl/",
@@ -13349,6 +14097,22 @@
         "manuscript"
       ],
       "notes": "Editorial and diplomatic transcripts, with images, of Robert Boyle's workdiaries (records of experiments, recipes, reading notes) from the Royal Society and the British Library, with indexes of people, places and books. The site dates from about 2007; its pages show 2025 modification dates (static re-hosting), so it is listed as active, though no new content is evident. Copyright: the site states materials are copyrighted and for personal use. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11 (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "york-archbishops-registers",
+      "title": "York's Archbishops Registers",
+      "url": "http://archbishopsregisters.york.ac.uk/",
+      "languages": [
+        "English",
+        "Latin"
+      ],
+      "period": "13th-17th century (in-window core)",
+      "encoding": "html",
+      "status": "active",
+      "region": "England",
+      "provenance": "discovered",
+      "date_added": "2026-11-28",
+      "notes": "20,000 images of the Archbishops of York Registers, 1225-1650, with a searchable index. religion Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html"
     },
     {
       "id": "zlatyfond-slovak",
