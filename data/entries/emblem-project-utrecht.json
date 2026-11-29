@@ -23,11 +23,11 @@
   "texts": 1948,
   "period": "1601-1691",
   "status": "archived",
-  "notes": "Dutch love emblem books of the seventeenth century (about 27 books, c. 1601 to 1724, secular and religious, by Heinsius, Vaenius, Hooft, Cats, Hugo, Luyken and others). Each book has full transcriptions, page facsimiles, indexes and concordances, an editorial introduction and Iconclass-based search and comparison tools, stored in an XML (TEI) database. The Emblem Project Utrecht was a joint effort of Utrecht University (Faculty of Arts, OGC, University Library), the Koninklijke Bibliotheek, DBNL and the Emblem Digitization Project; NWO funded it from November 2003 to November 2006 (project coordination E. Stronks). Texts are viewed as HTML on the site; no bulk download is offered, and the site continues to be online. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Dutch love emblem books of the seventeenth century (about 27 books, c. 1601 to 1724, secular and religious, by Heinsius, Vaenius, Hooft, Cats, Hugo, Luyken and others). Each book has full transcriptions, page facsimiles, indexes and concordances, an editorial introduction and Iconclass-based search and comparison tools, stored in an XML (TEI) database. The Emblem Project Utrecht was a joint effort of Utrecht University (Faculty of Arts, OGC, University Library), the Koninklijke Bibliotheek, DBNL and the Emblem Digitization Project; NWO funded it from November 2003 to November 2006 (project coordination E. Stronks). Texts are viewed as HTML on the site; no bulk download is offered, and the site continues to be online. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 552927,
-    "texts": 1909
+    "snapshot": "v2026.11e",
+    "words": 551807,
+    "texts": 1902
   },
   "count_basis": "rq-retained-rows-and-staging",
   "license": "Not stated",
@@ -36,37 +36,51 @@
     {
       "language": "Dutch",
       "texts": 830,
-      "words": 364971
+      "words": 364971,
+      "corpus_texts": 824,
+      "corpus_words": 364022
     },
     {
       "language": "Latin",
       "texts": 261,
-      "words": 113045
+      "words": 113045,
+      "corpus_texts": 261,
+      "corpus_words": 113045
     },
     {
       "language": "French",
       "texts": 481,
-      "words": 58200
+      "words": 58200,
+      "corpus_texts": 481,
+      "corpus_words": 58200
     },
     {
       "language": "German",
       "texts": 155,
-      "words": 5779
+      "words": 5779,
+      "corpus_texts": 155,
+      "corpus_words": 5779
     },
     {
       "language": "Spanish",
       "texts": 43,
-      "words": 4039
+      "words": 4039,
+      "corpus_texts": 43,
+      "corpus_words": 4039
     },
     {
       "language": "Italian",
       "texts": 78,
-      "words": 3898
+      "words": 3898,
+      "corpus_texts": 78,
+      "corpus_words": 3898
     },
     {
       "language": "English",
       "texts": 61,
-      "words": 2995
+      "words": 2995,
+      "corpus_texts": 60,
+      "corpus_words": 2824
     }
   ]
 }

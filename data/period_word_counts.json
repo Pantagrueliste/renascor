@@ -1,10 +1,10 @@
 {
-  "snapshot": "v2026.11d",
+  "snapshot": "v2026.11e",
   "scope": [
     1450,
     1700
   ],
-  "database_sha256": "073b8dcad2cf1d6f17fabc9ca3e19fffa23e85b165252819de48b96e85a38844",
+  "database_sha256": "20696c2f0fc6abbe7262810e9f3f8e71d0e7f1c9add580cec0b54a62dd841538",
   "decade_starts": [
     1450,
     1460,
@@ -44,8 +44,8 @@
       "texts": 50
     },
     "author_death": {
-      "words": 70159,
-      "texts": 104
+      "words": 59199,
+      "texts": 103
     },
     "author_death_1459": {
       "words": 37456,
@@ -69,10 +69,6 @@
     },
     "author_death_1492": {
       "words": 59226,
-      "texts": 1
-    },
-    "author_death_1494": {
-      "words": 242306,
       "texts": 1
     },
     "author_death_1499": {
@@ -124,8 +120,8 @@
       "texts": 1
     },
     "author_death_1533": {
-      "words": 622812,
-      "texts": 6
+      "words": 350692,
+      "texts": 5
     },
     "author_death_1535": {
       "words": 110930,
@@ -412,8 +408,8 @@
       "texts": 2
     },
     "author_death_1693": {
-      "words": 70746,
-      "texts": 2
+      "words": 11788,
+      "texts": 1
     },
     "author_death_1695": {
       "words": 11709,
@@ -452,20 +448,20 @@
       "texts": 94
     },
     "bibit_author_lookup": {
-      "words": 19627625,
-      "texts": 647
+      "words": 19452073,
+      "texts": 641
     },
     "bibit_ext_lookup": {
-      "words": 2900457,
-      "texts": 70
+      "words": 2875631,
+      "texts": 69
     },
     "bibit_period_code": {
-      "words": 7231179,
-      "texts": 250
+      "words": 7146003,
+      "texts": 244
     },
     "bible_year_inferred": {
-      "words": 2347454,
-      "texts": 953
+      "words": 2131543,
+      "texts": 885
     },
     "celt_daterange_terminus": {
       "words": 1831057,
@@ -500,12 +496,12 @@
       "texts": 16
     },
     "dbnl_header_date": {
-      "words": 4058092,
-      "texts": 194
+      "words": 3981006,
+      "texts": 191
     },
     "dbnl_jaar": {
-      "words": 15557890,
-      "texts": 624
+      "words": 15442287,
+      "texts": 607
     },
     "dracor_calderon_meta": {
       "words": 2640246,
@@ -520,8 +516,8 @@
       "texts": 101
     },
     "dracor_yearNormalized": {
-      "words": 18440701,
-      "texts": 1239
+      "words": 6820624,
+      "texts": 635
     },
     "edition": {
       "words": 5198482,
@@ -536,16 +532,16 @@
       "texts": 47
     },
     "exact": {
-      "words": 674738209,
-      "texts": 26663
+      "words": 673176198,
+      "texts": 26511
     },
     "exact,eebo_female_lookup": {
       "words": 483288,
       "texts": 16
     },
     "filename": {
-      "words": 24089635,
-      "texts": 260
+      "words": 23678764,
+      "texts": 256
     },
     "filename_year": {
       "words": 4229341,
@@ -560,8 +556,8 @@
       "texts": 41
     },
     "freem_tsv": {
-      "words": 24931651,
-      "texts": 1166
+      "words": 22261203,
+      "texts": 896
     },
     "github_spanish_ga": {
       "words": 165232,
@@ -592,12 +588,12 @@
       "texts": 3
     },
     "inferred": {
-      "words": 237289907,
-      "texts": 139302
+      "words": 215637697,
+      "texts": 133776
     },
     "inferred_per_work": {
-      "words": 1508135,
-      "texts": 33
+      "words": 1462832,
+      "texts": 10
     },
     "korba_barokowy_17c": {
       "words": 327583,
@@ -640,8 +636,8 @@
       "texts": 137
     },
     "rsc_meta": {
-      "words": 2795758,
-      "texts": 1424
+      "words": 2754725,
+      "texts": 1413
     },
     "sefaria_strict_catalog": {
       "words": 11648526,
@@ -664,20 +660,20 @@
       "texts": 805
     },
     "tei_correspAction_sent": {
-      "words": 5930061,
-      "texts": 14360
+      "words": 5930005,
+      "texts": 14359
     },
     "tei_correspaction": {
-      "words": 1911266,
-      "texts": 4614
+      "words": 1909210,
+      "texts": 4606
     },
     "tei_creation_date": {
-      "words": 3545403,
-      "texts": 394
+      "words": 3541111,
+      "texts": 391
     },
     "tei_header": {
-      "words": 743746428,
-      "texts": 28377
+      "words": 740245500,
+      "texts": 27280
     },
     "tei_header_date": {
       "words": 11962553,
@@ -728,14 +724,14 @@
       "texts": 3
     },
     "ws_inferred": {
-      "words": 1321770,
-      "texts": 912
+      "words": 1314301,
+      "texts": 904
     }
   },
   "collections": {
     "ABU_French": {
-      "words": 999019,
-      "texts": 33,
+      "words": 809826,
+      "texts": 21,
       "decade_words": [
         0,
         0,
@@ -755,13 +751,13 @@
         0,
         0,
         127632,
-        53318,
-        50411,
+        0,
+        34793,
         220301,
-        122675,
-        163334,
+        47539,
+        133825,
         47017,
-        163082
+        147470
       ],
       "estimated_decade_words": [
         0,
@@ -1832,12 +1828,12 @@
       "entry": "bibcertxt"
     },
     "BibIT": {
-      "words": 29844182,
-      "texts": 974,
+      "words": 29558628,
+      "texts": 961,
       "decade_words": [
         0,
         21399,
-        2855449,
+        2806645,
         347212,
         437076,
         66966,
@@ -1845,9 +1841,9 @@
         1570343,
         374634,
         842840,
-        19277566,
+        19055662,
         155506,
-        702509,
+        687663,
         67777,
         1832144,
         5797,
@@ -2076,8 +2072,8 @@
       "entry": "brievenalsbuit"
     },
     "BullingerLetters": {
-      "words": 5030220,
-      "texts": 12482,
+      "words": 5030164,
+      "texts": 12481,
       "decade_words": [
         0,
         0,
@@ -2090,7 +2086,7 @@
         436571,
         971160,
         1254452,
-        1541379,
+        1541323,
         790489,
         0,
         0,
@@ -2564,8 +2560,8 @@
       "entry": "chm-mapudungun"
     },
     "CIDTC": {
-      "words": 1911266,
-      "texts": 4614,
+      "words": 1909210,
+      "texts": 4606,
       "decade_words": [
         0,
         0,
@@ -2575,7 +2571,7 @@
         461,
         3568,
         170734,
-        1682236,
+        1680180,
         54267,
         0,
         0,
@@ -3113,8 +3109,8 @@
       "entry": "colonia"
     },
     "Controversia_Confessio": {
-      "words": 1075246,
-      "texts": 138,
+      "words": 1061517,
+      "texts": 137,
       "decade_words": [
         0,
         0,
@@ -3169,7 +3165,7 @@
         0,
         0
       ],
-      "undated_words": 373584,
+      "undated_words": 359855,
       "date_estimates": [],
       "entry": "controversia-confessio"
     },
@@ -3540,8 +3536,8 @@
       "entry": "cretangreek-snhell"
     },
     "CroALa": {
-      "words": 3545403,
-      "texts": 394,
+      "words": 3541111,
+      "texts": 391,
       "decade_words": [
         67609,
         77192,
@@ -3553,7 +3549,7 @@
         281046,
         83980,
         43714,
-        1529329,
+        1525037,
         42688,
         5004,
         230,
@@ -3723,8 +3719,8 @@
       "entry": null
     },
     "DBNL": {
-      "words": 15557890,
-      "texts": 624,
+      "words": 15442287,
+      "texts": 607,
       "decade_words": [
         0,
         0,
@@ -3742,14 +3738,14 @@
         313002,
         514351,
         1242475,
-        1552206,
+        1497098,
         1809052,
-        1210764,
+        1209678,
         1290887,
-        1466047,
+        1465860,
         1471091,
-        1031432,
-        1202368,
+        972864,
+        1201714,
         1585040
       ],
       "estimated_decade_words": [
@@ -3845,8 +3841,8 @@
       "entry": "dbnl"
     },
     "DBNL_pd": {
-      "words": 4058092,
-      "texts": 194,
+      "words": 3981006,
+      "texts": 191,
       "decade_words": [
         0,
         0,
@@ -3860,18 +3856,18 @@
         0,
         154265,
         86738,
-        87716,
+        84906,
         24298,
         99626,
         70639,
-        247583,
+        211478,
         598452,
         141123,
         606812,
         250187,
         139331,
         452809,
-        560097,
+        521926,
         383495
       ],
       "estimated_decade_words": [
@@ -4333,8 +4329,8 @@
       "entry": "dsl-salmer"
     },
     "DTA": {
-      "words": 27371321,
-      "texts": 555,
+      "words": 26960450,
+      "texts": 551,
       "decade_words": [
         12436,
         0,
@@ -4358,7 +4354,7 @@
         1415814,
         4125219,
         3155826,
-        3692671,
+        3281800,
         4392545,
         4714380
       ],
@@ -4821,8 +4817,8 @@
       "entry": "diakorp-czech"
     },
     "DigitalDonne_Manuscripts": {
-      "words": 74553,
-      "texts": 183,
+      "words": 70564,
+      "texts": 181,
       "decade_words": [
         0,
         0,
@@ -4840,7 +4836,7 @@
         0,
         0,
         0,
-        3745,
+        0,
         0,
         0,
         0,
@@ -4877,7 +4873,7 @@
         0,
         0
       ],
-      "undated_words": 70808,
+      "undated_words": 70564,
       "date_estimates": [],
       "entry": "digital-donne"
     },
@@ -5004,30 +5000,30 @@
       "entry": "doctrinalima1584-quechua"
     },
     "DocumentaCatholicaOmnia": {
-      "words": 2487100,
-      "texts": 40,
+      "words": 1641032,
+      "texts": 23,
       "decade_words": [
         2533,
-        12175,
+        0,
         1090,
-        2390,
+        0,
         0,
         277771,
-        24073,
+        0,
         2313,
         126842,
-        123881,
+        24229,
         7387,
-        195023,
-        304998,
+        0,
+        303008,
         11939,
-        427576,
-        97125,
-        10352,
+        0,
+        24758,
         0,
         0,
         0,
-        470,
+        0,
+        0,
         484359,
         0,
         0,
@@ -5187,8 +5183,8 @@
       "entry": "dracor"
     },
     "DraCorEnglish": {
-      "words": 11235706,
-      "texts": 579,
+      "words": 88349,
+      "texts": 6,
       "decade_words": [
         0,
         0,
@@ -5200,21 +5196,21 @@
         0,
         0,
         0,
-        75780,
-        248429,
-        77680,
-        401247,
-        861799,
-        1821209,
-        1425121,
-        1095381,
-        1484751,
-        353252,
-        90384,
-        471538,
-        1130386,
-        607647,
-        1084014
+        0,
+        0,
+        0,
+        0,
+        0,
+        11323,
+        49386,
+        0,
+        7015,
+        0,
+        0,
+        0,
+        0,
+        0,
+        13537
       ],
       "estimated_decade_words": [
         0,
@@ -5248,8 +5244,8 @@
       "entry": "dracor"
     },
     "DraCorFrench": {
-      "words": 7204995,
-      "texts": 660,
+      "words": 6732275,
+      "texts": 629,
       "decade_words": [
         0,
         0,
@@ -5269,13 +5265,13 @@
         123122,
         63948,
         145286,
-        1444172,
-        1274355,
-        882164,
-        1195406,
-        660076,
-        501485,
-        801801
+        1429298,
+        1140943,
+        798687,
+        1020369,
+        619675,
+        490752,
+        787015
       ],
       "estimated_decade_words": [
         0,
@@ -5614,8 +5610,8 @@
       "entry": "eebo-text-creation-partnership"
     },
     "EBBA_Ballads": {
-      "words": 3971912,
-      "texts": 5926,
+      "words": 3078305,
+      "texts": 4511,
       "decade_words": [
         0,
         0,
@@ -5625,23 +5621,23 @@
         0,
         0,
         0,
-        887,
-        12476,
-        22386,
-        27054,
-        58828,
-        16715,
-        4672,
-        73074,
-        67231,
-        231021,
-        144497,
-        140672,
-        99341,
-        322275,
-        781368,
-        1358592,
-        610823
+        0,
+        7893,
+        13760,
+        14412,
+        43839,
+        13363,
+        2183,
+        54701,
+        51576,
+        191396,
+        113509,
+        105833,
+        80257,
+        267506,
+        581886,
+        1004038,
+        532153
       ],
       "estimated_decade_words": [
         0,
@@ -5675,34 +5671,34 @@
       "entry": "ebba"
     },
     "EEBO_TCP_fill": {
-      "words": 719548033,
-      "texts": 24774,
+      "words": 716047105,
+      "texts": 23677,
       "decade_words": [
         0,
         0,
         666983,
         3435887,
         1912556,
-        1135171,
+        1132600,
         959096,
         3030647,
         6820105,
-        7817365,
-        6716429,
-        15274276,
-        25615129,
-        30282204,
-        24831269,
-        37412687,
-        39354335,
-        35165471,
-        40587926,
-        45481426,
-        94545236,
-        60556537,
-        70050804,
-        83995197,
-        83901297
+        7816926,
+        6712389,
+        15217853,
+        25571631,
+        30275331,
+        24639159,
+        36862770,
+        39152479,
+        34845375,
+        39912400,
+        45283239,
+        94181341,
+        60442325,
+        69835353,
+        83556677,
+        83783983
       ],
       "estimated_decade_words": [
         0,
@@ -5736,8 +5732,8 @@
       "entry": "eebo-text-creation-partnership"
     },
     "EEBOphase2": {
-      "words": 604953917,
-      "texts": 24955,
+      "words": 604135644,
+      "texts": 24818,
       "decade_words": [
         11907,
         132877,
@@ -5748,22 +5744,22 @@
         871900,
         276644,
         3098663,
-        3008367,
+        3005760,
         3399557,
-        8279143,
+        8278656,
         10176142,
-        14695787,
+        14694998,
         13891176,
-        25097538,
-        28817095,
-        24184394,
-        26882844,
-        58798042,
-        100794987,
-        61012523,
-        64182407,
-        78011199,
-        78272380
+        25001290,
+        28794281,
+        24169456,
+        26852950,
+        58757585,
+        100702477,
+        60974528,
+        64001237,
+        77871172,
+        78114043
       ],
       "estimated_decade_words": [
         0,
@@ -6346,8 +6342,8 @@
       "entry": "edition-640"
     },
     "EmblemProjectUtrecht": {
-      "words": 552927,
-      "texts": 1909,
+      "words": 551807,
+      "texts": 1902,
       "decade_words": [
         0,
         0,
@@ -6364,8 +6360,8 @@
         0,
         0,
         0,
-        27009,
-        156583,
+        26179,
+        156293,
         253728,
         0,
         0,
@@ -6590,8 +6586,8 @@
       "entry": "ethicacomplementoria"
     },
     "EvansTCP_American": {
-      "words": 7878692,
-      "texts": 716,
+      "words": 6982633,
+      "texts": 634,
       "decade_words": [
         0,
         0,
@@ -6613,11 +6609,11 @@
         0,
         0,
         118385,
-        177521,
-        549809,
-        1453367,
-        1770175,
-        3809435
+        137796,
+        358531,
+        1220220,
+        1530456,
+        3617245
       ],
       "estimated_decade_words": [
         0,
@@ -7139,8 +7135,8 @@
       "entry": "fran-slovenian16c"
     },
     "FreEM": {
-      "words": 25609193,
-      "texts": 1207,
+      "words": 22938745,
+      "texts": 937,
       "decade_words": [
         0,
         0,
@@ -7150,23 +7146,23 @@
         0,
         0,
         71187,
-        302350,
+        258609,
         304802,
         685244,
-        267889,
+        259454,
         510434,
         410216,
         304559,
         977500,
         985060,
         454611,
-        2002462,
+        1978530,
         4207584,
         3063418,
-        2219004,
+        1850287,
         3483231,
-        3038355,
-        2321287
+        1935271,
+        1198748
       ],
       "estimated_decade_words": [
         0,
@@ -7871,8 +7867,8 @@
       "entry": "gongora-soledades"
     },
     "GlasgowEmblems": {
-      "words": 549460,
-      "texts": 5963,
+      "words": 516928,
+      "texts": 5243,
       "decade_words": [
         0,
         0,
@@ -7882,16 +7878,16 @@
         0,
         0,
         0,
-        43484,
-        119674,
-        115746,
+        31138,
+        114232,
+        105572,
         108298,
         5584,
-        71112,
-        26382,
+        66883,
+        26251,
         0,
-        49544,
-        9636,
+        49412,
+        9558,
         0,
         0,
         0,
@@ -9246,8 +9242,8 @@
       "entry": "project-gutenberg"
     },
     "GutenbergFR": {
-      "words": 5255115,
-      "texts": 83,
+      "words": 5196157,
+      "texts": 82,
       "decade_words": [
         0,
         0,
@@ -9302,7 +9298,7 @@
         86010,
         50270
       ],
-      "undated_words": 1191644,
+      "undated_words": 1132686,
       "date_estimates": [
         {
           "filename": "pg3645.txt",
@@ -9563,15 +9559,6 @@
           "status": "review",
           "reason": "Lifespan is invalid or crosses 1450–1700",
           "words": 75240
-        },
-        {
-          "filename": "pg18797.txt",
-          "evidence": "La Fayette, Madame de (Marie-Madeleine Pioche de La Vergne),",
-          "basis": "author-lifespan proxy",
-          "source": "https://www.gutenberg.org/ebooks/18797",
-          "status": "review",
-          "reason": "No single complete author lifespan in saved metadata",
-          "words": 58958
         },
         {
           "filename": "pg19124.txt",
@@ -10270,8 +10257,8 @@
       "entry": "project-gutenberg"
     },
     "GutenbergIT": {
-      "words": 1256844,
-      "texts": 21,
+      "words": 742418,
+      "texts": 19,
       "decade_words": [
         0,
         0,
@@ -10302,13 +10289,13 @@
       "estimated_decade_words": [
         0,
         497,
-        36945,
-        55087,
-        59088,
-        65087,
-        95513,
-        100005,
-        77472,
+        9733,
+        9733,
+        13734,
+        19734,
+        50160,
+        54652,
+        59331,
         64006,
         53541,
         40671,
@@ -10326,20 +10313,8 @@
         0,
         0
       ],
-      "undated_words": 250870,
+      "undated_words": 8564,
       "date_estimates": [
-        {
-          "filename": "pg3747.txt",
-          "evidence": "Ariosto, Lodovico, 1474-1533",
-          "basis": "author-lifespan proxy",
-          "source": "https://www.gutenberg.org/ebooks/3747",
-          "range": [
-            1474,
-            1533
-          ],
-          "status": "estimated",
-          "words": 272120
-        },
         {
           "filename": "pg6938.txt",
           "evidence": "Aragona, Tullia d', 1510?-1556; Celani, Enrico, 1867- [Edito",
@@ -10528,19 +10503,6 @@
           ],
           "status": "estimated",
           "words": 29334
-        },
-        {
-          "filename": "pg57787.txt",
-          "evidence": "Boiardo, Matteo Maria, 1441?-1494",
-          "basis": "author-lifespan proxy",
-          "source": "https://www.gutenberg.org/ebooks/57787",
-          "range": [
-            1441,
-            1494
-          ],
-          "status": "review",
-          "reason": "Lifespan is invalid or crosses 1450–1700",
-          "words": 242306
         },
         {
           "filename": "pg64393.txt",
@@ -12091,8 +12053,8 @@
       "entry": "icepahc-icelandic"
     },
     "InterregnumActs": {
-      "words": 1346924,
-      "texts": 954,
+      "words": 1282697,
+      "texts": 873,
       "decade_words": [
         0,
         0,
@@ -12113,8 +12075,8 @@
         0,
         0,
         0,
-        787704,
-        559220,
+        766069,
+        516628,
         0,
         0,
         0,
@@ -12579,12 +12541,12 @@
       "entry": "kronieken-dutch"
     },
     "LEME_English": {
-      "words": 9780803,
-      "texts": 296,
+      "words": 8777000,
+      "texts": 270,
       "decade_words": [
         0,
         0,
-        597,
+        0,
         21544,
         112914,
         252980,
@@ -12594,19 +12556,19 @@
         494557,
         91285,
         179718,
-        935055,
-        1017171,
-        1502206,
-        207888,
-        1499330,
+        859015,
+        1004935,
+        1500961,
+        195677,
+        1254631,
         171026,
-        16711,
+        16069,
         311727,
-        506299,
-        114656,
-        306512,
-        335549,
-        764329
+        505187,
+        110539,
+        266529,
+        290755,
+        198202
       ],
       "estimated_decade_words": [
         0,
@@ -12640,8 +12602,8 @@
       "entry": "leme"
     },
     "Lampeter_English": {
-      "words": 723592,
-      "texts": 74,
+      "words": 510208,
+      "texts": 50,
       "decade_words": [
         0,
         0,
@@ -12662,12 +12624,12 @@
         0,
         0,
         0,
-        123078,
-        94831,
-        93564,
-        130605,
-        147153,
-        134361
+        92366,
+        68648,
+        78606,
+        103135,
+        86253,
+        81200
       ],
       "estimated_decade_words": [
         0,
@@ -12701,8 +12663,8 @@
       "entry": "lampeter-english"
     },
     "LatinEEBO": {
-      "words": 13337677,
-      "texts": 378,
+      "words": 12909895,
+      "texts": 376,
       "decade_words": [
         0,
         0,
@@ -12713,14 +12675,14 @@
         17104,
         208405,
         505170,
-        532215,
+        106394,
         103135,
         11224,
         319376,
         391668,
         284035,
         280176,
-        1072431,
+        1070470,
         432802,
         664729,
         588491,
@@ -12823,33 +12785,33 @@
       "entry": "the-latin-library"
     },
     "LatinWikisource": {
-      "words": 2637564,
-      "texts": 351,
+      "words": 2085614,
+      "texts": 301,
       "decade_words": [
-        28687,
-        36014,
-        4540,
-        239901,
-        56663,
-        24712,
-        163157,
-        80759,
-        46375,
-        35202,
-        94327,
-        5045,
-        48059,
-        70931,
+        3829,
+        4426,
+        578,
+        221439,
+        35083,
+        22750,
+        162493,
+        67567,
+        46008,
+        33370,
+        93663,
+        3249,
+        39022,
+        51555,
         21425,
-        302536,
-        75130,
-        79640,
-        231259,
-        34063,
+        174008,
+        37126,
+        72174,
+        133900,
+        32408,
         21428,
         97877,
         20460,
-        1611,
+        1353,
         4190
       ],
       "estimated_decade_words": [
@@ -12879,15 +12841,15 @@
         0,
         0
       ],
-      "undated_words": 813573,
+      "undated_words": 684233,
       "date_estimates": [],
       "entry": "wikisource"
     },
     "LiberLiber": {
-      "words": 28388618,
-      "texts": 310,
+      "words": 28072662,
+      "texts": 297,
       "decade_words": [
-        7119214,
+        7027164,
         0,
         0,
         0,
@@ -12897,7 +12859,7 @@
         0,
         0,
         0,
-        9658799,
+        9626887,
         1932723,
         33418,
         375541,
@@ -12907,7 +12869,7 @@
         3437512,
         0,
         104399,
-        2745586,
+        2553592,
         0,
         0,
         0,
@@ -15202,8 +15164,8 @@
       "entry": "qhod"
     },
     "REED_English": {
-      "words": 355821,
-      "texts": 1538,
+      "words": 353084,
+      "texts": 1533,
       "decade_words": [
         1702,
         3005,
@@ -15217,13 +15179,13 @@
         2483,
         3965,
         6746,
-        19076,
-        31703,
-        39542,
+        18660,
+        31625,
+        37871,
         68885,
         82005,
         42562,
-        13571,
+        12999,
         1450,
         0,
         0,
@@ -15568,8 +15530,8 @@
       "entry": "renlowgerman"
     },
     "Renascor_a-digital-anthology-of-early-modern-english-drama-emed-folger-shakespeare-library": {
-      "words": 6927554,
-      "texts": 349,
+      "words": 3659527,
+      "texts": 178,
       "decade_words": [
         0,
         0,
@@ -15583,15 +15545,15 @@
         0,
         0,
         0,
-        31886,
-        38657,
-        604411,
-        1503977,
-        663291,
-        317238,
-        1658203,
-        1241130,
-        868761,
+        0,
+        24845,
+        247139,
+        754779,
+        237130,
+        91688,
+        1043833,
+        693729,
+        566384,
         0,
         0,
         0,
@@ -15629,8 +15591,8 @@
       "entry": "a-digital-anthology-of-early-modern-english-drama-emed-folger-shakespeare-library"
     },
     "Renascor_alciato-memorial-web-edition": {
-      "words": 7310,
-      "texts": 153,
+      "words": 7121,
+      "texts": 151,
       "decade_words": [
         0,
         0,
@@ -15649,7 +15611,7 @@
         0,
         0,
         0,
-        7310,
+        7121,
         0,
         0,
         0,
@@ -15690,8 +15652,8 @@
       "entry": "alciato-memorial-web-edition"
     },
     "Renascor_aldicam-cm": {
-      "words": 143843,
-      "texts": 310,
+      "words": 142161,
+      "texts": 309,
       "decade_words": [
         171,
         367,
@@ -15711,7 +15673,7 @@
         8141,
         3128,
         3824,
-        5807,
+        4125,
         3295,
         9695,
         7429,
@@ -16239,8 +16201,8 @@
       "entry": "blotius-inventar-1576"
     },
     "Renascor_bodleian-first-folio": {
-      "words": 822450,
-      "texts": 36,
+      "words": 0,
+      "texts": 0,
       "decade_words": [
         0,
         0,
@@ -16259,7 +16221,7 @@
         0,
         0,
         0,
-        822450,
+        0,
         0,
         0,
         0,
@@ -16666,8 +16628,8 @@
       "entry": "bucherinventar-elisabeth-von-calenberg"
     },
     "Renascor_cavendish-poems-fancies": {
-      "words": 79488,
-      "texts": 304,
+      "words": 78653,
+      "texts": 302,
       "decade_words": [
         0,
         0,
@@ -16689,7 +16651,7 @@
         0,
         0,
         0,
-        79488,
+        78653,
         0,
         0,
         0,
@@ -16788,8 +16750,8 @@
       "entry": "cervantes-la-entretenida"
     },
     "Renascor_charta-corpus": {
-      "words": 199396,
-      "texts": 248,
+      "words": 196741,
+      "texts": 242,
       "decade_words": [
         0,
         0,
@@ -16806,7 +16768,7 @@
         9702,
         4617,
         3294,
-        7351,
+        6351,
         10061,
         26114,
         4809,
@@ -16814,8 +16776,8 @@
         23216,
         3294,
         6471,
-        4476,
-        10089
+        3735,
+        9175
       ],
       "estimated_decade_words": [
         0,
@@ -16849,8 +16811,8 @@
       "entry": "charta-corpus"
     },
     "Renascor_civil-war-petitions": {
-      "words": 485128,
-      "texts": 2162,
+      "words": 485009,
+      "texts": 2161,
       "decade_words": [
         0,
         0,
@@ -16875,7 +16837,7 @@
         144329,
         139386,
         76694,
-        45219,
+        45100,
         8393
       ],
       "estimated_decade_words": [
@@ -16910,8 +16872,8 @@
       "entry": "civil-war-petitions"
     },
     "Renascor_cordiam": {
-      "words": 8068251,
-      "texts": 7311,
+      "words": 7135610,
+      "texts": 6654,
       "decade_words": [
         0,
         0,
@@ -16923,21 +16885,21 @@
         89743,
         186236,
         101518,
-        323751,
-        1701573,
+        313544,
+        816800,
         617710,
         409083,
         407756,
-        540103,
-        842961,
+        535283,
+        840365,
         215023,
-        267671,
+        264159,
         153142,
-        61213,
+        59762,
         280752,
         626421,
-        847594,
-        379249
+        847374,
+        354187
       ],
       "estimated_decade_words": [
         0,
@@ -17642,8 +17604,8 @@
       "entry": "dietrich-klostertagebuch"
     },
     "Renascor_digital-cavendish": {
-      "words": 397609,
-      "texts": 10,
+      "words": 54635,
+      "texts": 5,
       "decade_words": [
         0,
         0,
@@ -17665,8 +17627,8 @@
         0,
         0,
         0,
-        197250,
-        200359,
+        0,
+        54635,
         0,
         0,
         0
@@ -17764,8 +17726,8 @@
       "entry": "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names"
     },
     "Renascor_digital-renaissance-editions": {
-      "words": 100058,
-      "texts": 15,
+      "words": 48499,
+      "texts": 11,
       "decade_words": [
         0,
         0,
@@ -17781,11 +17743,11 @@
         0,
         3104,
         107,
-        19162,
-        30119,
+        98,
+        15176,
         13130,
         0,
-        34436,
+        16884,
         0,
         0,
         0,
@@ -18069,8 +18031,8 @@
       "entry": "dulwich-manor-court-rolls"
     },
     "Renascor_dutchdracor-kb-corpus-of-180-early-modern-dutch-plays-tei-xml": {
-      "words": 2259478,
-      "texts": 193,
+      "words": 1755414,
+      "texts": 158,
       "decade_words": [
         0,
         0,
@@ -18088,15 +18050,15 @@
         10811,
         190433,
         298436,
-        339296,
-        95113,
-        124747,
-        174101,
+        302927,
+        45140,
+        45677,
+        72793,
         84954,
-        251493,
-        137038,
-        279794,
-        106761
+        214712,
+        78629,
+        161813,
+        82588
       ],
       "estimated_decade_words": [
         0,
@@ -18191,8 +18153,8 @@
       "entry": "earls-colne-records"
     },
     "Renascor_early-americas-digital-archive": {
-      "words": 515178,
-      "texts": 49,
+      "words": 357371,
+      "texts": 30,
       "decade_words": [
         0,
         0,
@@ -18207,17 +18169,17 @@
         41250,
         0,
         28864,
-        39784,
+        14812,
         35105,
-        13860,
-        14737,
-        16408,
-        44810,
         0,
-        152823,
-        26316,
-        6135,
-        25322,
+        0,
+        16408,
+        0,
+        0,
+        145500,
+        0,
+        2957,
+        2711,
         31293
       ],
       "estimated_decade_words": [
@@ -18618,8 +18580,8 @@
       "entry": "epicat"
     },
     "Renascor_epidat": {
-      "words": 61806,
-      "texts": 1659,
+      "words": 61762,
+      "texts": 1658,
       "decade_words": [
         593,
         439,
@@ -18644,7 +18606,7 @@
         4188,
         4890,
         5197,
-        7981,
+        7937,
         11664
       ],
       "estimated_decade_words": [
@@ -19228,8 +19190,8 @@
       "entry": "grand-tour-digital-tei-dataset-of-early-modern-travel-testimonies-grand-tour-tei"
     },
     "Renascor_grotius-correspondence-huygens": {
-      "words": 3549906,
-      "texts": 7790,
+      "words": 3531293,
+      "texts": 7749,
       "decade_words": [
         0,
         0,
@@ -19246,11 +19208,11 @@
         0,
         313,
         7910,
-        70603,
-        230611,
-        464474,
-        1421128,
-        1274649,
+        68692,
+        225502,
+        464193,
+        1411206,
+        1273259,
         978,
         0,
         0,
@@ -19472,8 +19434,8 @@
       "entry": "hainhofer-grosses-stammbuch"
     },
     "Renascor_hamletworks": {
-      "words": 59439,
-      "texts": 2,
+      "words": 30889,
+      "texts": 1,
       "decade_words": [
         0,
         0,
@@ -19492,7 +19454,7 @@
         0,
         30889,
         0,
-        28550,
+        0,
         0,
         0,
         0,
@@ -19533,8 +19495,8 @@
       "entry": "hamletworks"
     },
     "Renascor_hartlib-papers": {
-      "words": 5775351,
-      "texts": 5595,
+      "words": 5680270,
+      "texts": 5558,
       "decade_words": [
         0,
         0,
@@ -19554,9 +19516,9 @@
         0,
         8069,
         48239,
-        895260,
-        1278947,
-        1441081,
+        885799,
+        1246745,
+        1400825,
         204933,
         3063,
         0,
@@ -19589,7 +19551,7 @@
         0,
         0
       ],
-      "undated_words": 1893023,
+      "undated_words": 1879861,
       "date_estimates": [],
       "entry": "hartlib-papers"
     },
@@ -19655,8 +19617,8 @@
       "entry": "hearth-tax-digital"
     },
     "Renascor_henslowe-alleyn-digitisation-project": {
-      "words": 10831,
-      "texts": 7,
+      "words": 8429,
+      "texts": 6,
       "decade_words": [
         0,
         0,
@@ -19671,7 +19633,7 @@
         0,
         0,
         0,
-        2402,
+        0,
         1621,
         4135,
         2673,
@@ -19899,8 +19861,8 @@
       "entry": "inscriptiones-alborum-amicorum"
     },
     "Renascor_internet-shakespeare-editions": {
-      "words": 1438925,
-      "texts": 67,
+      "words": 844189,
+      "texts": 39,
       "decade_words": [
         0,
         0,
@@ -19916,10 +19878,10 @@
         0,
         0,
         0,
-        254825,
-        257867,
+        205265,
+        237415,
         26062,
-        874451,
+        349727,
         25720,
         0,
         0,
@@ -19960,8 +19922,8 @@
       "entry": "internet-shakespeare-editions"
     },
     "Renascor_journeys-of-george-fox": {
-      "words": 73634,
-      "texts": 183,
+      "words": 41223,
+      "texts": 129,
       "decade_words": [
         0,
         0,
@@ -19987,7 +19949,7 @@
         9846,
         30202,
         0,
-        33586
+        1175
       ],
       "estimated_decade_words": [
         0,
@@ -20448,8 +20410,8 @@
       "entry": "leibniz-briefportal"
     },
     "Renascor_leibniz-reihe-viii": {
-      "words": 87881,
-      "texts": 261,
+      "words": 87606,
+      "texts": 260,
       "decade_words": [
         0,
         0,
@@ -20473,7 +20435,7 @@
         0,
         0,
         1181,
-        68027,
+        67752,
         15134,
         3539
       ],
@@ -20509,8 +20471,8 @@
       "entry": "leibniz-reihe-viii"
     },
     "Renascor_letradas": {
-      "words": 34938,
-      "texts": 109,
+      "words": 34562,
+      "texts": 107,
       "decade_words": [
         0,
         0,
@@ -20529,7 +20491,7 @@
         201,
         390,
         455,
-        3223,
+        2847,
         1992,
         1516,
         2453,
@@ -20814,8 +20776,8 @@
       "entry": "lipsius-de-bibliothecis-syntagma-hab"
     },
     "Renascor_london-lives-1690-1800": {
-      "words": 1571442,
-      "texts": 7255,
+      "words": 1571000,
+      "texts": 7253,
       "decade_words": [
         0,
         0,
@@ -20841,7 +20803,7 @@
         0,
         0,
         0,
-        1571442
+        1571000
       ],
       "estimated_decade_words": [
         0,
@@ -21119,8 +21081,8 @@
       "entry": "machyn-provisioners-chronicle"
     },
     "Renascor_magdeburger-zenturien-methode-hab": {
-      "words": 93012,
-      "texts": 153,
+      "words": 92546,
+      "texts": 151,
       "decade_words": [
         0,
         0,
@@ -21132,7 +21094,7 @@
         0,
         0,
         0,
-        84176,
+        83710,
         8836,
         0,
         0,
@@ -21179,75 +21141,14 @@
       "date_estimates": [],
       "entry": "magdeburger-zenturien-methode-hab"
     },
-    "Renascor_making-and-knowing-project": {
-      "words": 0,
-      "texts": 0,
-      "decade_words": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "estimated_decade_words": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "undated_words": 0,
-      "date_estimates": [],
-      "entry": "making-and-knowing-project"
-    },
     "Renascor_malory-project": {
-      "words": 27445,
-      "texts": 2,
+      "words": 17427,
+      "texts": 1,
       "decade_words": [
         0,
         0,
         17427,
-        10018,
+        0,
         0,
         0,
         0,
@@ -21302,8 +21203,8 @@
       "entry": "malory-project"
     },
     "Renascor_map-of-early-modern-london": {
-      "words": 1025054,
-      "texts": 191,
+      "words": 533575,
+      "texts": 122,
       "decade_words": [
         0,
         0,
@@ -21312,21 +21213,21 @@
         0,
         0,
         0,
-        508,
+        0,
         0,
         0,
         8926,
         2025,
-        2672,
-        4923,
-        224738,
-        29984,
-        46998,
-        48203,
-        637495,
-        8763,
         0,
-        792,
+        3510,
+        171771,
+        23469,
+        46450,
+        39283,
+        226530,
+        2584,
+        0,
+        0,
         3090,
         5937,
         0
@@ -21363,8 +21264,8 @@
       "entry": "map-of-early-modern-london"
     },
     "Renascor_marinelives": {
-      "words": 3625699,
-      "texts": 419,
+      "words": 3620750,
+      "texts": 184,
       "decade_words": [
         0,
         0,
@@ -21419,7 +21320,7 @@
         0,
         0
       ],
-      "undated_words": 119912,
+      "undated_words": 114963,
       "date_estimates": [],
       "entry": "marinelives"
     },
@@ -21668,8 +21569,8 @@
       "entry": "memis-slovenia"
     },
     "Renascor_milton-reading-room": {
-      "words": 675531,
-      "texts": 174,
+      "words": 286483,
+      "texts": 95,
       "decade_words": [
         0,
         0,
@@ -21690,10 +21591,10 @@
         0,
         682,
         1131,
-        276649,
-        150482,
-        11124,
-        235463,
+        87608,
+        80768,
+        0,
+        116294,
         0,
         0
       ],
@@ -22095,8 +21996,8 @@
       "entry": "narragonien-digital"
     },
     "Renascor_open-source-shakespeare": {
-      "words": 930853,
-      "texts": 43,
+      "words": 297146,
+      "texts": 14,
       "decade_words": [
         0,
         0,
@@ -22111,10 +22012,10 @@
         0,
         0,
         0,
-        15984,
-        500078,
-        345814,
-        68977,
+        0,
+        210884,
+        60210,
+        26052,
         0,
         0,
         0,
@@ -22156,8 +22057,8 @@
       "entry": "open-source-shakespeare"
     },
     "Renascor_openedges": {
-      "words": 3472435,
-      "texts": 5,
+      "words": 2587556,
+      "texts": 4,
       "decade_words": [
         0,
         0,
@@ -22166,7 +22067,7 @@
         0,
         0,
         0,
-        884879,
+        0,
         0,
         1775474,
         0,
@@ -22461,8 +22362,8 @@
       "entry": "philipp-hainhofer-reiseberichte-sammlungsbeschreibungen-1594-1636-annotated-digital-edition"
     },
     "Renascor_philological-museum-library-of-humanistic-texts": {
-      "words": 2903307,
-      "texts": 152,
+      "words": 2901068,
+      "texts": 150,
       "decade_words": [
         3744,
         0,
@@ -22472,7 +22373,7 @@
         0,
         7272,
         38189,
-        2047,
+        1253,
         129500,
         45488,
         2394,
@@ -22481,7 +22382,7 @@
         137226,
         282162,
         563622,
-        444616,
+        443171,
         155477,
         39580,
         107372,
@@ -22522,8 +22423,8 @@
       "entry": "philological-museum-library-of-humanistic-texts"
     },
     "Renascor_plymouth-colony-archive": {
-      "words": 152134,
-      "texts": 167,
+      "words": 150959,
+      "texts": 166,
       "decade_words": [
         0,
         0,
@@ -22548,7 +22449,7 @@
         4738,
         3575,
         71612,
-        14769,
+        13594,
         479
       ],
       "estimated_decade_words": [
@@ -22583,24 +22484,24 @@
       "entry": "plymouth-colony-archive"
     },
     "Renascor_poeti-d-italia-in-lingua-latina": {
-      "words": 122375,
-      "texts": 297,
+      "words": 116709,
+      "texts": 290,
       "decade_words": [
         7545,
         6000,
         8726,
-        19260,
+        15508,
         19224,
-        7455,
+        5860,
         1316,
         4795,
         11495,
         4013,
-        20530,
+        20393,
         975,
         2631,
         262,
-        2363,
+        2181,
         998,
         1151,
         801,
@@ -22644,8 +22545,8 @@
       "entry": "poeti-d-italia-in-lingua-latina"
     },
     "Renascor_poly-olbion-project": {
-      "words": 142903,
-      "texts": 30,
+      "words": 3521,
+      "texts": 1,
       "decade_words": [
         0,
         0,
@@ -22663,8 +22564,8 @@
         0,
         0,
         0,
-        76947,
-        65956,
+        0,
+        3521,
         0,
         0,
         0,
@@ -22705,8 +22606,8 @@
       "entry": "poly-olbion-project"
     },
     "Renascor_power-of-petitioning": {
-      "words": 684839,
-      "texts": 2147,
+      "words": 684159,
+      "texts": 2144,
       "decade_words": [
         0,
         0,
@@ -22727,12 +22628,12 @@
         74106,
         115761,
         61688,
-        107828,
-        37529,
+        107499,
+        37333,
         53444,
         90299,
         58075,
-        48388
+        48233
       ],
       "estimated_decade_words": [
         0,
@@ -23071,8 +22972,8 @@
       "entry": "queens-men-editions"
     },
     "Renascor_records-parliaments-scotland": {
-      "words": 6815898,
-      "texts": 10858,
+      "words": 6805361,
+      "texts": 10838,
       "decade_words": [
         375546,
         54983,
@@ -23092,13 +22993,13 @@
         252593,
         104898,
         125047,
-        220028,
+        218924,
         1215380,
         178605,
-        649973,
+        649802,
         246988,
-        572419,
-        843245
+        571420,
+        834982
       ],
       "estimated_decade_words": [
         0,
@@ -23437,34 +23338,34 @@
       "entry": "religionsfrieden-quellenedition"
     },
     "Renascor_renascence-editions": {
-      "words": 4238340,
-      "texts": 360,
+      "words": 2869330,
+      "texts": 237,
       "decade_words": [
         0,
         0,
         0,
-        5457,
+        0,
         8630,
         0,
         0,
         7289,
         105576,
         0,
-        55265,
-        166243,
-        122735,
-        16113,
-        1306952,
-        1160091,
-        188342,
-        168252,
-        65788,
-        93950,
-        332586,
-        105251,
-        122550,
-        60452,
-        116966
+        53505,
+        162176,
+        69755,
+        7462,
+        648763,
+        879983,
+        130532,
+        163646,
+        28422,
+        60488,
+        327284,
+        23601,
+        102922,
+        58688,
+        8930
       ],
       "estimated_decade_words": [
         0,
@@ -23493,38 +23394,38 @@
         0,
         0
       ],
-      "undated_words": 29852,
+      "undated_words": 21678,
       "date_estimates": [],
       "entry": "renascence-editions"
     },
     "Renascor_representative-poetry-online": {
-      "words": 453690,
-      "texts": 936,
+      "words": 232362,
+      "texts": 767,
       "decade_words": [
         59,
         646,
         1892,
         0,
         970,
-        1983,
+        1323,
         575,
         0,
         5131,
         4243,
         268,
-        2693,
-        4866,
-        117534,
-        5442,
-        30678,
-        39127,
-        7213,
-        6716,
-        9670,
-        167007,
-        7228,
-        32355,
-        7394,
+        2343,
+        2655,
+        31259,
+        5018,
+        23301,
+        37357,
+        4501,
+        6570,
+        8955,
+        60471,
+        3856,
+        26883,
+        4086,
         0
       ],
       "estimated_decade_words": [
@@ -23559,8 +23460,8 @@
       "entry": "representative-poetry-online"
     },
     "Renascor_richard-brome-online": {
-      "words": 394925,
-      "texts": 16,
+      "words": 96579,
+      "texts": 4,
       "decade_words": [
         0,
         0,
@@ -23581,8 +23482,8 @@
         0,
         0,
         53166,
-        50801,
-        290958,
+        0,
+        43413,
         0,
         0,
         0,
@@ -23742,8 +23643,8 @@
       "entry": "rostocker-urgichten"
     },
     "Renascor_rubens-online": {
-      "words": 688588,
-      "texts": 329,
+      "words": 685441,
+      "texts": 328,
       "decade_words": [
         0,
         0,
@@ -23767,7 +23668,7 @@
         13407,
         897,
         2078,
-        57863,
+        54716,
         33123,
         112987
       ],
@@ -23803,8 +23704,8 @@
       "entry": "rubens-online"
     },
     "Renascor_sandrart-teutsche-academie": {
-      "words": 648260,
-      "texts": 3,
+      "words": 554977,
+      "texts": 2,
       "decade_words": [
         0,
         0,
@@ -23829,7 +23730,7 @@
         0,
         0,
         554977,
-        93283,
+        0,
         0
       ],
       "estimated_decade_words": [
@@ -24047,8 +23948,8 @@
       "entry": "serranus-dictionarium-latinogermanicum"
     },
     "Renascor_shakespeare-mit": {
-      "words": 934523,
-      "texts": 198,
+      "words": 271079,
+      "texts": 122,
       "decade_words": [
         0,
         0,
@@ -24064,9 +23965,9 @@
         0,
         0,
         0,
-        515478,
-        316862,
-        102183,
+        123019,
+        143476,
+        4584,
         0,
         0,
         0,
@@ -24108,8 +24009,8 @@
       "entry": "shakespeare-mit"
     },
     "Renascor_sozinianische-briefwechsel": {
-      "words": 1118946,
-      "texts": 2015,
+      "words": 1117920,
+      "texts": 2011,
       "decade_words": [
         0,
         0,
@@ -24129,7 +24030,7 @@
         20577,
         90926,
         57370,
-        96816,
+        95790,
         54306,
         24856,
         605064,
@@ -24474,8 +24375,8 @@
       "entry": "tagebuecher-christian-ii-anhalt"
     },
     "Renascor_tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university": {
-      "words": 5698789,
-      "texts": 278,
+      "words": 5664355,
+      "texts": 276,
       "decade_words": [
         0,
         0,
@@ -24494,7 +24395,7 @@
         976896,
         1462520,
         681186,
-        938354,
+        903920,
         711105,
         464891,
         217105,
@@ -24535,34 +24436,34 @@
       "entry": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university"
     },
     "Renascor_textgrid-repository": {
-      "words": 7509814,
-      "texts": 13208,
+      "words": 6694868,
+      "texts": 12874,
       "decade_words": [
         0,
         0,
         0,
         22028,
         0,
-        57777,
-        424001,
-        142218,
-        127317,
+        57569,
+        422693,
+        134563,
+        79343,
         34903,
         37057,
         214253,
-        149335,
-        124186,
+        141374,
+        91724,
         75664,
         27772,
-        253081,
-        158494,
-        1282288,
-        1169241,
-        2446077,
-        174709,
-        96200,
-        325994,
-        167219
+        252977,
+        153340,
+        1246620,
+        913282,
+        2276396,
+        94779,
+        96095,
+        204395,
+        118041
       ],
       "estimated_decade_words": [
         0,
@@ -25023,8 +24924,8 @@
       "entry": "venetian-inscriptions-cyprus"
     },
     "Renascor_verse-miscellanies-online": {
-      "words": 212292,
-      "texts": 887,
+      "words": 63558,
+      "texts": 296,
       "decade_words": [
         0,
         0,
@@ -25036,13 +24937,13 @@
         0,
         0,
         0,
-        57570,
-        12629,
-        52234,
+        9877,
+        6204,
+        11366,
         0,
-        20167,
-        33339,
-        36353,
+        5816,
+        12973,
+        17322,
         0,
         0,
         0,
@@ -25084,8 +24985,8 @@
       "entry": "verse-miscellanies-online"
     },
     "Renascor_virtual-jamestown": {
-      "words": 1617838,
-      "texts": 882,
+      "words": 1570552,
+      "texts": 875,
       "decade_words": [
         0,
         0,
@@ -25100,15 +25001,15 @@
         0,
         0,
         4085,
-        43672,
+        41105,
         5776,
-        127097,
+        113243,
         319679,
-        864289,
+        856875,
         64,
-        72025,
-        66932,
-        17187,
+        65669,
+        50927,
+        16097,
         40426,
         33035,
         23571
@@ -25145,8 +25046,8 @@
       "entry": "virtual-jamestown"
     },
     "Renascor_wandering-jews-chronicle": {
-      "words": 3351,
-      "texts": 4,
+      "words": 1639,
+      "texts": 2,
       "decade_words": [
         0,
         0,
@@ -25166,12 +25067,12 @@
         0,
         0,
         0,
-        822,
         0,
         0,
         0,
         0,
-        2529,
+        0,
+        1639,
         0
       ],
       "estimated_decade_words": [
@@ -25633,8 +25534,8 @@
       "entry": "rhythmiccorpus-sga"
     },
     "RoyalSocPre1750": {
-      "words": 2795758,
-      "texts": 1424,
+      "words": 2754725,
+      "texts": 1413,
       "decade_words": [
         0,
         0,
@@ -25657,10 +25558,10 @@
         0,
         0,
         0,
-        455259,
-        831190,
-        573018,
-        936291
+        446103,
+        822916,
+        571808,
+        913898
       ],
       "estimated_decade_words": [
         0,
@@ -26609,8 +26510,8 @@
       "entry": null
     },
     "SpanishGoldenAgeProse_WS": {
-      "words": 46483,
-      "texts": 26,
+      "words": 1180,
+      "texts": 3,
       "decade_words": [
         0,
         0,
@@ -26629,7 +26530,7 @@
         0,
         0,
         277,
-        45748,
+        445,
         0,
         0,
         458,
@@ -26670,8 +26571,8 @@
       "entry": "wikisource"
     },
     "StatutesOfTheRealm": {
-      "words": 1112931,
-      "texts": 291,
+      "words": 1112290,
+      "texts": 290,
       "decade_words": [
         0,
         0,
@@ -26692,7 +26593,7 @@
         0,
         65950,
         0,
-        144020,
+        143379,
         0,
         135385,
         0,
@@ -27158,8 +27059,8 @@
       "entry": "tmi-smi-italian"
     },
     "TMK": {
-      "words": 341772,
-      "texts": 1178,
+      "words": 341587,
+      "texts": 1177,
       "decade_words": [
         0,
         0,
@@ -27181,7 +27082,7 @@
         5713,
         35989,
         27392,
-        27968,
+        27783,
         9143,
         7902,
         2857,
@@ -27341,8 +27242,8 @@
       "entry": "tagalog-doctrina1593"
     },
     "TextGrid_German": {
-      "words": 8745487,
-      "texts": 530,
+      "words": 5230231,
+      "texts": 469,
       "decade_words": [
         0,
         0,
@@ -27350,25 +27251,25 @@
         0,
         94277,
         0,
-        71669,
-        253930,
-        331996,
-        35557,
-        324127,
-        74610,
-        23488,
-        190821,
-        198087,
-        32240,
-        77120,
+        49504,
+        79462,
+        252130,
+        28451,
+        105959,
+        44935,
+        11320,
+        705,
+        125136,
         0,
-        45352,
+        0,
+        0,
+        8118,
         69015,
-        1344369,
-        1663055,
-        477288,
-        1304989,
-        444793
+        168645,
+        1589840,
+        308319,
+        880025,
+        403659
       ],
       "estimated_decade_words": [
         0,
@@ -27397,7 +27298,7 @@
         0,
         0
       ],
-      "undated_words": 1688704,
+      "undated_words": 1010731,
       "date_estimates": [],
       "entry": "textgrid-repository"
     },
@@ -28378,8 +28279,8 @@
       "entry": "wikisource"
     },
     "WikisourceBibles_Renaissance": {
-      "words": 2300668,
-      "texts": 894,
+      "words": 2084757,
+      "texts": 826,
       "decade_words": [
         0,
         0,
@@ -28397,7 +28298,7 @@
         0,
         0,
         0,
-        1391094,
+        1175183,
         0,
         617939,
         0,
@@ -28561,33 +28462,33 @@
       "entry": "wikisource"
     },
     "WikisourceDE_Renaissance": {
-      "words": 1384301,
-      "texts": 512,
+      "words": 1195923,
+      "texts": 466,
       "decade_words": [
         0,
         0,
         0,
         0,
         536,
-        67365,
-        138199,
-        111423,
-        72488,
+        60122,
+        135045,
+        103934,
+        72243,
         18830,
         22289,
         45326,
         31833,
         24480,
-        4357,
-        54528,
+        4119,
+        38533,
         39689,
-        58922,
-        43662,
-        130197,
-        81077,
-        59052,
-        48940,
-        38013,
+        51086,
+        43389,
+        19136,
+        80207,
+        51905,
+        28188,
+        31938,
         40025
       ],
       "estimated_decade_words": [
@@ -28622,8 +28523,8 @@
       "entry": "wikisource"
     },
     "WikisourceEL_Renaissance": {
-      "words": 96955,
-      "texts": 8,
+      "words": 93719,
+      "texts": 7,
       "decade_words": [
         0,
         0,
@@ -28635,7 +28536,7 @@
         0,
         0,
         0,
-        6876,
+        3640,
         0,
         0,
         0,
@@ -28744,8 +28645,8 @@
       "entry": "wikisource"
     },
     "WikisourceES_Renaissance": {
-      "words": 244496,
-      "texts": 111,
+      "words": 243292,
+      "texts": 109,
       "decade_words": [
         0,
         0,
@@ -28762,9 +28663,9 @@
         5231,
         5594,
         0,
-        37162,
+        36541,
         0,
-        169246,
+        168663,
         0,
         17993,
         0,
@@ -28805,15 +28706,15 @@
       "entry": "wikisource"
     },
     "WikisourceFR_Renaissance": {
-      "words": 1047901,
-      "texts": 607,
+      "words": 944638,
+      "texts": 540,
       "decade_words": [
         0,
         35,
         0,
         4936,
         0,
-        2157,
+        1875,
         0,
         0,
         50947,
@@ -28825,12 +28726,12 @@
         0,
         7628,
         1998,
-        24998,
+        19985,
         7889,
         31269,
         50089,
         17850,
-        68696,
+        63782,
         77,
         44834
       ],
@@ -28861,7 +28762,7 @@
         0,
         0
       ],
-      "undated_words": 511423,
+      "undated_words": 418369,
       "date_estimates": [],
       "entry": "wikisource"
     },
@@ -29049,8 +28950,8 @@
       "entry": "wikisource"
     },
     "WikisourceIT_Renaissance": {
-      "words": 169145,
-      "texts": 114,
+      "words": 165109,
+      "texts": 113,
       "decade_words": [
         0,
         0,
@@ -29069,7 +28970,7 @@
         0,
         0,
         0,
-        8915,
+        4879,
         57618,
         0,
         0,
@@ -29171,8 +29072,8 @@
       "entry": "wikisource"
     },
     "WikisourcePL_Renaissance": {
-      "words": 78427,
-      "texts": 118,
+      "words": 76620,
+      "texts": 114,
       "decade_words": [
         0,
         0,
@@ -29188,15 +29089,15 @@
         10511,
         1386,
         19024,
-        12479,
+        12003,
         0,
-        15868,
-        0,
-        0,
+        15392,
         0,
         0,
-        7267,
-        11465,
+        0,
+        0,
+        6791,
+        11086,
         0,
         0
       ],
@@ -29293,8 +29194,8 @@
       "entry": "wikisource"
     },
     "WikisourceSL_Renaissance": {
-      "words": 844,
-      "texts": 2,
+      "words": 422,
+      "texts": 1,
       "decade_words": [
         0,
         0,
@@ -29307,7 +29208,7 @@
         0,
         0,
         0,
-        844,
+        422,
         0,
         0,
         0,
@@ -29415,10 +29316,10 @@
       "entry": "wikisource"
     },
     "Wikisource_cs_nearzero": {
-      "words": 82029,
-      "texts": 103,
+      "words": 71069,
+      "texts": 102,
       "decade_words": [
-        13064,
+        2104,
         0,
         0,
         0,

@@ -47,7 +47,7 @@ def main(index, snapshot, tags):
                     have.add(key)
                     tasks.append((start + len(tasks), coll, r["filename"], r["raw"]))
     print("to add", len(tasks), "of", len(keep), "kept harvested texts", flush=True)
-    with Pool(8) as pool:
+    with Pool(int(os.environ.get("RQ_WORKERS", "8"))) as pool:
         for k, (doc, c, f, n, ex, hs) in enumerate(pool.imap_unordered(_work, tasks, chunksize=16)):
             con.execute("INSERT INTO docs VALUES (?,?,?,?,?,?,?,?)", (doc, "rq", c, f, "stage", n, ex, len(hs)))
             con.executemany("INSERT INTO sh VALUES (?,?)", [(h, doc) for h in hs])

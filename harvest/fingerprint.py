@@ -28,7 +28,9 @@ FROZEN = _os.environ.get("RQ_INDEX_DB", RQ + "/data/backups/corpus_master.2026-0
 SKIP_TAGS = tuple(_os.environ.get("RQ_SKIP_TAGS", "renascor_2026-10").split(","))
 MOD = 32
 K = 5
-_NONLET = re.compile(r"[^a-z]+")
+# Letters of every script (29 Nov 2026: the former [^a-z] kept only Latin letters, so Arabic, Hebrew, Greek or
+# Cyrillic texts were fingerprinted on the Latin words of their metadata alone).
+_NONLET = re.compile(r"[\W\d_]+")
 
 
 def words(raw: str) -> list[str]:
@@ -188,7 +190,7 @@ def index_rq(out):
     schema(con)
     ts = [(i, c, f, s) for i, (c, f, s) in enumerate(tasks())]
     print("tasks", len(ts), flush=True)
-    with Pool(8) as pool:
+    with Pool(int(os.environ.get("RQ_WORKERS", "8"))) as pool:
         for k, (doc, c, f, src, n, ex, hs) in enumerate(pool.imap_unordered(_work, ts, chunksize=16)):
             con.execute("INSERT INTO docs VALUES (?,?,?,?,?,?,?,?)", (doc, "rq", c, f, src, n, ex, len(hs)))
             con.executemany("INSERT INTO sh VALUES (?,?)", [(h, doc) for h in hs])
@@ -243,7 +245,7 @@ def index_dirs(out):
                     if f.lower().endswith(TEXT_EXT) and p not in have and os.path.getsize(p) < 200_000_000:
                         ts.append((start + len(ts), coll, p))
     print("tasks", len(ts), flush=True)
-    with Pool(8) as pool:
+    with Pool(int(os.environ.get("RQ_WORKERS", "8"))) as pool:
         for k, (doc, c, p, n, ex, hs) in enumerate(pool.imap_unordered(_work_file, ts, chunksize=8)):
             con.execute("INSERT INTO docs VALUES (?,?,?,?,?,?,?,?)", (doc, "rq", c, os.path.basename(p), p, n, ex, len(hs)))
             con.executemany("INSERT INTO sh VALUES (?,?)", [(h, doc) for h in hs])

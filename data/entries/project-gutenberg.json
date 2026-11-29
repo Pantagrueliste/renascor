@@ -26,11 +26,11 @@
   "texts": 280,
   "period": "1519-1697",
   "status": "active",
-  "notes": "Project Gutenberg, a volunteer-produced library of free eBooks in HTML, plain text and e-reader formats, run by the Project Gutenberg Literary Archive Foundation. The catalogue entry covers its transcribed early modern texts (1450-1700) in many languages, harvested from the site. Most eBooks are out of copyright in the United States; each file carries a licence notice and the 'Project Gutenberg' trademark is subject to separate rules. The robot-access policy page governs bulk harvesting. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Project Gutenberg, a volunteer-produced library of free eBooks in HTML, plain text and e-reader formats, run by the Project Gutenberg Literary Archive Foundation. The catalogue entry covers its transcribed early modern texts (1450-1700) in many languages, harvested from the site. Most eBooks are out of copyright in the United States; each file carries a licence notice and the 'Project Gutenberg' trademark is subject to separate rules. The robot-access policy page governs bulk harvesting. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 20440559,
-    "texts": 280
+    "snapshot": "v2026.11e",
+    "words": 19867175,
+    "texts": 277
   },
   "count_basis": "rq-retained-rows",
   "license": "Mixed",
@@ -40,52 +40,72 @@
     {
       "language": "Spanish",
       "texts": 89,
-      "words": 8634471
+      "words": 8634471,
+      "corpus_texts": 89,
+      "corpus_words": 8634471
     },
     {
       "language": "French",
       "texts": 83,
-      "words": 5255115
+      "words": 5255115,
+      "corpus_texts": 82,
+      "corpus_words": 5196157
     },
     {
       "language": "English",
       "texts": 16,
-      "words": 1998956
+      "words": 1998956,
+      "corpus_texts": 16,
+      "corpus_words": 1998956
     },
     {
       "language": "Portuguese",
       "texts": 33,
-      "words": 1935571
+      "words": 1935571,
+      "corpus_texts": 33,
+      "corpus_words": 1935571
     },
     {
       "language": "Italian",
       "texts": 21,
-      "words": 1256844
+      "words": 1256844,
+      "corpus_texts": 19,
+      "corpus_words": 742418
     },
     {
       "language": "German",
       "texts": 9,
-      "words": 448890
+      "words": 448890,
+      "corpus_texts": 9,
+      "corpus_words": 448890
     },
     {
       "language": "Dutch",
       "texts": 9,
-      "words": 429828
+      "words": 429828,
+      "corpus_texts": 9,
+      "corpus_words": 429828
     },
     {
       "language": "Finnish",
       "texts": 11,
-      "words": 240410
+      "words": 240410,
+      "corpus_texts": 11,
+      "corpus_words": 240410
     },
     {
       "language": "Latin",
       "texts": 7,
-      "words": 214711
+      "words": 214711,
+      "corpus_texts": 7,
+      "corpus_words": 214711
     },
     {
       "language": "Catalan",
       "texts": 1,
       "words": 21893,
+      "corpus_texts": 1,
+      "corpus_words": 21893,
       "works": [
         "Shakespeare, La festa dels reis (Catalan translation)"
       ]
@@ -94,6 +114,8 @@
       "language": "Polish",
       "texts": 1,
       "words": 3870,
+      "corpus_texts": 1,
+      "corpus_words": 3870,
       "works": [
         "Kochanowski, Treny"
       ]

@@ -42,7 +42,7 @@
     "note": "Census of the TEI XML of the 532 texts listed by the site (the GitHub repository at commit b687d6c, 2018-10-08, gives 189 texts, 461,570 words). Script harvest/scripts/mpese-census.py; results harvest/mpese_census_2026-11-29.json."
   },
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
+    "snapshot": "v2026.11e",
     "words": 475411,
     "texts": 190
   }

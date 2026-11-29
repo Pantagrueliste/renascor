@@ -23,9 +23,9 @@
   "words": 680342,
   "texts": 2148,
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 684839,
-    "texts": 2147
+    "snapshot": "v2026.11e",
+    "words": 684159,
+    "texts": 2144
   },
   "count_basis": "rq-retained-rows",
   "resource_statistics": {

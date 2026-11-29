@@ -27,11 +27,11 @@
   "texts": 1906,
   "period": "1451-1700",
   "status": "active",
-  "notes": "The Neo-Latin plays (NeoLatDraCor, 21 of the texts) are not on the production platform dracor.org; they are served at staging.dracor.org and in the GitHub repository dracor-org/neolatdracor (https://github.com/dracor-org/neolatdracor). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "The Neo-Latin plays (NeoLatDraCor, 21 of the texts) are not on the production platform dracor.org; they are served at staging.dracor.org and in the GitHub repository dracor-org/neolatdracor (https://github.com/dracor-org/neolatdracor). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 25101629,
-    "texts": 1738
+    "snapshot": "v2026.11e",
+    "words": 13481552,
+    "texts": 1134
   },
   "count_basis": "rq-retained-rows",
   "license": "Mixed",
@@ -41,42 +41,58 @@
     {
       "language": "English",
       "texts": 747,
-      "words": 14622085
+      "words": 14622085,
+      "corpus_texts": 6,
+      "corpus_words": 88349
     },
     {
       "language": "French",
       "texts": 660,
-      "words": 7204995
+      "words": 7204995,
+      "corpus_texts": 629,
+      "corpus_words": 6732275
     },
     {
       "language": "Spanish",
       "texts": 182,
-      "words": 2640246
+      "words": 2640246,
+      "corpus_texts": 182,
+      "corpus_words": 2640246
     },
     {
       "language": "Dutch",
       "texts": 193,
-      "words": 2259478
+      "words": 2259478,
+      "corpus_texts": 193,
+      "corpus_words": 2259478
     },
     {
       "language": "Italian",
       "texts": 78,
-      "words": 1222226
+      "words": 1222226,
+      "corpus_texts": 78,
+      "corpus_words": 1222226
     },
     {
       "language": "German",
       "texts": 23,
-      "words": 400119
+      "words": 400119,
+      "corpus_texts": 23,
+      "corpus_words": 400119
     },
     {
       "language": "Latin",
       "texts": 21,
-      "words": 116843
+      "words": 116843,
+      "corpus_texts": 21,
+      "corpus_words": 116843
     },
     {
       "language": "Hungarian",
       "texts": 2,
       "words": 22016,
+      "corpus_texts": 2,
+      "corpus_words": 22016,
       "works": [
         "Balassi, Szép magyar komédia",
         "Bornemisza, Tragoedia magyar nyelven (Electra)"

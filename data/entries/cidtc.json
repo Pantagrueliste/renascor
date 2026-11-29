@@ -23,12 +23,12 @@
   "words": 1911266,
   "texts": 4614,
   "period": "1500-1549",
-  "notes": "CIDTC is the digital critical edition of the correspondence of Johannes Dantiscus (1485-1548), royal Polish diplomat, published online at the University of Warsaw's editions.al.uw.edu.pl on an eXist-db/TEI-Publisher stack. The root URL shows a bare eXist-db landing page; the edition app itself lives at /exist/apps/dantiscus/ (verified 200, title 'Dantiscus' Correspondence'), serving TEI P5 XML files with IDs of the form IDLxxxxx.xml exactly as the origin indicates. Origin verbatim: 'CIDTC editions.al.uw.edu.pl -> IDL5422.xml'. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "CIDTC is the digital critical edition of the correspondence of Johannes Dantiscus (1485-1548), royal Polish diplomat, published online at the University of Warsaw's editions.al.uw.edu.pl on an eXist-db/TEI-Publisher stack. The root URL shows a bare eXist-db landing page; the edition app itself lives at /exist/apps/dantiscus/ (verified 200, title 'Dantiscus' Correspondence'), serving TEI P5 XML files with IDs of the form IDLxxxxx.xml exactly as the origin indicates. Origin verbatim: 'CIDTC editions.al.uw.edu.pl -> IDL5422.xml'. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "institution": "Faculty of 'Artes Liberales', University of Warsaw (editions.al.uw.edu.pl)",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 1911266,
-    "texts": 4614
+    "snapshot": "v2026.11e",
+    "words": 1909210,
+    "texts": 4606
   },
   "count_basis": "rq-retained-rows",
   "license": "Copyright",
@@ -38,27 +38,37 @@
     {
       "language": "Latin",
       "texts": 3336,
-      "words": 1382221
+      "words": 1382221,
+      "corpus_texts": 3328,
+      "corpus_words": 1380165
     },
     {
       "language": "German",
       "texts": 1220,
-      "words": 510152
+      "words": 510152,
+      "corpus_texts": 1220,
+      "corpus_words": 510152
     },
     {
       "language": "Polish",
       "texts": 34,
-      "words": 10566
+      "words": 10566,
+      "corpus_texts": 34,
+      "corpus_words": 10566
     },
     {
       "language": "Spanish",
       "texts": 16,
-      "words": 6297
+      "words": 6297,
+      "corpus_texts": 16,
+      "corpus_words": 6297
     },
     {
       "language": "Dutch",
       "texts": 3,
       "words": 752,
+      "corpus_texts": 3,
+      "corpus_words": 752,
       "works": [
         "letter IDL 3516",
         "letter IDL 597",
@@ -69,6 +79,8 @@
       "language": "French",
       "texts": 2,
       "words": 527,
+      "corpus_texts": 2,
+      "corpus_words": 527,
       "works": [
         "letter IDL 3514",
         "letter IDL 884"
@@ -78,6 +90,8 @@
       "language": "Italian",
       "texts": 2,
       "words": 462,
+      "corpus_texts": 2,
+      "corpus_words": 462,
       "works": [
         "letter IDL 274",
         "letter IDL 3459"
@@ -87,6 +101,8 @@
       "language": "Czech",
       "texts": 1,
       "words": 289,
+      "corpus_texts": 1,
+      "corpus_words": 289,
       "works": [
         "letter IDL 3509"
       ]

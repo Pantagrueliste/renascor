@@ -102,3 +102,24 @@ RQ_HARVEST_TAG=renascor_2026-11d python3 harvest/dedup.py $IDX harvest/duplicate
 RQ_BASE_DB=$SNAP RQ_HARVEST_TAG=renascor_2026-11d RQ_CORRECTIONS=harvest/corrections_2026-11d.json \
 python3 harvest/build_snapshot.py harvest/duplicates_2026-11d.json $RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11d.sqlite
 ```
+
+## Corpus-wide duplicate pass (snapshot v2026.11e, 2026-11-29)
+
+The fingerprint index used by every deduplication so far was partly wrong. `fingerprint.py` kept only the letters a-z, so Arabic, Hebrew, Greek or Cyrillic texts were fingerprinted on the Latin words of their metadata alone; and it resolved corpus rows to raw files by a name cut at its first dot, taking the first candidate from any collection, or a `.DS_Store` file, so that thousands of texts were fingerprinted with another text. Both are fixed: letters of every script are kept, and a row is resolved only from its own staging record, its recorded path or a file of the same whole name in its collection's folder; anything else is listed as unresolved (`$RQ_ROOT/data/backups/rq_index_v2026.11d.sqlite.unresolved.json`, about 17,800 rows whose raw files are not on this machine, among them most Wikisource Bibles, the Sonetos del Siglo de Oro and the Mazarinades).
+
+On the rebuilt index, `cross_dedup.py` measured duplicate pairs across the whole corpus and `resolve_dups.py` applied the owner's rules ([DECISIONS](../docs/DECISIONS.md#duplicates-across-collections-29-november-2026); policy [dedup_policy_2026-11-29.json](dedup_policy_2026-11-29.json), decisions [dedup_resolved_2026-11-29.json](dedup_resolved_2026-11-29.json)): 7,793 texts (42.5 million words) are marked as duplicates, and 19 texts ingested twice keep one row. Largest flows: DraCor English plays to EEBO-TCP, EMED to EEBO-TCP, TextGrid to DiBiLit and the DTA, CAMENA and CroALa against Corpus Corporum, the three online Shakespeares. 559 editor's texts (2.2 million words) stay beside a much larger aggregator text that contains them. The deduplicated corpus falls from 234,473 texts and 2,248 million words to 226,661 texts and 2,205 million words.
+
+```bash
+TAGS=renascor_2026-10,renascor_2026-11,renascor_2026-11b,renascor_2026-11c,renascor_2026-11d
+SNAP=$RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11d.sqlite; IDX=$RQ_ROOT/data/backups/rq_index_v2026.11d.sqlite
+RQ_INDEX_DB=$SNAP RQ_SKIP_TAGS=$TAGS python3 harvest/fingerprint.py index-rq $IDX
+RQ_SKIP_TAGS=$TAGS python3 harvest/fingerprint.py index-dirs $IDX
+python3 harvest/index_add_harvests.py $IDX $SNAP $TAGS
+python3 harvest/cross_dedup.py $IDX $SNAP $RQ_ROOT/data/backups/cross_dedup_v2026.11d.json
+python3 harvest/resolve_dups.py $RQ_ROOT/data/backups/cross_dedup_v2026.11d.json harvest/dedup_policy_2026-11-29.json harvest/dedup_resolved_2026-11-29.json $IDX
+# harvest/corrections_2026-11e.json = the mark_dup lists of dedup_resolved, plus repeated_rows
+RQ_BASE_DB=$SNAP RQ_HARVEST_TAG=renascor_2026-11e RQ_CORRECTIONS=harvest/corrections_2026-11e.json \
+python3 harvest/build_snapshot.py empty.json $RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11e.sqlite
+```
+
+Heavy steps accept `RQ_WORKERS` (default 8); on a laptop, `RQ_WORKERS=3 taskpolicy -c background nice -n 19 ...` keeps the fans quiet.

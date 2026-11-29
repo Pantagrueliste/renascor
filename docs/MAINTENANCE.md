@@ -67,6 +67,17 @@ python3 scripts/corpus_timeline.py --db /path/to/corpus_master.2026-11-29.v2026.
 python3 scripts/build_site.py
 ```
 
+## Snapshot v2026.11e
+
+Snapshot v2026.11e is v2026.11d with the corpus-wide duplicate pass (see [harvest/README.md](../harvest/README.md#corpus-wide-duplicate-pass-snapshot-v2026-11e-2026-11-29)). Frozen collections whose duplicate flags changed are listed in `harvest/dedup_changed_2026-11e.json`, so that their records are recounted rather than relabelled:
+
+```bash
+python3 scripts/rq_statistics.py --db /path/to/corpus_master.2026-11-29.v2026.11e.sqlite --rq-root /path/to/RQ --snapshot v2026.11e --source https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md --dedup-changed harvest/dedup_changed_2026-11e.json
+python3 scripts/language_breakdown.py --db /path/to/corpus_master.2026-11-29.v2026.11e.sqlite
+python3 scripts/corpus_timeline.py --db /path/to/corpus_master.2026-11-29.v2026.11e.sqlite
+python3 scripts/build_site.py
+```
+
 ## Period graph
 
 The graph uses deduplicated words from the same working snapshot. Recorded harvest years, which can themselves be inferred, remain separate from newly estimated dates. Dates are not consistently composition or publication dates. Other filters select catalogue collections, including all languages in a multilingual collection.

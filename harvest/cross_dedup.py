@@ -12,6 +12,7 @@ Which copy is kept is decided afterwards (resolve_dups.py); this script only mea
 """
 import collections
 import json
+import os
 import sqlite3
 import sys
 from multiprocessing import Pool
@@ -76,7 +77,7 @@ def main(index, snapshot, out):
             sh[d].append(h)
     tasks = [(d, sh[d]) for d in want if sh[d]]
     print("near tasks", len(tasks), flush=True)
-    with Pool(8, initializer=init, initargs=(index,)) as pool:
+    with Pool(int(os.environ.get("RQ_WORKERS", "8")), initializer=init, initargs=(index,)) as pool:
         for k, (a, n, hits) in enumerate(pool.imap_unordered(work, tasks, chunksize=64)):
             for b, kk in hits:
                 if not docs[b]["ref"]:

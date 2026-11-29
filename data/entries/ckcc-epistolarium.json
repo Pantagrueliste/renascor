@@ -24,9 +24,9 @@
   "institution": "Huygens ING (KNAW)",
   "published": 2011,
   "period": "1629-1699",
-  "notes": "Web application and corpus of about 20,000 letters written by and to scholars of the 17th-century Dutch Republic (among them Grotius, Constantijn and Christiaan Huygens, Descartes, Leeuwenhoek and Swammerdam), with faceted search and geographic, time-based, social-network and co-citation visualisations. The project Circulation of Knowledge and Learned Practices in the 17th-century Dutch Republic was run by Huygens ING with DANS, the University of Amsterdam, the Descartes Centre and the Koninklijke Bibliotheek, funded by NWO and CLARIN-NL; the letters were converted to TEI XML. Version 1.0 appeared in June 2013 and the ePistolarium was launched on 14 June 2013; an archived version of the project data (dated 23 July 2013) is deposited at DANS. The data are a snapshot of 2013 and no later additions were found. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Web application and corpus of about 20,000 letters written by and to scholars of the 17th-century Dutch Republic (among them Grotius, Constantijn and Christiaan Huygens, Descartes, Leeuwenhoek and Swammerdam), with faceted search and geographic, time-based, social-network and co-citation visualisations. The project Circulation of Knowledge and Learned Practices in the 17th-century Dutch Republic was run by Huygens ING with DANS, the University of Amsterdam, the Descartes Centre and the Koninklijke Bibliotheek, funded by NWO and CLARIN-NL; the letters were converted to TEI XML. Version 1.0 appeared in June 2013 and the ePistolarium was launched on 14 June 2013; an archived version of the project data (dated 23 July 2013) is deposited at DANS. The data are a snapshot of 2013 and no later additions were found. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
+    "snapshot": "v2026.11e",
     "words": 7946427,
     "texts": 27
   },
@@ -39,22 +39,30 @@
     {
       "language": "French",
       "texts": 5,
-      "words": 2655352
+      "words": 2655352,
+      "corpus_texts": 5,
+      "corpus_words": 2655352
     },
     {
       "language": "Latin",
       "texts": 7,
-      "words": 2646904
+      "words": 2646904,
+      "corpus_texts": 7,
+      "corpus_words": 2646904
     },
     {
       "language": "Dutch",
       "texts": 7,
-      "words": 2419167
+      "words": 2419167,
+      "corpus_texts": 7,
+      "corpus_words": 2419167
     },
     {
       "language": "German",
       "texts": 2,
       "words": 103910,
+      "corpus_texts": 2,
+      "corpus_words": 103910,
       "works": [
         "Grotius, letters",
         "Huygens, letters"
@@ -64,6 +72,8 @@
       "language": "English",
       "texts": 3,
       "words": 78649,
+      "corpus_texts": 3,
+      "corpus_words": 78649,
       "works": [
         "Grotius, letters",
         "Huygens, letters",
@@ -74,6 +84,8 @@
       "language": "Italian",
       "texts": 2,
       "words": 38696,
+      "corpus_texts": 2,
+      "corpus_words": 38696,
       "works": [
         "Grotius, letters",
         "Huygens, letters"
@@ -83,6 +95,8 @@
       "language": "Spanish",
       "texts": 1,
       "words": 3749,
+      "corpus_texts": 1,
+      "corpus_words": 3749,
       "works": [
         "Grotius, letters"
       ]

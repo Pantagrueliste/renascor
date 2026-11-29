@@ -19,11 +19,11 @@
   "texts": 12482,
   "period": "1523-1575",
   "status": "active",
-  "notes": "Correspondence of the Zurich reformer Heinrich Bullinger (1504-1575), about 12,000 letters to and from him dated 1523-1575, held mostly in the Staatsarchiv des Kantons Zuerich and the Zentralbibliothek Zuerich. Metadata, summaries and footnotes come from the printed HBBW edition; the letter texts come from the HBBW, other printed editions, the HBBW team's preparatory work and automatic handwriting recognition, and are published with facsimiles, normalised search forms, machine translation into English and linked named entities. The project ran 2020-2025 at the Institute of Computational Linguistics, University of Zurich (leaders Patricia Scheurer, Phillip B. Stroebel, Martin Volk; funded by the UZH Foundation); at its end in May 2025 the TEI-XML corpus was handed to the Staatsarchiv Zuerich, which now maintains the online search system. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Correspondence of the Zurich reformer Heinrich Bullinger (1504-1575), about 12,000 letters to and from him dated 1523-1575, held mostly in the Staatsarchiv des Kantons Zuerich and the Zentralbibliothek Zuerich. Metadata, summaries and footnotes come from the printed HBBW edition; the letter texts come from the HBBW, other printed editions, the HBBW team's preparatory work and automatic handwriting recognition, and are published with facsimiles, normalised search forms, machine translation into English and linked named entities. The project ran 2020-2025 at the Institute of Computational Linguistics, University of Zurich (leaders Patricia Scheurer, Phillip B. Stroebel, Martin Volk; funded by the UZH Foundation); at its end in May 2025 the TEI-XML corpus was handed to the Staatsarchiv Zuerich, which now maintains the online search system. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 5030220,
-    "texts": 12482
+    "snapshot": "v2026.11e",
+    "words": 5030164,
+    "texts": 12481
   },
   "count_basis": "rq-retained-rows",
   "license": "CC-BY-NC-ND-3.0-CH",
@@ -41,22 +41,30 @@
     {
       "language": "Latin",
       "texts": 10075,
-      "words": 3941524
+      "words": 3941524,
+      "corpus_texts": 10074,
+      "corpus_words": 3941468
     },
     {
       "language": "German",
       "texts": 2398,
-      "words": 1086663
+      "words": 1086663,
+      "corpus_texts": 2398,
+      "corpus_words": 1086663
     },
     {
       "language": "French",
       "texts": 7,
-      "words": 1683
+      "words": 1683,
+      "corpus_texts": 7,
+      "corpus_words": 1683
     },
     {
       "language": "Italian",
       "texts": 2,
       "words": 350,
+      "corpus_texts": 2,
+      "corpus_words": 350,
       "works": [
         "letter 2639 (1555)",
         "letter 8759 (1572)"

@@ -135,3 +135,9 @@ Women Writers Online was removed after its note incorrectly described it as free
 ## Collection DOIs (9 October 2026)
 
 `doi` identifies the collection, edition or archived text dataset release. Cards and full records link to its DOI resolver, search includes the identifier, and CSV/JSON exports preserve it. Related papers, posters and funding grants are not collection identifiers. Verification evidence and decisions are kept separately from the catalogue entries.
+
+## Duplicates across collections (29 November 2026)
+
+A text held by two collections of the Renascor Corpus is counted once in the deduplicated corpus. Until snapshot v2026.11e only exact copies, and near copies from the same source, were marked; near-identical copies from other collections stayed counted twice. The corpus-wide pass marks a text as a duplicate when it is an exact copy of another, or when at least 80% of its sampled five-word shingles occur in one other text (texts with fewer than five sampled shingles count only as exact copies). Which copy stays: the editor's version before an aggregator's (a resource that republishes texts established elsewhere; the list is in `harvest/dedup_policy_2026-11-29.json`), then the richest encoding, then the most complete text. A text contained in a larger one is marked, except that an editor's text is never dropped for an aggregator's: the aggregator's text is marked when the editor's texts cover at least half of it, otherwise both stay and the overlap is reported. Inside one resource only exact copies are marked, so that near-identical reprints, which are distinct printed editions, stay counted.
+
+Catalogue sizes are unchanged: they count each resource before deduplication. Only the corpus total and the records' corpus contributions fall. Multilingual records give, for each language, the words before and after deduplication.

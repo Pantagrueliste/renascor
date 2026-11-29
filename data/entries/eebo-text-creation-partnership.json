@@ -4,11 +4,11 @@
   "data_url": "https://github.com/textcreationpartnership",
   "data_format": "tei",
   "languages": [
-    "Greek",
     "Dutch",
     "English",
     "French",
     "German",
+    "Greek",
     "Hebrew",
     "Irish",
     "Italian",
@@ -33,12 +33,12 @@
     "start": 2002,
     "end": "ongoing"
   },
-  "notes": "Keyed and corrected TEI XML transcriptions of Early English Books Online (EEBO) texts. Produces scholarly digital editions of early printed books. EEBO-TCP Phase I and II texts have been free of restrictions since 1 August 2020 (CC0). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Keyed and corrected TEI XML transcriptions of Early English Books Online (EEBO) texts. Produces scholarly digital editions of early printed books. EEBO-TCP Phase I and II texts have been free of restrictions since 1 August 2020 (CC0). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "texts": 50486,
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 1342329634,
-    "texts": 50237
+    "snapshot": "v2026.11e",
+    "words": 1337582651,
+    "texts": 49001
   },
   "count_basis": "rq-retained-rows",
   "license": "CC0-1.0",
@@ -48,32 +48,44 @@
     {
       "language": "English",
       "texts": 49482,
-      "words": 1316770075
+      "words": 1316770075,
+      "corpus_texts": 48246,
+      "corpus_words": 1312446943
     },
     {
       "language": "Latin",
       "texts": 589,
-      "words": 16706385
+      "words": 16706385,
+      "corpus_texts": 479,
+      "corpus_words": 14453499
     },
     {
       "language": "Welsh",
       "texts": 141,
-      "words": 9324752
+      "words": 9324752,
+      "corpus_texts": 100,
+      "corpus_words": 5954398
     },
     {
       "language": "French",
       "texts": 146,
-      "words": 2201550
+      "words": 2201550,
+      "corpus_texts": 86,
+      "corpus_words": 1278637
     },
     {
       "language": "Scots",
       "texts": 45,
-      "words": 1769985
+      "words": 1769985,
+      "corpus_texts": 36,
+      "corpus_words": 1634628
     },
     {
       "language": "Irish",
       "texts": 1,
       "words": 841721,
+      "corpus_texts": 1,
+      "corpus_words": 841721,
       "works": [
         "EEBO-TCP A28067 (1690)"
       ]
@@ -81,37 +93,51 @@
     {
       "language": "Romance (other)",
       "texts": 10,
-      "words": 451679
+      "words": 451679,
+      "corpus_texts": 10,
+      "corpus_words": 451679
     },
     {
       "language": "Italian",
       "texts": 28,
-      "words": 415049
+      "words": 415049,
+      "corpus_texts": 15,
+      "corpus_words": 223694
     },
     {
       "language": "Multilingual",
       "texts": 4,
-      "words": 230076
+      "words": 230076,
+      "corpus_texts": 4,
+      "corpus_words": 230076
     },
     {
       "language": "Spanish",
       "texts": 11,
-      "words": 70581
+      "words": 70581,
+      "corpus_texts": 6,
+      "corpus_words": 35419
     },
     {
       "language": "Dutch",
       "texts": 20,
-      "words": 27583
+      "words": 27583,
+      "corpus_texts": 11,
+      "corpus_words": 14194
     },
     {
       "language": "German",
       "texts": 4,
-      "words": 21755
+      "words": 21755,
+      "corpus_texts": 3,
+      "corpus_words": 12084
     },
     {
       "language": "Portuguese",
       "texts": 2,
       "words": 7592,
+      "corpus_texts": 1,
+      "corpus_words": 3796,
       "works": [
         "EEBO-TCP A39859 (1663)"
       ]
@@ -120,6 +146,8 @@
       "language": "Greek",
       "texts": 2,
       "words": 1765,
+      "corpus_texts": 2,
+      "corpus_words": 1765,
       "works": [
         "EEBO-TCP A39349 (1668)",
         "EEBO-TCP A46029 (1696)"
@@ -129,6 +157,8 @@
       "language": "Hebrew",
       "texts": 1,
       "words": 118,
+      "corpus_texts": 1,
+      "corpus_words": 118,
       "works": [
         "EEBO-TCP A74086 (1660)"
       ]

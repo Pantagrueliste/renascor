@@ -18,11 +18,11 @@
   "texts": 310,
   "period": "1450-1700",
   "status": "active",
-  "notes": "The digital library of the Italian association Liber Liber, run since 1993 (formally constituted on 28 November 1994) through its Progetto Manuzio. It offers free electronic texts of Italian and other literature, including Renaissance and Baroque authors in Italian, Latin and Venetian, as HTML pages and downloadable ePub files, made by volunteers and distributed at no cost. The library is still active, with new texts announced in October 2026. Liber Liber is supported by donations, the sponsor E-text and partnerships. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "The digital library of the Italian association Liber Liber, run since 1993 (formally constituted on 28 November 1994) through its Progetto Manuzio. It offers free electronic texts of Italian and other literature, including Renaissance and Baroque authors in Italian, Latin and Venetian, as HTML pages and downloadable ePub files, made by volunteers and distributed at no cost. The library is still active, with new texts announced in October 2026. Liber Liber is supported by donations, the sponsor E-text and partnerships. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 28388618,
-    "texts": 310
+    "snapshot": "v2026.11e",
+    "words": 28072662,
+    "texts": 297
   },
   "count_basis": "rq-retained-rows",
   "license": "Mixed",
@@ -33,12 +33,16 @@
     {
       "language": "Italian",
       "texts": 302,
-      "words": 28053938
+      "words": 28053938,
+      "corpus_texts": 289,
+      "corpus_words": 27737982
     },
     {
       "language": "Multilingual",
       "texts": 3,
       "words": 264976,
+      "corpus_texts": 3,
+      "corpus_words": 264976,
       "works": [
         "Ariosto, Lettere",
         "Folengo, Baldus",
@@ -48,12 +52,16 @@
     {
       "language": "Latin",
       "texts": 4,
-      "words": 64317
+      "words": 64317,
+      "corpus_texts": 4,
+      "corpus_words": 64317
     },
     {
       "language": "Venetian",
       "texts": 1,
       "words": 5387,
+      "corpus_texts": 1,
+      "corpus_words": 5387,
       "works": [
         "Ruzante, Bilora (in Paduan)"
       ]

@@ -17,12 +17,12 @@
     "English",
     "French",
     "German",
+    "Greek",
     "Hebrew",
     "Hungarian",
     "Icelandic",
     "Italian",
     "Latin",
-    "Greek",
     "Polish",
     "Portuguese",
     "Romanian",
@@ -39,11 +39,11 @@
   "texts": 4675,
   "period": "1450-1700",
   "status": "active",
-  "notes": "Texts harvested from the language subdomains of Wikisource (de, es, it, ca, cs, el, sv, pl, hr, hu, pt, among others), the multilingual library of openly licensed digitised source texts; the entry points to the portal wikisource.org, whose per-language subdomains host each text. Several Renascor Corpus collections scope Renaissance-era texts and early Bibles specifically (e.g. Luther NT 1522, Gustav Vasa Bible 1541, Diodati 1607). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Wikisource is a multilingual library of transcriptions made by volunteers, one site per language, with texts of every period. This record covers the texts of 1450-1700 that the Renascor Corpus took from these sites; the languages listed are those of the selected texts. They were selected in several passes, kept as separate corpus collections: period selections from the German, French, Spanish, Italian, Polish, Croatian, Hungarian, Portuguese, Czech, Dutch, Slovenian and Greek sites and from the Latin, Hebrew, Catalan, Romanian, Armenian, Azerbaijani and Breton sites (the criteria of these June 2026 selections are not recorded in detail); early printed Bibles (among them Luther's New Testament of 1522, the Gustav Vasa Bible of 1541, the Gdańsk Bible, the King James Bible and Diodati's Bible of 1607); and, for Catalan, Czech, Danish, Swedish, Croatian, Slovenian and Icelandic, works linked in Wikidata to a publication date or an author's death within 1450-1700, a criterion that can admit some earlier or later texts. Transcription quality and practice vary; many texts reproduce later printed editions. The download link leads to the Wikimedia dumps, which hold every Wikisource page of every period: the Renascor selection is not published separately. Counts: 4,675 texts and 11,470,859 words within 1450-1700 as harvested, before deduplication. After the corpus-wide duplicate pass of 29 November 2026, 4,400 texts and 10,325,268 words are not held by another corpus collection; words per language before and after deduplication are given under Languages. 1,375 harvested texts (most of the Bibles and of the Polish, Italian, Croatian and Spanish selections) could not be compared, their raw files being unavailable, so the deduplicated figure is an upper bound. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
-    "words": 11451738,
-    "texts": 4664
+    "snapshot": "v2026.11e",
+    "words": 10325268,
+    "texts": 4400
   },
   "count_basis": "rq-retained-rows-and-staging",
   "license": "Mixed",
@@ -53,67 +53,93 @@
     {
       "language": "Latin",
       "texts": 351,
-      "words": 2637564
+      "words": 2637564,
+      "corpus_texts": 301,
+      "corpus_words": 2085614
     },
     {
       "language": "Hebrew",
       "texts": 766,
-      "words": 1738574
+      "words": 1738574,
+      "corpus_texts": 766,
+      "corpus_words": 1738574
     },
     {
       "language": "German",
       "texts": 539,
-      "words": 1592732
+      "words": 1592732,
+      "corpus_texts": 493,
+      "corpus_words": 1404354
     },
     {
       "language": "English",
       "texts": 394,
-      "words": 1391094
+      "words": 1391094,
+      "corpus_texts": 326,
+      "corpus_words": 1175183
     },
     {
       "language": "French",
       "texts": 607,
-      "words": 1047901
+      "words": 1047901,
+      "corpus_texts": 540,
+      "corpus_words": 944638
     },
     {
       "language": "Polish",
       "texts": 592,
-      "words": 714120
+      "words": 714120,
+      "corpus_texts": 582,
+      "corpus_words": 694559
     },
     {
       "language": "Catalan",
       "texts": 402,
-      "words": 519720
+      "words": 519720,
+      "corpus_texts": 402,
+      "corpus_words": 519720
     },
     {
       "language": "Spanish",
       "texts": 151,
-      "words": 321970
+      "words": 321970,
+      "corpus_texts": 123,
+      "corpus_words": 274123
     },
     {
       "language": "Romanian",
       "texts": 14,
-      "words": 291341
+      "words": 291341,
+      "corpus_texts": 14,
+      "corpus_words": 291341
     },
     {
       "language": "Italian",
       "texts": 179,
-      "words": 237829
+      "words": 237829,
+      "corpus_texts": 178,
+      "corpus_words": 233793
     },
     {
       "language": "Croatian",
       "texts": 107,
-      "words": 198847
+      "words": 198847,
+      "corpus_texts": 107,
+      "corpus_words": 198847
     },
     {
       "language": "Czech",
       "texts": 108,
-      "words": 158407
+      "words": 158407,
+      "corpus_texts": 107,
+      "corpus_words": 147447
     },
     {
       "language": "Armenian",
       "texts": 1,
       "words": 142243,
+      "corpus_texts": 1,
+      "corpus_words": 142243,
       "works": [
         "Arakel of Tabriz, History"
       ]
@@ -121,32 +147,44 @@
     {
       "language": "Azerbaijani",
       "texts": 346,
-      "words": 122211
+      "words": 122211,
+      "corpus_texts": 346,
+      "corpus_words": 122211
     },
     {
       "language": "Swedish",
       "texts": 22,
-      "words": 115743
+      "words": 115743,
+      "corpus_texts": 22,
+      "corpus_words": 115743
     },
     {
       "language": "Greek",
       "texts": 9,
-      "words": 98369
+      "words": 98369,
+      "corpus_texts": 8,
+      "corpus_words": 95133
     },
     {
       "language": "Hungarian",
       "texts": 42,
-      "words": 56611
+      "words": 56611,
+      "corpus_texts": 42,
+      "corpus_words": 56611
     },
     {
       "language": "Portuguese",
       "texts": 25,
-      "words": 31385
+      "words": 31385,
+      "corpus_texts": 25,
+      "corpus_words": 31385
     },
     {
       "language": "Dutch",
       "texts": 1,
       "words": 17011,
+      "corpus_texts": 1,
+      "corpus_words": 17011,
       "works": [
         "Jacob Cats, Sinne- en minnebeelden"
       ]
@@ -154,12 +192,16 @@
     {
       "language": "Danish",
       "texts": 5,
-      "words": 16720
+      "words": 16720,
+      "corpus_texts": 5,
+      "corpus_words": 16720
     },
     {
       "language": "Breton",
       "texts": 1,
       "words": 12521,
+      "corpus_texts": 1,
+      "corpus_words": 12521,
       "works": [
         "Buhez Santez Nonn"
       ]
@@ -167,17 +209,23 @@
     {
       "language": "Slovenian",
       "texts": 5,
-      "words": 4790
+      "words": 4790,
+      "corpus_texts": 4,
+      "corpus_words": 4368
     },
     {
       "language": "Tupi",
       "texts": 5,
-      "words": 2432
+      "words": 2432,
+      "corpus_texts": 5,
+      "corpus_words": 2432
     },
     {
       "language": "Icelandic",
       "texts": 1,
       "words": 697,
+      "corpus_texts": 1,
+      "corpus_words": 697,
       "works": [
         "Stefán Ólafsson, poems"
       ]

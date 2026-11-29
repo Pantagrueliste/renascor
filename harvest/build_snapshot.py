@@ -57,17 +57,26 @@ def apply_corrections(con, rejected):
     for old, new in c.get("rename", {}).items():
         done["renamed"][old] = con.execute("UPDATE texts SET collection = ? WHERE collection = ?", (new, old)).rowcount
         assert done["renamed"][old], old
+    if c.get("repeated_rows"):
+        # the same (collection, filename) ingested twice: the first row stays, the others are duplicates
+        done["repeated_rows"] = con.execute(
+            "UPDATE texts SET is_dup = 1 WHERE in_core = 1 AND is_dup = 0 AND rowid NOT IN "
+            "(SELECT MIN(rowid) FROM texts WHERE in_core = 1 GROUP BY collection, filename)").rowcount
     keep = set(c.get("rename", {}).values()) | {m["collection"] for m in c.get("mark_dup", [])}
     for m in c.get("mark_dup", []):
         if m.get("all"):
             n = con.execute("UPDATE texts SET is_dup = 1 WHERE collection = ?", (m["collection"],)).rowcount
         else:
-            n = 0
-            for fn in m["filenames"]:
-                k = con.execute("UPDATE texts SET is_dup = 1 WHERE collection = ? AND filename = ?",
-                                (m["collection"], fn)).rowcount
-                assert k == 1, (m["collection"], fn)
-                n += k
+            # one pass over the table (texts has no index on collection/filename); a text ingested twice has
+            # two rows, both marked
+            con.execute("CREATE TEMP TABLE IF NOT EXISTS mark(collection TEXT, filename TEXT)")
+            con.execute("DELETE FROM mark")
+            con.executemany("INSERT INTO mark VALUES (?, ?)", [(m["collection"], f) for f in m["filenames"]])
+            found = con.execute("SELECT COUNT(DISTINCT t.filename) FROM texts t JOIN mark k ON "
+                                "t.collection = k.collection AND t.filename = k.filename").fetchone()[0]
+            assert found == len(set(m["filenames"])), (m["collection"], found, len(set(m["filenames"])))
+            n = con.execute("UPDATE texts SET is_dup = 1 WHERE collection = ? AND filename IN "
+                            "(SELECT filename FROM mark)", (m["collection"],)).rowcount
         done["marked_dup"][m["collection"]] = n
     for (coll,) in con.execute("SELECT DISTINCT collection FROM texts WHERE collection LIKE 'Renascor\\_%' ESCAPE '\\'").fetchall():
         if coll in keep or coll[len("Renascor_"):] not in rejected:

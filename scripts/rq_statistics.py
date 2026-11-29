@@ -256,6 +256,8 @@ def main() -> int:
     parser.add_argument("--snapshot", default=SNAPSHOT, help="Snapshot version of --db, e.g. v2026.10")
     parser.add_argument("--source", default=SOURCE, help="Where the snapshot is documented")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--dedup-changed", type=Path, help="JSON {'collections': [...]} of frozen collections whose "
+                        "duplicate flags a later snapshot changed (corpus-wide pass): their records are recounted")
     args = parser.parse_args()
     stats, seen = read_database(args.db)
     audits = recover_staging(stats, seen, args.rq_root) if args.rq_root else []
@@ -271,6 +273,8 @@ def main() -> int:
         licenses = json.loads((ROOT / "scripts/rq_licenses_verified.json").read_text())["entries"]
         recounted = frozenset(t["collection"] for t in json.loads(DATED_OUT.read_text())["texts"]) \
             if args.snapshot != SNAPSHOT else frozenset()
+        if args.dedup_changed:
+            recounted |= frozenset(json.loads(args.dedup_changed.read_text())["collections"])
         print(json.dumps(refresh_entries(args.entries_dir, stats, families, licenses, args.snapshot, recounted)))
         args.out.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     print(f"Recovered {sum(a['restored_texts'] for a in audits):,} texts / "

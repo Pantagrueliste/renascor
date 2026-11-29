@@ -20,9 +20,9 @@
   "texts": 26,
   "period": "1545-1700",
   "status": "active",
-  "notes": "TITUS is the Frankfurt Thesaurus of Indo-European Text and Language Materials; the selection here covers Albanian, Georgian, Lithuanian and Old Prussian texts of 1545–1700. Most are published as HTML pages; only the Old Lithuanian texts of the SLIEKKAS sub-project (linked as the data page) are available as XML, with Toolbox and ELAN files. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "TITUS is the Frankfurt Thesaurus of Indo-European Text and Language Materials; the selection here covers Albanian, Georgian, Lithuanian and Old Prussian texts of 1545–1700. Most are published as HTML pages; only the Old Lithuanian texts of the SLIEKKAS sub-project (linked as the data page) are available as XML, with Toolbox and ELAN files. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11d",
+    "snapshot": "v2026.11e",
     "words": 1746475,
     "texts": 26
   },
@@ -34,12 +34,16 @@
     {
       "language": "Georgian",
       "texts": 14,
-      "words": 1302569
+      "words": 1302569,
+      "corpus_texts": 14,
+      "corpus_words": 1302569
     },
     {
       "language": "Albanian",
       "texts": 3,
       "words": 243167,
+      "corpus_texts": 3,
+      "corpus_words": 243167,
       "works": [
         "Buzuku, Meshari (1555)",
         "Matranga, Dottrina Christiana (1592)",
@@ -49,12 +53,16 @@
     {
       "language": "Lithuanian",
       "texts": 6,
-      "words": 192133
+      "words": 192133,
+      "corpus_texts": 6,
+      "corpus_words": 192133
     },
     {
       "language": "Old Prussian",
       "texts": 3,
       "words": 8606,
+      "corpus_texts": 3,
+      "corpus_words": 8606,
       "works": [
         "First Catechism (1545)",
         "Second Catechism (1545)",
