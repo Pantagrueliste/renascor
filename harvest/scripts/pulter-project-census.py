@@ -32,28 +32,32 @@ def text_of(el, out):
         out.append(c.tail or "")
 
 
-def main(tar_path):
-    texts = words = 0
-    per_file, excluded = {}, []
+def tidy(s):
+    """Plain-text layout for staging: trim lines, collapse blank runs (token-neutral)."""
+    s = "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in s.split("\n"))
+    return re.sub(r"\n{3,}", "\n\n", s).strip()
+
+
+def poems(tar_path):
+    """Yield (tar member name, counted text) for each poem; the template is skipped."""
     with tarfile.open(tar_path) as tf:
         for m in sorted(tf.getmembers(), key=lambda m: m.name):
             if "/pulter-poems/" not in m.name or not m.name.endswith(".xml"):
                 continue
-            name = m.name.rsplit("/", 1)[1]
-            if name.startswith("_"):          # _pulter_000.xml: encoding template
-                excluded.append(name)
+            if m.name.rsplit("/", 1)[1].startswith("_"):   # _pulter_000.xml: encoding template
                 continue
             root = ET.fromstring(tf.extractfile(m).read())  # ElementTree drops comments
             out = []
             for t in root.iter(NS + "text"):
                 text_of(t, out)
-            s = re.sub(r"PG#|\bCATCHWORD\b", " ", "".join(out)).replace("^", "")
-            n = len(WORD.findall(s))
-            per_file[name] = n
-            texts += 1
-            words += n
-    print(json.dumps({"texts": texts, "words": words, "excluded": excluded,
-                      "per_file": per_file}, ensure_ascii=False, indent=1))
+            yield m.name, tidy(re.sub(r"PG#|\bCATCHWORD\b", " ", "".join(out)).replace("^", ""))
+
+
+def main(tar_path):
+    per_file = {name.rsplit("/", 1)[1]: len(WORD.findall(s)) for name, s in poems(tar_path)}
+    print(json.dumps({"texts": len(per_file), "words": sum(per_file.values()),
+                      "excluded": ["_pulter_000.xml"], "per_file": per_file},
+                     ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

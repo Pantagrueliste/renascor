@@ -1,0 +1,963 @@
+{
+ "montaigne-project": {
+  "texts": 311,
+  "words": 918433,
+  "dup_texts": 142,
+  "dup_words": 466156,
+  "against": {
+   "RQ:GutenbergFR": 123,
+   "montaigne-project": 19
+  },
+  "unique_texts": 169,
+  "unique_words": 452277,
+  "dups": [
+   {
+    "filename": "1580_Essais_L1_ch04.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 516
+   },
+   {
+    "filename": "1580_Essais_L1_ch12.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 410
+   },
+   {
+    "filename": "1580_Essais_L1_ch22.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 241
+   },
+   {
+    "filename": "1580_Essais_L1_ch44.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 837
+   },
+   {
+    "filename": "1588_Essais_Au_Lecteur.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_Au_Lecteur.txt",
+    "words": 239
+   },
+   {
+    "filename": "1588_Essais_L1_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1368
+   },
+   {
+    "filename": "1588_Essais_L1_ch04.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 600
+   },
+   {
+    "filename": "1588_Essais_L1_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 491
+   },
+   {
+    "filename": "1588_Essais_L1_ch08.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L1_ch08.txt",
+    "words": 335
+   },
+   {
+    "filename": "1588_Essais_L1_ch09.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1408
+   },
+   {
+    "filename": "1588_Essais_L1_ch12.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 452
+   },
+   {
+    "filename": "1588_Essais_L1_ch15.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 410
+   },
+   {
+    "filename": "1588_Essais_L1_ch16.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L1_ch16.txt",
+    "words": 485
+   },
+   {
+    "filename": "1588_Essais_L1_ch17.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 639
+   },
+   {
+    "filename": "1588_Essais_L1_ch18.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 501
+   },
+   {
+    "filename": "1588_Essais_L1_ch19.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 823
+   },
+   {
+    "filename": "1588_Essais_L1_ch22.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 242
+   },
+   {
+    "filename": "1588_Essais_L1_ch25.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2876
+   },
+   {
+    "filename": "1588_Essais_L1_ch27.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1368
+   },
+   {
+    "filename": "1588_Essais_L1_ch29.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3573
+   },
+   {
+    "filename": "1588_Essais_L1_ch31.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4752
+   },
+   {
+    "filename": "1588_Essais_L1_ch34.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 847
+   },
+   {
+    "filename": "1588_Essais_L1_ch35.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L1_ch35.txt",
+    "words": 283
+   },
+   {
+    "filename": "1588_Essais_L1_ch38.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 845
+   },
+   {
+    "filename": "1588_Essais_L1_ch39.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3373
+   },
+   {
+    "filename": "1588_Essais_L1_ch40.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1530
+   },
+   {
+    "filename": "1588_Essais_L1_ch43.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 699
+   },
+   {
+    "filename": "1588_Essais_L1_ch44.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 833
+   },
+   {
+    "filename": "1588_Essais_L1_ch47.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2100
+   },
+   {
+    "filename": "1588_Essais_L1_ch48.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1540
+   },
+   {
+    "filename": "1588_Essais_L1_ch49.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1395
+   },
+   {
+    "filename": "1588_Essais_L1_ch51.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1019
+   },
+   {
+    "filename": "1588_Essais_L1_ch52.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 293
+   },
+   {
+    "filename": "1588_Essais_L1_ch57.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 943
+   },
+   {
+    "filename": "1588_Essais_L2_ch02.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1745
+   },
+   {
+    "filename": "1588_Essais_L2_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3249
+   },
+   {
+    "filename": "1588_Essais_L2_ch04.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L2_ch04.txt",
+    "words": 842
+   },
+   {
+    "filename": "1588_Essais_L2_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1038
+   },
+   {
+    "filename": "1588_Essais_L2_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2921
+   },
+   {
+    "filename": "1588_Essais_L2_ch14.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L2_ch14.txt",
+    "words": 331
+   },
+   {
+    "filename": "1588_Essais_L2_ch16.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3844
+   },
+   {
+    "filename": "1588_Essais_L2_ch20.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 745
+   },
+   {
+    "filename": "1588_Essais_L2_ch24.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 358
+   },
+   {
+    "filename": "1588_Essais_L2_ch25.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 785
+   },
+   {
+    "filename": "1588_Essais_L2_ch27.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2215
+   },
+   {
+    "filename": "1588_Essais_L2_ch32.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2402
+   },
+   {
+    "filename": "1588_Essais_L2_ch33.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2362
+   },
+   {
+    "filename": "1588_Essais_L2_ch35.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3094
+   },
+   {
+    "filename": "1588_Essais_L3_ch01.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4376
+   },
+   {
+    "filename": "1588_Essais_L3_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 16335
+   },
+   {
+    "filename": "1588_Essais_L3_ch08.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 7179
+   },
+   {
+    "filename": "1588_Essais_L3_ch11.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3731
+   },
+   {
+    "filename": "1588_Essais_L3_ch13.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 17122
+   },
+   {
+    "filename": "Essais_Au_Lecteur.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 237
+   },
+   {
+    "filename": "Essais_L1_ch01.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1396
+   },
+   {
+    "filename": "Essais_L1_ch02.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1007
+   },
+   {
+    "filename": "Essais_L1_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2535
+   },
+   {
+    "filename": "Essais_L1_ch04.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 773
+   },
+   {
+    "filename": "Essais_L1_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 913
+   },
+   {
+    "filename": "Essais_L1_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 794
+   },
+   {
+    "filename": "Essais_L1_ch08.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L1_ch08.txt",
+    "words": 330
+   },
+   {
+    "filename": "Essais_L1_ch09.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1995
+   },
+   {
+    "filename": "Essais_L1_ch10.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L1_ch10.txt",
+    "words": 838
+   },
+   {
+    "filename": "Essais_L1_ch11.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1257
+   },
+   {
+    "filename": "Essais_L1_ch14.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 7497
+   },
+   {
+    "filename": "Essais_L1_ch16.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 537
+   },
+   {
+    "filename": "Essais_L1_ch17.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1107
+   },
+   {
+    "filename": "Essais_L1_ch18.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 945
+   },
+   {
+    "filename": "Essais_L1_ch19.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 915
+   },
+   {
+    "filename": "Essais_L1_ch20.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5515
+   },
+   {
+    "filename": "Essais_L1_ch21.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4029
+   },
+   {
+    "filename": "Essais_L1_ch22.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 239
+   },
+   {
+    "filename": "Essais_L1_ch24.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3805
+   },
+   {
+    "filename": "Essais_L1_ch25.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4475
+   },
+   {
+    "filename": "Essais_L1_ch26.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 12941
+   },
+   {
+    "filename": "Essais_L1_ch27.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1477
+   },
+   {
+    "filename": "Essais_L1_ch28.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4681
+   },
+   {
+    "filename": "Essais_L1_ch29.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 295
+   },
+   {
+    "filename": "Essais_L1_ch30.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1900
+   },
+   {
+    "filename": "Essais_L1_ch31.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5334
+   },
+   {
+    "filename": "Essais_L1_ch32.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 750
+   },
+   {
+    "filename": "Essais_L1_ch33.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 621
+   },
+   {
+    "filename": "Essais_L1_ch34.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1075
+   },
+   {
+    "filename": "Essais_L1_ch35.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 441
+   },
+   {
+    "filename": "Essais_L1_ch36.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1219
+   },
+   {
+    "filename": "Essais_L1_ch37.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1351
+   },
+   {
+    "filename": "Essais_L1_ch38.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1007
+   },
+   {
+    "filename": "Essais_L1_ch39.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4020
+   },
+   {
+    "filename": "Essais_L1_ch40.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1955
+   },
+   {
+    "filename": "Essais_L1_ch42.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L1_ch42.txt",
+    "words": 3126
+   },
+   {
+    "filename": "Essais_L1_ch43.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 813
+   },
+   {
+    "filename": "Essais_L1_ch44.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 863
+   },
+   {
+    "filename": "Essais_L1_ch45.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L1_ch45.txt",
+    "words": 464
+   },
+   {
+    "filename": "Essais_L1_ch46.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1811
+   },
+   {
+    "filename": "Essais_L1_ch47.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2284
+   },
+   {
+    "filename": "Essais_L1_ch49.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1466
+   },
+   {
+    "filename": "Essais_L1_ch50.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1243
+   },
+   {
+    "filename": "Essais_L1_ch51.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1151
+   },
+   {
+    "filename": "Essais_L1_ch52.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 290
+   },
+   {
+    "filename": "Essais_L1_ch53.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 330
+   },
+   {
+    "filename": "Essais_L1_ch57.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 985
+   },
+   {
+    "filename": "Essais_L2_ch01.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2428
+   },
+   {
+    "filename": "Essais_L2_ch02.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3237
+   },
+   {
+    "filename": "Essais_L2_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5050
+   },
+   {
+    "filename": "Essais_L2_ch04.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L2_ch04.txt",
+    "words": 821
+   },
+   {
+    "filename": "Essais_L2_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1324
+   },
+   {
+    "filename": "Essais_L2_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4141
+   },
+   {
+    "filename": "Essais_L2_ch07.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L2_ch07.txt",
+    "words": 1408
+   },
+   {
+    "filename": "Essais_L2_ch09.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1057
+   },
+   {
+    "filename": "Essais_L2_ch10.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5403
+   },
+   {
+    "filename": "Essais_L2_ch12.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 65327
+   },
+   {
+    "filename": "Essais_L2_ch13.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2133
+   },
+   {
+    "filename": "Essais_L2_ch14.txt",
+    "kind": "near",
+    "against": "montaigne-project/1580_Essais_L2_ch14.txt",
+    "words": 311
+   },
+   {
+    "filename": "Essais_L2_ch16.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4809
+   },
+   {
+    "filename": "Essais_L2_ch17.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 12110
+   },
+   {
+    "filename": "Essais_L2_ch18.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1647
+   },
+   {
+    "filename": "Essais_L2_ch19.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L2_ch19.txt",
+    "words": 1645
+   },
+   {
+    "filename": "Essais_L2_ch20.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1042
+   },
+   {
+    "filename": "Essais_L2_ch22.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 450
+   },
+   {
+    "filename": "Essais_L2_ch23.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L2_ch23.txt",
+    "words": 1139
+   },
+   {
+    "filename": "Essais_L2_ch24.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 604
+   },
+   {
+    "filename": "Essais_L2_ch26.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L2_ch26.txt",
+    "words": 299
+   },
+   {
+    "filename": "Essais_L2_ch28.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 685
+   },
+   {
+    "filename": "Essais_L2_ch30.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 569
+   },
+   {
+    "filename": "Essais_L2_ch31.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L2_ch31.txt",
+    "words": 2693
+   },
+   {
+    "filename": "Essais_L2_ch32.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2596
+   },
+   {
+    "filename": "Essais_L2_ch33.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2963
+   },
+   {
+    "filename": "Essais_L2_ch34.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L2_ch34.txt",
+    "words": 3317
+   },
+   {
+    "filename": "Essais_L2_ch35.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3134
+   },
+   {
+    "filename": "Essais_L2_ch36.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2380
+   },
+   {
+    "filename": "Essais_L2_ch37.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 11720
+   },
+   {
+    "filename": "Essais_L3_ch01.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5753
+   },
+   {
+    "filename": "Essais_L3_ch02.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5647
+   },
+   {
+    "filename": "Essais_L3_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4712
+   },
+   {
+    "filename": "Essais_L3_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 21124
+   },
+   {
+    "filename": "Essais_L3_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 7002
+   },
+   {
+    "filename": "Essais_L3_ch07.txt",
+    "kind": "near",
+    "against": "montaigne-project/1588_Essais_L3_ch07.txt",
+    "words": 1906
+   },
+   {
+    "filename": "Essais_L3_ch08.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 9129
+   },
+   {
+    "filename": "Essais_L3_ch09.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 21886
+   },
+   {
+    "filename": "Essais_L3_ch10.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 8729
+   },
+   {
+    "filename": "Essais_L3_ch11.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4146
+   },
+   {
+    "filename": "Essais_L3_ch13.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 21708
+   }
+  ]
+ },
+ "power-of-petitioning": {
+  "texts": 2148,
+  "words": 685083,
+  "dup_texts": 5,
+  "dup_words": 1068,
+  "against": {
+   "power-of-petitioning": 1,
+   "RQ:Renascor_civil-war-petitions": 3,
+   "RQ:Renascor_london-lives-1690-1800": 1
+  },
+  "unique_texts": 2143,
+  "unique_words": 684015,
+  "dups": [
+   {
+    "filename": "house-of-lords_George_Geldard._HL_PO_JO_10_13_6_1621_69",
+    "kind": "near",
+    "against": "power-of-petitioning/house-of-lords_George_Geldard._HL_PO_JO_10_13_6_1621_68",
+    "words": 244
+   },
+   {
+    "filename": "cheshire_Edmund_Robertes_a_poor_maimed_soldier._QJF_86_2_121_1658_1325",
+    "kind": "near",
+    "against": "RQ:Renascor_civil-war-petitions",
+    "words": 196
+   },
+   {
+    "filename": "derbyshire_Richard_Bennet_of_Ashburne._Q_SB_2_107_1649_1419",
+    "kind": "near",
+    "against": "RQ:Renascor_civil-war-petitions",
+    "words": 329
+   },
+   {
+    "filename": "derbyshire_John_Radige_of_Hasland._Q_SB_2_627_1687_1466",
+    "kind": "near",
+    "against": "RQ:Renascor_civil-war-petitions",
+    "words": 144
+   },
+   {
+    "filename": "westminster_The_churchwardens_and_surveyors_of_the_highways_for_St_James_Westminster._WJ_SP_1693_01_00_1923",
+    "kind": "near",
+    "against": "RQ:Renascor_london-lives-1690-1800",
+    "words": 155
+   }
+  ]
+ },
+ "mpese": {
+  "texts": 190,
+  "words": 475411,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 190,
+  "unique_words": 475411,
+  "dups": []
+ },
+ "alice-thornton-books": {
+  "texts": 4,
+  "words": 276359,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 4,
+  "unique_words": 276359,
+  "dups": []
+ },
+ "dulwich-manor-court-rolls": {
+  "texts": 115,
+  "words": 116600,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 115,
+  "unique_words": 116600,
+  "dups": []
+ },
+ "pulter-project": {
+  "texts": 120,
+  "words": 38463,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 120,
+  "unique_words": 38463,
+  "dups": []
+ },
+ "court-depositions-sw-england": {
+  "texts": 22,
+  "words": 40194,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 22,
+  "unique_words": 40194,
+  "dups": []
+ }
+}

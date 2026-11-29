@@ -47,6 +47,38 @@ def apply_dated_out(con):
         assert cur.rowcount == 1, t["filename"]
 
 
+CORRECTIONS = _os.environ.get("RQ_CORRECTIONS")  # e.g. harvest/corrections_2026-11d.json
+
+
+def apply_corrections(con, rejected):
+    """Owner decisions on earlier harvests (see the comment of the corrections file)."""
+    c = json.load(open(CORRECTIONS))
+    done = {"renamed": {}, "marked_dup": {}, "out_of_scope": {}}
+    for old, new in c.get("rename", {}).items():
+        done["renamed"][old] = con.execute("UPDATE texts SET collection = ? WHERE collection = ?", (new, old)).rowcount
+        assert done["renamed"][old], old
+    keep = set(c.get("rename", {}).values()) | {m["collection"] for m in c.get("mark_dup", [])}
+    for m in c.get("mark_dup", []):
+        if m.get("all"):
+            n = con.execute("UPDATE texts SET is_dup = 1 WHERE collection = ?", (m["collection"],)).rowcount
+        else:
+            n = 0
+            for fn in m["filenames"]:
+                k = con.execute("UPDATE texts SET is_dup = 1 WHERE collection = ? AND filename = ?",
+                                (m["collection"], fn)).rowcount
+                assert k == 1, (m["collection"], fn)
+                n += k
+        done["marked_dup"][m["collection"]] = n
+    for (coll,) in con.execute("SELECT DISTINCT collection FROM texts WHERE collection LIKE 'Renascor\\_%' ESCAPE '\\'").fetchall():
+        if coll in keep or coll[len("Renascor_"):] not in rejected:
+            continue
+        n = con.execute("UPDATE texts SET in_core = 0, in_sens = 0 WHERE collection = ? AND in_core = 1", (coll,)).rowcount
+        if n:
+            done["out_of_scope"][coll] = n
+    print("corrections", done, flush=True)
+    return done
+
+
 def is_policy_dup(rid, d):
     a = d["against"]
     return (d["kind"] == "exact" or a.split("/")[0] == rid
@@ -65,13 +97,19 @@ def main(dedup_path, out):
         con.execute("UPDATE texts SET in_core = 0, in_sens = 0 WHERE collection = ?", (coll,))
     if _os.path.abspath(FROZEN).endswith("FROZEN.sqlite"):
         apply_dated_out(con)  # already applied in snapshots built on top of the frozen corpus
+    corrections = apply_corrections(con, rejected) if CORRECTIONS else {}
     con.commit()
     con.close()
-    summary = {}
+    summary = {"corrections": corrections} if corrections else {}
     for p in sorted(glob.glob(HARVEST + "/*/staging.jsonl")):
         rid = os.path.basename(os.path.dirname(p))
         if rid in rejected:  # harvested before the resource was excluded
             continue
+        # A resource staged again (a corrected harvest) replaces the rows of its earlier harvest.
+        con = sqlite3.connect(out)
+        replaced = con.execute("DELETE FROM texts WHERE collection = ?", (f"Renascor_{rid}",)).rowcount
+        con.commit()
+        con.close()
         dups = {d["filename"] for d in dedup.get(rid, {}).get("dups", []) if is_policy_dup(rid, d)}
         recs = []
         for line in open(p, encoding="utf-8"):
@@ -83,7 +121,7 @@ def main(dedup_path, out):
             r.setdefault("era", "renaissance")
             recs.append(r)
         rep = ingest_texts(recs, out, rebuild_viz=False)
-        summary[rid] = {"inserted": rep["inserted_rows"], "in_core": rep["in_core_added"],
+        summary[rid] = {"replaced_rows": replaced, "inserted": rep["inserted_rows"], "in_core": rep["in_core_added"],
                         "in_core_words": rep["in_core_words_added"], "junk": len(rep["skipped_junk"]),
                         "skipped_dup": len(rep["skipped_dup"]), "policy_dups": len(dups)}
         print(rid, summary[rid], flush=True)

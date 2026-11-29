@@ -23,9 +23,9 @@
   ],
   "texts": 115,
   "corpus_statistics": {
-    "snapshot": "v2026.11c",
-    "words": 120304,
-    "texts": 119
+    "snapshot": "v2026.11d",
+    "words": 116600,
+    "texts": 115
   },
   "words": 111027,
   "count_basis": "rq-retained-rows",

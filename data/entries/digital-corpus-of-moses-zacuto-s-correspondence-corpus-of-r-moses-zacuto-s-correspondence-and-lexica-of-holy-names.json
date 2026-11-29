@@ -19,13 +19,13 @@
     "start": 2022,
     "end": "ongoing"
   },
-  "notes": "Version 1.0.1 released 2 September 2026; listed in the correspSearch registry of scholarly correspondence editions. TEI-XML letters with variants, named entities and commentaries delivered via a customized TEI Publisher instance; parallel textual versions per letter. Text count is approximate ('about 400 letters', per the project's own conference abstract at the 18th World Congress of Jewish Studies); word count not stated. Correspondence predominantly in Hebrew; possible letters in other languages not verified. Downloadable TEI files not located — only the TEI Publisher web view and correspSearch TEI-XML query results, so no data_url given. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nJustification: A brand-new (September 2026), freely accessible TEI digital scholarly edition of a 17th-century correspondence corpus (~400 letters of Rabbi Moses Zacuto, ca. 1610–1697), within the 1450–1700 window and documenting Jewish-European scholarly networks; not in the catalogue. Found via the correspSearch registry (TEI SIG Correspondence) during a general web search for new correspondence editions.\nFound at: https://correspsearch.net/en/home.html",
+  "notes": "Version 1.0.1 released 2 September 2026; listed in the correspSearch registry of scholarly correspondence editions. TEI-XML letters with variants, named entities and commentaries delivered via a customized TEI Publisher instance; parallel textual versions per letter. Text count is approximate ('about 400 letters', per the project's own conference abstract at the 18th World Congress of Jewish Studies); word count not stated. Correspondence predominantly in Hebrew; possible letters in other languages not verified. Downloadable TEI files not located — only the TEI Publisher web view and correspSearch TEI-XML query results, so no data_url given. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11d (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nJustification: A brand-new (September 2026), freely accessible TEI digital scholarly edition of a 17th-century correspondence corpus (~400 letters of Rabbi Moses Zacuto, ca. 1610–1697), within the 1450–1700 window and documenting Jewish-European scholarly networks; not in the catalogue. Found via the correspSearch registry (TEI SIG Correspondence) during a general web search for new correspondence editions.\nFound at: https://correspsearch.net/en/home.html",
   "document_types": [
     "manuscript"
   ],
   "words": 56981,
   "corpus_statistics": {
-    "snapshot": "v2026.11c",
+    "snapshot": "v2026.11d",
     "words": 56154,
     "texts": 111
   },

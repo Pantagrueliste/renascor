@@ -40,8 +40,8 @@
   "words": 263190,
   "texts": 4,
   "corpus_statistics": {
-    "snapshot": "v2026.11c",
-    "words": 274638,
+    "snapshot": "v2026.11d",
+    "words": 276359,
     "texts": 4
   },
   "count_basis": "rq-retained-rows",

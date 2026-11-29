@@ -1,0 +1,20 @@
+{
+ "comment": "Corrections applied by build_snapshot.py when building snapshot v2026.11d on v2026.11c (owner decisions of 29 November 2026). 'rename' moves a harvested collection to the record it was merged into; 'mark_dup' sets is_dup=1 on texts that another corpus collection already holds (they stay in scope and count for their resource, not for the deduplicated corpus). Every other harvested collection whose record is in data/rejected.json leaves the scope (in_core=0).",
+ "rename": {
+  "Renascor_french-emblems-glasgow": "Renascor_glasgowemblems"
+ },
+ "mark_dup": [
+  {
+   "collection": "Renascor_glasgowemblems",
+   "filenames": ["FALa.txt", "FALb.txt", "FALc.txt", "FALd.txt", "FALe.txt", "FANb.txt", "FBOa.txt", "FBOc.txt", "FCGa.txt",
+                 "FCGb.txt", "FCPa.txt", "FGUa.txt", "FJUa.txt", "FLPa.txt", "FLPb.txt", "FMOa.txt", "FMOb.txt", "FPAa.txt",
+                 "FPAb.txt", "FSAa.txt", "FSCa.txt"],
+   "reason": "The 21 French emblem books whose emblems the frozen collection GlasgowEmblems already holds (filenames glasgow_<book>...); the other 7 books of the French Emblems crawl stay unique."
+  },
+  {
+   "collection": "Renascor_making-and-knowing-project",
+   "all": true,
+   "reason": "The 857 entries of BnF Ms. Fr. 640, the same diplomatic transcription that the frozen collection Edition640 holds as one text (record edition-640)."
+  }
+ ]
+}

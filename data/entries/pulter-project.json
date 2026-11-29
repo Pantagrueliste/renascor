@@ -32,9 +32,9 @@
   "words": 38373,
   "texts": 120,
   "corpus_statistics": {
-    "snapshot": "v2026.11c",
-    "words": 47503,
-    "texts": 121
+    "snapshot": "v2026.11d",
+    "words": 38463,
+    "texts": 120
   },
   "count_basis": "rq-retained-rows",
   "resource_statistics": {

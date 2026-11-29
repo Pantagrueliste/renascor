@@ -55,9 +55,21 @@ def flat(e, parent, out, lang, foreign):
         foreign[e.get(XL).lower()] += count(''.join(out[start:]))
 
 
+def joined(s):
+    """Close words broken at <lb break="no"/>, dropping the = or - at the break."""
+    return re.sub(r'[=\-_~]?\s*' + JOIN + r'\s*[=\-]?', '', s)
+
+
 def count(s):
-    s = re.sub(r'[=\-_~]?\s*' + JOIN + r'\s*[=\-]?', '', s)
-    return len(WORD.findall(s))
+    return len(WORD.findall(joined(s)))
+
+
+def transcription(root):
+    """(counted text of a parsed TEI file, words per xml:lang of <foreign> spans)."""
+    out, foreign = [], collections.Counter()
+    for tx in root.findall(T + 'text'):
+        flat(tx, 'TEI', out, None, foreign)
+    return joined(''.join(out)), foreign
 
 
 def main(repo, out_path=None):
@@ -67,10 +79,8 @@ def main(repo, out_path=None):
             stale.append(os.path.basename(f))   # same witness, not on the site
             continue
         root = ET.parse(f).getroot()
-        out, foreign = [], collections.Counter()
-        for tx in root.findall(T + 'text'):
-            flat(tx, 'TEI', out, None, foreign)
-        words = count(''.join(out))
+        text, foreign = transcription(root)
+        words = len(WORD.findall(text))
         h = root.find(T + 'teiHeader')
         when = next((d.get('when') for c in h.iter(T + 'creation')
                      for d in c.iter(T + 'date')

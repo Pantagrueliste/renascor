@@ -23,10 +23,12 @@ LAT = set("et ad de cum per quod est sunt ibidem anno regni domini domino domine
 ENG = set("the and of that which said to this is was they ye for his her hath have with wee we shall be "
           "or from at upon uppon theire their them it are he him all an being been doe do did".split())
 # lost rolls whose whole transcript is the editor's summary (calendar) in modern English
-SUMMARY_TEXTS = {"1454-11.txt", "1465-11.txt", "1471-07.txt", "1596-12.txt"}
+SUMMARY_TEXTS = {"1454-11.txt", "1465-11.txt", "1471-07.txt", "1596-12.txt",
+                 "1403-05.txt", "1718-12.txt"}   # last two: out of window, editor's note only
 # summary paragraphs / lead-ins inside lost-roll texts that also carry period text
 SUMMARY_PARAS = [
     r"The following (?:extract )?is [^:]*?:",                       # 'The following extract is Muniment 270 in Warner's Catalogue :'
+    r"(?:The|This)\b[^:\n]{0,80}\n?[^:\n]{0,80}Warner’s Catalogue[^:]{0,60}:",   # 'This extract is Muniment 224 in ...', etc.
     r"Surrender by Rogerus Underwode[^.]*\.",                       # 1458-11, Warner's calendar entry
     r"Hugo Alstone and his wife Matilda surrendered",               # 1472-10, English paraphrase in a Latin extract
     r"No Roll between March 1576[^…]*…",                            # 1576-10
@@ -36,6 +38,9 @@ SUMMARY_PARAS = [
 MONTH = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
 FURNITURE = [
     r"(?m)^[ \t]*(?:‘Roll’|Roll)\b[^\n]{0,60}$",                         # 'Roll E1 (recto)', 'Roll N11'
+    r"(?m)^[ \t]*Roll [A-Z]\d+ \((?:front|back)[^\n]{0,80}$",             # 'Roll V5 (front, not back. Continued ...'
+    r"(?m)^[ \t]*\. ?(?:Chronologically )?Continued on Roll [^\n\]]*$",           # post-1700 rolls
+    r"Note : Otherwise illegible text[^\n]*\n[^\n]*in yellow\.",
     r"(?m)^[ \t]*[A-Z]\d+[ \t]+\((?:recto|verso|front|back)\)[ \t]*$",     # 'J12 (verso)'
     r"(?m)^[ \t]*(?:Part|Page) \d+(?: \(continued\))?[ \t]*$",
     rf"(?:\[\w+day\][ \t]*)?(?:c\. )?\b\d{{1,2}}(?:st|nd|rd|th)? {MONTH},? \d{{4}}\.?(?:[ \t]*\(continued\))?\.?",
@@ -103,19 +108,29 @@ def languages(s):
     return words
 
 
+def rolls(path, window=True):
+    """Yield (staging record, counted text, words by language, removed spans) for every
+    counted transcript (1450-1700 unless window=False; editor's summaries excluded)."""
+    for line in open(path, encoding="utf-8"):
+        r = json.loads(line)
+        inside = bool(r.get("year") and 1450 <= r["year"] <= 1700)
+        if (window and not inside) or r["filename"] in SUMMARY_TEXTS:
+            continue
+        removed = []
+        s = clean(r["filename"], r["raw"], removed)
+        s = "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in s.split("\n"))
+        s = re.sub(r"\n{3,}", "\n\n", s).strip()
+        yield r, s, languages(s), removed
+
+
 def main(path, show):
     texts, words, per_lang_words, per_lang_texts, excluded, per_text = 0, 0, Counter(), Counter(), [], {}
     for line in open(path, encoding="utf-8"):
         r = json.loads(line)
-        if not (r.get("year") and 1450 <= r["year"] <= 1700):
-            continue
-        if r["filename"] in SUMMARY_TEXTS:
+        if r.get("year") and 1450 <= r["year"] <= 1700 and r["filename"] in SUMMARY_TEXTS:
             excluded.append({"text": r["filename"], "words_removed": len(WORD.findall(r["raw"])),
                              "reason": "editor's modern-English summary of a lost roll"})
-            continue
-        removed = []
-        s = clean(r["filename"], r["raw"], removed)
-        lw = languages(s)
+    for r, s, lw, removed in rolls(path):
         n = sum(lw.values())
         major = max(lw, key=lw.get)
         texts += 1; words += n; per_lang_words.update(lw); per_lang_texts[major] += 1

@@ -82,3 +82,23 @@ python3 scripts/build_site.py
 ```
 
 Records whose only size was a project-stated census (`resource_statistics`) and that are now harvested (Digital Quaker Collection, Letters of Philip II, Dulwich Manor Court Rolls) take their counts from the harvest; the census was removed.
+
+## Batch renascor_2026-11d (2026-11-29)
+
+Corrected harvests and owner decisions after the review of the EMR records. Seven resources are staged again from documented censuses, so that the corpus holds exactly the texts the catalogue counts (scripts and results in this directory): power-of-petitioning (the BHO transcriptions, 2,525 petitions, 2,148 dated 1573-1700, instead of the Zenodo abstracts), court-depositions-sw-england (the verbatim transcriptions only), pulter-project (manuscript readings, without the template file and XML comments), alice-thornton-books (semi-diplomatic text without encoders' comments and expansions), dulwich-manor-court-rolls (without the editor's summaries and notes), montaigne-project (the 1580 and 1588 editions added to the Bordeaux copy) and mpese (first harvest, 197 transcriptions, 190 dated). `build_snapshot.py` now replaces the rows of a resource staged again, and applies `corrections_2026-11d.json`: the French Emblems crawl is attached to `glasgowemblems` and its 21 books already held by the frozen GlasgowEmblems collection are marked as duplicates, the 857 Ms. Fr. 640 entries of making-and-knowing-project are marked as duplicates of Edition640, and the harvested collections of records removed from the catalogue (Bibliothèque bleue, Digital Quaker Collection) leave the scope. The fingerprint index was rebuilt from v2026.11c (`$RQ_ROOT/data/backups/rq_index_v2026.11d.sqlite`, durable), without the earlier rows of the replaced collections; deduplication: [duplicates_2026-11d.json](duplicates_2026-11d.json).
+
+```bash
+TAGS=renascor_2026-10,renascor_2026-11,renascor_2026-11b,renascor_2026-11c
+SNAP=$RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11c.sqlite
+IDX=$RQ_ROOT/data/backups/rq_index_v2026.11d.sqlite
+RQ_INDEX_DB=$SNAP RQ_SKIP_TAGS=$TAGS python3 harvest/fingerprint.py index-rq $IDX
+RQ_SKIP_TAGS=$TAGS python3 harvest/fingerprint.py index-dirs $IDX
+python3 harvest/index_add_harvests.py $IDX $SNAP $TAGS
+sqlite3 $IDX "DELETE FROM sh WHERE doc IN (SELECT doc FROM docs WHERE collection IN ('Renascor_pulter-project', \
+  'Renascor_alice-thornton-books','Renascor_dulwich-manor-court-rolls','Renascor_montaigne-project', \
+  'Renascor_court-depositions-sw-england','Renascor_power-of-petitioning')); DELETE FROM docs WHERE collection IN (...same list...)"
+RQ_HARVEST_TAG=renascor_2026-11d python3 harvest/scripts/<id>.py     # or <id>.11d.py / <id>-census.py --stage
+RQ_HARVEST_TAG=renascor_2026-11d python3 harvest/dedup.py $IDX harvest/duplicates_2026-11d.json
+RQ_BASE_DB=$SNAP RQ_HARVEST_TAG=renascor_2026-11d RQ_CORRECTIONS=harvest/corrections_2026-11d.json \
+python3 harvest/build_snapshot.py harvest/duplicates_2026-11d.json $RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11d.sqlite
+```

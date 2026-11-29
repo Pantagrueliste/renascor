@@ -56,6 +56,17 @@ python3 scripts/corpus_timeline.py --db /path/to/corpus_master.2026-11-05.v2026.
 python3 scripts/build_site.py
 ```
 
+## Snapshot v2026.11d
+
+Snapshot v2026.11d is v2026.11c with the corrected harvests of batch `renascor_2026-11d` and the corrections of `harvest/corrections_2026-11d.json` (see [harvest/README.md](../harvest/README.md#batch-renascor_2026-11d-2026-11-29)): seven resources re-staged from their censuses replace their earlier rows, the French Emblems and Ms. Fr. 640 texts held twice are marked as duplicates, and the harvests of records removed from the catalogue leave the scope. Records whose size comes from a census keep it in `resource_statistics`; the recount updates only their corpus contribution.
+
+```bash
+python3 scripts/rq_statistics.py --db /path/to/corpus_master.2026-11-29.v2026.11d.sqlite --rq-root /path/to/RQ --snapshot v2026.11d --source https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md
+python3 scripts/language_breakdown.py --db /path/to/corpus_master.2026-11-29.v2026.11d.sqlite
+python3 scripts/corpus_timeline.py --db /path/to/corpus_master.2026-11-29.v2026.11d.sqlite
+python3 scripts/build_site.py
+```
+
 ## Period graph
 
 The graph uses deduplicated words from the same working snapshot. Recorded harvest years, which can themselves be inferred, remain separate from newly estimated dates. Dates are not consistently composition or publication dates. Other filters select catalogue collections, including all languages in a multilingual collection.

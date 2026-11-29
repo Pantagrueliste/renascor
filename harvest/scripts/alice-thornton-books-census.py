@@ -34,7 +34,8 @@ def walk(el, out, notes):
         out.append(c.tail or "")
 
 
-def count(data, notes=True):
+def sd_text(data, notes=True):
+    """The counted semi-diplomatic text of one book, as plain text."""
     root = ET.fromstring(data)          # ElementTree drops XML comments
     out = []
     for t in root.iter(NS + "text"):
@@ -42,15 +43,20 @@ def count(data, notes=True):
     s = "".join(out)
     s = re.sub(r"-?\s*\x01\s*-?", "", s)              # word broken over a line
     s = re.sub(rf"(?<={L})--(?={L})", "", s)          # doubled break hyphen
-    return len(WORD.findall(s))
+    s = "\n".join(re.sub(r"[ \t]+", " ", l).strip() for l in s.split("\n"))
+    return re.sub(r"\n{3,}", "\n\n", s).strip()
 
 
-def main(tar_path, notes=True):
-    per_file = {}
+def books(tar_path, notes=True):
+    """Yield (tar member name, counted text) for the four books."""
     with tarfile.open(tar_path) as tf:
         for m in sorted(tf.getmembers(), key=lambda m: m.name):
             if "/texts/" in m.name and m.name.endswith(".xml"):
-                per_file[m.name.split("/texts/")[1]] = count(tf.extractfile(m).read(), notes)
+                yield m.name, sd_text(tf.extractfile(m).read(), notes)
+
+
+def main(tar_path, notes=True):
+    per_file = {name.split("/texts/")[1]: len(WORD.findall(s)) for name, s in books(tar_path, notes)}
     print(json.dumps({"texts": len(per_file), "words": sum(per_file.values()),
                       "marginal_notes_counted": notes, "per_file": per_file}, indent=1))
 
