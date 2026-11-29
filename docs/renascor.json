@@ -5,7 +5,7 @@
     "licence": "CC0-1.0",
     "version": "1.3.0",
     "data_updated": "2026-11-29",
-    "data_commit": "532c930274444885601dedac4772132a7e72bb2f",
+    "data_commit": "f582fadc84feb2c4e63f90f57327ee11877e440b",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11c",
@@ -20,7 +20,7 @@
       "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/rq_statistics.json",
       "database_sha256": "c5f0c069403fde6fcabc952b2f6b1fec97cf5162f68b86fdb4ba88341e74b471"
     },
-    "records": 371,
+    "records": 369,
     "fields": [
       "id",
       "title",
@@ -11159,25 +11159,6 @@
       "notes": "Database of the surviving records of the Essex village of Earl's Colne (16th-17th centuries) held at Cambridge University Library: static HTML documents, no bulk export. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it)."
     },
     {
-      "id": "rollco",
-      "title": "The Records of London's Livery Companies Online (ROLLCO)",
-      "url": "http://www.londonroll.org/",
-      "languages": [
-        "English"
-      ],
-      "period": "15th-17th century",
-      "encoding": "html",
-      "license": "Not stated",
-      "status": "active",
-      "region": "England",
-      "provenance": "discovered",
-      "date_added": "2026-11-28",
-      "document_types": [
-        "manuscript"
-      ],
-      "notes": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a Cloudflare Turnstile challenge (tested 2026-11-28); not machine-harvestable."
-    },
-    {
       "id": "records-parliaments-scotland",
       "title": "Records of the Parliaments of Scotland to 1707",
       "url": "https://www.rps.ac.uk/",
@@ -11990,41 +11971,6 @@
         "print"
       ],
       "notes": "Verse-aligned XML corpus of the sixteenth-century Romanian Psalters, produced by the roPSALT project (4 January 2021 to 31 December 2023), 'Re-evaluating the Sixteenth Century Romanian Psalters', hosted by the Alexandru Ioan Cuza University of Iasi and funded by UEFISCDI (PN-III-P4-ID-PCE-2020-2939). Each psalm (1 to 151) is one XML file that sets the Romanian witnesses (the Hurmuzaki, Scheian, Voronet and Ciobanu manuscripts and Coresi's printed psalters) beside the Church Slavonic and Latin (Vulgate and other) variants, with Cyrillic passages marked by language. The project is led by Ana-Maria Ginsac; Alex Moruz, a team member, uploaded the files to GitHub in December 2023, with a stylesheet and an XSD schema for viewing them in a browser. The repository has had no change since that upload. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it)."
-    },
-    {
-      "id": "rostocker-matrikelportal",
-      "title": "Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock",
-      "url": "http://matrikel.uni-rostock.de/",
-      "institution": "Universitätsarchiv Rostock (edited by Kersten Krüger)",
-      "editors": [
-        "Kersten Krüger"
-      ],
-      "published": 2010,
-      "languages": [
-        "Latin",
-        "German"
-      ],
-      "period": "1419-1831 (older matriculation books)",
-      "texts": 33910,
-      "encoding": "html",
-      "license": "Not stated",
-      "license_url": "http://matrikel.uni-rostock.de/subpage.action?nav=top_kontakt&showTOC=false",
-      "license_note": "The imprint page has only a liability disclaimer and a general copyright clause ('Der Autor ist bestrebt ... die Urheberrechte ... zu beachten'); no licence for the database entries appears on the home, project, release-of-data or imprint pages (checked 2026-10-13). Post-1945 names are withheld for data protection, not licensing.",
-      "status": "active",
-      "region": "Northern Germany (Rostock)",
-      "countries": [
-        "DE"
-      ],
-      "years_active": {
-        "start": 2008,
-        "end": "ongoing"
-      },
-      "provenance": "discovered",
-      "date_added": "2026-10-12",
-      "document_types": [
-        "manuscript"
-      ],
-      "notes": "Searchable entries of the Rostock matriculation books, each with the date, name, origin, status and the editor's notes, with page images of the Hofmeister edition and of the original book. The database for 1419-1831 holds about 51,000 entries and is based on Adolf Hofmeister's printed edition (1899-1922). Records are short, structured entries rather than running text, and the portal also covers 1831 to today (names after 1945 are masked). The portal answers on http only. The counts treat each matriculation entry as a text, but the entries are short name entries (forename, surname, origin), not running text."
     },
     {
       "id": "rostocker-urgichten",

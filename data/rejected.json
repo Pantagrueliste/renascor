@@ -566,6 +566,18 @@
    "title": "Primeros Libros",
    "url": "http://primeroslibros.org/",
    "reason": "Facsimiles of books printed in the Americas before 1601; the only text is uncorrected automatic OCR (Ocular), which the catalogue excludes. Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "rollco",
+   "title": "The Records of London's Livery Companies Online (ROLLCO)",
+   "url": "http://www.londonroll.org/",
+   "reason": "A database of structured apprentice and freeman records (names, dates, masters) entered from the livery company registers, not running text; the search pages sit behind a Cloudflare Turnstile challenge and no export, API or open data copy exists (checked 2026-11-29). Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "rostocker-matrikelportal",
+   "title": "Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock",
+   "url": "http://matrikel.uni-rostock.de/",
+   "reason": "A database of short structured matriculation entries (forename, surname and origin, with normalised forms and GeoNames links for places), not running text; served as HTML only, with no TEI, XML export or licence statement (checked 2026-11-29). Its entries were never ingested into the corpus. Removed on 2026-11-29 at the owner's request."
   }
  ],
  "review_pending": [

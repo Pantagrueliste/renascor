@@ -11,8 +11,8 @@
   "released": "2026-11-28",
   "updated": "2026-11-29",
   "data_commit": {
-   "sha": "532c930274444885601dedac4772132a7e72bb2f",
-   "short": "532c930"
+   "sha": "f582fadc84feb2c4e63f90f57327ee11877e440b",
+   "short": "f582fad"
   },
   "scope": {
    "from": 1450,
@@ -106,23 +106,23 @@
    "notes"
   ],
   "stats": {
-   "editions": 371,
+   "editions": 369,
    "language_labels": 71,
    "languages": 71,
    "pseudo_languages": [],
-   "single_language": 288,
+   "single_language": 287,
    "language_counts": [
     [
      "English",
-     94
+     93
     ],
     [
      "Latin",
-     94
+     93
     ],
     [
      "German",
-     72
+     71
     ],
     [
      "French",
@@ -397,21 +397,21 @@
      1
     ]
    ],
-   "texts": 285019,
+   "texts": 251109,
    "words": 2500651646,
-   "with_texts": 361,
+   "with_texts": 360,
    "with_words": 358,
    "median_words": 188234,
    "median_texts": 40,
    "period": {
-    "numeric": 354,
+    "numeric": 352,
     "in_words": 17,
     "missing": 0
    },
    "figures": {
     "rq": 348,
-    "other": 14,
-    "none": 9,
+    "other": 13,
+    "none": 8,
     "other_titles": [
      "1641 Depositions (Trinity College Dublin)",
      "Briefwisseling van Constantijn Huygens 1607-1687",
@@ -424,7 +424,6 @@
      "Traduction de l'Énéide par Octovien de Saint-Gelais (Le Miroir des classiques), École des chartes (ELEC)",
      "La Mer des histoires (Paris, Pierre Le Rouge for Vincent Commin, 1488-1489)",
      "The Power of Petitioning in 17th-Century England",
-     "Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock",
      "Sefaria",
      "The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles"
     ],
@@ -436,7 +435,6 @@
      "Manuscript Pamphleteering in Early Stuart England",
      "Opening the Geese Book",
      "RENUMAR — De minute en minute 2.0 (Ressources numériques pour l'édition des archives de la Renaissance)",
-     "The Records of London's Livery Companies Online (ROLLCO)",
      "The Travel Journal of Dr Martin Lister (1639-1712)"
     ]
    },
@@ -479,7 +477,7 @@
     }
    ],
    "status": {
-    "active": 243,
+    "active": 241,
     "archived": 121,
     "discontinued": 7
    },
@@ -487,7 +485,7 @@
     "tei": 168,
     "xml": 17,
     "json": 6,
-    "html": 137,
+    "html": 135,
     "wikitext": 9,
     "plain-text": 13,
     "markdown": 1,
@@ -504,13 +502,13 @@
     "other": 12
    },
    "provenance": {
-    "discovered": 183,
+    "discovered": 181,
     "submitted": 188
    },
    "with_last_modified": 65,
    "with_data_url": 231,
-   "with_region": 185,
-   "with_countries": 138
+   "with_region": 183,
+   "with_countries": 137
   },
   "corpus_statistics": {
    "name": "Renascor Corpus",
@@ -564,11 +562,11 @@
    "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/period_word_counts.json"
   },
   "display": {
-   "editions": "371",
-   "editions_label": "371 resources",
+   "editions": "369",
+   "editions_label": "369 resources",
    "languages": "71",
    "language_labels": "71",
-   "texts": "285,019",
+   "texts": "251,109",
    "words": "2,500,651,646",
    "words_compact": "2.50 billion",
    "corpus_texts": "233,418",
@@ -576,41 +574,41 @@
    "corpus_words_compact": "2.25 billion",
    "with_words": "358",
    "with_words_editions": "358 resources",
-   "without_words": "13",
+   "without_words": "11",
    "figures_rq": "348",
-   "discovered": "183",
-   "discovered_sentence": "183 of the 371 records were proposed this way",
-   "single_language": "288",
+   "discovered": "181",
+   "discovered_sentence": "181 of the 369 records were proposed this way",
+   "single_language": "287",
    "median_words": "188,234",
    "median_texts": "40",
    "updated_long": "29 November 2026",
    "updated_iso": "2026-11-29",
    "version": "1.3.0",
-   "data_commit_short": "532c930",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/532c930274444885601dedac4772132a7e72bb2f",
+   "data_commit_short": "f582fad",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/f582fadc84feb2c4e63f90f57327ee11877e440b",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11c",
    "snapshot_frozen_long": "29 November 2026",
    "snapshot_month": "November 2026",
-   "figures_other_sentence": "For 14 resources the counts come from other sources: 1641 Depositions, Briefwisseling van Constantijn Huygens 1607-1687, Latin Texts of Early Modern Europe, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Traduction de l'Énéide par Octovien de Saint-Gelais, La Mer des histoires, The Power of Petitioning in 17th-Century England, Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 9 resources have no word or text count.",
+   "figures_other_sentence": "For 13 resources the counts come from other sources: 1641 Depositions, Briefwisseling van Constantijn Huygens 1607-1687, Latin Texts of Early Modern Europe, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Traduction de l'Énéide par Octovien de Saint-Gelais, La Mer des histoires, The Power of Petitioning in 17th-Century England, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 8 resources have no word or text count.",
    "largest_share": "54%",
-   "share_note": "Shares of the 2,500,651,646 words recorded for 358 resources; 13 resources have no word count. Collection totals include overlapping texts.",
+   "share_note": "Shares of the 2,500,651,646 words recorded for 358 resources; 11 resources have no word count. Collection totals include overlapping texts.",
    "with_last_modified": "65 resources",
    "with_data_url": "231 resources",
-   "with_countries": "138 resources",
+   "with_countries": "137 resources",
    "areas_list": "British Isles, France, Low Countries, Holy Roman Empire, Italian Peninsula, Iberian Peninsula, Scandinavia, Central and Eastern Europe, Balkans and Greece, Ottoman Empire and Near East, Americas, Asia and Africa",
    "citation_author": "Clément Godbarge",
    "citation_author_affiliation": "University of St Andrews",
    "citation_author_year": "Godbarge, Clément (2026).",
    "citation_title": "Renascor: An open catalogue of digital editions of Renaissance-era written documents",
    "citation_tail": "(Version 1.3.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23345610",
-   "status_active": "243 resources.",
+   "status_active": "241 resources.",
    "status_archived": "121 resources.",
    "status_discontinued": "7 resources.",
    "encoding_tei": "168 resources.",
    "encoding_xml": "17 resources.",
    "encoding_json": "6 resources.",
-   "encoding_html": "137 resources.",
+   "encoding_html": "135 resources.",
    "encoding_wikitext": "9 resources.",
    "encoding_plain_text": "13 resources.",
    "encoding_markdown": "1 resource.",
@@ -12115,24 +12113,6 @@
    "license_url": "https://www.bu.edu/afam/people/faculty/john-thornton/roboredo-kikongo-sermon/"
   },
   {
-   "title": "The Records of London's Livery Companies Online (ROLLCO)",
-   "url": "http://www.londonroll.org/",
-   "languages": [
-    "English"
-   ],
-   "encoding": "html",
-   "status": "active",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "period": "15th-17th century",
-   "region": "England",
-   "notes": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a Cloudflare Turnstile challenge (tested 2026-11-28); not machine-harvestable.",
-   "license": "Not stated",
-   "document_types": [
-    "manuscript"
-   ]
-  },
-  {
    "title": "roPsalt Romanian",
    "url": "https://github.com/mmoruz/RoPsalt",
    "data_url": "https://github.com/mmoruz/RoPsalt",
@@ -12162,40 +12142,6 @@
    "license": "Not stated",
    "license_note": "No licence in the GitHub repository (no LICENSE file; GitHub reports none; README only gives viewing instructions), in the XML files (no availability/licence element), or on the project page at scriptadacoromanica.ro (checked 2026-10-13).",
    "institution": "roPSALT project, Alexandru Ioan Cuza University of Iasi (Ana-Maria Ginsac, project lead; files published by Alex Moruz); funded by UEFISCDI"
-  },
-  {
-   "title": "Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock",
-   "url": "http://matrikel.uni-rostock.de/",
-   "languages": [
-    "Latin",
-    "German"
-   ],
-   "document_types": [
-    "manuscript"
-   ],
-   "encoding": "html",
-   "status": "active",
-   "institution": "Universitätsarchiv Rostock (edited by Kersten Krüger)",
-   "editors": [
-    "Kersten Krüger"
-   ],
-   "published": 2010,
-   "region": "Northern Germany (Rostock)",
-   "countries": [
-    "DE"
-   ],
-   "period": "1419-1831 (older matriculation books)",
-   "texts": 33910,
-   "years_active": {
-    "start": 2008,
-    "end": "ongoing"
-   },
-   "license": "Not stated",
-   "license_url": "http://matrikel.uni-rostock.de/subpage.action?nav=top_kontakt&showTOC=false",
-   "notes": "Searchable entries of the Rostock matriculation books, each with the date, name, origin, status and the editor's notes, with page images of the Hofmeister edition and of the original book. The database for 1419-1831 holds about 51,000 entries and is based on Adolf Hofmeister's printed edition (1899-1922). Records are short, structured entries rather than running text, and the portal also covers 1831 to today (names after 1945 are masked). The portal answers on http only. The counts treat each matriculation entry as a text, but the entries are short name entries (forename, surname, origin), not running text.",
-   "provenance": "discovered",
-   "date_added": "2026-10-12",
-   "license_note": "The imprint page has only a liability disclaimer and a general copyright clause ('Der Autor ist bestrebt ... die Urheberrechte ... zu beachten'); no licence for the database entries appears on the home, project, release-of-data or imprint pages (checked 2026-10-13). Post-1945 names are withheld for data protection, not licensing."
   },
   {
    "title": "Rostocker Urgichten des 16. Jahrhunderts in Fällen von Zauberei und Hexerei. Digitale Methoden und Lehrkonzepte auf der Testbank",
@@ -37329,29 +37275,6 @@
    "period_words": null
   },
   {
-   "id": "rollco",
-   "sort_title": "records of london's livery companies online (rollco)",
-   "host": "londonroll.org",
-   "url_display": "londonroll.org",
-   "archived_copy": null,
-   "data_display": null,
-   "period": {
-    "raw": "15th-17th century",
-    "label": "15th–17th century",
-    "start": 1400,
-    "end": 1699,
-    "approx": true,
-    "kind": "century",
-    "note": null,
-    "beyond_scope": true
-   },
-   "size_band": null,
-   "figures": "none",
-   "snapshot": null,
-   "notes_display": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a Cloudflare Turnstile challenge (tested 2026-11-28); not machine-harvestable.",
-   "period_words": null
-  },
-  {
    "id": "ropsalt-romanian",
    "sort_title": "ropsalt romanian",
    "host": "github.com",
@@ -37430,29 +37353,6 @@
     "undated": 0,
     "estimated_range": null
    }
-  },
-  {
-   "id": "rostocker-matrikelportal",
-   "sort_title": "rostocker matrikelportal: database edition of the matriculation of students at the university of rostock",
-   "host": "matrikel.uni-rostock.de",
-   "url_display": "matrikel.uni-rostock.de",
-   "archived_copy": null,
-   "data_display": null,
-   "period": {
-    "raw": "1419-1831 (older matriculation books)",
-    "label": "1419–1831",
-    "start": 1419,
-    "end": 1831,
-    "approx": false,
-    "kind": "range",
-    "note": "older matriculation books",
-    "beyond_scope": true
-   },
-   "size_band": null,
-   "figures": "other",
-   "snapshot": null,
-   "notes_display": "Searchable entries of the Rostock matriculation books, each with the date, name, origin, status and the editor's notes, with page images of the Hofmeister edition and of the original book. The database for 1419-1831 holds about 51,000 entries and is based on Adolf Hofmeister's printed edition (1899-1922). Records are short, structured entries rather than running text, and the portal also covers 1831 to today (names after 1945 are masked). The portal answers on http only. The counts treat each matriculation entry as a text, but the entries are short name entries (forename, surname, origin), not running text.",
-   "period_words": null
   },
   {
    "id": "rostocker-urgichten",
