@@ -1,18 +1,23 @@
 {
- "title": "Elizabethan Star Chamber Project",
- "url": "https://uh.edu/waalt/index.php/Elizabethan_Star_Chamber_Project",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1550s-1603",
- "region": "England",
- "notes": "Indexes and some transcriptions of Elizabethan Star Chamber cases, 1550s-1603 (University of Houston, work in progress), on a MediaWiki behind an Anubis proof-of-work challenge (tested 2026-11-28). Not machine-harvestable.",
- "license": "Not stated",
- "document_types": [
-  "manuscript"
- ]
+  "title": "Elizabethan Star Chamber Project",
+  "url": "https://waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "institution": "University of Houston (Waalt wiki); compiled by Helen Good and contributors",
+  "period": "1558-1603",
+  "region": "England and Wales",
+  "countries": [
+    "GB-ENG",
+    "GB-WLS"
+  ],
+  "notes": "Working wiki on the Elizabethan records of the Court of Star Chamber in The National Archives, Kew (class STAC 5, with some STAC 7), compiled by Helen Good with other contributors (among them Dave King, Susan Pittman, Krista Kesselring and Robert Palmer) on the Waalt wiki of the University of Houston. Most of it is finding aids: the STAC 5 references from the 1740s manuscript list, corrected against TNA's catalogue and arranged by plaintiff, reference, county and regnal year, with a case list by county and Robert Palmer's tables of Star Chamber fines from the E 159 rolls. The transcriptions are listed separately: the archived 'STAC Transcriptions' page (revision of 28 April 2024) names 216 transcribed references (212 STAC 5, 4 STAC 7), mostly bills, answers, interrogatories and depositions dated 1 to 44 Elizabeth (1558-1602), from counties across England (about a third from Northumberland) and a few from Wales. The page describes them as 'some in the original spelling, some modernised, some rough, some polished'; a sampled bill (STAC 5/A16/19) is in modern spelling. HTML wiki pages only; no downloadable files and no licence statement were found. The site now sends automated clients through an Anubis proof-of-work check, so nothing was harvested and no count is recorded; this description rests on Internet Archive copies: https://web.archive.org/web/20251115114800/https://waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project, https://web.archive.org/web/20240709195202/https://waalt.uh.edu/index.php/STAC_About_this_project, https://web.archive.org/web/20250819021934/https://waalt.uh.edu/index.php/STAC_Transcriptions.",
+  "license": "Not stated",
+  "document_types": [
+    "manuscript"
+  ]
 }

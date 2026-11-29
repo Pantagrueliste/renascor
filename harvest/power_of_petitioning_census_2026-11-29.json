@@ -1,0 +1,103 @@
+{
+ "volumes": {
+  "house-of-lords": {
+   "pages": 17,
+   "petitions": 732,
+   "words": 304991,
+   "in_window": 732,
+   "words_in_window": 304991,
+   "undated": 0,
+   "year_range_in_window": [
+    1597,
+    1696
+   ]
+  },
+  "state-papers": {
+   "pages": 10,
+   "petitions": 387,
+   "words": 121710,
+   "in_window": 387,
+   "words_in_window": 121710,
+   "undated": 0,
+   "year_range_in_window": [
+    1600,
+    1699
+   ]
+  },
+  "cheshire": {
+   "pages": 9,
+   "petitions": 292,
+   "words": 76443,
+   "in_window": 275,
+   "words_in_window": 72535,
+   "undated": 0,
+   "year_range_in_window": [
+    1573,
+    1698
+   ]
+  },
+  "derbyshire": {
+   "pages": 16,
+   "petitions": 94,
+   "words": 19793,
+   "in_window": 79,
+   "words_in_window": 16590,
+   "undated": 0,
+   "year_range_in_window": [
+    1632,
+    1699
+   ]
+  },
+  "staffordshire": {
+   "pages": 19,
+   "petitions": 239,
+   "words": 67560,
+   "in_window": 195,
+   "words_in_window": 53994,
+   "undated": 0,
+   "year_range_in_window": [
+    1589,
+    1700
+   ]
+  },
+  "westminster": {
+   "pages": 23,
+   "petitions": 422,
+   "words": 103837,
+   "in_window": 186,
+   "words_in_window": 41382,
+   "undated": 0,
+   "year_range_in_window": [
+    1620,
+    1696
+   ]
+  },
+  "worcs-quarter-sessions": {
+   "pages": 27,
+   "petitions": 359,
+   "words": 81726,
+   "in_window": 294,
+   "words_in_window": 69140,
+   "undated": 0,
+   "year_range_in_window": [
+    1592,
+    1700
+   ]
+  }
+ },
+ "method": "Census of the Power of Petitioning transcriptions on British History Online.\n\nOne request per second, robots.txt respected (/search/ is never requested).\nFor each of the seven volumes: list the sub-pages from the volume index, fetch each,\nsplit it at the petition headings (<h2 id=\"h2-s...\">), date each petition from the\nlast parenthesised year of its heading (falling back to the page's year), and count\nthe words of the transcription without footnotes or note markers.\nOutput: JSON with per-volume and total counts, in-window (<= 1700) and overall.",
+ "date": "2026-11-29",
+ "totals": {
+  "pages": 121,
+  "petitions": 2525,
+  "words": 776060,
+  "in_window": 2148,
+  "words_in_window": 680342,
+  "undated": 0
+ },
+ "problems": [],
+ "duplicate_headings_skipped": [
+  "/petitions/worcs-quarter-sessions/1790s: Charles Faulkner, keeper of the Worcestershire bridewell. Ref.110 BA1/1/521/31 (1790)",
+  "/petitions/worcs-quarter-sessions/1790s: John Boles Watson, manager of the royal theatre at Cheltenham. Ref.110 BA1/1/522/76 (1790)"
+ ]
+}

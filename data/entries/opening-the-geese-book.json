@@ -1,18 +1,22 @@
 {
- "title": "Opening the Geese Book",
- "url": "http://geesebook.asu.edu/",
- "languages": [
-  "Dutch"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "c. 1505",
- "region": "Netherlands",
- "notes": "Multimedia edition of the pre-Reformation Geese Book, the Nuremberg choir-book liturgy (c. 1505, ASU). Offers a full English PDF of the text; the docs index is not browsable but individual files are reachable.",
- "license": "Not stated",
- "document_types": [
-  "manuscript"
- ]
+  "title": "Opening the Geese Book",
+  "url": "https://geesebook.asu.edu/",
+  "languages": [
+    "Latin"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "institution": "Arizona State University (team headed by Volker Schier and Corine Schleif)",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "1503-1510",
+  "region": "Nuremberg (Germany)",
+  "countries": [
+    "DE"
+  ],
+  "notes": "Website on the Geese Book (New York, Pierpont Morgan Library, M. 905), a two-volume gradual made in Nuremberg for the parish church of St. Lorenz, which preserves the Latin mass liturgy sung there before the Reformation of 1525. Volume I was written by Friedrich Rosendorn and dated 1507 in its colophon, volume II is dated 1510 (codicological description by Ingeborg Neske and Elisabeth Remak-Honnef, https://geesebook.asu.edu/docs/Codicological%20description%20English.pdf); the project gives 1503-1510 for its production. The site is essentially a complete facsimile (1,120 pages, https://geesebook.asu.edu/volumes.htm) with recordings, videos and commentary. Text is given in two forms only. Each facsimile page carries the Latin rubric or chant incipit with an English heading (e.g. vol. I, fol. 186r). The full Latin texts of the 23 chants recorded by the Schola Hungarica, from the masses of seven feasts (Ascension, Holy Lance, Deocarus, Sebaldus, Monica, Martha, Lawrence; list at https://geesebook.asu.edu/chants.htm), are given on their folio pages with an English translation, and in a 10-page PDF of 2020 with parallel English and German translations (https://geesebook.asu.edu/docs/Geese_Book_chant_texts_and_translations.pdf). The German of that PDF and of the site's German version is modern translation; the German instructions to the illuminator in volume II are not transcribed, except a few quoted in the codicological description. No transcription principles are stated, and the chant texts use standard liturgical spelling ('caelum', 'exsultationis'), so they may follow a standard text rather than the manuscript; the music is not transcribed. The rest of the manuscript is available only as images. Corine Schleif and Volker Schier wrote the site, Jan de Rode and Geeske Bakker designed it; the project documents are dated 2012. No count is given.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+  "license": "Not stated",
+  "document_types": [
+    "manuscript"
+  ]
 }

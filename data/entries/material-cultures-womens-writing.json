@@ -1,20 +1,37 @@
 {
-  "title": "The Material Cultures of Early Modern Women's Writing",
+  "title": "The Material Cultures of Early Modern Women's Writing Digital Archive",
   "url": "https://c21ch.newcastle.edu.au/emwrn/digitalarchive",
   "languages": [
-    "English"
+    "English",
+    "Scots",
+    "French",
+    "Latin",
+    "Italian"
   ],
   "encoding": "html",
   "status": "active",
   "provenance": "discovered",
   "date_added": "2026-11-28",
-  "period": "16th-17th century",
-  "region": "England",
-  "notes": "Online editions of women's writing that circulated in manuscript and print in the 16th-17th centuries (Newcastle, C21Ch). Legacy PHP site, page-crawl only. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-  "license": "Not stated",
+  "institution": "Early Modern Women Research Network, University of Newcastle (Australia), Centre for 21st Century Humanities; ARC Discovery Project DP120101036 (2012-15)",
+  "period": "1559-1690",
+  "region": "England, Scotland, France, New England",
+  "countries": [
+    "GB-ENG",
+    "GB-SCT",
+    "FR",
+    "US"
+  ],
+  "years_active": {
+    "start": 2012
+  },
+  "notes": "Digital archive of the ARC Discovery Project 'The Material Cultures of Early Modern Women's Writing: Editing, Reception and Mediation' (DP120101036, 2012-15), Early Modern Women Research Network, University of Newcastle (Australia); handle http://hdl.handle.net/1959.13/1326860. Seven sections, each by one contributor: Anne Bradstreet (Patricia Pender; The Tenth Muse, London 1650, and Several Poems, Boston 1678, a parallel selection), Elizabeth Delaval (Susan Wiseman; meditations, letters 1665-1671), Mary Jacob and Lucy Russell (Michelle O'Callaghan; poems traced through manuscript miscellanies), Elizabeth Melville (Sarah Ross; Scots devotional verse and the Collessie tomb inscription), Mary Stuart (Rosalind Smith; French, Latin and Italian verse in manuscripts, books of hours and print) and Mary Wroth (Paul Salzman; Love's Victory and the Urania manuscript poems). Facsimiles come with diplomatic transcriptions and, in some editions, modernisations or English translations, notes and textual introductions. Counts come from our page crawl (1 request per second; robots.txt allows /emwrn/) of the author pages and every linked edition page. Of 22 pages with transcriptions only the diplomatic column was kept (translations, modernisations and notes dropped; one witness per text), giving 30 records; 19 image-only witness pages (most Jacob and Russell manuscripts, the Delaval memoirs) and the biographies were skipped. Three records rest on witnesses of 1710-1715 and fall outside 1450-1700. The harvest report gives 27 texts and 31,032 words in the window; the catalogue counts are lower by one text and 19 words, exactly the 19-word Book of Hours marginalia record. Some dates are editorial approximations. Source: https://c21ch.newcastle.edu.au/emwrn/digitalarchive.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Copyright",
+  "license_url": "https://c21ch.newcastle.edu.au/emwrn/digitalarchive",
+  "license_note": "The only rights statement is the footer 'Copyright 2017-2026', with no holder named and no terms of reuse; the help page asks users to cite the handle http://hdl.handle.net/1959.13/1326860.",
   "document_types": [
     "manuscript",
-    "print"
+    "print",
+    "inscription"
   ],
   "words": 31013,
   "texts": 26,

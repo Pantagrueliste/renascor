@@ -1,18 +1,27 @@
 {
- "title": "Early Print",
- "url": "https://earlyprint.org/",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "16th-17th century",
- "region": "England",
- "notes": "Early English Books Online / ECCO Text Creation Partnership: the TCP SGML/XML text corpora of books printed before 1700 (and 18th-century ECCO), published as git repositories on Bitbucket. Fully machine-readable by cloning the repos.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "EarlyPrint",
+  "url": "https://earlyprint.org/",
+  "data_url": "https://bitbucket.org/eads004/eebotcp",
+  "data_format": "tei",
+  "languages": [
+    "English"
+  ],
+  "encoding": "tei",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "institution": "Northwestern University and Washington University in St. Louis",
+  "period": "1473-1700",
+  "region": "England",
+  "countries": [
+    "GB-ENG"
+  ],
+  "notes": "EarlyPrint, centred at Northwestern University and Washington University in St. Louis (led by Martin Mueller and Joseph Loewenstein; funded by the Andrew W. Mellon Foundation and the ACLS), republishes the Text Creation Partnership transcriptions of early English printed books in revised form: converted from the TCP's SGML to TEI P5, tokenised and linguistically annotated with MorphAdorner, with long s replaced, line-end hyphens removed and abbreviations expanded while the original forms are kept in attributes. Students and other contributors correct textual defects through the EarlyPrint Library (https://texts.earlyprint.org/), work the project calls ongoing. Its stated scope is the English print record 'from 1473 to the early 1700s'. The EEBO-TCP repository (https://bitbucket.org/eads004/eebotcp, updated 2026-11-08) 'currently contains approximately 52,000 EEBO-TCP-derived texts'; separate repositories hold Evans-TCP (American imprints) and ECCO-TCP (eighteenth-century) texts, largely outside 1450-1700. The texts are mostly English; the EEBO-TCP set also has texts in Latin, Welsh, French and other languages, but EarlyPrint gives no language breakdown. Relation to the catalogue: the TCP transcriptions themselves are recorded as 'EEBO Text Creation Partnership' (eebo-text-creation-partnership), which is the source of these texts; this record describes EarlyPrint's corrected and annotated versions, which carry a different licence. No count is given: EarlyPrint was not harvested in November 2026 (the repositories are tens of GB, and their texts are already in the corpus as the EEBO-TCP collections), and the 52,000 figure is approximate and not restricted to 1450-1700. Sources: https://earlyprint.org/about/, https://earlyprint.org/download/, https://earlyprint.org/intros/tcp_to_earlyprint.html.",
+  "last_modified": "2026-11-08",
+  "license": "CC-BY-NC-3.0",
+  "license_url": "https://earlyprint.org/about/",
+  "license_note": "About page: 'All texts in the EarlyPrint Library corpus are covered by a Creative Commons Attribution-NonCommercial 3.0 Unported license' (commercial licensing through Martin Mueller). Images are linked through IIIF under their providers' terms; the software is under CC BY-SA 3.0 and BSD-2-Clause. The underlying TCP transcriptions are separately released by the TCP.",
+  "document_types": [
+    "print"
+  ]
 }

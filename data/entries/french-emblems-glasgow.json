@@ -1,17 +1,28 @@
 {
   "title": "French Emblems at Glasgow",
-  "url": "http://www.emblems.arts.gla.ac.uk/french/",
+  "url": "https://www.emblems.arts.gla.ac.uk/french/",
   "languages": [
-    "French"
+    "French",
+    "Latin"
   ],
   "encoding": "html",
   "status": "active",
+  "institution": "University of Glasgow (Glasgow University Library, Stirling Maxwell Collection; project director Alison Adams), funded by the AHRC Resource Enhancement Scheme",
+  "published": 2006,
   "provenance": "discovered",
   "date_added": "2026-11-28",
-  "period": "16th-17th century",
-  "region": "France",
-  "notes": "The 16th-century French emblem books with their Latin versions (University of Glasgow), one HTML page per book. Crawlable page by page; no bulk download. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-  "license": "Not stated",
+  "period": "1536-1615",
+  "region": "France, with Geneva, Antwerp, Zurich and Frankfurt",
+  "countries": [
+    "FR",
+    "CH",
+    "BE",
+    "DE"
+  ],
+  "notes": "Transcriptions, with page facsimiles, of the 28 sixteenth-century French emblem books and their Latin versions, from Alciato's Livret des emblemes (Paris, 1536) to the Alciato of Jean II de Tournes (Geneva/Cologny, 1615), printed in Paris, Lyon, Metz, Geneva, Antwerp, Zurich and Frankfurt (book introductions, e.g. https://www.emblems.arts.gla.ac.uk/french/books.php?id=FSAb). All but two of the copies are in the Stirling Maxwell Collection, Glasgow University Library; the others are in the Bodleian Library and the Bibliothèque Mazarine. Every emblem and the prefatory and back matter are keyed and marked up in XML, which is not published. The help page (https://www.emblems.arts.gla.ac.uk/french/help.php) states that most text is keyed without change, with these emendations: errata of the books applied, simple misprints corrected, i/j and u/v normalised to modern usage, ae written for æ, and significant uncorrected errors followed by a bracketed correction. The site adds English translations of the Latin mottoes and verse, annotations and Iconclass keywords. It was built by a team led by Alison Adams and Jonathan Spangler and published online in 2006 (G. Quaranta, review in Renaissance and Reformation 45.3, 2022, 235-242, https://doi.org/10.33137/rr.v45i3.40435). It is one of the three sub-sites of the Glasgow University Emblem Website, catalogued as glasgowemblems, whose earlier harvest already contains most of these books. The counts come from a complete crawl of November 2026: all 28 books, one text per book (prefatory matter, every emblem and back matter), excluding the English translations, notes, descriptions of the picturae, Iconclass keywords and editorial introductions. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+  "license": "Copyright",
+  "license_url": "https://www.emblems.arts.gla.ac.uk/#copyright",
+  "license_note": "'Copyright and Reproduction': 'The copyright of all transcribed material in edited pages, along with the associated data files, and design, resides with the University of Glasgow, and due acknowledgement of this should be made by users.' Images are copyright of the University of Glasgow, except those from the Bodleian Library (Scève 1544, liminary matter of Montenay 1571) and the Bibliothèque Mazarine (Boissard 1595); no image may be reproduced without the holder's permission.",
   "document_types": [
     "print"
   ],

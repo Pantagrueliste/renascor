@@ -2,16 +2,22 @@
   "title": "Dulwich Manor Court Rolls",
   "url": "https://www.dulwichsociety.com/courtrolls",
   "languages": [
+    "Latin",
     "English"
   ],
-  "encoding": "html",
+  "encoding": "other",
   "status": "active",
   "provenance": "discovered",
   "date_added": "2026-11-28",
-  "period": "16th-17th century",
-  "region": "England",
-  "notes": "Images, transcriptions and translations of the Dulwich College manor court rolls (16th-17th centuries), one PDF per record (363 files). Bulk-crawlable PDFs, but no single archive. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "institution": "The Dulwich Society (transcriptions and translations by Patrick Darby), with Dulwich College, which digitised the rolls",
+  "period": "1333-1903",
+  "region": "England (Dulwich, Surrey)",
+  "countries": [
+    "GB-ENG"
+  ],
+  "notes": "Transcriptions, English translations and photographs of the court rolls of the manor of Dulwich, kept in the Archive Room at Dulwich College: a nearly continuous series from 1333 to 1903, in Latin (with occasional legal French) until the 18th century and in English afterwards (Patrick Darby, introductory essay, 2022, https://www.dulwichsociety.com/pdf/courtrolls/court-rolls-essay.pdf). Dulwich College digitised the rolls; Patrick Darby transcribed them and translated those up to 1732. Each roll has a transcript PDF, a translation PDF up to 1732, and JPEG images. The transcripts are semi-diplomatic: a colour key in each PDF marks letters supplied in abbreviations (green), text lost or illegible in the original (red), doubtful readings (grey) and later additions (brown or blue). For 34 lost rolls the PDF gives what can be recovered from references elsewhere, sometimes only an editor's summary. No bulk download. The counts come from our download in November 2026 of all 197 transcript PDFs on the page (of 363 PDFs: 197 transcripts, 165 translations, 1 essay), text extracted with pdftotext, colour key and bracketed transcriber's notes removed; translations were not counted. The 119 transcripts dated 1453-1693 are counted, the other 78 being before 1450 or after 1700. Language was assigned per transcript by function words (Latin 94,848 words, English 25,456); the few editor's summaries of lost rolls count as English. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
   "license": "Not stated",
+  "license_note": "No terms are given for the transcriptions, translations or images; the site footer reads '© The Dulwich Society'.",
   "document_types": [
     "manuscript"
   ],

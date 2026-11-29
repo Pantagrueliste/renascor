@@ -4,13 +4,39 @@
   "languages": [
     "English"
   ],
-  "encoding": "html",
+  "encoding": "tei",
+  "data_url": "https://github.com/kingsdigitallab/alice-thornton/tree/edition/texts",
+  "data_format": "tei",
+  "data_formats": [
+    "tei"
+  ],
   "status": "active",
   "provenance": "discovered",
   "date_added": "2026-11-28",
-  "period": "17th century",
-  "region": "England",
-  "notes": "TEI digital edition of the four autobiographical books of Alice Thornton of Yorkshire (c. 1640-1668), published by King's Digital Lab with the project's own person and place authority files. Openly available on GitHub (CC BY-NC-ND 4.0 per the site footer). Harvested into the Renascor Corpus: 4 texts, 274,638 words in the 1450-1700 window.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "institution": "University of Edinburgh and King's Digital Lab, King's College London, in partnership with Durham Cathedral (AHRC grant AH/V012738/1)",
+  "editors": [
+    "Cordelia Beattie",
+    "Suzanne Trill",
+    "Joanne Edge",
+    "Sharon Howard",
+    "Paul Caton",
+    "Mary Chester-Kadwell",
+    "Ginestra Ferraro",
+    "Geoffroy Noël",
+    "Tiffany Ong",
+    "Priyal Shah"
+  ],
+  "published": 2023,
+  "period": "c. 1659-1696",
+  "region": "England (Yorkshire)",
+  "countries": [
+    "GB-ENG"
+  ],
+  "years_active": {
+    "start": 2021,
+    "end": 2025
+  },
+  "notes": "Digital scholarly edition of the four autobiographical manuscript books of Alice Thornton (1626-1707), written in Yorkshire c. 1659-1696: the Book of Remembrances (Durham Cathedral Library, Dean Comber Collection, CCOM 38; c. 1659-73), Book 1 (British Library, Add MS 88897/1; c. 1668-87), Book 2 (Durham Cathedral Library, CCOM 7; c. 1685-95) and Book 3 (British Library, Add MS 88897/2; c. 1692-96). The editors and dates are those of the citation given in the edition viewer. Each book is given in full in a semi-diplomatic version (original spelling, punctuation, capitalisation and lineation, authorial insertions and deletions; u/v, i/j and long s silently regularised, common contractions expanded) and a modernised version (UK spelling and punctuation), with editorial notes, glosses and entries for persons, places and events; only sample page images are shown. A partial release (Book of Remembrances, pp. 1-22) went online on 30 May 2023 and the full edition on 24 February 2025 (1,019 pages, c. 270,000 words, according to the project). The TEI P5 files of the four books are public in the 'edition' branch of the GitHub repository kingsdigitallab/alice-thornton. Counts come from our harvest of that branch (tarball): 4 TEI files, all text of each <text> element, which also takes in the encoders' XML comments and both members of the abbreviation/expansion and sic/corr pairs, so it slightly overstates Thornton's own words; the total is close to the project's own figure. Sources: https://thornton.kdl.kcl.ac.uk/about/, https://thornton.kdl.kcl.ac.uk/books/, https://thornton.kdl.kcl.ac.uk/edition/guidelines/, https://thornton.kdl.kcl.ac.uk/posts/news/2025-02-24-final-edition/.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "words": 274638,
   "texts": 4,
   "corpus_statistics": {
@@ -19,9 +45,9 @@
     "texts": 4
   },
   "count_basis": "rq-retained-rows",
-  "license": "CC-BY-NC-ND-4.0",
+  "license": "Not stated",
   "document_types": [
     "manuscript"
   ],
-  "license_note": "Stated in the site footer of thornton.kdl.kcl.ac.uk; the GitHub repository carries no LICENSE file."
+  "license_note": "No licence for the texts is given on the site (footer, About, Credits, Guidelines) or in the GitHub repository, which has no LICENSE file. The 'CC BY-NC-ND' on the home page is the credit line of a National Portrait Gallery portrait (NPG 2407), not a licence for the edition."
 }

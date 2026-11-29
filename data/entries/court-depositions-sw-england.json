@@ -1,31 +1,49 @@
 {
   "title": "Court Depositions of South West England, 1500-1700",
-  "url": "http://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
+  "url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions/",
+  "data_url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions/downloads/womensworktranscriptions.zip",
+  "data_format": "tei",
   "languages": [
-    "English"
+    "English",
+    "Latin"
   ],
-  "encoding": "html",
-  "status": "active",
+  "encoding": "tei",
+  "status": "archived",
   "provenance": "discovered",
   "date_added": "2026-11-28",
-  "period": "1500-1700",
-  "region": "England",
-  "notes": "Digital edition of 80 fully transcribed depositions from 20 cases in church courts and Quarter Sessions of south-west England, 1556-1694 (University of Exeter, Women's Work project). The transcriptions are offered as a single downloadable ZIP. Harvested into the Renascor Corpus: 22 texts, 67,049 words in the window.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-  "words": 67049,
-  "texts": 80,
+  "institution": "University of Exeter (Leverhulme Trust project 'Women's Work in Rural England, 1500-1700'; Digital Humanities Lab)",
+  "editors": [
+    "Charmian Mansell",
+    "Mark Hailwood"
+  ],
+  "published": 2018,
+  "period": "1556-1694",
+  "region": "South-west England (Devon, Hampshire, Somerset, Wiltshire)",
+  "countries": [
+    "GB-ENG"
+  ],
+  "years_active": {
+    "start": 2013,
+    "end": 2018
+  },
+  "notes": "80 depositions from 20 cases heard in church courts and Quarter Sessions in Devon, Hampshire, Somerset and Wiltshire, 1556-1694, from originals in the Devon Heritage Centre, Hampshire Record Office, Somerset Heritage Centre and Wiltshire and Swindon History Centre. Charmian Mansell and Mark Hailwood transcribed and edited them for the Leverhulme project Women's Work in Rural England, 1500-1700 (University of Exeter, 2013-2018). Each case has a verbatim transcription, with expansions, deletions, gaps and supplied letters encoded, a parallel version in standardised and modernised language, notes and images. Quarter Sessions depositions are in English; church court depositions mix Latin formulae with English (https://humanities-research.exeter.ac.uk/womenswork/courtdepositions/). The TEI P5 files, one per case (22, as cases 3 and 20 are split), are downloadable as a ZIP; their headers say 'Published online, summer 2018' and the ZIP is unchanged since 2018-11-13, so the resource is marked archived. Counts: a census of the ZIP (29 November 2026) gives 22 texts, one per file, all dated 1556-1694, and 38,809 words: the text of the verbatim transcription (div type 'case') only, without the modernised version (div type 'case-modernized'), the editorial notes or the header abstracts. The corpus contribution (corpus_statistics) still comes from the November harvest, which took all the text of each file (67,049 words, modernised version and notes included); it will be corrected in the next corpus snapshot.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+  "words": 38809,
+  "texts": 22,
   "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 67049,
     "texts": 22
   },
   "count_basis": "rq-retained-rows",
-  "license": "Not stated",
+  "resource_statistics": {
+    "url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions/downloads/womensworktranscriptions.zip",
+    "date": "2026-11-29",
+    "note": "Census of the 22 TEI files of the official ZIP: words of div type='case' (verbatim transcription) with tei:note removed; the modernised parallel version, notes and teiHeader excluded. All 22 cases (80 depositions) are dated 1556-1694."
+  },
+  "license": "CC-BY-4.0",
+  "license_url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions/",
+  "license_note": "Credits and Copyright section: 'All transcriptions are licensed under a CC-BY licence' (linked to CC BY 4.0). 'The copyright for the manuscript images remains with the holding archives: please contact the archive for permission to re-use.'",
   "document_types": [
     "manuscript"
-  ],
-  "resource_statistics": {
-    "url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
-    "date": "2026-11-28",
-    "note": "Project states 80 fully transcribed depositions in 20 cases (1556-1694); the single downloadable ZIP was harvested into the corpus (22 in-window texts retained after dedup)."
-  }
+  ]
 }

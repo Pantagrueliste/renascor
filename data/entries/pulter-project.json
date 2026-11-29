@@ -4,13 +4,31 @@
   "languages": [
     "English"
   ],
-  "encoding": "html",
+  "encoding": "tei",
+  "data_url": "https://github.com/MADStudioNU/the-pulter-project/tree/master/pulter-poems",
+  "data_format": "tei",
+  "data_formats": [
+    "tei"
+  ],
   "status": "active",
   "provenance": "discovered",
   "date_added": "2026-11-28",
-  "period": "1620s-1650s",
-  "region": "England",
-  "notes": "The Pulter Project (Northwestern/Brock): TEI digital edition of the 121 poems of Hester Pulter (1605-1678) from her manuscript, with multiple versions (CC BY-NC-SA 4.0 per the site footer; open on GitHub). Harvested into the Renascor Corpus: 121 texts, 47,503 words (dateless in the headers, counted in-window per the project's documented scope c. 1620s-1650s).\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "institution": "Northwestern University (Media and Design Studio) and Brock University, with the Brotherton Library, University of Leeds",
+  "editors": [
+    "Leah Knight",
+    "Wendy Wall"
+  ],
+  "published": 2018,
+  "period": "1640s-1660s",
+  "region": "England (Hertfordshire)",
+  "countries": [
+    "GB-ENG"
+  ],
+  "years_active": {
+    "start": 2015,
+    "end": "ongoing"
+  },
+  "notes": "Edition of the poems of Hester Pulter (1605-1678), which survive in one manuscript, Leeds, Brotherton Library, BC MS Lt q 32: a fair copy made by a scribe in the 1660s, with corrections probably in Pulter's hand, of poems written in the 1640s and 1650s (a few dated in the 1660s). General editors Leah Knight and Wendy Wall (suggested citation; published 2018); their collaboration began in 2015. Each of the 120 poems is given as a transcription of the manuscript (original spelling, punctuation and capitals, abbreviations not expanded, superscripts and thorns kept, cancellations and insertions shown), an Elemental Edition modernised to current American spelling and punctuation, and in almost all cases an Amplified Edition by a contributing editor, with notes and zoomable images supplied by the Brotherton Library. The prose romance 'The Unfortunate Florinda' in the same volume is not edited. The TEI P5 files (one per poem, the versions in parallel <app>/<rdg> cells) are public in the GitHub repository MADStudioNU/the-pulter-project, folder pulter-poems; the site's poem manifest lists 120 published poems. Counts come from our harvest of the master branch (tarball): the 121 XML files of that folder, keeping only the first reading of each apparatus entry, which is the manuscript transcription. One of the 121 files, _pulter_000.xml, is an encoding template of a few words with no poem, so the edition itself has 120 poems. The files carry no date; they were counted within 1450-1700 on the documented date of the manuscript. Sources: https://pulterproject.northwestern.edu/about-hester-pulter-and-the-manuscript.html, https://pulterproject.northwestern.edu/about-the-project.html, https://pulterproject.northwestern.edu/about-project-conventions.html.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "words": 47503,
   "texts": 121,
   "corpus_statistics": {
@@ -20,8 +38,9 @@
   },
   "count_basis": "rq-retained-rows",
   "license": "CC-BY-NC-SA-4.0",
+  "license_url": "https://pulterproject.northwestern.edu/how-to-cite-the-pulter-project.html",
   "document_types": [
     "manuscript"
   ],
-  "license_note": "Stated in the site footer of pulterproject.northwestern.edu; the GitHub repository carries no LICENSE file."
+  "license_note": "'How to cite' page: 'Unless otherwise noted, material developed for this site is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License'; footer: 'Copyright © 2023 Wendy Wall, Leah Knight, Northwestern University, others. Except where otherwise noted, this site is licensed under a Creative Commons CC BY-NC-SA 4.0 License.' This covers the transcriptions, editions and notes made for the site. The manuscript images were supplied by the Brotherton Library, University of Leeds, and are not said to be under this licence. The GitHub repository has no LICENSE file."
 }

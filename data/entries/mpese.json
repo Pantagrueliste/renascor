@@ -1,18 +1,37 @@
 {
- "title": "Manuscript Pamphleteering in Early Stuart England",
- "url": "https://mpese.ac.uk/",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1570s-1620s",
- "region": "England",
- "notes": "Database of early Stuart manuscript pamphlet literature (1570s-1620s). The eXist-db backend answers HTTP 401 with WWW-Authenticate: Basic realm=\"exist\" (tested 2026-11-28); not publicly harvestable.",
- "license": "Not stated",
- "document_types": [
-  "manuscript"
- ]
+  "title": "Manuscript Pamphleteering in Early Stuart England (MPESE)",
+  "url": "https://mpese.ac.uk/",
+  "data_url": "https://github.com/mpese/data",
+  "data_format": "tei",
+  "data_formats": [
+    "tei",
+    "xml",
+    "plain-text"
+  ],
+  "languages": [
+    "English",
+    "Latin"
+  ],
+  "encoding": "tei",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "institution": "University of Birmingham and University of Bristol, with the British Library (AHRC-funded)",
+  "published": 2018,
+  "period": "1558-1641",
+  "region": "England",
+  "countries": [
+    "GB-ENG"
+  ],
+  "years_active": {
+    "start": 2017,
+    "end": 2018
+  },
+  "notes": "Database of manuscript pamphlets (speeches, letters, petitions, briefs, treatises, dialogues and other political texts copied and circulated by hand) in England before the Civil War, made by an AHRC-funded project of the Universities of Birmingham and Bristol with the British Library (PI Noah Millstone, Co-I Sebastiaan Verweij; April 2017-October 2018) and published online in November 2018. The home page lists 532 texts. For each, the database records the known manuscript witnesses (about 4,000, from more than 50 archives in the UK and USA, including the British Library, Bodleian, Folger, Huntington, Lambeth Palace and The National Archives) and print exemplars, but only 'over 200' exemplars are transcribed in full, most with images; the other witnesses are catalogue entries. Transcriptions are semi-diplomatic: original spelling, capitalisation, punctuation and u/v, i/j kept, contractions expanded in square brackets, thorn given as [th]; VARD 2 modern spellings are used only for searching. In the TEI data, composition dates run from c.1558 to 1641, nearly all after 1600. The texts are English; about half also contain Latin, one French. Each text can be downloaded as TEI XML, plain text, simplified XML or PDF by changing the extension of its URL, and the TEI data are on GitHub (https://github.com/mpese/data, last updated October 2018: 535 text files, 201 of them with a transcription, by our check, and 1,477 manuscript descriptions). No count is recorded: the resource was not harvested and the project gives only 'over 200' transcribed exemplars. Sources: https://mpese.ac.uk/scope.html, https://mpese.ac.uk/conventions.html, https://mpese.ac.uk/technical.html, https://mpese.ac.uk/about.html, https://www.birmingham.ac.uk/news-archive/2018/university-of-birmingham-research-sheds-light-on-early-stuart-england-pamphleteering, https://research-information.bris.ac.uk/en/publications/manuscript-pamphleteering-in-early-stuart-england/.",
+  "license": "CC-BY-4.0",
+  "license_url": "https://mpese.ac.uk/copyright.html",
+  "license_note": "Copyright page: transcripts and metadata '© University of Birmingham and University of Bristol, © 2017–2026' under CC BY 4.0 (the GitHub data README gives the same licence). Images are for research, private study or education only, copyright of the holding archives (British Library, Surrey History Centre, Norfolk Record Office).",
+  "document_types": [
+    "manuscript"
+  ]
 }

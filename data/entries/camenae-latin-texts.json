@@ -1,26 +1,26 @@
 {
- "title": "Latin Texts of Early Modern Europe (Camenae)",
- "url": "http://www.uni-mannheim.de/mateo/camenahtdocs/camena_e.html",
- "languages": [
-  "Latin"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "15th-17th century",
- "region": "Europe",
- "notes": "CAMENAE: a digital library of Latin humanistic literature (Neo-Latin and classical authors republished), maintained at Mannheim and mirrored as TEI XML on GitHub (CC BY-SA 4.0 per the repository licence). Harvested into the Renascor Corpus, but the texts carry no dates in the headers, so none fall inside the dated 1450-1700 window counts.",
- "license": "CC-BY-SA-4.0",
- "document_types": [
-  "print"
- ],
- "license_note": "Repository LICENSE.md of nevenjovanovic/camena-neolatinlit; the CAMENA site states BY-SA 3.0.",
- "texts": 1545,
- "words": 48200000,
- "resource_statistics": {
-  "url": "https://github.com/nevenjovanovic/camena-neolatinlit",
-  "date": "2026-11-28",
-  "note": "Harvest v2026-11b of the GitHub TEI corpus: 1,545 texts, about 48.2m words. TEI headers carry no dates, so none are counted in the dated 1450-1700 window statistics."
- }
+  "title": "CAMENA - Latin Texts of Early Modern Europe",
+  "url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
+  "data_url": "https://github.com/nevenjovanovic/camena-neolatinlit",
+  "data_format": "tei",
+  "languages": [
+    "Latin"
+  ],
+  "encoding": "tei",
+  "status": "archived",
+  "institution": "Universität Heidelberg (Germanistisches Seminar, chair of Wilhelm Kühlmann) with the Universitätsbibliothek and Rechenzentrum of the Universität Mannheim; funded by the DFG",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "c. 1500-1770",
+  "region": "Germany (chiefly German authors); Italian humanists in ITALI",
+  "years_active": {
+    "start": 1999
+  },
+  "notes": "CAMENA (Corpus Automatum Multiplex Electorum Neolatinitatis Auctorum): a digital library of early modern Latin printed books, digitised from copies in the Universitätsbibliothek Mannheim, built at the chair of Wilhelm Kühlmann (Heidelberg) with the Mannheim library and computing centre and funded by the DFG from 1999 to 2008 (https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html). Five collections: POEMATA (Neo-Latin poetry by German authors, more than 60,000 pages), HISTORICA & POLITICA (historical and political writing, mainly from early modern Germany, about 60,000 pages), THESAURUS ERUDITIONIS (close on 100 dictionaries and handbooks of 1500-1750), CERA (printed Latin letters, mostly of German scholars, some 90 prints of 1530-1770) and ITALI (at least 70 editions of works by Italian humanists born before 1500). Page images are given throughout; for many books of HISTORICA & POLITICA, THESAURUS, CERA and ITALI only the tables of contents, summaries or indexes are transcribed, not the whole text. The texts are keyed, not OCR. For POEMATA a single raw keying was improved with the Perseus Project's Morpheus program and a CAMENA script that standardises variant spellings for searching (whether the displayed text is altered is not stated), then marked up in TEI-Lite; the project says it chose not to double-key and asks users to treat its texts with caution and to check the page images. The XML files of POEMATA, HISTORICA & POLITICA, THESAURUS and CERA (ITALI has none) were republished on GitHub in 2016 by Neven Jovanović (University of Zagreb), 1,751 files according to its README. No count is given: the Renascor harvest of that repository (November 2026, batch 11b) read 1,545 TEI files but found no date in their headers, so none could be placed within 1450-1700, and THESAURUS and CERA run beyond 1700. This is the same resource as the record camena.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+  "license": "CC-BY-SA-3.0",
+  "license_url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
+  "license_note": "'Quoting and Copyright': 'The machine-readable texts of CAMENA (and MATEO / Alte Drucke) may be used in compliance with the licence Creative Commons Attribution / Share Alike', linked to CC BY-SA 3.0. The GitHub republication is labelled CC BY-SA 4.0 by the republisher. The project asks that the original editions be quoted rather than its machine-readable texts. Rights in the page images are not stated.",
+  "document_types": [
+    "print"
+  ]
 }

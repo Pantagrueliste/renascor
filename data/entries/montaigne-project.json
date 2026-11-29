@@ -1,16 +1,20 @@
 {
   "title": "The Montaigne Project",
-  "url": "http://www.lib.uchicago.edu/efts/ARTFL/projects/montaigne/",
+  "url": "https://artfl-project.uchicago.edu/montaigne-project",
   "languages": [
     "French"
   ],
   "encoding": "html",
   "status": "active",
+  "institution": "The ARTFL Project, University of Chicago (online edition by Philippe Desan)",
   "provenance": "discovered",
   "date_added": "2026-11-28",
-  "period": "1580-1595",
-  "region": "France",
-  "notes": "Searchable edition of Montaigne's Essais with page images of the Bordeaux copy (ARTFL, University of Chicago), on a PhiloLogic interface. Queryable online; no bulk download. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "period": "1580-1592",
+  "region": "France (Bordeaux, Paris)",
+  "countries": [
+    "FR"
+  ],
+  "notes": "Online texts of Montaigne's Essais in three versions, edited by Philippe Desan for the ARTFL Project and searchable with PhiloLogic (https://artfl-project.uchicago.edu/montaigne-project): the first edition (Bordeaux, Simon Millanges, 1580; books I-II), the edition of Abel L'Angelier (Paris, 1588; books I-III), and the Exemplaire de Bordeaux, the 1588 edition with Montaigne's manuscript additions up to his death in 1592 (Bordeaux, Bibliothèque municipale), given in the text of Pierre Villey and V.-L. Saulnier (PhiloLogic metadata: 'Eds. P. Villey and V.-L. Saulnier - online edition by P. Desan'; portal https://www.lib.uchicago.edu/efts/ARTFL/projects/montaigne/). The 1580 and 1588 texts keep the spelling of the prints, with u for v ('brauerie'); the Villey-Saulnier text keeps the old spelling but, as that edition does, distinguishes u/v and i/j and adds accents ('dès l'entrée'). The Bordeaux copy has page images, viewable since December 2023 in a IIIF (Mirador) viewer (https://artfl-iiif.uchicago.edu/montaigne/). The TEI files are not offered for download. The counts cover only the Bordeaux copy in the Villey-Saulnier text, harvested completely in November 2026 through the PhiloLogic API: 'Au lecteur' and the 107 chapters of the three books, one text per chapter, the A/B/C layers kept together as in the edition, and page numbers, running heads, facsimile links and editorial chapter headwords removed. The 1580 and 1588 editions were not harvested, so the counts describe one of the three versions. The MONLOE edition of the Bordeaux copy (Tours) is part of the separate Epistemon record. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
   "license": "Not stated",
   "document_types": [
     "print"

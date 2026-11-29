@@ -1,18 +1,30 @@
 {
- "title": "John Foxe's Acts and Monuments Online",
- "url": "https://www.dhi.ac.uk/foxe/",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1563-1684",
- "region": "England",
- "notes": "Online edition of Foxe's Acts and Monuments (the 16th-century printed martyrology) hosted by the Digital Humanities Institute. The bulk data service is documented but returns HTTP 403 to every User-Agent tested (2026-11-28); browser-only.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "The Unabridged Acts and Monuments Online (TAMO)",
+  "url": "https://www.dhi.ac.uk/foxe/",
+  "languages": [
+    "English",
+    "Latin"
+  ],
+  "encoding": "html",
+  "status": "archived",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "institution": "Digital Humanities Institute (formerly Humanities Research Institute), University of Sheffield; a British Academy project (directors David Loades and Mark Greengrass)",
+  "published": 2004,
+  "period": "1563-1583",
+  "region": "England",
+  "countries": [
+    "GB-ENG"
+  ],
+  "years_active": {
+    "start": 1992,
+    "end": 2011
+  },
+  "notes": "Variorum edition of John Foxe's Acts and Monuments (the 'Book of Martyrs'): full transcriptions of the four editions printed by John Day in London in Foxe's lifetime (1563, 1570, 1576, 1583), with commentary on the text, glosses and woodcuts, facsimiles of the woodcuts, translations of significant Latin and Greek passages (apparatus, not edited texts), glossaries of people and places, essays and the Cattley-Pratt notes. The transcriptions keep the original spelling and punctuation (a 1570 page shows u/v usage, thorn and macrons as printed). The text is English with Latin and some Greek passages. A British Academy project begun in 1992 by David Loades, directed with Mark Greengrass, with Thomas S. Freeman as research officer and AHRB funding; Phase One (books 10-12, Mary's reign) was published online by HRI Online, Sheffield, in July 2004, and the whole edition as Version 2.0 in 2011 (ISBN 978-0-9542608-6-4), now hosted by the Digital Humanities Institute, University of Sheffield. Suggested citation: 'The Unabridged Acts and Monuments Online or TAMO (The Digital Humanities Institute, Sheffield, 2011)'. The home page says the transcriptions and images can be downloaded 'under a Creative Commons licence' from the DHI Data Service (https://www.dhi.ac.uk/data/johnfoxe), but names neither the licence nor the file format, and that page is a JavaScript application that could not be read. The site now sends automated clients to a 'Checking your browser' proof-of-work page, so it was not harvested and no count is given. This description rests on Internet Archive copies of the home page (5 March 2026), the 'History of the Project' and introduction pages and a 1570 text page: https://web.archive.org/web/20260305110938/https://www.dhi.ac.uk/foxe/, https://web.archive.org/web/2025/https://www.dhi.ac.uk/foxe/index.php?realm=info&type=about&gototype=&static=history.",
+  "license": "Not stated",
+  "license_url": "https://web.archive.org/web/20260305110938/https://www.dhi.ac.uk/foxe/",
+  "license_note": "Home page (archived copy, 5 March 2026): 'you can download and use the text transcriptions and digitised images under a Creative Commons licence: https://www.dhi.ac.uk/data/johnfoxe'; the specific licence is not named, and the data page could not be read. Footer: 'Version 2.0 © 2011 The University of Sheffield'.",
+  "document_types": [
+    "print"
+  ]
 }
