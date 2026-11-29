@@ -4,8 +4,8 @@
     "source": "https://github.com/Pantagrueliste/renascor",
     "licence": "CC0-1.0",
     "version": "1.3.0",
-    "data_updated": "2026-11-28",
-    "data_commit": "43fd566b6cfa391e500788ba4f17431992d5d7da",
+    "data_updated": "2026-11-29",
+    "data_commit": "4760a0858a1454e8849f8542a7dd1201a2943a4c",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11b",
@@ -1793,6 +1793,12 @@
         "Latin"
       ],
       "period": "14th-19th century (in-window core)",
+      "texts": 14000,
+      "resource_statistics": {
+        "url": "https://dhi.ac.uk/causepapers/",
+        "date": "2026-11-28",
+        "note": "Project states a catalogue of more than 14,000 cause papers with scanned images; site blocks automated access, so no word count is obtainable."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -2758,13 +2764,18 @@
       ],
       "period": "1500-1700",
       "words": 67049,
-      "texts": 22,
+      "texts": 80,
       "corpus_statistics": {
         "snapshot": "v2026.11b",
         "words": 67049,
         "texts": 22
       },
       "count_basis": "rq-retained-rows",
+      "resource_statistics": {
+        "url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
+        "date": "2026-11-28",
+        "note": "Project states 80 fully transcribed depositions in 20 cases (1556-1694); the single downloadable ZIP was harvested into the corpus (22 in-window texts retained after dedup)."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -3741,6 +3752,12 @@
         "German"
       ],
       "period": "16th-17th century (core)",
+      "texts": 315,
+      "resource_statistics": {
+        "url": "https://digiberichte.adw-goe.de/api/filter",
+        "date": "2026-11-28",
+        "note": "Open JSON API: /api/filter reports total_result=315 travelogue records; full texts retrievable via the documented endpoints."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -3965,6 +3982,12 @@
         "English"
       ],
       "period": "17th-18th century (in-window core)",
+      "texts": 500,
+      "resource_statistics": {
+        "url": "https://esr.earlham.edu/dqc/",
+        "date": "2026-11-28",
+        "note": "Project states over 500 individual Quaker works of the 17th-18th centuries (count recorded as 500); full text via an open eXist-db XQuery endpoint."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -4514,6 +4537,12 @@
         "English"
       ],
       "period": "16th-17th century",
+      "texts": 363,
+      "resource_statistics": {
+        "url": "https://dulwichsociety.com/courtrolls",
+        "date": "2026-11-28",
+        "note": "363 per-record PDFs (transcription + translation pairs) enumerated on the collection page; no single archive, so no word count."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -8095,6 +8124,13 @@
         "Latin"
       ],
       "period": "15th-17th century",
+      "words": 48200000,
+      "texts": 1545,
+      "resource_statistics": {
+        "url": "https://github.com/nevenjovanovic/camena-neolatinlit",
+        "date": "2026-11-28",
+        "note": "Harvest v2026-11b of the GitHub TEI corpus: 1,545 texts, about 48.2m words. TEI headers carry no dates, so none are counted in the dated 1450-1700 window statistics."
+      },
       "encoding": "html",
       "license": "CC-BY-SA-4.0",
       "license_note": "Repository LICENSE.md of nevenjovanovic/camena-neolatinlit; the CAMENA site states BY-SA 3.0.",
@@ -8380,6 +8416,12 @@
         "Spanish"
       ],
       "period": "1592-1597",
+      "texts": 174,
+      "resource_statistics": {
+        "url": "https://contentdm.lib.byu.edu/digital/collection/Philip2Corr/",
+        "date": "2026-11-28",
+        "note": "Project states 174 letters of Philip II (1592-1597); CONTENTdm JSON API gives metadata and IIIF facsimiles per letter."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -10783,13 +10825,18 @@
       ],
       "period": "17th century",
       "words": 18835,
-      "texts": 447,
+      "texts": 2847,
       "corpus_statistics": {
         "snapshot": "v2026.11b",
         "words": 18835,
         "texts": 447
       },
       "count_basis": "rq-retained-rows",
+      "resource_statistics": {
+        "url": "https://zenodo.org/records/7027693",
+        "date": "2026-11-28",
+        "note": "Zenodo dataset tpop v1.0.0 (CC BY-SA, DOI 10.5281/zenodo.7027693): 2,847 petitions and about 10,000 petitioners; 447 in-window petition texts harvested into the corpus."
+      },
       "encoding": "html",
       "license": "CC-BY-SA-4.0",
       "license_note": "Zenodo record 7027693, DOI 10.5281/zenodo.7027693.",
@@ -10845,6 +10892,12 @@
         "other indigenous languages"
       ],
       "period": "1543-1700",
+      "texts": 136,
+      "resource_statistics": {
+        "url": "https://primeroslibros.org/",
+        "date": "2026-11-28",
+        "note": "Project states the collection aims at the 136 known titles of books printed in Mexico before 1601; site behind an automated-access challenge."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -13986,6 +14039,12 @@
         "English"
       ],
       "period": "1558-1630",
+      "texts": 2128,
+      "resource_statistics": {
+        "url": "https://travellers.thedevroom.co.uk/data",
+        "date": "2026-11-28",
+        "note": "Single GeoJSON dump served at /data: 2,128 traveller records (names, places, years, motives), counted 2026-11-28."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -14268,6 +14327,12 @@
         "French"
       ],
       "period": "1580s-1630s",
+      "texts": 400,
+      "resource_statistics": {
+        "url": "https://witchcraft.history.ox.ac.uk/",
+        "date": "2026-11-28",
+        "note": "Project states abstracts of around 400 witchcraft trials from the Duchy of Lorraine; static HTML pages, crawl only."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",
@@ -14357,6 +14422,12 @@
         "Latin"
       ],
       "period": "13th-17th century (in-window core)",
+      "texts": 20000,
+      "resource_statistics": {
+        "url": "https://archbishopsregisters.york.ac.uk/",
+        "date": "2026-11-28",
+        "note": "Project states 20,000 register images (1225-1650) with a searchable index and IIIF manifests; images only, no transcribed-text bulk, so no word count."
+      },
       "encoding": "html",
       "license": "Not stated",
       "status": "active",

@@ -14,5 +14,11 @@
  "license": "Not stated",
  "document_types": [
   "manuscript"
- ]
+ ],
+ "texts": 2128,
+ "resource_statistics": {
+  "url": "https://travellers.thedevroom.co.uk/data",
+  "date": "2026-11-28",
+  "note": "Single GeoJSON dump served at /data: 2,128 traveller records (names, places, years, motives), counted 2026-11-28."
+ }
 }

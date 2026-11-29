@@ -14,5 +14,11 @@
  "license": "Not stated",
  "document_types": [
   "print"
- ]
+ ],
+ "texts": 315,
+ "resource_statistics": {
+  "url": "https://digiberichte.adw-goe.de/api/filter",
+  "date": "2026-11-28",
+  "note": "Open JSON API: /api/filter reports total_result=315 travelogue records; full texts retrievable via the documented endpoints."
+ }
 }

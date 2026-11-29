@@ -15,5 +15,11 @@
  "license": "Not stated",
  "document_types": [
   "manuscript"
- ]
+ ],
+ "texts": 20000,
+ "resource_statistics": {
+  "url": "https://archbishopsregisters.york.ac.uk/",
+  "date": "2026-11-28",
+  "note": "Project states 20,000 register images (1225-1650) with a searchable index and IIIF manifests; images only, no transcribed-text bulk, so no word count."
+ }
 }

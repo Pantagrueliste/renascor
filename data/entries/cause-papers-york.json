@@ -15,5 +15,11 @@
  "license": "Not stated",
  "document_types": [
   "manuscript"
- ]
+ ],
+ "texts": 14000,
+ "resource_statistics": {
+  "url": "https://dhi.ac.uk/causepapers/",
+  "date": "2026-11-28",
+  "note": "Project states a catalogue of more than 14,000 cause papers with scanned images; site blocks automated access, so no word count is obtainable."
+ }
 }

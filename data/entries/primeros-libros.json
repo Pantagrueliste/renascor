@@ -16,5 +16,11 @@
  "license": "Not stated",
  "document_types": [
   "print"
- ]
+ ],
+ "texts": 136,
+ "resource_statistics": {
+  "url": "https://primeroslibros.org/",
+  "date": "2026-11-28",
+  "note": "Project states the collection aims at the 136 known titles of books printed in Mexico before 1601; site behind an automated-access challenge."
+ }
 }

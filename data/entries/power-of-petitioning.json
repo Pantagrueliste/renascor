@@ -12,7 +12,7 @@
  "region": "England",
  "notes": "Power of Petitioning project (University of Kent): a structured dataset of 2,847 petitions and about 10,000 petitioners from 17th-century England, published as CSV/XLSX/SQLite on Zenodo (CC BY-SA, DOI 10.5281/zenodo.7027693) and on GitHub. Fully machine-readable. Harvested into the Renascor Corpus: 447 in-window texts, 18,835 words.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
  "words": 18835,
- "texts": 447,
+ "texts": 2847,
  "corpus_statistics": {
   "snapshot": "v2026.11b",
   "words": 18835,
@@ -23,5 +23,10 @@
  "document_types": [
   "manuscript"
  ],
- "license_note": "Zenodo record 7027693, DOI 10.5281/zenodo.7027693."
+ "license_note": "Zenodo record 7027693, DOI 10.5281/zenodo.7027693.",
+ "resource_statistics": {
+  "url": "https://zenodo.org/records/7027693",
+  "date": "2026-11-28",
+  "note": "Zenodo dataset tpop v1.0.0 (CC BY-SA, DOI 10.5281/zenodo.7027693): 2,847 petitions and about 10,000 petitioners; 447 in-window petition texts harvested into the corpus."
+ }
 }

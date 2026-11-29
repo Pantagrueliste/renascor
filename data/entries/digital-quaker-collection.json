@@ -14,5 +14,11 @@
  "license": "Not stated",
  "document_types": [
   "print"
- ]
+ ],
+ "texts": 500,
+ "resource_statistics": {
+  "url": "https://esr.earlham.edu/dqc/",
+  "date": "2026-11-28",
+  "note": "Project states over 500 individual Quaker works of the 17th-18th centuries (count recorded as 500); full text via an open eXist-db XQuery endpoint."
+ }
 }

@@ -14,5 +14,11 @@
  "license": "Not stated",
  "document_types": [
   "manuscript"
- ]
+ ],
+ "texts": 174,
+ "resource_statistics": {
+  "url": "https://contentdm.lib.byu.edu/digital/collection/Philip2Corr/",
+  "date": "2026-11-28",
+  "note": "Project states 174 letters of Philip II (1592-1597); CONTENTdm JSON API gives metadata and IIIF facsimiles per letter."
+ }
 }

@@ -14,5 +14,11 @@
  "license": "Not stated",
  "document_types": [
   "manuscript"
- ]
+ ],
+ "texts": 363,
+ "resource_statistics": {
+  "url": "https://dulwichsociety.com/courtrolls",
+  "date": "2026-11-28",
+  "note": "363 per-record PDFs (transcription + translation pairs) enumerated on the collection page; no single archive, so no word count."
+ }
 }

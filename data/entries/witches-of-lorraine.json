@@ -15,5 +15,11 @@
  "license": "Not stated",
  "document_types": [
   "manuscript"
- ]
+ ],
+ "texts": 400,
+ "resource_statistics": {
+  "url": "https://witchcraft.history.ox.ac.uk/",
+  "date": "2026-11-28",
+  "note": "Project states abstracts of around 400 witchcraft trials from the Duchy of Lorraine; static HTML pages, crawl only."
+ }
 }

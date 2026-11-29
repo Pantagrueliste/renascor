@@ -15,5 +15,12 @@
  "document_types": [
   "print"
  ],
- "license_note": "Repository LICENSE.md of nevenjovanovic/camena-neolatinlit; the CAMENA site states BY-SA 3.0."
+ "license_note": "Repository LICENSE.md of nevenjovanovic/camena-neolatinlit; the CAMENA site states BY-SA 3.0.",
+ "texts": 1545,
+ "words": 48200000,
+ "resource_statistics": {
+  "url": "https://github.com/nevenjovanovic/camena-neolatinlit",
+  "date": "2026-11-28",
+  "note": "Harvest v2026-11b of the GitHub TEI corpus: 1,545 texts, about 48.2m words. TEI headers carry no dates, so none are counted in the dated 1450-1700 window statistics."
+ }
 }

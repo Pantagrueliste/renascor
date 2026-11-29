@@ -9,10 +9,10 @@
   },
   "version": "1.3.0",
   "released": "2026-11-28",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "data_commit": {
-   "sha": "43fd566b6cfa391e500788ba4f17431992d5d7da",
-   "short": "43fd566"
+   "sha": "4760a0858a1454e8849f8542a7dd1201a2943a4c",
+   "short": "4760a08"
   },
   "scope": {
    "from": 1450,
@@ -405,38 +405,50 @@
      1
     ]
    ],
-   "texts": 269327,
-   "words": 2427973876,
-   "with_texts": 342,
-   "with_words": 334,
-   "median_words": 182481,
-   "median_texts": 37,
+   "texts": 311346,
+   "words": 2476173876,
+   "with_texts": 352,
+   "with_words": 335,
+   "median_words": 182943,
+   "median_texts": 40,
    "period": {
     "numeric": 373,
     "in_words": 20,
     "missing": 0
    },
    "figures": {
-    "rq": 327,
-    "other": 16,
-    "none": 50,
+    "rq": 325,
+    "other": 28,
+    "none": 40,
     "other_titles": [
      "1641 Depositions (Trinity College Dublin)",
      "A Digital Anthology of Early Modern English Drama (EMED), Folger Shakespeare Library",
      "Briefwisseling van Constantijn Huygens 1607-1687",
+     "Latin Texts of Early Modern Europe (Camenae)",
+     "Cause Papers in the Church Courts of the diocese of York",
      "The Chymistry of Isaac Newton",
      "CODEA+ 2022 — Corpus de documentos españoles anteriores a 1900",
      "COR2 — Édition numérique de la correspondance de Pierre Corneille",
+     "Court Depositions of South West England, 1500-1700",
+     "digiberichte.de",
      "Digital Corpus of Moses Zacuto's Correspondence (Corpus of R. Moses Zacuto's Correspondence and Lexica of Holy Names)",
+     "Digital Quaker Collection",
      "Die Chronyk van Hollandt, Zeelandt ende Vriesland (Divisiekroniek) of Cornelius Aurelius, 1517",
+     "Dulwich Manor Court Rolls",
      "DutchDraCor — KB corpus of 180 early modern Dutch plays (TEI XML)",
      "Traduction de l'Énéide par Octovien de Saint-Gelais (Le Miroir des classiques), École des chartes (ELEC)",
+     "Letters of Philip II, King of Spain, 1592-1597",
      "La Mer des histoires (Paris, Pierre Le Rouge for Vincent Commin, 1488-1489)",
+     "The Power of Petitioning in 17th-Century England",
+     "Primeros Libros",
      "Projet Gordes: digital edition of the correspondence received by Bertrand de Simiane, baron de Gordes (1565-1576)",
      "Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock",
      "Sefaria",
      "TEI-XML transcriptions of 318 early modern play editions (Hugh Craig set, APEX / De Montfort University)",
-     "The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles"
+     "The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles",
+     "Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630",
+     "Witches of Lorraine",
+     "York's Archbishops Registers"
     ],
     "none_titles": [
      "Adams Family Papers: An Electronic Archive",
@@ -446,17 +458,12 @@
      "Bibliothèque Bleue Online",
      "The Bodin Project",
      "The Breadalbane Collection",
-     "Latin Texts of Early Modern Europe (Camenae)",
-     "Cause Papers in the Church Courts of the diocese of York",
      "Margaret Cavendish's Poems and Fancies",
      "Civil War Petitions",
      "Correspondence of William of Orange 1549-1584",
      "The Court of Chivalry 1634-1640",
      "Curious Travellers",
-     "digiberichte.de",
      "Digital Cavendish",
-     "Digital Quaker Collection",
-     "Dulwich Manor Court Rolls",
      "Records of Earl's Colne",
      "Early Print",
      "Early Stuart Libels",
@@ -467,7 +474,6 @@
      "Intoxicants and Early Modernity, England 1580-1740",
      "The Journeys of George Fox 1652-53",
      "KONDE — Kontextualisierung von Reiseberichten (digital corpus of early modern travel accounts)",
-     "Letters of Philip II, King of Spain, 1592-1597",
      "Library of Digital Latin Texts (LDLT) — Digital Latin Library",
      "A London Provisioner's Chronicle, 1550-1563",
      "The Making and Knowing Project",
@@ -478,55 +484,51 @@
      "Manuscript Pamphleteering in Early Stuart England",
      "Opening the Geese Book",
      "Plymouth colony archive",
-     "Primeros Libros",
      "The Reception and Circulation of Early Modern Women's Writing, 1550-1700",
      "Renaissance Cultural Crossroads",
      "RENUMAR — De minute en minute 2.0 (Ressources numériques pour l'édition des archives de la Renaissance)",
      "The Records of London's Livery Companies Online (ROLLCO)",
      "The Sloane Letters Project",
      "The Travel Journal of Dr Martin Lister (1639-1712)",
-     "Virtual Jamestown",
-     "Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630",
-     "Witches of Lorraine",
-     "York's Archbishops Registers"
+     "Virtual Jamestown"
     ]
    },
    "largest": {
     "id": "eebo-text-creation-partnership",
     "title": "EEBO Text Creation Partnership",
     "words": 1348840666,
-    "share": 0.5555
+    "share": 0.5447
    },
    "top_by_words": [
     {
      "id": "eebo-text-creation-partnership",
      "label": "EEBO Text Creation Partnership",
      "words": 1348840666,
-     "share": 0.5555
+     "share": 0.5447
     },
     {
      "id": "openiti",
      "label": "OpenITI",
      "words": 356834104,
-     "share": 0.147
+     "share": 0.1441
     },
     {
      "id": "noscemus",
      "label": "NOSCEMUS",
      "words": 82381900,
-     "share": 0.0339
+     "share": 0.0333
     },
     {
      "id": "sefaria",
      "label": "Sefaria",
      "words": 51508557,
-     "share": 0.0212
+     "share": 0.0208
     },
     {
-     "id": "dta",
-     "label": "Deutsches Textarchiv (DTA)",
-     "words": 41616768,
-     "share": 0.0171
+     "id": "camenae-latin-texts",
+     "label": "Latin Texts of Early Modern Europe",
+     "words": 48200000,
+     "share": 0.0195
     }
    ],
    "status": {
@@ -619,33 +621,33 @@
    "editions_label": "393 resources",
    "languages": "73",
    "language_labels": "73",
-   "texts": "269,327",
-   "words": "2,427,973,876",
-   "words_compact": "2.43 billion",
+   "texts": "311,346",
+   "words": "2,476,173,876",
+   "words_compact": "2.48 billion",
    "corpus_texts": "218,731",
    "corpus_words": "2,226,672,582",
    "corpus_words_compact": "2.23 billion",
-   "with_words": "334",
-   "with_words_editions": "334 resources",
-   "without_words": "59",
-   "figures_rq": "327",
+   "with_words": "335",
+   "with_words_editions": "335 resources",
+   "without_words": "58",
+   "figures_rq": "325",
    "discovered": "205",
    "discovered_sentence": "205 of the 393 records were proposed this way",
    "single_language": "299",
-   "median_words": "182,481",
-   "median_texts": "37",
-   "updated_long": "28 November 2026",
-   "updated_iso": "2026-11-28",
+   "median_words": "182,943",
+   "median_texts": "40",
+   "updated_long": "29 November 2026",
+   "updated_iso": "2026-11-29",
    "version": "1.3.0",
-   "data_commit_short": "43fd566",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/43fd566b6cfa391e500788ba4f17431992d5d7da",
+   "data_commit_short": "4760a08",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/4760a0858a1454e8849f8542a7dd1201a2943a4c",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11b",
    "snapshot_frozen_long": "28 November 2026",
    "snapshot_month": "November 2026",
-   "figures_other_sentence": "For 16 resources the counts come from other sources: 1641 Depositions, A Digital Anthology of Early Modern English Drama, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Digital Corpus of Moses Zacuto's Correspondence, Die Chronyk van Hollandt, Zeelandt ende Vriesland, DutchDraCor, Traduction de l'Énéide par Octovien de Saint-Gelais, La Mer des histoires, Projet Gordes: digital edition of the correspondence received by Bertrand de Simiane, baron de Gordes, Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock, Sefaria, TEI-XML transcriptions of 318 early modern play editions and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 50 resources have no word or text count.",
-   "largest_share": "56%",
-   "share_note": "Shares of the 2,427,973,876 words recorded for 334 resources; 59 resources have no word count. Collection totals include overlapping texts.",
+   "figures_other_sentence": "For 28 resources the counts come from other sources: 1641 Depositions, A Digital Anthology of Early Modern English Drama, Briefwisseling van Constantijn Huygens 1607-1687, Latin Texts of Early Modern Europe, Cause Papers in the Church Courts of the diocese of York, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, digiberichte.de, Digital Corpus of Moses Zacuto's Correspondence, Digital Quaker Collection, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, DutchDraCor, Traduction de l'Énéide par Octovien de Saint-Gelais, Letters of Philip II, King of Spain, 1592-1597, La Mer des histoires, The Power of Petitioning in 17th-Century England, Primeros Libros, Projet Gordes: digital edition of the correspondence received by Bertrand de Simiane, baron de Gordes, Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock, Sefaria, TEI-XML transcriptions of 318 early modern play editions, The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles, Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630, Witches of Lorraine and York's Archbishops Registers. 40 resources have no word or text count.",
+   "largest_share": "54%",
+   "share_note": "Shares of the 2,476,173,876 words recorded for 335 resources; 58 resources have no word count. Collection totals include overlapping texts.",
    "with_last_modified": "65 resources",
    "with_data_url": "231 resources",
    "with_countries": "138 resources",
@@ -2680,7 +2682,14 @@
    "document_types": [
     "print"
    ],
-   "license_note": "Repository LICENSE.md of nevenjovanovic/camena-neolatinlit; the CAMENA site states BY-SA 3.0."
+   "license_note": "Repository LICENSE.md of nevenjovanovic/camena-neolatinlit; the CAMENA site states BY-SA 3.0.",
+   "texts": 1545,
+   "words": 48200000,
+   "resource_statistics": {
+    "url": "https://github.com/nevenjovanovic/camena-neolatinlit",
+    "date": "2026-11-28",
+    "note": "Harvest v2026-11b of the GitHub TEI corpus: 1,545 texts, about 48.2m words. TEI headers carry no dates, so none are counted in the dated 1450-1700 window statistics."
+   }
   },
   {
    "title": "Archivio Tommaso Campanella (ATC)",
@@ -2779,7 +2788,13 @@
    "license": "Not stated",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "texts": 14000,
+   "resource_statistics": {
+    "url": "https://dhi.ac.uk/causepapers/",
+    "date": "2026-11-28",
+    "note": "Project states a catalogue of more than 14,000 cause papers with scanned images; site blocks automated access, so no word count is obtainable."
+   }
   },
   {
    "title": "Margaret Cavendish's Poems and Fancies",
@@ -3805,7 +3820,7 @@
    "region": "England",
    "notes": "Digital edition of 80 fully transcribed depositions from 20 cases in church courts and Quarter Sessions of south-west England, 1556-1694 (University of Exeter, Women's Work project). The transcriptions are offered as a single downloadable ZIP. Harvested into the Renascor Corpus: 22 texts, 67,049 words in the window.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
    "words": 67049,
-   "texts": 22,
+   "texts": 80,
    "corpus_statistics": {
     "snapshot": "v2026.11b",
     "words": 67049,
@@ -3815,7 +3830,12 @@
    "license": "Not stated",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "resource_statistics": {
+    "url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
+    "date": "2026-11-28",
+    "note": "Project states 80 fully transcribed depositions in 20 cases (1556-1694); the single downloadable ZIP was harvested into the corpus (22 in-window texts retained after dedup)."
+   }
   },
   {
    "title": "The Court of Chivalry 1634-1640",
@@ -4400,7 +4420,13 @@
    "license": "Not stated",
    "document_types": [
     "print"
-   ]
+   ],
+   "texts": 315,
+   "resource_statistics": {
+    "url": "https://digiberichte.adw-goe.de/api/filter",
+    "date": "2026-11-28",
+    "note": "Open JSON API: /api/filter reports total_result=315 travelogue records; full texts retrievable via the documented endpoints."
+   }
   },
   {
    "title": "DIGILIB Armenian",
@@ -4524,7 +4550,13 @@
    "license": "Not stated",
    "document_types": [
     "print"
-   ]
+   ],
+   "texts": 500,
+   "resource_statistics": {
+    "url": "https://esr.earlham.edu/dqc/",
+    "date": "2026-11-28",
+    "note": "Project states over 500 individual Quaker works of the 17th-18th centuries (count recorded as 500); full text via an open eXist-db XQuery endpoint."
+   }
   },
   {
    "provenance": "discovered",
@@ -5104,7 +5136,13 @@
    "license": "Not stated",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "texts": 363,
+   "resource_statistics": {
+    "url": "https://dulwichsociety.com/courtrolls",
+    "date": "2026-11-28",
+    "note": "363 per-record PDFs (transcription + translation pairs) enumerated on the collection page; no single archive, so no word count."
+   }
   },
   {
    "title": "DutchDraCor — KB corpus of 180 early modern Dutch plays (TEI XML)",
@@ -8806,7 +8844,13 @@
    "license": "Not stated",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "texts": 174,
+   "resource_statistics": {
+    "url": "https://contentdm.lib.byu.edu/digital/collection/Philip2Corr/",
+    "date": "2026-11-28",
+    "note": "Project states 174 letters of Philip II (1592-1597); CONTENTdm JSON API gives metadata and IIIF facsimiles per letter."
+   }
   },
   {
    "title": "The Letters of William Herle Project (Edition 2)",
@@ -11199,7 +11243,7 @@
    "region": "England",
    "notes": "Power of Petitioning project (University of Kent): a structured dataset of 2,847 petitions and about 10,000 petitioners from 17th-century England, published as CSV/XLSX/SQLite on Zenodo (CC BY-SA, DOI 10.5281/zenodo.7027693) and on GitHub. Fully machine-readable. Harvested into the Renascor Corpus: 447 in-window texts, 18,835 words.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
    "words": 18835,
-   "texts": 447,
+   "texts": 2847,
    "corpus_statistics": {
     "snapshot": "v2026.11b",
     "words": 18835,
@@ -11210,7 +11254,12 @@
    "document_types": [
     "manuscript"
    ],
-   "license_note": "Zenodo record 7027693, DOI 10.5281/zenodo.7027693."
+   "license_note": "Zenodo record 7027693, DOI 10.5281/zenodo.7027693.",
+   "resource_statistics": {
+    "url": "https://zenodo.org/records/7027693",
+    "date": "2026-11-28",
+    "note": "Zenodo dataset tpop v1.0.0 (CC BY-SA, DOI 10.5281/zenodo.7027693): 2,847 petitions and about 10,000 petitioners; 447 in-window petition texts harvested into the corpus."
+   }
   },
   {
    "title": "PPCHY Yiddish",
@@ -11262,7 +11311,13 @@
    "license": "Not stated",
    "document_types": [
     "print"
-   ]
+   ],
+   "texts": 136,
+   "resource_statistics": {
+    "url": "https://primeroslibros.org/",
+    "date": "2026-11-28",
+    "note": "Project states the collection aims at the 136 known titles of books printed in Mexico before 1601; site behind an automated-access challenge."
+   }
   },
   {
    "title": "Progetto Pico / Pico Project: Oratio de hominis dignitate (Brown University and University of Bologna)",
@@ -14663,7 +14718,13 @@
    "license": "Not stated",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "texts": 2128,
+   "resource_statistics": {
+    "url": "https://travellers.thedevroom.co.uk/data",
+    "date": "2026-11-28",
+    "note": "Single GeoJSON dump served at /data: 2,128 traveller records (names, places, years, motives), counted 2026-11-28."
+   }
   },
   {
    "title": "Wikisource",
@@ -14941,7 +15002,13 @@
    "license": "Not stated",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "texts": 400,
+   "resource_statistics": {
+    "url": "https://witchcraft.history.ox.ac.uk/",
+    "date": "2026-11-28",
+    "note": "Project states abstracts of around 400 witchcraft trials from the Duchy of Lorraine; static HTML pages, crawl only."
+   }
   },
   {
    "title": "Postil Time Machine (PosTiMe) — digital edition of the Old Lithuanian Postilles incl. the Wolfenbuettel Postille of 1573",
@@ -15063,7 +15130,13 @@
    "license": "Not stated",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "texts": 20000,
+   "resource_statistics": {
+    "url": "https://archbishopsregisters.york.ac.uk/",
+    "date": "2026-11-28",
+    "note": "Project states 20,000 register images (1225-1650) with a searchable index and IIIF manifests; images only, no transcribed-text bulk, so no word count."
+   }
   },
   {
    "title": "ZlatyFond Slovak",
@@ -18221,8 +18294,8 @@
     "note": null,
     "beyond_scope": true
    },
-   "size_band": null,
-   "figures": "none",
+   "size_band": "10m-plus",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "CAMENAE: a digital library of Latin humanistic literature (Neo-Latin and classical authors republished), maintained at Mannheim and mirrored as TEI XML on GitHub (CC BY-SA 4.0 per the repository licence). Harvested into the Renascor Corpus, but the texts carry no dates in the headers, so none fall inside the dated 1450-1700 window counts.",
    "period_words": null
@@ -18405,7 +18478,7 @@
     "beyond_scope": true
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "Searchable catalogue and scanned images of over 14,000 cause papers from the church courts of the diocese of York (Digital Humanities Institute). The DHI site blocks automated access; a mirror exists in the Connected Histories project.",
    "period_words": null
@@ -20246,7 +20319,7 @@
     "beyond_scope": false
    },
    "size_band": "10k-100k",
-   "figures": "rq",
+   "figures": "other",
    "snapshot": "v2026.11b",
    "notes_display": "Digital edition of 80 fully transcribed depositions from 20 cases in church courts and Quarter Sessions of south-west England, 1556-1694 (University of Exeter, Women's Work project). The transcriptions are offered as a single downloadable ZIP. Harvested into the Renascor Corpus: 22 texts, 67,049 words in the window.",
    "period_words": {
@@ -21575,7 +21648,7 @@
     "beyond_scope": false
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "Digitized travel accounts (Digiberichte) of late medieval and early modern Europe, mostly printed books, published by the Göttingen Academy with an open JSON REST API (FastAPI). Machine-readable via the documented endpoints.",
    "period_words": null
@@ -21804,7 +21877,7 @@
     "beyond_scope": true
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "Digital Quaker Collection (Earlham College): full text and page images of over 500 Quaker works of the 17th-18th centuries, on an open eXist-db instance answering XQuery over REST. Machine-readable XML.",
    "period_words": null
@@ -22913,7 +22986,7 @@
     "beyond_scope": false
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "Images, transcriptions and translations of the Dulwich College manor court rolls (16th-17th centuries), one PDF per record (363 files). Bulk-crawlable PDFs, but no single archive.",
    "period_words": null
@@ -30001,7 +30074,7 @@
     "beyond_scope": false
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "174 letters of Philip II of Spain from the naval-war years 1592-1597 (Brigham Young University), exposed through a CONTENTdm JSON API with IIIF facsimiles. Machine-readable metadata and images; transcriptions via the API.",
    "period_words": null
@@ -34749,7 +34822,7 @@
     "beyond_scope": false
    },
    "size_band": "10k-100k",
-   "figures": "rq",
+   "figures": "other",
    "snapshot": "v2026.11b",
    "notes_display": "Power of Petitioning project (University of Kent): a structured dataset of 2,847 petitions and about 10,000 petitioners from 17th-century England, published as CSV/XLSX/SQLite on Zenodo (CC BY-SA, DOI 10.5281/zenodo.7027693) and on GitHub. Fully machine-readable. Harvested into the Renascor Corpus: 447 in-window texts, 18,835 words.",
    "period_words": {
@@ -34909,7 +34982,7 @@
     "beyond_scope": false
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "Digital collection of the first books printed in Mexico before 1601. Free to read, but the site sits behind an automated-access challenge; not machine-harvestable.",
    "period_words": null
@@ -41587,7 +41660,7 @@
     "beyond_scope": false
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "Wide Wandring Weemen: a database collating documented travels to Europe by English women, 1558-1630, drawn from letters and diaries. Offers a single GeoJSON dump of all traveller records at /data; machine-readable.",
    "period_words": null
@@ -41850,7 +41923,7 @@
     "beyond_scope": false
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "Abstracts of around 400 witchcraft trials in the Duchy of Lorraine, 1580s-1630s, with bibliography (Oxford). Static HTML trial pages and a search form; crawl only.",
    "period_words": null
@@ -42113,7 +42186,7 @@
     "beyond_scope": true
    },
    "size_band": null,
-   "figures": "none",
+   "figures": "other",
    "snapshot": null,
    "notes_display": "York's Archbishops' Registers Online: 20,000 register images, 1225-1650, with a searchable HTML index and IIIF manifests. Images and metadata only; the transcribed text is behind the index, not downloadable in bulk.",
    "period_words": null
