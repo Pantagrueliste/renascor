@@ -1,11 +1,11 @@
 {
-  "title": "CAMENA",
+  "title": "CAMENA - Latin Texts of Early Modern Europe",
   "url": "https://mateo.uni-mannheim.de/camenahtdocs/camena.html",
   "data_url": "https://github.com/nevenjovanovic/camena-neolatinlit",
   "data_format": "tei",
   "provenance": "submitted",
   "date_added": "2026-10-07",
-  "institution": "Universität Mannheim (CAMENA / CERA project)",
+  "institution": "Universität Heidelberg (Germanistisches Seminar, chair of Wilhelm Kühlmann) with the Universitätsbibliothek and Rechenzentrum of the Universität Mannheim; funded by the DFG",
   "languages": [
     "Latin"
   ],
@@ -16,15 +16,20 @@
   "words": 40551750,
   "texts": 834,
   "period": "1500-1699",
+  "region": "Germany (chiefly German authors); Italian humanists in ITALI",
+  "years_active": {
+    "start": 1999,
+    "end": 2008
+  },
   "status": "archived",
-  "notes": "Texts are taken from a republication of the project's XML files on GitHub (Neven Jovanović, University of Zagreb, snapshot 2016), licensed CC-BY-SA; the CAMENA site at the Universität Mannheim serves the same material work by work. The project has had no news since 2017. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "CAMENA (Corpus Automatum Multiplex Electorum Neolatinitatis Auctorum): a digital library of early modern Latin printed books digitised from copies in the Universitätsbibliothek Mannheim, built at the chair of Wilhelm Kühlmann (Heidelberg) with the Mannheim library and computing centre and funded by the DFG from 1999 to 2008 (https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html). Five collections: POEMATA (Neo-Latin poetry by German authors), HISTORICA & POLITICA, THESAURUS ERUDITIONIS (dictionaries and handbooks of 1500-1750), CERA (printed Latin letters of 1530-1770) and ITALI (works by Italian humanists born before 1500). For many books of the last four only the tables of contents, summaries or indexes are transcribed. The texts are keyed, not OCR: a single keying, improved with the Perseus Project's Morpheus and a script that standardises spellings for searching, then marked up in TEI-Lite; the project chose not to double-key and asks users to check the page images. The XML of all collections but ITALI was republished on GitHub in 2016 by Neven Jovanović (University of Zagreb; 1,751 files). The counts come from the Renascor Corpus harvest of CAMENA and cover the texts dated 1500-1699. The project has had no news since 2017. A second record for the same resource (camenae-latin-texts, from the EMR list) was merged here on 29 November 2026. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 40551750,
     "texts": 834
   },
   "count_basis": "rq-retained-rows",
-  "license": "Mixed",
+  "license": "CC-BY-SA-3.0",
   "license_url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
-  "license_note": "Includes CC-BY-SA-3.0. Licences or rights differ by text, corpus or editorial layer; consult the source terms for the selected material."
+  "license_note": "'Quoting and Copyright': 'The machine-readable texts of CAMENA (and MATEO / Alte Drucke) may be used in compliance with the licence Creative Commons Attribution / Share Alike', linked to CC BY-SA 3.0. The GitHub republication is labelled CC BY-SA 4.0 by the republisher. The project asks that the original editions be quoted rather than its machine-readable texts. Rights in the page images are not stated."
 }

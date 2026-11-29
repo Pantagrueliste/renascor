@@ -11,8 +11,8 @@
   "released": "2026-11-28",
   "updated": "2026-11-29",
   "data_commit": {
-   "sha": "39f0a0e5fe7c93c4a091f9cac0a23efbcb131b45",
-   "short": "39f0a0e"
+   "sha": "34131e7d5a93edc9d20e589dff5c91db79ddc7eb",
+   "short": "34131e7"
   },
   "scope": {
    "from": 1450,
@@ -106,19 +106,19 @@
    "notes"
   ],
   "stats": {
-   "editions": 369,
+   "editions": 362,
    "language_labels": 71,
    "languages": 71,
    "pseudo_languages": [],
-   "single_language": 280,
+   "single_language": 274,
    "language_counts": [
     [
      "Latin",
-     101
+     98
     ],
     [
      "English",
-     93
+     91
     ],
     [
      "German",
@@ -126,7 +126,7 @@
     ],
     [
      "French",
-     64
+     61
     ],
     [
      "Spanish",
@@ -397,21 +397,21 @@
      1
     ]
    ],
-   "texts": 248807,
-   "words": 2453084913,
-   "with_texts": 359,
-   "with_words": 357,
-   "median_words": 189045,
-   "median_texts": 40,
+   "texts": 244767,
+   "words": 2448893602,
+   "with_texts": 355,
+   "with_words": 353,
+   "median_words": 187423,
+   "median_texts": 39,
    "period": {
-    "numeric": 356,
+    "numeric": 349,
     "in_words": 13,
     "missing": 0
    },
    "figures": {
-    "rq": 348,
-    "other": 12,
-    "none": 9,
+    "rq": 343,
+    "other": 13,
+    "none": 6,
     "other_titles": [
      "1641 Depositions (Trinity College Dublin)",
      "Briefwisseling van Constantijn Huygens 1607-1687",
@@ -421,19 +421,17 @@
      "Court Depositions of South West England, 1500-1700",
      "Die Chronyk van Hollandt, Zeelandt ende Vriesland (Divisiekroniek) of Cornelius Aurelius, 1517",
      "Traduction de l'Énéide par Octovien de Saint-Gelais (Le Miroir des classiques), École des chartes (ELEC)",
+     "Glasgow University Emblem Website (Alciato and French Emblems projects)",
      "La Mer des histoires (Paris, Pierre Le Rouge for Vincent Commin, 1488-1489)",
      "The Power of Petitioning in Seventeenth-Century England",
      "Sefaria",
      "The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles"
     ],
     "none_titles": [
-     "CAMENA - Latin Texts of Early Modern Europe",
      "EarlyPrint",
-     "Elizabethan Star Chamber Project",
      "The Unabridged Acts and Monuments Online (TAMO)",
      "Mary Wroth's Poetry: An Electronic Edition",
      "Manuscript Pamphleteering in Early Stuart England (MPESE)",
-     "Opening the Geese Book",
      "RENUMAR — De minute en minute 2.0 (Ressources numériques pour l'édition des archives de la Renaissance)",
      "The Travel Journal of Dr Martin Lister (1639-1712)"
     ]
@@ -442,20 +440,20 @@
     "id": "eebo-text-creation-partnership",
     "title": "EEBO Text Creation Partnership",
     "words": 1348840666,
-    "share": 0.5499
+    "share": 0.5508
    },
    "top_by_words": [
     {
      "id": "eebo-text-creation-partnership",
      "label": "EEBO Text Creation Partnership",
      "words": 1348840666,
-     "share": 0.5499
+     "share": 0.5508
     },
     {
      "id": "openiti",
      "label": "OpenITI",
      "words": 356834104,
-     "share": 0.1455
+     "share": 0.1457
     },
     {
      "id": "noscemus",
@@ -477,23 +475,23 @@
     }
    ],
    "status": {
-    "active": 235,
-    "archived": 127,
+    "active": 229,
+    "archived": 126,
     "discontinued": 7
    },
    "encoding": {
-    "tei": 175,
-    "xml": 18,
+    "tei": 173,
+    "xml": 17,
     "json": 6,
-    "html": 126,
+    "html": 122,
     "wikitext": 9,
     "plain-text": 13,
     "markdown": 1,
     "other": 21
    },
    "data_format": {
-    "tei": 166,
-    "xml": 19,
+    "tei": 164,
+    "xml": 18,
     "json": 6,
     "html": 12,
     "wikitext": 7,
@@ -502,13 +500,13 @@
     "other": 12
    },
    "provenance": {
-    "discovered": 181,
+    "discovered": 174,
     "submitted": 188
    },
    "with_last_modified": 66,
-   "with_data_url": 239,
-   "with_region": 183,
-   "with_countries": 166
+   "with_data_url": 236,
+   "with_region": 177,
+   "with_countries": 161
   },
   "corpus_statistics": {
    "name": "Renascor Corpus",
@@ -536,79 +534,79 @@
     31053719,
     18080198,
     24674322,
-    30625243,
-    42212903,
-    79869453,
-    59853131,
-    66120960,
-    72612241,
-    73693476,
+    30611783,
+    42060621,
+    79756930,
+    59737410,
+    66110723,
+    72520532,
+    73654326,
     101420707,
-    117694313,
-    97667327,
-    104636348,
-    158853428,
-    273799775,
-    162716016,
-    175063407,
-    214703547,
-    223496619
+    117603771,
+    97383340,
+    104469334,
+    158593057,
+    273368767,
+    162357444,
+    173986602,
+    214376135,
+    222833374
    ],
    "estimated_words": 11379662,
-   "undated_words": 21604369,
-   "unlisted_words": 10956283,
+   "undated_words": 21481370,
+   "unlisted_words": 15273320,
    "basis": "Retained in-core texts after the corpus duplicate filter. Each text is counted once.",
    "date_basis": "Recorded harvest years, including inferred dates and author-lifespan proxies; not a uniform chronology of composition or publication. Missing years with a complete in-scope Gutenberg author lifespan use a separate estimated distribution, weighted equally per year across that lifespan. This is a display convention, not evidence of equal production. Other missing years remain unallocated.",
    "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/period_word_counts.json"
   },
   "display": {
-   "editions": "369",
-   "editions_label": "369 resources",
+   "editions": "362",
+   "editions_label": "362 resources",
    "languages": "71",
    "language_labels": "71",
-   "texts": "248,807",
-   "words": "2,453,084,913",
+   "texts": "244,767",
+   "words": "2,448,893,602",
    "words_compact": "2.45 billion",
    "corpus_texts": "233,418",
    "corpus_words": "2,250,900,603",
    "corpus_words_compact": "2.25 billion",
-   "with_words": "357",
-   "with_words_editions": "357 resources",
-   "without_words": "12",
-   "figures_rq": "348",
-   "discovered": "181",
-   "discovered_sentence": "181 of the 369 records were proposed this way",
-   "single_language": "280",
-   "median_words": "189,045",
-   "median_texts": "40",
+   "with_words": "353",
+   "with_words_editions": "353 resources",
+   "without_words": "9",
+   "figures_rq": "343",
+   "discovered": "174",
+   "discovered_sentence": "174 of the 362 records were proposed this way",
+   "single_language": "274",
+   "median_words": "187,423",
+   "median_texts": "39",
    "updated_long": "29 November 2026",
    "updated_iso": "2026-11-29",
    "version": "1.3.0",
-   "data_commit_short": "39f0a0e",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/39f0a0e5fe7c93c4a091f9cac0a23efbcb131b45",
+   "data_commit_short": "34131e7",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/34131e7d5a93edc9d20e589dff5c91db79ddc7eb",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11c",
    "snapshot_frozen_long": "29 November 2026",
    "snapshot_month": "November 2026",
-   "figures_other_sentence": "For 12 resources the counts come from other sources: 1641 Depositions, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Traduction de l'Énéide par Octovien de Saint-Gelais, La Mer des histoires, The Power of Petitioning in Seventeenth-Century England, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 9 resources have no word or text count.",
+   "figures_other_sentence": "For 13 resources the counts come from other sources: 1641 Depositions, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Traduction de l'Énéide par Octovien de Saint-Gelais, Glasgow University Emblem Website, La Mer des histoires, The Power of Petitioning in Seventeenth-Century England, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 6 resources have no word or text count.",
    "largest_share": "55%",
-   "share_note": "Shares of the 2,453,084,913 words recorded for 357 resources; 12 resources have no word count. Collection totals include overlapping texts.",
+   "share_note": "Shares of the 2,448,893,602 words recorded for 353 resources; 9 resources have no word count. Collection totals include overlapping texts.",
    "with_last_modified": "66 resources",
-   "with_data_url": "239 resources",
-   "with_countries": "166 resources",
+   "with_data_url": "236 resources",
+   "with_countries": "161 resources",
    "areas_list": "British Isles, France, Low Countries, Holy Roman Empire, Italian Peninsula, Iberian Peninsula, Scandinavia, Central and Eastern Europe, Balkans and Greece, Ottoman Empire and Near East, Americas, Asia and Africa",
    "citation_author": "Clément Godbarge",
    "citation_author_affiliation": "University of St Andrews",
    "citation_author_year": "Godbarge, Clément (2026).",
    "citation_title": "Renascor: An open catalogue of digital editions of Renaissance-era written documents",
    "citation_tail": "(Version 1.3.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23345610",
-   "status_active": "235 resources.",
-   "status_archived": "127 resources.",
+   "status_active": "229 resources.",
+   "status_archived": "126 resources.",
    "status_discontinued": "7 resources.",
-   "encoding_tei": "175 resources.",
-   "encoding_xml": "18 resources.",
+   "encoding_tei": "173 resources.",
+   "encoding_xml": "17 resources.",
    "encoding_json": "6 resources.",
-   "encoding_html": "126 resources.",
+   "encoding_html": "122 resources.",
    "encoding_wikitext": "9 resources.",
    "encoding_plain_text": "13 resources.",
    "encoding_markdown": "1 resource.",
@@ -2024,39 +2022,6 @@
    ]
   },
   {
-   "title": "Bibliothèque Bleue Online",
-   "url": "https://artfl-project.uchicago.edu/bibliotheque-bleue",
-   "languages": [
-    "French"
-   ],
-   "encoding": "html",
-   "status": "active",
-   "institution": "The ARTFL Project, University of Chicago, with the Médiathèque du Grand Troyes and CIFNAL (Center for Research Libraries); further titles from the Bancroft Library, University of California, Berkeley",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "period": "1541-1845",
-   "region": "France (chiefly Troyes)",
-   "countries": [
-    "FR"
-   ],
-   "years_active": {
-    "start": 2005
-   },
-   "notes": "Texts, with links to page images, of chapbooks of the Bibliothèque bleue, the cheap popular books printed mainly at Troyes and sold by pedlars. The page images come from the digitisation of the Médiathèque du Grand Troyes, which holds some 2,570 volumes of the genre; ARTFL keyed 252 titles from them, and further texts supplied by the Bancroft Library (University of California, Berkeley) bring the collection to 284 titles (https://artfl-project.uchicago.edu/bibliotheque-bleue). The texts were double-keyed by an outside vendor and tagged in TEI-Lite, then corrected by hand by ARTFL graduate students; the project grew out of a meeting between ARTFL and CIFNAL in 2005 (S. Sussman, 'The Bibliotheque Bleue Online: CIFNAL's First Collaborative Project', CRL Focus 28.3, spring 2009, archived copy https://web.archive.org/web/20240912094142/https://www.crl.edu/focus/article/5508). The original spelling is kept: ARTFL states that the texts were not checked for spelling errors, whether of the originals or of data entry, and that illegible passages of the worn originals are left as lacunae. The texts can be searched and read through PhiloLogic (https://artflsrv04.uchicago.edu/philologic5/bibbleue/); the TEI files are not offered for download. Most of the collection lies after 1700: of the 284 titles, the PhiloLogic metadata date 59 between 1541 and 1700, 186 between 1701 and 1845, and 39 carry no date. The counts are the 59 dated texts within 1450-1700, from a complete harvest of November 2026 through the PhiloLogic API (every title, all divisions including title pages and privileges; page-image links, notes and gap markers removed); undated titles are not counted. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-   "license": "Not stated",
-   "document_types": [
-    "print"
-   ],
-   "words": 1709845,
-   "texts": 59,
-   "corpus_statistics": {
-    "snapshot": "v2026.11c",
-    "words": 1685356,
-    "texts": 57
-   },
-   "count_basis": "rq-retained-rows"
-  },
-  {
    "title": "Blotius Digital: Digitale Edition des Inventars der Wiener Hofbibliothek (1576)",
    "url": "https://edition.onb.ac.at/context:blotius",
    "data_url": "https://edition.onb.ac.at/o:blo.inventar-mz/TEI_SOURCE",
@@ -2513,13 +2478,13 @@
    "license_note": "README, section Urheberrecht: texts are under \"Creative Commons BY-NC-ND 3.0 CH\"; the facsimiles are separately under CC BY-SA 4.0."
   },
   {
-   "title": "CAMENA",
+   "title": "CAMENA - Latin Texts of Early Modern Europe",
    "url": "https://mateo.uni-mannheim.de/camenahtdocs/camena.html",
    "data_url": "https://github.com/nevenjovanovic/camena-neolatinlit",
    "data_format": "tei",
    "provenance": "submitted",
    "date_added": "2026-10-07",
-   "institution": "Universität Mannheim (CAMENA / CERA project)",
+   "institution": "Universität Heidelberg (Germanistisches Seminar, chair of Wilhelm Kühlmann) with the Universitätsbibliothek and Rechenzentrum of the Universität Mannheim; funded by the DFG",
    "languages": [
     "Latin"
    ],
@@ -2530,43 +2495,22 @@
    "words": 40551750,
    "texts": 834,
    "period": "1500-1699",
+   "region": "Germany (chiefly German authors); Italian humanists in ITALI",
+   "years_active": {
+    "start": 1999,
+    "end": 2008
+   },
    "status": "archived",
-   "notes": "Texts are taken from a republication of the project's XML files on GitHub (Neven Jovanović, University of Zagreb, snapshot 2016), licensed CC-BY-SA; the CAMENA site at the Universität Mannheim serves the same material work by work. The project has had no news since 2017. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
+   "notes": "CAMENA (Corpus Automatum Multiplex Electorum Neolatinitatis Auctorum): a digital library of early modern Latin printed books digitised from copies in the Universitätsbibliothek Mannheim, built at the chair of Wilhelm Kühlmann (Heidelberg) with the Mannheim library and computing centre and funded by the DFG from 1999 to 2008 (https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html). Five collections: POEMATA (Neo-Latin poetry by German authors), HISTORICA & POLITICA, THESAURUS ERUDITIONIS (dictionaries and handbooks of 1500-1750), CERA (printed Latin letters of 1530-1770) and ITALI (works by Italian humanists born before 1500). For many books of the last four only the tables of contents, summaries or indexes are transcribed. The texts are keyed, not OCR: a single keying, improved with the Perseus Project's Morpheus and a script that standardises spellings for searching, then marked up in TEI-Lite; the project chose not to double-key and asks users to check the page images. The XML of all collections but ITALI was republished on GitHub in 2016 by Neven Jovanović (University of Zagreb; 1,751 files). The counts come from the Renascor Corpus harvest of CAMENA and cover the texts dated 1500-1699. The project has had no news since 2017. A second record for the same resource (camenae-latin-texts, from the EMR list) was merged here on 29 November 2026. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
    "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 40551750,
     "texts": 834
    },
    "count_basis": "rq-retained-rows",
-   "license": "Mixed",
-   "license_url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
-   "license_note": "Includes CC-BY-SA-3.0. Licences or rights differ by text, corpus or editorial layer; consult the source terms for the selected material."
-  },
-  {
-   "title": "CAMENA - Latin Texts of Early Modern Europe",
-   "url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
-   "data_url": "https://github.com/nevenjovanovic/camena-neolatinlit",
-   "data_format": "tei",
-   "languages": [
-    "Latin"
-   ],
-   "encoding": "tei",
-   "status": "archived",
-   "institution": "Universität Heidelberg (Germanistisches Seminar, chair of Wilhelm Kühlmann) with the Universitätsbibliothek and Rechenzentrum of the Universität Mannheim; funded by the DFG",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "period": "c. 1500-1770",
-   "region": "Germany (chiefly German authors); Italian humanists in ITALI",
-   "years_active": {
-    "start": 1999
-   },
-   "notes": "CAMENA (Corpus Automatum Multiplex Electorum Neolatinitatis Auctorum): a digital library of early modern Latin printed books, digitised from copies in the Universitätsbibliothek Mannheim, built at the chair of Wilhelm Kühlmann (Heidelberg) with the Mannheim library and computing centre and funded by the DFG from 1999 to 2008 (https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html). Five collections: POEMATA (Neo-Latin poetry by German authors, more than 60,000 pages), HISTORICA & POLITICA (historical and political writing, mainly from early modern Germany, about 60,000 pages), THESAURUS ERUDITIONIS (close on 100 dictionaries and handbooks of 1500-1750), CERA (printed Latin letters, mostly of German scholars, some 90 prints of 1530-1770) and ITALI (at least 70 editions of works by Italian humanists born before 1500). Page images are given throughout; for many books of HISTORICA & POLITICA, THESAURUS, CERA and ITALI only the tables of contents, summaries or indexes are transcribed, not the whole text. The texts are keyed, not OCR. For POEMATA a single raw keying was improved with the Perseus Project's Morpheus program and a CAMENA script that standardises variant spellings for searching (whether the displayed text is altered is not stated), then marked up in TEI-Lite; the project says it chose not to double-key and asks users to treat its texts with caution and to check the page images. The XML files of POEMATA, HISTORICA & POLITICA, THESAURUS and CERA (ITALI has none) were republished on GitHub in 2016 by Neven Jovanović (University of Zagreb), 1,751 files according to its README. No count is given: the Renascor harvest of that repository (November 2026, batch 11b) read 1,545 TEI files but found no date in their headers, so none could be placed within 1450-1700, and THESAURUS and CERA run beyond 1700. This is the same resource as the record camena.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
    "license": "CC-BY-SA-3.0",
    "license_url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
-   "license_note": "'Quoting and Copyright': 'The machine-readable texts of CAMENA (and MATEO / Alte Drucke) may be used in compliance with the licence Creative Commons Attribution / Share Alike', linked to CC BY-SA 3.0. The GitHub republication is labelled CC BY-SA 4.0 by the republisher. The project asks that the original editions be quoted rather than its machine-readable texts. Rights in the page images are not stated.",
-   "document_types": [
-    "print"
-   ]
+   "license_note": "'Quoting and Copyright': 'The machine-readable texts of CAMENA (and MATEO / Alte Drucke) may be used in compliance with the licence Creative Commons Attribution / Share Alike', linked to CC BY-SA 3.0. The GitHub republication is labelled CC BY-SA 4.0 by the republisher. The project asks that the original editions be quoted rather than its machine-readable texts. Rights in the page images are not stated."
   },
   {
    "title": "Archivio Tommaso Campanella (ATC)",
@@ -4439,44 +4383,6 @@
    "license_note": "Copyright restrictions apply; no standard open reuse licence established."
   },
   {
-   "title": "Digital Quaker Collection",
-   "url": "https://esr.earlham.edu/dqc/",
-   "data_url": "https://dqc.cs.earlham.edu/exist/rest/db/earlham/",
-   "data_format": "tei",
-   "languages": [
-    "English"
-   ],
-   "encoding": "tei",
-   "status": "active",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "institution": "Earlham School of Religion, Earlham College (Richmond, Indiana); site restored in 2026 by Earlham CS Webdev",
-   "published": 2003,
-   "years_active": {
-    "start": 2003
-   },
-   "period": "1655-1699",
-   "region": "England (London)",
-   "countries": [
-    "GB-ENG"
-   ],
-   "notes": "Digital library of Quaker printed works from the Friends Collection of Lilly Library, Earlham College (Richmond, Indiana), made by the Earlham School of Religion with a 2003 grant from the Arthur Vining Davis Foundations. TechBooks double-keyed the texts from page images (no OCR) and encoded them in TEI (TEI.2 XML); the TEI headers state that spelling has not been normalised and the printed texts not corrected, each work reproducing one printed edition. The site describes over 500 works (journals, histories, doctrinal works, letters, sermons, pamphlets) from England, Ireland and America, c. 1650-c. 1920, mostly in 18th- and 19th-century editions. Restored by Earlham CS Webdev in 2026 (https://dqc.cs.earlham.edu/exist/rest/db/www/digital_quaker_collection/about_project.html, faq.html), the site's 'Enter' link to the reader now opens an empty page, but the eXist database serves the 516 TEI work files openly at https://dqc.cs.earlham.edu/exist/rest/db/earlham/ (a REST listing, not an advertised download). The counts come from our harvest of November 2026 of all 516 files, counting the text body without front and back matter and notes. Works are dated by the printed edition transcribed: 79, printed in London in 1655-1699, fall within 1450-1700 (about 2.0 of the 22.4 million words harvested). Seventeenth-century writings known here only from later editions (collected works of Fox, Penn or Barclay) are dated after 1700 and not counted; one work is undated. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-   "license": "Copyright",
-   "license_url": "https://dqc.cs.earlham.edu/exist/rest/db/earlham/E10518852.proc.xml",
-   "license_note": "TEI header of every work (<availability>): 'The Digital Quaker Collection is freely accessible for reading and research. The Earlham School of Religion reserves its rights to the electronic version including the text and the images. Any publication beyond the limits of fair use, whether commercial or not-for-profit, of the text or images without written permission from Earlham School of Religion will be considered a violation.' The printed sources are described as public domain.",
-   "document_types": [
-    "print"
-   ],
-   "texts": 79,
-   "corpus_statistics": {
-    "snapshot": "v2026.11c",
-    "words": 2005267,
-    "texts": 79
-   },
-   "words": 2005267,
-   "count_basis": "rq-retained-rows"
-  },
-  {
    "provenance": "discovered",
    "date_added": "2026-10-12",
    "title": "Digital Renaissance Editions",
@@ -5121,7 +5027,7 @@
     "start": 1973,
     "end": 2002
    },
-   "notes": "Transcripts of the surviving records of the Essex parish of Earls Colne, 1375-1854, collected from 1973 by Alan Macfarlane, Sarah Harrison and their team: church court, probate, register, poor-law and Quaker records, manor court rolls and surveys, state court and tax records, and the diary of Ralph Josselin, vicar 1641-1683. The originals are chiefly in the Essex Record Office and the Public Record Office; the diary is privately owned. English documents are transcribed with spelling standardised to modern spelling except in proper names, archaic forms such as 'hath' kept, capitals only for proper names and most punctuation left out (https://wwwe.lib.cam.ac.uk/earls_colne/reference/conventions.htm); the diary is a 'full modern English text' (https://wwwe.lib.cam.ac.uk/earls_colne/intro/project.htm). Latin documents, such as the court rolls and act books, are given only in English translation and are not counted. Put on the web from 1995 and converted to XML in 2002; the site publishes HTML only and no later work is recorded. The counts come from our crawl of November 2026 and cover only the English series: diary (4,238 entries), sermon (6), petitions (2), probate (1,107 of 1,120), Quaker (769 of 779) and poor-law records (1,610 of 1,706), the rest being near-empty pages. About 39,000 translated, register and census documents were not harvested, so the counts are partial. Of 7,732 documents, 5,245 are dated 1450-1700; the corpus pipeline set aside 671 under 20 words or mostly non-alphabetic, leaving the 4,574 counted. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+   "notes": "Transcripts of the surviving records of the Essex parish of Earls Colne, 1375-1854, collected from 1973 by Alan Macfarlane, Sarah Harrison and their team: church court, probate, register, poor-law and Quaker records, manor court rolls and surveys, state court and tax records, and the diary of Ralph Josselin, vicar 1641-1683. The originals are chiefly in the Essex Record Office and the Public Record Office; the diary is privately owned. English documents are transcribed with spelling standardised to modern spelling except in proper names, archaic forms such as 'hath' kept, capitals only for proper names and most punctuation left out (https://wwwe.lib.cam.ac.uk/earls_colne/reference/conventions.htm); the diary is a 'full modern English text' (https://wwwe.lib.cam.ac.uk/earls_colne/intro/project.htm). Put on the web from 1995 and converted to XML in 2002; the site publishes HTML only and no later work is recorded. Only the original documents are counted, never the translations: the Latin series (manor court rolls and surveys, church court act books, quarter sessions, parish registers) are published only as modern English translations, without the original text, so they cannot be counted as period texts (about 39,000 documents; the 1841 and 1851 censuses and the 1838 tithe records fall outside the period). The counts come from our crawl of November 2026 and cover every original English series: diary (4,238 entries), sermon (6), petitions (2), probate (1,107 of 1,120), Quaker (769 of 779) and poor-law records (1,610 of 1,706), the rest being near-empty pages. Of 7,732 documents, 5,245 are dated 1450-1700; the corpus pipeline set aside 671 under 20 words or mostly non-alphabetic, leaving the 4,574 counted. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
    "license": "Copyright",
    "license_url": "https://wwwe.lib.cam.ac.uk/earls_colne/reference/copyright.htm",
    "license_note": "'Copyright © the authors, 2002 ... All rights reserved. Except for the quotation of short passages for the purposes of criticism and review, and the use of these materials in education and research, no part of this material may be reproduced ... without the prior permission of the authors.' Transcripts are used by permission of the Essex Record Office, of the Controller of HMSO for Public Record Office material, and of the owner of the Josselin diary.",
@@ -5338,6 +5244,11 @@
    "url": "https://edition640.makingandknowing.org/",
    "data_url": "https://github.com/cu-mkp/m-k-manuscript-data",
    "data_format": "xml",
+   "data_formats": [
+    "xml",
+    "plain-text",
+    "markdown"
+   ],
    "provenance": "submitted",
    "date_added": "2026-10-07",
    "institution": "Making and Knowing Project, Columbia University",
@@ -5359,6 +5270,13 @@
     "French"
    ],
    "period": "1580-1600",
+   "countries": [
+    "FR"
+   ],
+   "years_active": {
+    "start": 2014,
+    "end": "ongoing"
+   },
    "document_types": [
     "manuscript"
    ],
@@ -5366,7 +5284,7 @@
    "words": 122621,
    "texts": 1,
    "status": "active",
-   "notes": "Secrets of Craft and Nature in Renaissance France, the digital critical edition and English translation of BnF Ms. Fr. 640, a late 16th-century French artisanal manuscript held at the Bibliothèque nationale de France. The edition offers three versions of the text for each folio (transcription, normalised transcription and English translation) with commentary, glossary and manuscript images from Gallica. It was published in 2020 (DOI 10.7916/78yt-2v41) by the Making and Knowing Project at the Center for Science and Society, Columbia University, directed by Pamela H. Smith; the editors named in the edition's citation are Pamela H. Smith, Naomi Rosenkranz, Tianna Helena Uchacz, Tillmann Taape, Clément Godbarge, Sophie Pitman, Jenny Boulboullé, Joel Klein, Donna Bilak, Marc Smith and Terry Catapano. The edition's XML sources and derived files are on GitHub, with a Zenodo release. Corpus statistics (text, word and language counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
+   "notes": "Secrets of Craft and Nature in Renaissance France, the digital critical edition and English translation of BnF Ms. Fr. 640, a late 16th-century French artisanal manuscript held at the Bibliothèque nationale de France. The edition offers three versions of the text for each folio (transcription, normalised transcription and English translation) with commentary, glossary and manuscript images from Gallica. It was published in 2020 (DOI 10.7916/78yt-2v41) by the Making and Knowing Project at the Center for Science and Society, Columbia University, directed by Pamela H. Smith; the editors named in the edition's citation are Pamela H. Smith, Naomi Rosenkranz, Tianna Helena Uchacz, Tillmann Taape, Clément Godbarge, Sophie Pitman, Jenny Boulboullé, Joel Klein, Donna Bilak, Marc Smith and Terry Catapano. The edition's XML sources and derived files are on GitHub, with a Zenodo release. The XML is the project's own tag set (not TEI), with TXT and Markdown derivatives of the three versions; a 2021 release is on Zenodo (10.5281/zenodo.4724100). The Making and Knowing Project, founded in 2014, made the transcription in workshops in 2014-2018. A record for the project as a whole (making-and-knowing-project, from the EMR list) described the same text and was merged here on 29 November 2026; its harvest of the diplomatic transcription, split into 857 entries (122,999 words), confirms the size of this one. Corpus statistics (text, word and language counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
    "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 122621,
@@ -5374,7 +5292,7 @@
    },
    "count_basis": "rq-retained-rows",
    "license": "CC-BY-NC-SA-4.0",
-   "license_note": "The data repository's export scripts (lib/branding.py) attach the licence URL https://creativecommons.org/licenses/by-nc-sa/4.0/ and the 'Creative Commons BY-NC-SA 4.0' icons to the edition's generated files. The GitHub repository has no separate LICENSE file and Zenodo lists 'other-open'; the site is a JavaScript app whose footer could not be read directly. Images come from Gallica (BnF).",
+   "license_note": "The edition's web application footer reads 'Licensed under CC BY-NC-SA 4.0' (cu-mkp/making-knowing-edition, src/component/DiploMatic.js), and the data repository's export scripts (lib/branding.py) attach the licence URL https://creativecommons.org/licenses/by-nc-sa/4.0/ to the edition's generated files. The GitHub repository has no separate LICENSE file and Zenodo lists 'other-open'. Images come from Gallica (BnF).",
    "license_url": "https://github.com/cu-mkp/m-k-manuscript-data/blob/master/lib/branding.py",
    "doi": "10.7916/78yt-2v41"
   },
@@ -5841,29 +5759,6 @@
    },
    "provenance": "discovered",
    "date_added": "2026-10-26"
-  },
-  {
-   "title": "Elizabethan Star Chamber Project",
-   "url": "https://waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project",
-   "languages": [
-    "English"
-   ],
-   "encoding": "html",
-   "status": "active",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "institution": "University of Houston (Waalt wiki); compiled by Helen Good and contributors",
-   "period": "1558-1603",
-   "region": "England and Wales",
-   "countries": [
-    "GB-ENG",
-    "GB-WLS"
-   ],
-   "notes": "Working wiki on the Elizabethan records of the Court of Star Chamber in The National Archives, Kew (class STAC 5, with some STAC 7), compiled by Helen Good with other contributors (among them Dave King, Susan Pittman, Krista Kesselring and Robert Palmer) on the Waalt wiki of the University of Houston. Most of it is finding aids: the STAC 5 references from the 1740s manuscript list, corrected against TNA's catalogue and arranged by plaintiff, reference, county and regnal year, with a case list by county and Robert Palmer's tables of Star Chamber fines from the E 159 rolls. The transcriptions are listed separately: the archived 'STAC Transcriptions' page (revision of 28 April 2024) names 216 transcribed references (212 STAC 5, 4 STAC 7), mostly bills, answers, interrogatories and depositions dated 1 to 44 Elizabeth (1558-1602), from counties across England (about a third from Northumberland) and a few from Wales. The page describes them as 'some in the original spelling, some modernised, some rough, some polished'; a sampled bill (STAC 5/A16/19) is in modern spelling. HTML wiki pages only; no downloadable files and no licence statement were found. The site now sends automated clients through an Anubis proof-of-work check, so nothing was harvested and no count is recorded; this description rests on Internet Archive copies: https://web.archive.org/web/20251115114800/https://waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project, https://web.archive.org/web/20240709195202/https://waalt.uh.edu/index.php/STAC_About_this_project, https://web.archive.org/web/20250819021934/https://waalt.uh.edu/index.php/STAC_Transcriptions.",
-   "license": "Not stated",
-   "document_types": [
-    "manuscript"
-   ]
   },
   {
    "title": "Emblem Project Utrecht",
@@ -6819,43 +6714,6 @@
    "published": 2022
   },
   {
-   "title": "French Emblems at Glasgow",
-   "url": "https://www.emblems.arts.gla.ac.uk/french/",
-   "languages": [
-    "French",
-    "Latin"
-   ],
-   "encoding": "html",
-   "status": "active",
-   "institution": "University of Glasgow (Glasgow University Library, Stirling Maxwell Collection; project director Alison Adams), funded by the AHRC Resource Enhancement Scheme",
-   "published": 2006,
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "period": "1536-1615",
-   "region": "France, with Geneva, Antwerp, Zurich and Frankfurt",
-   "countries": [
-    "FR",
-    "CH",
-    "BE",
-    "DE"
-   ],
-   "notes": "Transcriptions, with page facsimiles, of the 28 sixteenth-century French emblem books and their Latin versions, from Alciato's Livret des emblemes (Paris, 1536) to the Alciato of Jean II de Tournes (Geneva/Cologny, 1615), printed in Paris, Lyon, Metz, Geneva, Antwerp, Zurich and Frankfurt (book introductions, e.g. https://www.emblems.arts.gla.ac.uk/french/books.php?id=FSAb). All but two of the copies are in the Stirling Maxwell Collection, Glasgow University Library; the others are in the Bodleian Library and the Bibliothèque Mazarine. Every emblem and the prefatory and back matter are keyed and marked up in XML, which is not published. The help page (https://www.emblems.arts.gla.ac.uk/french/help.php) states that most text is keyed without change, with these emendations: errata of the books applied, simple misprints corrected, i/j and u/v normalised to modern usage, ae written for æ, and significant uncorrected errors followed by a bracketed correction. The site adds English translations of the Latin mottoes and verse, annotations and Iconclass keywords. It was built by a team led by Alison Adams and Jonathan Spangler and published online in 2006 (G. Quaranta, review in Renaissance and Reformation 45.3, 2022, 235-242, https://doi.org/10.33137/rr.v45i3.40435). It is one of the three sub-sites of the Glasgow University Emblem Website, catalogued as glasgowemblems, whose earlier harvest already contains most of these books. The counts come from a complete crawl of November 2026: all 28 books, one text per book (prefatory matter, every emblem and back matter), excluding the English translations, notes, descriptions of the picturae, Iconclass keywords and editorial introductions. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-   "license": "Copyright",
-   "license_url": "https://www.emblems.arts.gla.ac.uk/#copyright",
-   "license_note": "'Copyright and Reproduction': 'The copyright of all transcribed material in edited pages, along with the associated data files, and design, resides with the University of Glasgow, and due acknowledgement of this should be made by users.' Images are copyright of the University of Glasgow, except those from the Bodleian Library (Scève 1544, liminary matter of Montenay 1571) and the Bibliothèque Mazarine (Boissard 1595); no image may be reproduced without the holder's permission.",
-   "document_types": [
-    "print"
-   ],
-   "words": 503415,
-   "texts": 28,
-   "corpus_statistics": {
-    "snapshot": "v2026.11c",
-    "words": 503415,
-    "texts": 28
-   },
-   "count_basis": "rq-retained-rows"
-  },
-  {
    "provenance": "discovered",
    "date_added": "2026-10-12",
    "title": "Briefe der Fruchtbringenden Gesellschaft und Beilagen: die Zeit Fürst Ludwigs von Anhalt-Köthen 1617-1650, Band 1: 1617-1626 (HAB Wolfenbüttel)",
@@ -7164,19 +7022,24 @@
    "status": "active",
    "provenance": "submitted",
    "date_added": "2026-10-07",
-   "words": 553323,
-   "texts": 6515,
+   "words": 703538,
+   "texts": 3498,
    "period": "1531-1621",
-   "notes": "Glasgow University Emblem Website: digitised emblem books from the Stirling Maxwell Collection of Glasgow University Library, with transcribed texts, translations and images. It brings together the French Emblems project, the Italian emblem project, and the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), plus an edition of Mignault's treatise on the emblem with parallel English text by Denis Drysdall. It is run by the University of Glasgow (Special Collections and the Stirling Maxwell Centre; contacts Laurence Grove, Luis Gomes, Alison Adams) with partners including Emblematica Online, the Universidade da Coruna and the Herzog August Bibliothek. The site is still online as HTML pages. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
+   "notes": "Digitised emblem books of the Stirling Maxwell Collection, Glasgow University Library, with transcribed texts, translations and images. The site brings together the French Emblems project, the Italian emblem project and the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), with Mignault's treatise on the emblem edited by Denis Drysdall. French Emblems at Glasgow (https://www.emblems.arts.gla.ac.uk/french/), led by Alison Adams and published in 2006 with AHRC funding, transcribes 28 French emblem books and their Latin versions, from Paris 1536 to Geneva/Cologny 1615, printed in Paris, Lyon, Metz, Geneva, Antwerp, Zurich and Frankfurt; text is keyed as printed, with errata applied, simple misprints corrected, i/j and u/v normalised and æ written ae (https://www.emblems.arts.gla.ac.uk/french/help.php). English translations, annotations and Iconclass keywords are not counted. Run by the University of Glasgow (Special Collections and the Stirling Maxwell Centre; Laurence Grove, Luis Gomes, Alison Adams) with partners including Emblematica Online, the Universidade da Coruña and the Herzog August Bibliothek. Counts (29 November 2026): the Alciato editions as harvested for the Renascor Corpus, one text per emblem (3,470 texts, 200,123 words), plus the 28 French books from a complete crawl of November 2026, one text per book with prefatory and back matter (503,415 words); the emblems of 21 French books in the earlier harvest are not counted twice. The record french-emblems-glasgow was merged here on 29 November 2026.",
    "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 549460,
     "texts": 5963
    },
    "count_basis": "rq-retained-rows-and-staging",
+   "resource_statistics": {
+    "url": "https://www.emblems.arts.gla.ac.uk/french/",
+    "date": "2026-11-29",
+    "note": "Alciato part of the GlasgowEmblems harvest (snapshot v2026.11c rows not prefixed glasgow_F: 3,330 texts, 198,059 words, plus 140 texts and 2,064 words restored from staging) and the Renascor_french-emblems-glasgow crawl (28 books, 503,415 words). The 2,633 corpus rows and 412 staging rows of French books in GlasgowEmblems are left out, being the same books. The corpus contribution still counts those French books twice; to be corrected in the next snapshot."
+   },
    "license": "Copyright",
    "license_url": "https://www.emblems.arts.gla.ac.uk/#copyright",
-   "license_note": "Transcriptions and associated data are copyright University of Glasgow; images have separate rights.",
+   "license_note": "'Copyright and Reproduction': 'The copyright of all transcribed material in edited pages, along with the associated data files, and design, resides with the University of Glasgow, and due acknowledgement of this should be made by users.' Images are copyright of the University of Glasgow, except those from the Bodleian Library and the Bibliothèque Mazarine; no image may be reproduced without the holder's permission.",
    "institution": "University of Glasgow (Glasgow University Library, Stirling Maxwell Collection; Stirling Maxwell Centre for Emblem Studies)",
    "language_counts": [
     {
@@ -9348,63 +9211,6 @@
    "count_basis": "rq-retained-rows"
   },
   {
-   "title": "The Making and Knowing Project",
-   "url": "https://www.makingandknowing.org/",
-   "data_url": "https://github.com/cu-mkp/m-k-manuscript-data",
-   "data_format": "xml",
-   "data_formats": [
-    "xml",
-    "plain-text",
-    "markdown"
-   ],
-   "languages": [
-    "French"
-   ],
-   "encoding": "xml",
-   "status": "active",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "institution": "Making and Knowing Project, Center for Science and Society, Columbia University",
-   "editors": [
-    "Pamela H. Smith",
-    "Naomi Rosenkranz",
-    "Tianna Helena Uchacz",
-    "Tillmann Taape",
-    "Clément Godbarge",
-    "Sophie Pitman",
-    "Jenny Boulboullé",
-    "Joel Klein",
-    "Donna Bilak",
-    "Marc Smith",
-    "Terry Catapano"
-   ],
-   "published": 2020,
-   "period": "1580-1589",
-   "region": "France (probably Toulouse)",
-   "countries": [
-    "FR"
-   ],
-   "years_active": {
-    "start": 2014,
-    "end": "ongoing"
-   },
-   "notes": "Research and teaching project founded in 2014 at the Center for Science and Society, Columbia University, directed by Pamela H. Smith. Its text collection is one manuscript, BnF Ms. Fr. 640, an anonymous French technical manuscript of 170 folios with over 900 entries on colour-making, casting, remedies and other techniques, written in the 1580s (after 1579), probably in Toulouse. It is published as Secrets of Craft and Nature in Renaissance France (2020; https://edition640.makingandknowing.org/, DOI 10.7916/78yt-2v41): each folio in a diplomatic transcription (abbreviations expanded, long s, i/j and u/v in modern form, changes recorded), a lightly normalised one (modern punctuation, word separation, accents) and an English translation, with essays and Gallica images. Workshops made the transcription in 2014-2018 and the team checked it. The text is in the GitHub repository cu-mkp/m-k-manuscript-data as project-specific XML (not TEI), with TXT and Markdown derivatives of the three versions; a 2021 release is on Zenodo (10.5281/zenodo.4724100). The same edition is catalogued as edition-640. Sources: https://www.makingandknowing.org/about-the-project/, https://www.makingandknowing.org/bnf-ms-fr-640/, https://github.com/cu-mkp/edition-webpages/blob/master/docs/resources/principles.md, https://github.com/cu-mkp/edition-webpages/blob/master/docs/about.md (citation). The counts come from our harvest of November 2026 of the diplomatic transcription only (allFolios/xml/tc/all_tc.xml), split into entries, without editorial comments and figures; the normalised text and the translation were not counted. Entries are recorded as French, though some contain Latin, Italian or German passages. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-   "license": "CC-BY-NC-SA-4.0",
-   "license_url": "https://github.com/cu-mkp/making-knowing-edition/blob/master/src/component/DiploMatic.js",
-   "license_note": "The edition's web application footer reads 'Licensed under CC BY-NC-SA 4.0' (Making and Knowing Project), in the application source (cu-mkp/making-knowing-edition, src/component/DiploMatic.js); the data repository's export scripts (m-k-manuscript-data, lib/branding.py) attach the same licence to generated files. The data repository has no LICENSE file and its Zenodo release lists 'other-open'. Manuscript images come from Gallica (BnF).",
-   "document_types": [
-    "manuscript"
-   ],
-   "words": 122999,
-   "texts": 857,
-   "corpus_statistics": {
-    "snapshot": "v2026.11c",
-    "words": 122999,
-    "texts": 857
-   },
-   "count_basis": "rq-retained-rows"
-  },
-  {
    "title": "The Malory Project: Winchester Manuscript and Caxton's Morte Darthur (1485)",
    "url": "http://www.maloryproject.com/",
    "languages": [
@@ -10605,28 +10411,6 @@
    "count_basis": "rq-retained-rows",
    "notes": "The counts cover the Dutch and German Bibles of the public subset (12 within 1450-1700), not the English and Swedish Bibles in the archive. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "doi": "10.23695/fhat-dd64"
-  },
-  {
-   "title": "Opening the Geese Book",
-   "url": "https://geesebook.asu.edu/",
-   "languages": [
-    "Latin"
-   ],
-   "encoding": "html",
-   "status": "active",
-   "institution": "Arizona State University (team headed by Volker Schier and Corine Schleif)",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "period": "1503-1510",
-   "region": "Nuremberg (Germany)",
-   "countries": [
-    "DE"
-   ],
-   "notes": "Website on the Geese Book (New York, Pierpont Morgan Library, M. 905), a two-volume gradual made in Nuremberg for the parish church of St. Lorenz, which preserves the Latin mass liturgy sung there before the Reformation of 1525. Volume I was written by Friedrich Rosendorn and dated 1507 in its colophon, volume II is dated 1510 (codicological description by Ingeborg Neske and Elisabeth Remak-Honnef, https://geesebook.asu.edu/docs/Codicological%20description%20English.pdf); the project gives 1503-1510 for its production. The site is essentially a complete facsimile (1,120 pages, https://geesebook.asu.edu/volumes.htm) with recordings, videos and commentary. Text is given in two forms only. Each facsimile page carries the Latin rubric or chant incipit with an English heading (e.g. vol. I, fol. 186r). The full Latin texts of the 23 chants recorded by the Schola Hungarica, from the masses of seven feasts (Ascension, Holy Lance, Deocarus, Sebaldus, Monica, Martha, Lawrence; list at https://geesebook.asu.edu/chants.htm), are given on their folio pages with an English translation, and in a 10-page PDF of 2020 with parallel English and German translations (https://geesebook.asu.edu/docs/Geese_Book_chant_texts_and_translations.pdf). The German of that PDF and of the site's German version is modern translation; the German instructions to the illuminator in volume II are not transcribed, except a few quoted in the codicological description. No transcription principles are stated, and the chant texts use standard liturgical spelling ('caelum', 'exsultationis'), so they may follow a standard text rather than the manuscript; the music is not transcribed. The rest of the manuscript is available only as images. Corine Schleif and Volker Schier wrote the site, Jan de Rode and Geeske Bakker designed it; the project documents are dated 2012. No count is given.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-   "license": "Not stated",
-   "document_types": [
-    "manuscript"
-   ]
   },
   {
    "title": "OpenITI",
@@ -17150,86 +16934,6 @@
    }
   },
   {
-   "id": "bibliotheque-bleue-online",
-   "sort_title": "bibliotheque bleue online",
-   "host": "artfl-project.uchicago.edu",
-   "url_display": "artfl-project.uchicago.edu/bibliotheque-bleue",
-   "archived_copy": null,
-   "data_display": null,
-   "period": {
-    "raw": "1541-1845",
-    "label": "1541–1845",
-    "start": 1541,
-    "end": 1845,
-    "approx": false,
-    "kind": "range",
-    "note": null,
-    "beyond_scope": true
-   },
-   "size_band": "1m-10m",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Texts, with links to page images, of chapbooks of the Bibliothèque bleue, the cheap popular books printed mainly at Troyes and sold by pedlars. The page images come from the digitisation of the Médiathèque du Grand Troyes, which holds some 2,570 volumes of the genre; ARTFL keyed 252 titles from them, and further texts supplied by the Bancroft Library (University of California, Berkeley) bring the collection to 284 titles (https://artfl-project.uchicago.edu/bibliotheque-bleue). The texts were double-keyed by an outside vendor and tagged in TEI-Lite, then corrected by hand by ARTFL graduate students; the project grew out of a meeting between ARTFL and CIFNAL in 2005 (S. Sussman, 'The Bibliotheque Bleue Online: CIFNAL's First Collaborative Project', CRL Focus 28.3, spring 2009, archived copy https://web.archive.org/web/20240912094142/https://www.crl.edu/focus/article/5508). The original spelling is kept: ARTFL states that the texts were not checked for spelling errors, whether of the originals or of data entry, and that illegible passages of the worn originals are left as lacunae. The texts can be searched and read through PhiloLogic (https://artflsrv04.uchicago.edu/philologic5/bibbleue/); the TEI files are not offered for download. Most of the collection lies after 1700: of the 284 titles, the PhiloLogic metadata date 59 between 1541 and 1700, 186 between 1701 and 1845, and 39 carry no date. The counts are the 59 dated texts within 1450-1700, from a complete harvest of November 2026 through the PhiloLogic API (every title, all divisions including title pages and privileges; page-image links, notes and gap markers removed); undated titles are not counted.",
-   "period_words": {
-    "decades": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     63465,
-     0,
-     0,
-     0,
-     0,
-     8937,
-     0,
-     49807,
-     283987,
-     167014,
-     260371,
-     162533,
-     95850,
-     216924,
-     289785,
-     86683
-    ],
-    "estimated": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "undated": 0,
-    "estimated_range": null
-   }
-  },
-  {
    "id": "blotius-inventar-1576",
    "sort_title": "blotius digital: digitale edition des inventars der wiener hofbibliothek (1576)",
    "host": "edition.onb.ac.at",
@@ -18134,7 +17838,7 @@
   },
   {
    "id": "camena",
-   "sort_title": "camena",
+   "sort_title": "camena - latin texts of early modern europe",
    "host": "mateo.uni-mannheim.de",
    "url_display": "mateo.uni-mannheim.de/camenahtdocs/camena.html",
    "archived_copy": null,
@@ -18152,7 +17856,7 @@
    "size_band": "10m-plus",
    "figures": "rq",
    "snapshot": "v2026.11c",
-   "notes_display": "Texts are taken from a republication of the project's XML files on GitHub (Neven Jovanović, University of Zagreb, snapshot 2016), licensed CC-BY-SA; the CAMENA site at the Universität Mannheim serves the same material work by work. The project has had no news since 2017.",
+   "notes_display": "CAMENA (Corpus Automatum Multiplex Electorum Neolatinitatis Auctorum): a digital library of early modern Latin printed books digitised from copies in the Universitätsbibliothek Mannheim, built at the chair of Wilhelm Kühlmann (Heidelberg) with the Mannheim library and computing centre and funded by the DFG from 1999 to 2008 (https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html). Five collections: POEMATA (Neo-Latin poetry by German authors), HISTORICA & POLITICA, THESAURUS ERUDITIONIS (dictionaries and handbooks of 1500-1750), CERA (printed Latin letters of 1530-1770) and ITALI (works by Italian humanists born before 1500). For many books of the last four only the tables of contents, summaries or indexes are transcribed. The texts are keyed, not OCR: a single keying, improved with the Perseus Project's Morpheus and a script that standardises spellings for searching, then marked up in TEI-Lite; the project chose not to double-key and asks users to check the page images. The XML of all collections but ITALI was republished on GitHub in 2016 by Neven Jovanović (University of Zagreb; 1,751 files). The counts come from the Renascor Corpus harvest of CAMENA and cover the texts dated 1500-1699. The project has had no news since 2017. A second record for the same resource (camenae-latin-texts, from the EMR list) was merged here on 29 November 2026.",
    "period_words": {
     "decades": [
      0,
@@ -18211,29 +17915,6 @@
     "undated": 10488,
     "estimated_range": null
    }
-  },
-  {
-   "id": "camenae-latin-texts",
-   "sort_title": "camena - latin texts of early modern europe",
-   "host": "mateo.uni-mannheim.de",
-   "url_display": "mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
-   "archived_copy": null,
-   "data_display": "github.com/nevenjovanovic/camena-neolatinlit",
-   "period": {
-    "raw": "c. 1500-1770",
-    "label": "c. 1500–1770",
-    "start": 1500,
-    "end": 1770,
-    "approx": true,
-    "kind": "range",
-    "note": null,
-    "beyond_scope": true
-   },
-   "size_band": null,
-   "figures": "none",
-   "snapshot": null,
-   "notes_display": "CAMENA (Corpus Automatum Multiplex Electorum Neolatinitatis Auctorum): a digital library of early modern Latin printed books, digitised from copies in the Universitätsbibliothek Mannheim, built at the chair of Wilhelm Kühlmann (Heidelberg) with the Mannheim library and computing centre and funded by the DFG from 1999 to 2008 (https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html). Five collections: POEMATA (Neo-Latin poetry by German authors, more than 60,000 pages), HISTORICA & POLITICA (historical and political writing, mainly from early modern Germany, about 60,000 pages), THESAURUS ERUDITIONIS (close on 100 dictionaries and handbooks of 1500-1750), CERA (printed Latin letters, mostly of German scholars, some 90 prints of 1530-1770) and ITALI (at least 70 editions of works by Italian humanists born before 1500). Page images are given throughout; for many books of HISTORICA & POLITICA, THESAURUS, CERA and ITALI only the tables of contents, summaries or indexes are transcribed, not the whole text. The texts are keyed, not OCR. For POEMATA a single raw keying was improved with the Perseus Project's Morpheus program and a CAMENA script that standardises variant spellings for searching (whether the displayed text is altered is not stated), then marked up in TEI-Lite; the project says it chose not to double-key and asks users to treat its texts with caution and to check the page images. The XML files of POEMATA, HISTORICA & POLITICA, THESAURUS and CERA (ITALI has none) were republished on GitHub in 2016 by Neven Jovanović (University of Zagreb), 1,751 files according to its README. No count is given: the Renascor harvest of that repository (November 2026, batch 11b) read 1,545 TEI files but found no date in their headers, so none could be placed within 1450-1700, and THESAURUS and CERA run beyond 1700. This is the same resource as the record camena.",
-   "period_words": null
   },
   {
    "id": "campanella-atc",
@@ -21988,86 +21669,6 @@
    }
   },
   {
-   "id": "digital-quaker-collection",
-   "sort_title": "digital quaker collection",
-   "host": "esr.earlham.edu",
-   "url_display": "esr.earlham.edu/dqc",
-   "archived_copy": null,
-   "data_display": "dqc.cs.earlham.edu/exist/rest/db/earlham",
-   "period": {
-    "raw": "1655-1699",
-    "label": "1655–1699",
-    "start": 1655,
-    "end": 1699,
-    "approx": false,
-    "kind": "range",
-    "note": null,
-    "beyond_scope": false
-   },
-   "size_band": "1m-10m",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Digital library of Quaker printed works from the Friends Collection of Lilly Library, Earlham College (Richmond, Indiana), made by the Earlham School of Religion with a 2003 grant from the Arthur Vining Davis Foundations. TechBooks double-keyed the texts from page images (no OCR) and encoded them in TEI (TEI.2 XML); the TEI headers state that spelling has not been normalised and the printed texts not corrected, each work reproducing one printed edition. The site describes over 500 works (journals, histories, doctrinal works, letters, sermons, pamphlets) from England, Ireland and America, c. 1650-c. 1920, mostly in 18th- and 19th-century editions. Restored by Earlham CS Webdev in 2026 (https://dqc.cs.earlham.edu/exist/rest/db/www/digital_quaker_collection/about_project.html, faq.html), the site's 'Enter' link to the reader now opens an empty page, but the eXist database serves the 516 TEI work files openly at https://dqc.cs.earlham.edu/exist/rest/db/earlham/ (a REST listing, not an advertised download). The counts come from our harvest of November 2026 of all 516 files, counting the text body without front and back matter and notes. Works are dated by the printed edition transcribed: 79, printed in London in 1655-1699, fall within 1450-1700 (about 2.0 of the 22.4 million words harvested). Seventeenth-century writings known here only from later editions (collected works of Fox, Penn or Barclay) are dated after 1700 and not counted; one work is undated.",
-   "period_words": {
-    "decades": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     268475,
-     262722,
-     859881,
-     37627,
-     576562
-    ],
-    "estimated": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "undated": 0,
-    "estimated_range": null
-   }
-  },
-  {
    "id": "digital-renaissance-editions",
    "sort_title": "digital renaissance editions",
    "host": "digitalrenaissance.uvic.ca",
@@ -23333,7 +22934,7 @@
    "size_band": "100k-1m",
    "figures": "rq",
    "snapshot": "v2026.11c",
-   "notes_display": "Transcripts of the surviving records of the Essex parish of Earls Colne, 1375-1854, collected from 1973 by Alan Macfarlane, Sarah Harrison and their team: church court, probate, register, poor-law and Quaker records, manor court rolls and surveys, state court and tax records, and the diary of Ralph Josselin, vicar 1641-1683. The originals are chiefly in the Essex Record Office and the Public Record Office; the diary is privately owned. English documents are transcribed with spelling standardised to modern spelling except in proper names, archaic forms such as 'hath' kept, capitals only for proper names and most punctuation left out (https://wwwe.lib.cam.ac.uk/earls_colne/reference/conventions.htm); the diary is a 'full modern English text' (https://wwwe.lib.cam.ac.uk/earls_colne/intro/project.htm). Latin documents, such as the court rolls and act books, are given only in English translation and are not counted. Put on the web from 1995 and converted to XML in 2002; the site publishes HTML only and no later work is recorded. The counts come from our crawl of November 2026 and cover only the English series: diary (4,238 entries), sermon (6), petitions (2), probate (1,107 of 1,120), Quaker (769 of 779) and poor-law records (1,610 of 1,706), the rest being near-empty pages. About 39,000 translated, register and census documents were not harvested, so the counts are partial. Of 7,732 documents, 5,245 are dated 1450-1700; the corpus pipeline set aside 671 under 20 words or mostly non-alphabetic, leaving the 4,574 counted.",
+   "notes_display": "Transcripts of the surviving records of the Essex parish of Earls Colne, 1375-1854, collected from 1973 by Alan Macfarlane, Sarah Harrison and their team: church court, probate, register, poor-law and Quaker records, manor court rolls and surveys, state court and tax records, and the diary of Ralph Josselin, vicar 1641-1683. The originals are chiefly in the Essex Record Office and the Public Record Office; the diary is privately owned. English documents are transcribed with spelling standardised to modern spelling except in proper names, archaic forms such as 'hath' kept, capitals only for proper names and most punctuation left out (https://wwwe.lib.cam.ac.uk/earls_colne/reference/conventions.htm); the diary is a 'full modern English text' (https://wwwe.lib.cam.ac.uk/earls_colne/intro/project.htm). Put on the web from 1995 and converted to XML in 2002; the site publishes HTML only and no later work is recorded. Only the original documents are counted, never the translations: the Latin series (manor court rolls and surveys, church court act books, quarter sessions, parish registers) are published only as modern English translations, without the original text, so they cannot be counted as period texts (about 39,000 documents; the 1841 and 1851 censuses and the 1838 tithe records fall outside the period). The counts come from our crawl of November 2026 and cover every original English series: diary (4,238 entries), sermon (6), petitions (2), probate (1,107 of 1,120), Quaker (769 of 779) and poor-law records (1,610 of 1,706), the rest being near-empty pages. Of 7,732 documents, 5,245 are dated 1450-1700; the corpus pipeline set aside 671 under 20 words or mostly non-alphabetic, leaving the 4,574 counted.",
    "period_words": {
     "decades": [
      0,
@@ -23779,7 +23380,7 @@
    "size_band": "100k-1m",
    "figures": "rq",
    "snapshot": "v2026.11c",
-   "notes_display": "Secrets of Craft and Nature in Renaissance France, the digital critical edition and English translation of BnF Ms. Fr. 640, a late 16th-century French artisanal manuscript held at the Bibliothèque nationale de France. The edition offers three versions of the text for each folio (transcription, normalised transcription and English translation) with commentary, glossary and manuscript images from Gallica. It was published in 2020 (DOI 10.7916/78yt-2v41) by the Making and Knowing Project at the Center for Science and Society, Columbia University, directed by Pamela H. Smith; the editors named in the edition's citation are Pamela H. Smith, Naomi Rosenkranz, Tianna Helena Uchacz, Tillmann Taape, Clément Godbarge, Sophie Pitman, Jenny Boulboullé, Joel Klein, Donna Bilak, Marc Smith and Terry Catapano. The edition's XML sources and derived files are on GitHub, with a Zenodo release.",
+   "notes_display": "Secrets of Craft and Nature in Renaissance France, the digital critical edition and English translation of BnF Ms. Fr. 640, a late 16th-century French artisanal manuscript held at the Bibliothèque nationale de France. The edition offers three versions of the text for each folio (transcription, normalised transcription and English translation) with commentary, glossary and manuscript images from Gallica. It was published in 2020 (DOI 10.7916/78yt-2v41) by the Making and Knowing Project at the Center for Science and Society, Columbia University, directed by Pamela H. Smith; the editors named in the edition's citation are Pamela H. Smith, Naomi Rosenkranz, Tianna Helena Uchacz, Tillmann Taape, Clément Godbarge, Sophie Pitman, Jenny Boulboullé, Joel Klein, Donna Bilak, Marc Smith and Terry Catapano. The edition's XML sources and derived files are on GitHub, with a Zenodo release. The XML is the project's own tag set (not TEI), with TXT and Markdown derivatives of the three versions; a 2021 release is on Zenodo (10.5281/zenodo.4724100). The Making and Knowing Project, founded in 2014, made the transcription in workshops in 2014-2018. A record for the project as a whole (making-and-knowing-project, from the EMR list) described the same text and was merged here on 29 November 2026; its harvest of the diplomatic transcription, split into 857 entries (122,999 words), confirms the size of this one.",
    "period_words": {
     "decades": [
      0,
@@ -24500,29 +24101,6 @@
    "figures": "other",
    "snapshot": null,
    "notes_display": "Complete critical edition of the French verse translation of Virgil's Aeneid that Octovien de Saint-Gelais finished for Louis XII in 1500: a prose prologue and twelve books in decasyllabic couplets (about 24,000 lines). The base text is Philadelphia, University of Pennsylvania, Ms. Codex 909 (dated c. 1505-1510 by Penn, 1450-1510 by Digital Scriptorium), corrected from Paris, BnF, français 861 (the 1500 presentation copy), with variants, notes and an index of names. The full TEI XML (eneide_B.xml) and a separate editorial introduction (eneide_intro.xml) are free on GitHub. The TEI gives http://elec.enc.sorbonne.fr/miroir/eneide_B as its address and the ENC reading app is configured for dev.chartes.psl.eu, but neither host answered from here (2026-10-26), so the entry points to the repository. The repository's other files are bibliographic notices on medieval French translations of the classics, with only short excerpts, and are not counted. Last push 2026-08-26, so marked active. The word count covers the edited text only (see resource_statistics).",
-   "period_words": null
-  },
-  {
-   "id": "elizabethan-star-chamber",
-   "sort_title": "elizabethan star chamber project",
-   "host": "waalt.uh.edu",
-   "url_display": "waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project",
-   "archived_copy": null,
-   "data_display": null,
-   "period": {
-    "raw": "1558-1603",
-    "label": "1558–1603",
-    "start": 1558,
-    "end": 1603,
-    "approx": false,
-    "kind": "range",
-    "note": null,
-    "beyond_scope": false
-   },
-   "size_band": null,
-   "figures": "none",
-   "snapshot": null,
-   "notes_display": "Working wiki on the Elizabethan records of the Court of Star Chamber in The National Archives, Kew (class STAC 5, with some STAC 7), compiled by Helen Good with other contributors (among them Dave King, Susan Pittman, Krista Kesselring and Robert Palmer) on the Waalt wiki of the University of Houston. Most of it is finding aids: the STAC 5 references from the 1740s manuscript list, corrected against TNA's catalogue and arranged by plaintiff, reference, county and regnal year, with a case list by county and Robert Palmer's tables of Star Chamber fines from the E 159 rolls. The transcriptions are listed separately: the archived 'STAC Transcriptions' page (revision of 28 April 2024) names 216 transcribed references (212 STAC 5, 4 STAC 7), mostly bills, answers, interrogatories and depositions dated 1 to 44 Elizabeth (1558-1602), from counties across England (about a third from Northumberland) and a few from Wales. The page describes them as 'some in the original spelling, some modernised, some rough, some polished'; a sampled bill (STAC 5/A16/19) is in modern spelling. HTML wiki pages only; no downloadable files and no licence statement were found. The site now sends automated clients through an Anubis proof-of-work check, so nothing was harvested and no count is recorded; this description rests on Internet Archive copies: https://web.archive.org/web/20251115114800/https://waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project, https://web.archive.org/web/20240709195202/https://waalt.uh.edu/index.php/STAC_About_this_project, https://web.archive.org/web/20250819021934/https://waalt.uh.edu/index.php/STAC_Transcriptions.",
    "period_words": null
   },
   {
@@ -26469,86 +26047,6 @@
    }
   },
   {
-   "id": "french-emblems-glasgow",
-   "sort_title": "french emblems at glasgow",
-   "host": "emblems.arts.gla.ac.uk",
-   "url_display": "emblems.arts.gla.ac.uk/french",
-   "archived_copy": null,
-   "data_display": null,
-   "period": {
-    "raw": "1536-1615",
-    "label": "1536–1615",
-    "start": 1536,
-    "end": 1615,
-    "approx": false,
-    "kind": "range",
-    "note": null,
-    "beyond_scope": false
-   },
-   "size_band": "100k-1m",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Transcriptions, with page facsimiles, of the 28 sixteenth-century French emblem books and their Latin versions, from Alciato's Livret des emblemes (Paris, 1536) to the Alciato of Jean II de Tournes (Geneva/Cologny, 1615), printed in Paris, Lyon, Metz, Geneva, Antwerp, Zurich and Frankfurt (book introductions, e.g. https://www.emblems.arts.gla.ac.uk/french/books.php?id=FSAb). All but two of the copies are in the Stirling Maxwell Collection, Glasgow University Library; the others are in the Bodleian Library and the Bibliothèque Mazarine. Every emblem and the prefatory and back matter are keyed and marked up in XML, which is not published. The help page (https://www.emblems.arts.gla.ac.uk/french/help.php) states that most text is keyed without change, with these emendations: errata of the books applied, simple misprints corrected, i/j and u/v normalised to modern usage, ae written for æ, and significant uncorrected errors followed by a bracketed correction. The site adds English translations of the Latin mottoes and verse, annotations and Iconclass keywords. It was built by a team led by Alison Adams and Jonathan Spangler and published online in 2006 (G. Quaranta, review in Renaissance and Reformation 45.3, 2022, 235-242, https://doi.org/10.33137/rr.v45i3.40435). It is one of the three sub-sites of the Glasgow University Emblem Website, catalogued as glasgowemblems, whose earlier harvest already contains most of these books. The counts come from a complete crawl of November 2026: all 28 books, one text per book (prefatory matter, every emblem and back matter), excluding the English translations, notes, descriptions of the picturae, Iconclass keywords and editorial introductions.",
-   "period_words": {
-    "decades": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     13460,
-     88817,
-     112523,
-     115721,
-     10237,
-     91709,
-     30213,
-     0,
-     40735,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "estimated": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "undated": 0,
-    "estimated_range": null
-   }
-  },
-  {
    "id": "fruchtbringende-gesellschaft-briefe-1617-1626",
    "sort_title": "briefe der fruchtbringenden gesellschaft und beilagen: die zeit furst ludwigs von anhalt-kothen 1617-1650, band 1: 1617-1626 (hab wolfenbuttel)",
    "host": "diglib.hab.de",
@@ -27206,9 +26704,9 @@
     "beyond_scope": false
    },
    "size_band": "100k-1m",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Glasgow University Emblem Website: digitised emblem books from the Stirling Maxwell Collection of Glasgow University Library, with transcribed texts, translations and images. It brings together the French Emblems project, the Italian emblem project, and the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), plus an edition of Mignault's treatise on the emblem with parallel English text by Denis Drysdall. It is run by the University of Glasgow (Special Collections and the Stirling Maxwell Centre; contacts Laurence Grove, Luis Gomes, Alison Adams) with partners including Emblematica Online, the Universidade da Coruna and the Herzog August Bibliothek. The site is still online as HTML pages.",
+   "figures": "other",
+   "snapshot": null,
+   "notes_display": "Digitised emblem books of the Stirling Maxwell Collection, Glasgow University Library, with transcribed texts, translations and images. The site brings together the French Emblems project, the Italian emblem project and the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), with Mignault's treatise on the emblem edited by Denis Drysdall. French Emblems at Glasgow (https://www.emblems.arts.gla.ac.uk/french/), led by Alison Adams and published in 2006 with AHRC funding, transcribes 28 French emblem books and their Latin versions, from Paris 1536 to Geneva/Cologny 1615, printed in Paris, Lyon, Metz, Geneva, Antwerp, Zurich and Frankfurt; text is keyed as printed, with errata applied, simple misprints corrected, i/j and u/v normalised and æ written ae (https://www.emblems.arts.gla.ac.uk/french/help.php). English translations, annotations and Iconclass keywords are not counted. Run by the University of Glasgow (Special Collections and the Stirling Maxwell Centre; Laurence Grove, Luis Gomes, Alison Adams) with partners including Emblematica Online, the Universidade da Coruña and the Herzog August Bibliothek. Counts (29 November 2026): the Alciato editions as harvested for the Renascor Corpus, one text per emblem (3,470 texts, 200,123 words), plus the 28 French books from a complete crawl of November 2026, one text per book with prefatory and back matter (503,415 words); the emblems of 21 French books in the earlier harvest are not counted twice. The record french-emblems-glasgow was merged here on 29 November 2026.",
    "period_words": {
     "decades": [
      0,
@@ -31498,86 +30996,6 @@
    }
   },
   {
-   "id": "making-and-knowing-project",
-   "sort_title": "making and knowing project",
-   "host": "makingandknowing.org",
-   "url_display": "makingandknowing.org",
-   "archived_copy": null,
-   "data_display": "github.com/cu-mkp/m-k-manuscript-data",
-   "period": {
-    "raw": "1580-1589",
-    "label": "1580–1589",
-    "start": 1580,
-    "end": 1589,
-    "approx": false,
-    "kind": "range",
-    "note": null,
-    "beyond_scope": false
-   },
-   "size_band": "100k-1m",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Research and teaching project founded in 2014 at the Center for Science and Society, Columbia University, directed by Pamela H. Smith. Its text collection is one manuscript, BnF Ms. Fr. 640, an anonymous French technical manuscript of 170 folios with over 900 entries on colour-making, casting, remedies and other techniques, written in the 1580s (after 1579), probably in Toulouse. It is published as Secrets of Craft and Nature in Renaissance France (2020; https://edition640.makingandknowing.org/, DOI 10.7916/78yt-2v41): each folio in a diplomatic transcription (abbreviations expanded, long s, i/j and u/v in modern form, changes recorded), a lightly normalised one (modern punctuation, word separation, accents) and an English translation, with essays and Gallica images. Workshops made the transcription in 2014-2018 and the team checked it. The text is in the GitHub repository cu-mkp/m-k-manuscript-data as project-specific XML (not TEI), with TXT and Markdown derivatives of the three versions; a 2021 release is on Zenodo (10.5281/zenodo.4724100). The same edition is catalogued as edition-640. Sources: https://www.makingandknowing.org/about-the-project/, https://www.makingandknowing.org/bnf-ms-fr-640/, https://github.com/cu-mkp/edition-webpages/blob/master/docs/resources/principles.md, https://github.com/cu-mkp/edition-webpages/blob/master/docs/about.md (citation). The counts come from our harvest of November 2026 of the diplomatic transcription only (allFolios/xml/tc/all_tc.xml), split into entries, without editorial comments and figures; the normalised text and the translation were not counted. Entries are recorded as French, though some contain Latin, Italian or German passages.",
-   "period_words": {
-    "decades": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "estimated": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "undated": 122999,
-    "estimated_range": null
-   }
-  },
-  {
    "id": "malory-project",
    "sort_title": "malory project: winchester manuscript and caxton's morte darthur (1485)",
    "host": "maloryproject.com",
@@ -34071,29 +33489,6 @@
     "undated": 0,
     "estimated_range": null
    }
-  },
-  {
-   "id": "opening-the-geese-book",
-   "sort_title": "opening the geese book",
-   "host": "geesebook.asu.edu",
-   "url_display": "geesebook.asu.edu",
-   "archived_copy": null,
-   "data_display": null,
-   "period": {
-    "raw": "1503-1510",
-    "label": "1503–1510",
-    "start": 1503,
-    "end": 1510,
-    "approx": false,
-    "kind": "range",
-    "note": null,
-    "beyond_scope": false
-   },
-   "size_band": null,
-   "figures": "none",
-   "snapshot": null,
-   "notes_display": "Website on the Geese Book (New York, Pierpont Morgan Library, M. 905), a two-volume gradual made in Nuremberg for the parish church of St. Lorenz, which preserves the Latin mass liturgy sung there before the Reformation of 1525. Volume I was written by Friedrich Rosendorn and dated 1507 in its colophon, volume II is dated 1510 (codicological description by Ingeborg Neske and Elisabeth Remak-Honnef, https://geesebook.asu.edu/docs/Codicological%20description%20English.pdf); the project gives 1503-1510 for its production. The site is essentially a complete facsimile (1,120 pages, https://geesebook.asu.edu/volumes.htm) with recordings, videos and commentary. Text is given in two forms only. Each facsimile page carries the Latin rubric or chant incipit with an English heading (e.g. vol. I, fol. 186r). The full Latin texts of the 23 chants recorded by the Schola Hungarica, from the masses of seven feasts (Ascension, Holy Lance, Deocarus, Sebaldus, Monica, Martha, Lawrence; list at https://geesebook.asu.edu/chants.htm), are given on their folio pages with an English translation, and in a 10-page PDF of 2020 with parallel English and German translations (https://geesebook.asu.edu/docs/Geese_Book_chant_texts_and_translations.pdf). The German of that PDF and of the site's German version is modern translation; the German instructions to the illuminator in volume II are not transcribed, except a few quoted in the codicological description. No transcription principles are stated, and the chant texts use standard liturgical spelling ('caelum', 'exsultationis'), so they may follow a standard text rather than the manuscript; the music is not transcribed. The rest of the manuscript is available only as images. Corine Schleif and Volker Schier wrote the site, Jan de Rode and Geeske Bakker designed it; the project documents are dated 2012. No count is given.",
-   "period_words": null
   },
   {
    "id": "openiti",

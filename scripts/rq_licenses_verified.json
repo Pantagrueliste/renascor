@@ -116,11 +116,11 @@
       "license_note": "README, section Urheberrecht: texts are under \"Creative Commons BY-NC-ND 3.0 CH\"; the facsimiles are separately under CC BY-SA 4.0."
     },
     "camena": {
-      "license": "Mixed",
-      "checked": "2026-08-11",
-      "basis": "Publisher-source audit in RQ release/LICENCE_VERIFICATION.tsv; scoped to text editions, not catalogue metadata.",
+      "license": "CC-BY-SA-3.0",
       "license_url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
-      "license_note": "Includes CC-BY-SA-3.0. Licences or rights differ by text, corpus or editorial layer; consult the source terms for the selected material."
+      "license_note": "'Quoting and Copyright': 'The machine-readable texts of CAMENA (and MATEO / Alte Drucke) may be used in compliance with the licence Creative Commons Attribution / Share Alike', linked to CC BY-SA 3.0. The GitHub republication is labelled CC BY-SA 4.0 by the republisher. The project asks that the original editions be quoted rather than its machine-readable texts. Rights in the page images are not stated.",
+      "checked": "2026-11-29",
+      "basis": "CAMENA 'Quoting and Copyright' section on the project site, rechecked 2026-11-29 (EMR review)."
     },
     "campanella-atc": {
       "license": "Copyright",
@@ -385,9 +385,9 @@
     },
     "edition-640": {
       "license": "CC-BY-NC-SA-4.0",
-      "checked": "2026-10-13",
-      "basis": "Rechecked at the publisher's site, legal pages, data repository and TEI headers (2026-10-13).",
-      "license_note": "The data repository's export scripts (lib/branding.py) attach the licence URL https://creativecommons.org/licenses/by-nc-sa/4.0/ and the 'Creative Commons BY-NC-SA 4.0' icons to the edition's generated files. The GitHub repository has no separate LICENSE file and Zenodo lists 'other-open'; the site is a JavaScript app whose footer could not be read directly. Images come from Gallica (BnF).",
+      "checked": "2026-11-29",
+      "basis": "Edition application source and data repository export scripts, rechecked 2026-11-29 (EMR review).",
+      "license_note": "The edition's web application footer reads 'Licensed under CC BY-NC-SA 4.0' (cu-mkp/making-knowing-edition, src/component/DiploMatic.js), and the data repository's export scripts (lib/branding.py) attach the licence URL https://creativecommons.org/licenses/by-nc-sa/4.0/ to the edition's generated files. The GitHub repository has no separate LICENSE file and Zenodo lists 'other-open'. Images come from Gallica (BnF).",
       "license_url": "https://github.com/cu-mkp/m-k-manuscript-data/blob/master/lib/branding.py"
     },
     "eebo-text-creation-partnership": {
@@ -569,9 +569,9 @@
     "glasgowemblems": {
       "license": "Copyright",
       "license_url": "https://www.emblems.arts.gla.ac.uk/#copyright",
-      "license_note": "Transcriptions and associated data are copyright University of Glasgow; images have separate rights.",
-      "checked": "2026-10-09",
-      "basis": "Official site Copyright and Reproduction section."
+      "license_note": "'Copyright and Reproduction': 'The copyright of all transcribed material in edited pages, along with the associated data files, and design, resides with the University of Glasgow, and due acknowledgement of this should be made by users.' Images are copyright of the University of Glasgow, except those from the Bodleian Library and the Bibliothèque Mazarine; no image may be reproduced without the holder's permission.",
+      "checked": "2026-11-29",
+      "basis": "Official site Copyright and Reproduction section, rechecked 2026-11-29 (EMR review)."
     },
     "gondomar-galician": {
       "license": "Copyright",

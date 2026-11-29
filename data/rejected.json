@@ -578,6 +578,48 @@
    "title": "Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock",
    "url": "http://matrikel.uni-rostock.de/",
    "reason": "A database of short structured matriculation entries (forename, surname and origin, with normalised forms and GeoNames links for places), not running text; served as HTML only, with no TEI, XML export or licence statement (checked 2026-11-29). Its entries were never ingested into the corpus. Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "camenae-latin-texts",
+   "title": "CAMENA - Latin Texts of Early Modern Europe",
+   "url": "https://mateo.uni-mannheim.de/camenahtdocs/camena_e.html",
+   "reason": "Duplicate of the catalogue record camena (same resource, same GitHub republication); its verified details were merged into camena. Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "french-emblems-glasgow",
+   "title": "French Emblems at Glasgow",
+   "url": "https://www.emblems.arts.gla.ac.uk/french/",
+   "reason": "Sub-site of the Glasgow University Emblem Website, catalogued as glasgowemblems; its verified details and its count of the 28 French books were merged into that record. Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "making-and-knowing-project",
+   "title": "The Making and Knowing Project",
+   "url": "https://www.makingandknowing.org/",
+   "reason": "Duplicate of the catalogue record edition-640 (same edition of BnF Ms. Fr. 640); its verified details were merged into edition-640. Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "opening-the-geese-book",
+   "title": "Opening the Geese Book",
+   "url": "https://geesebook.asu.edu/",
+   "reason": "A facsimile of the Geese Book (Morgan Library M. 905, Nuremberg, 1503-1510): beyond page headings, only the Latin texts of 23 chants are given, with translations; no identifiable collection of transcribed texts. Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "bibliotheque-bleue-online",
+   "title": "Bibliothèque Bleue Online",
+   "url": "https://artfl-project.uchicago.edu/bibliotheque-bleue",
+   "reason": "Most of the collection falls after 1700: of 284 titles, 59 are dated 1541-1700, 186 are dated 1701-1845 and 39 are undated (harvest renascor_2026-11c). Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "digital-quaker-collection",
+   "title": "Digital Quaker Collection",
+   "url": "https://esr.earlham.edu/dqc/",
+   "reason": "Most of the collection falls after 1700: only 79 of 516 works (2.0 of 22.4 million words) are editions dated within 1450-1700; 170 are 18th-century and 253 are 19th-century editions (harvest renascor_2026-11c). Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "elizabethan-star-chamber",
+   "title": "Elizabethan Star Chamber Project",
+   "url": "https://waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project",
+   "reason": "Mainly a finding aid to Star Chamber cases (STAC 5): an archived list gives 216 transcriptions of uneven quality, some in original spelling and some modernised, on a wiki behind an anti-bot challenge. Removed on 2026-11-29 at the owner's request."
   }
  ],
  "review_pending": [

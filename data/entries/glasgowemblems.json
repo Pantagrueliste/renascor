@@ -15,19 +15,24 @@
   "status": "active",
   "provenance": "submitted",
   "date_added": "2026-10-07",
-  "words": 553323,
-  "texts": 6515,
+  "words": 703538,
+  "texts": 3498,
   "period": "1531-1621",
-  "notes": "Glasgow University Emblem Website: digitised emblem books from the Stirling Maxwell Collection of Glasgow University Library, with transcribed texts, translations and images. It brings together the French Emblems project, the Italian emblem project, and the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), plus an edition of Mignault's treatise on the emblem with parallel English text by Denis Drysdall. It is run by the University of Glasgow (Special Collections and the Stirling Maxwell Centre; contacts Laurence Grove, Luis Gomes, Alison Adams) with partners including Emblematica Online, the Universidade da Coruna and the Herzog August Bibliothek. The site is still online as HTML pages. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Digitised emblem books of the Stirling Maxwell Collection, Glasgow University Library, with transcribed texts, translations and images. The site brings together the French Emblems project, the Italian emblem project and the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), with Mignault's treatise on the emblem edited by Denis Drysdall. French Emblems at Glasgow (https://www.emblems.arts.gla.ac.uk/french/), led by Alison Adams and published in 2006 with AHRC funding, transcribes 28 French emblem books and their Latin versions, from Paris 1536 to Geneva/Cologny 1615, printed in Paris, Lyon, Metz, Geneva, Antwerp, Zurich and Frankfurt; text is keyed as printed, with errata applied, simple misprints corrected, i/j and u/v normalised and æ written ae (https://www.emblems.arts.gla.ac.uk/french/help.php). English translations, annotations and Iconclass keywords are not counted. Run by the University of Glasgow (Special Collections and the Stirling Maxwell Centre; Laurence Grove, Luis Gomes, Alison Adams) with partners including Emblematica Online, the Universidade da Coruña and the Herzog August Bibliothek. Counts (29 November 2026): the Alciato editions as harvested for the Renascor Corpus, one text per emblem (3,470 texts, 200,123 words), plus the 28 French books from a complete crawl of November 2026, one text per book with prefatory and back matter (503,415 words); the emblems of 21 French books in the earlier harvest are not counted twice. The record french-emblems-glasgow was merged here on 29 November 2026.",
   "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 549460,
     "texts": 5963
   },
   "count_basis": "rq-retained-rows-and-staging",
+  "resource_statistics": {
+    "url": "https://www.emblems.arts.gla.ac.uk/french/",
+    "date": "2026-11-29",
+    "note": "Alciato part of the GlasgowEmblems harvest (snapshot v2026.11c rows not prefixed glasgow_F: 3,330 texts, 198,059 words, plus 140 texts and 2,064 words restored from staging) and the Renascor_french-emblems-glasgow crawl (28 books, 503,415 words). The 2,633 corpus rows and 412 staging rows of French books in GlasgowEmblems are left out, being the same books. The corpus contribution still counts those French books twice; to be corrected in the next snapshot."
+  },
   "license": "Copyright",
   "license_url": "https://www.emblems.arts.gla.ac.uk/#copyright",
-  "license_note": "Transcriptions and associated data are copyright University of Glasgow; images have separate rights.",
+  "license_note": "'Copyright and Reproduction': 'The copyright of all transcribed material in edited pages, along with the associated data files, and design, resides with the University of Glasgow, and due acknowledgement of this should be made by users.' Images are copyright of the University of Glasgow, except those from the Bodleian Library and the Bibliothèque Mazarine; no image may be reproduced without the holder's permission.",
   "institution": "University of Glasgow (Glasgow University Library, Stirling Maxwell Collection; Stirling Maxwell Centre for Emblem Studies)",
   "language_counts": [
     {
