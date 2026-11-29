@@ -11,8 +11,8 @@
   "released": "2026-11-28",
   "updated": "2026-11-29",
   "data_commit": {
-   "sha": "f582fadc84feb2c4e63f90f57327ee11877e440b",
-   "short": "f582fad"
+   "sha": "39f0a0e5fe7c93c4a091f9cac0a23efbcb131b45",
+   "short": "39f0a0e"
   },
   "scope": {
    "from": 1450,
@@ -584,8 +584,8 @@
    "updated_long": "29 November 2026",
    "updated_iso": "2026-11-29",
    "version": "1.3.0",
-   "data_commit_short": "f582fad",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/f582fadc84feb2c4e63f90f57327ee11877e440b",
+   "data_commit_short": "39f0a0e",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/39f0a0e5fe7c93c4a091f9cac0a23efbcb131b45",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11c",
    "snapshot_frozen_long": "29 November 2026",

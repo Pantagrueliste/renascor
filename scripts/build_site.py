@@ -86,6 +86,15 @@ FAQ_ITEMS = [
      "Use the Suggest a resource or Report a correction forms, which open an issue on GitHub; no "
      "Git or JSON knowledge is needed. Every proposal is reviewed by a human maintainer before it "
      "enters the catalogue."),
+    ("How can I help?",
+     "In many ways. If you lead a digital edition, the most useful thing you can do is to make its "
+     "data accessible: above all by publishing its files (TEI XML or plain text) for download from a "
+     "repository, or at least by letting robots read the site. The worst case is an edition that "
+     "puts its pages behind an anti-bot wall such as Anubis and offers nothing to download: this "
+     "defeats the purpose of a digital edition, because its texts can no longer be mined. If you "
+     "spot a mistake, use the Report a correction form, and suggest improvements or missing "
+     "resources with the Suggest a resource form. To support the project financially, the Buy me a "
+     "coffee button in the Contribute section accepts donations through Ko-fi."),
 ]
 
 SCOPE = (1450, 1700)
