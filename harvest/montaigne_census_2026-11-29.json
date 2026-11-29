@@ -1,0 +1,2265 @@
+{
+ "date": "2026-11-29",
+ "method": "Census of the three editions of the Essais in the ARTFL Montaigne Project (PhiloLogic5 on artflsrv04).\n\nUsage: python3 montaigne-project-census.py OUT.json CACHE_DIR\n\nSame method as montaigne-project.py (which harvested only the Bordeaux copy): for each database, the table\nof contents plus one navigation call per book-level div1; one text per chapter (div2), plus \"Au lecteur\"\n(a div1 of its own in the 1580 and 1588 databases, the text before chapter 1 of Livre 1 in the Bordeaux\ncopy); page numbers, facsimile links, running heads and notes are removed, and so are the Bordeaux headwords\n(\"Chapitre 01\", added by PhiloLogic), while the printed chapter headings of 1580 and 1588 are kept (heading_words\ngives their share). Words are whitespace-separated tokens, as in rqfootprint.textstats. Book headings (\"LIVRE\nPREMIER.\") belong to no chapter and are not counted. The Bordeaux figures reproduce montaigne-project.py\n(409,262 words, chapter by chapter). Spelling: none of the three databases states its spelling policy (web\nconfig, TEI header and bibliography carry none), so the script reports token counts of old and regularised\nforms. Standard library only; artflsrv04 serves no robots.txt (404); one request per second; responses cached.",
+ "editions": {
+  "1580": {
+   "database": "https://artflsrv04.uchicago.edu/philologic5/montaigne1580/",
+   "dbname": "Les Essais de Montaigne: l'édition Millanges de 1580",
+   "year": 1580,
+   "spelling": "original: u/v and i/j as in the print ('vn liure', 'ie', 'auoir'); no '&' anywhere, so ampersands seem expanded to 'et'",
+   "books": [
+    "LIVRE PREMIER.",
+    "LIVRE SECOND."
+   ],
+   "printed_headings_counted": true,
+   "texts": 95,
+   "words": 187534,
+   "heading_words": 190,
+   "spelling_evidence": {
+    "vn": 1741,
+    "un": 8,
+    "ie": 1074,
+    "je": 0,
+    "auoir": 405,
+    "avoir": 0,
+    "&": 0
+   },
+   "items": [
+    {
+     "id": "1 1",
+     "label": "AV LECTEVR.",
+     "words": 240,
+     "heading_words": 2,
+     "begins": "AV LECTEVR.\nC'est icy vn liure de bonne foy, lecteur. Il t'a"
+    },
+    {
+     "id": "1 2 2",
+     "label": "LIVRE PREMIER. CHAPITRE 1.",
+     "words": 704,
+     "heading_words": 2,
+     "begins": "CHAPITRE 1.\nPAR DIVERS MOYENS ON ARRIVE A PAREILLE FIN.\nLa p"
+    },
+    {
+     "id": "1 2 3",
+     "label": "LIVRE PREMIER. CHAPITRE SECOND.",
+     "words": 722,
+     "heading_words": 2,
+     "begins": "CHAPITRE SECOND.\nDE LA TRISTESSE.\n* Le conte dit que Psammen"
+    },
+    {
+     "id": "1 2 4",
+     "label": "LIVRE PREMIER. CHAPITRE TROISIESME.",
+     "words": 563,
+     "heading_words": 2,
+     "begins": "CHAPITRE TROISIESME.\nNOS AFFECTIONS S'EMPORTENT AV DE LA DE "
+    },
+    {
+     "id": "1 2 5",
+     "label": "LIVRE PREMIER. CHAPITRE QVATRIESME.",
+     "words": 516,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVATRIESME.\nCOMME L'AME DESCHARGE SES PASSIONS SVR "
+    },
+    {
+     "id": "1 2 6",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVIESME.",
+     "words": 511,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVIESME.\nSI LE CHEF D'VNE PLACE ASSIEGÉE DOIT SO"
+    },
+    {
+     "id": "1 2 7",
+     "label": "LIVRE PREMIER. CHAPITRE SIXIESME.",
+     "words": 414,
+     "heading_words": 2,
+     "begins": "CHAPITRE SIXIESME.\nL'HEVRE DES PARLEMENS DANGEREVSE.\nToutes-"
+    },
+    {
+     "id": "1 2 8",
+     "label": "LIVRE PREMIER. CHAPITRE SEPTIESME.",
+     "words": 369,
+     "heading_words": 2,
+     "begins": "CHAPITRE SEPTIESME.\nQVE L'INTENTION IVGE NOS ACTIONS.\nLa mor"
+    },
+    {
+     "id": "1 2 9",
+     "label": "LIVRE PREMIER. CHAPITRE HVICTIESME.",
+     "words": 311,
+     "heading_words": 2,
+     "begins": "CHAPITRE HVICTIESME.\nDE L'OISIVETÉ.\nComme nous voyons des te"
+    },
+    {
+     "id": "1 2 10",
+     "label": "LIVRE PREMIER. CHAPITRE NEVFIESME.",
+     "words": 929,
+     "heading_words": 2,
+     "begins": "CHAPITRE NEVFIESME.\nDES MENTEVRS.\nIl n'est homme a qui il si"
+    },
+    {
+     "id": "1 2 11",
+     "label": "LIVRE PREMIER. CHAPITRE DIXIESME.",
+     "words": 653,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXIESME.\nDV PARLER PROMPT OV TARDIF.\nOnques ne fur"
+    },
+    {
+     "id": "1 2 12",
+     "label": "LIVRE PREMIER. CHAPITRE VNZIEME.",
+     "words": 403,
+     "heading_words": 2,
+     "begins": "CHAPITRE VNZIEME.\nDES PROGNOSTICATIONS.\nQuand aux oracles, i"
+    },
+    {
+     "id": "1 2 13",
+     "label": "LIVRE PREMIER. CHAPITRE DOVZIESME.",
+     "words": 410,
+     "heading_words": 2,
+     "begins": "CHAPITRE DOVZIESME.\nDE LA CONSTANCE.\nLa loy de la resolution"
+    },
+    {
+     "id": "1 2 14",
+     "label": "LIVRE PREMIER. CHAPITRE TREZIESME.",
+     "words": 291,
+     "heading_words": 2,
+     "begins": "CHAPITRE TREZIESME.\nCERIMONIE DE L'ANTREVEVE DES ROYS.\nIl n'"
+    },
+    {
+     "id": "1 2 15",
+     "label": "LIVRE PREMIER. CHAPITRE QVATORZIESME.",
+     "words": 3235,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVATORZIESME.\nQVE LE GOVST DES BIENS ET DES MAVX DE"
+    },
+    {
+     "id": "1 2 16",
+     "label": "LIVRE PREMIER. CHAPITRE QVINZIESME.",
+     "words": 391,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVINZIESME.\nON EST PVNY POVR S'OPINIASTRER A VNE PL"
+    },
+    {
+     "id": "1 2 17",
+     "label": "LIVRE PREMIER. CHAPITRE SEZIESME.",
+     "words": 483,
+     "heading_words": 2,
+     "begins": "CHAPITRE SEZIESME.\nDE LA PVNITION DE LA COVARDISE.\nI'ouy aut"
+    },
+    {
+     "id": "1 2 18",
+     "label": "LIVRE PREMIER. CHAPITRE DIXSETIEME.",
+     "words": 623,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXSETIEME.\nVN TRAIT DE QVELQVES AMBASSADEVRS.\nI'ob"
+    },
+    {
+     "id": "1 2 19",
+     "label": "LIVRE PREMIER. CHAPITRE DIXHVITIEME.",
+     "words": 460,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXHVITIEME.\nDE LA PEVR.\nObstupui, steteruntque com"
+    },
+    {
+     "id": "1 2 20",
+     "label": "LIVRE PREMIER. CHAPITRE DIXNEVFIESME.",
+     "words": 674,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXNEVFIESME.\nQV'IL NE FAVT IVGER DE NOSTRE HEVR QV"
+    },
+    {
+     "id": "1 2 21",
+     "label": "LIVRE PREMIER. CHAPITRE VINGTIESME.",
+     "words": 3437,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTIESME.\nQVE PHILOSOPHER C'EST APPRENDRE A MOVRI"
+    },
+    {
+     "id": "1 2 22",
+     "label": "LIVRE PREMIER. CHAPITRE VINGTVNIESME.",
+     "words": 1571,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTVNIESME.\nDE LA FORCE DE L'IMAGINATION.\nFortis "
+    },
+    {
+     "id": "1 2 23",
+     "label": "LIVRE PREMIER. CHAPITRE VINTDEVXIESME.",
+     "words": 241,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTDEVXIESME.\nLE PROFIT DE L'VN EST DOMMAGE DE L'A"
+    },
+    {
+     "id": "1 2 24",
+     "label": "LIVRE PREMIER. CHAPITRE VINTTROISIESME.",
+     "words": 2197,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTTROISIESME.\nDE LA COVSTVME, ET DE NE CHANGER AI"
+    },
+    {
+     "id": "1 2 25",
+     "label": "LIVRE PREMIER. CHAPITRE VINTQVATRIESME.",
+     "words": 2580,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTQVATRIESME.\nDIVERS EVENEMENS DE MESME CONSEIL.\n"
+    },
+    {
+     "id": "1 2 26",
+     "label": "LIVRE PREMIER. CHAPITRE VINTCINQVIESME.",
+     "words": 2700,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTCINQVIESME.\nDV PEDANTISME.\nIe me suis souuent d"
+    },
+    {
+     "id": "1 2 27",
+     "label": "LIVRE PREMIER. CHAPITRE VINTSIXIESME.",
+     "words": 8337,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTSIXIESME.\nDE L'INSTITVTION DES ENFANS, A MADAME"
+    },
+    {
+     "id": "1 2 28",
+     "label": "LIVRE PREMIER. CHAPITRE VINTSETIESME.",
+     "words": 1343,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTSETIESME.\nC'EST FOLLIE DE RAPPORTER LE VRAY ET "
+    },
+    {
+     "id": "1 2 29",
+     "label": "LIVRE PREMIER. CHAPITRE VINTHVITIESME.",
+     "words": 3307,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTHVITIESME.\nDE L'AMITIÉ.\nConsiderant la conduict"
+    },
+    {
+     "id": "1 2 30",
+     "label": "LIVRE PREMIER. CHAPITRE VINTNEVFIESME.",
+     "words": 3591,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTNEVFIESME.\nVINGT NEVF SONNETZ D'ESTIENNE DE LA "
+    },
+    {
+     "id": "1 2 31",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTIEME.",
+     "words": 825,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTIEME.\nDE LA MODERATION.\nComme si nous auions l"
+    },
+    {
+     "id": "1 2 32",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTEVNIEME.",
+     "words": 4532,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTEVNIEME.\nDES CANNIBALES.\nQuand le Roy Pyrrhus "
+    },
+    {
+     "id": "1 2 33",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTEDEVXIEME.",
+     "words": 556,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTEDEVXIEME.\nQV'IL FAVT SOBREMENT SE MESLER DE I"
+    },
+    {
+     "id": "1 2 34",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTETROISIEME.",
+     "words": 628,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTETROISIEME.\nDE FVIR LES VOLVPTÉS AV PRIS DE LA"
+    },
+    {
+     "id": "1 2 35",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTEQVATRIEME.",
+     "words": 722,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTEQVATRIEME.\nLA FORTVNE SE RENCONTRE SOVVENT AV"
+    },
+    {
+     "id": "1 2 36",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTECINQVIESME.",
+     "words": 284,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTECINQVIESME.\nD'VN DEFAVT DE NOS POLICES.\nFeu m"
+    },
+    {
+     "id": "1 2 37",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTESIXIESME.",
+     "words": 607,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTESIXIESME.\nDE L'VSAGE DE SE VESTIR.\nOu que ie "
+    },
+    {
+     "id": "1 2 38",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTESETIESME.",
+     "words": 542,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTESETIESME.\nDV IEVNE CATON.\nIe n'ay point céte "
+    },
+    {
+     "id": "1 2 39",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTEHVITIEME.",
+     "words": 710,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTEHVITIEME.\nCOMME NOVS PLEVRONS ET RIONS D'VNE "
+    },
+    {
+     "id": "1 2 40",
+     "label": "LIVRE PREMIER. CHAPITRE TRENTENEVFIEME.",
+     "words": 3254,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTENEVFIEME.\nDE LA SOLITVDE.\nLaissons a part cét"
+    },
+    {
+     "id": "1 2 41",
+     "label": "LIVRE PREMIER. CHAPITRE QVARENTIESME.",
+     "words": 857,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARENTIESME.\nCONSIDERATION SVR CICERON.\nEncor' vn "
+    },
+    {
+     "id": "1 2 42",
+     "label": "LIVRE PREMIER. CHAPITRE QVARENTEVNIEME.",
+     "words": 485,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARENTEVNIEME.\nDE COMMVNIQVER SA GLOIRE.\nDe toutes"
+    },
+    {
+     "id": "1 2 43",
+     "label": "LIVRE PREMIER. CHAPITRE QVARANTEDEVXIEME.",
+     "words": 2298,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARANTEDEVXIEME.\nDE L'INEQVALITÉ QVI EST ENTRE NOV"
+    },
+    {
+     "id": "1 2 44",
+     "label": "LIVRE PREMIER. CHAPITRE QVARANTETROISIEME.",
+     "words": 434,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARANTETROISIEME.\nDES LOIX SVMPTVAIRES.\nLa façon d"
+    },
+    {
+     "id": "1 2 45",
+     "label": "LIVRE PREMIER. CHAPITRE QVARANTEQVATRIEME.",
+     "words": 837,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARANTEQVATRIEME.\nDV DORMIR.\nLa raison nous ordonn"
+    },
+    {
+     "id": "1 2 46",
+     "label": "LIVRE PREMIER. CHAPITRE QVARENTECINQVIEME.",
+     "words": 299,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARENTECINQVIEME.\nDE LA BATAILLE DE DREVX.\nIl y eu"
+    },
+    {
+     "id": "1 2 47",
+     "label": "LIVRE PREMIER. CHAPITRE QVARANTESIXIEME.",
+     "words": 1177,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARANTESIXIEME.\nDES NOMS.\nQuelque diuersité d'herb"
+    },
+    {
+     "id": "1 2 48",
+     "label": "LIVRE PREMIER. CHAPITRE QVARENTESEPTIEME.",
+     "words": 2070,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARENTESEPTIEME.\nDE L'INCERTITVDE DE NOSTRE IVGEME"
+    },
+    {
+     "id": "1 2 49",
+     "label": "LIVRE PREMIER. CHAPITRE QVARANTEHVITIEME.",
+     "words": 947,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARANTEHVITIEME.\nDES DESTRIERS.\nMe voicy deuenu gr"
+    },
+    {
+     "id": "1 2 50",
+     "label": "LIVRE PREMIER. CHAPITRE QVARENTENEVFIESME.",
+     "words": 1328,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVARENTENEVFIESME.\nDES COVSTVMES ANCIENNES.\nI'excus"
+    },
+    {
+     "id": "1 2 51",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTIESME.",
+     "words": 658,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTIESME.\nDE DEMOCRITVS ET HERACLITVS.\nLe iuge"
+    },
+    {
+     "id": "1 2 52",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTEVNIESME.",
+     "words": 914,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTEVNIESME.\nDE LA VANITÉ DES PAROLLES.\nVn rhe"
+    },
+    {
+     "id": "1 2 53",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTEDEVXIEME.",
+     "words": 268,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTEDEVXIEME.\nDE LA PARSIMONIE DES ANCIENS.\nAt"
+    },
+    {
+     "id": "1 2 54",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTETROISIEME.",
+     "words": 291,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTETROISIEME.\nD'VN MOT DE CAESAR.\nSi nous nou"
+    },
+    {
+     "id": "1 2 55",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTEQVATRIEME.",
+     "words": 677,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTEQVATRIEME.\nDES VAINES SVBTILITEZ.\nIl est d"
+    },
+    {
+     "id": "1 2 56",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTECINQVIEME.",
+     "words": 178,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTECINQVIEME.\nDES SENTEVRS.\nIl se dict d'aucu"
+    },
+    {
+     "id": "1 2 57",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTESIXIESME.",
+     "words": 1165,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTESIXIESME.\nDES PRIERES.\nIe ne sçay si ie me"
+    },
+    {
+     "id": "1 2 58",
+     "label": "LIVRE PREMIER. CHAPITRE CINQVANTESETIESME.",
+     "words": 861,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVANTESETIESME.\nDE L'AAGE.\nIe ne puis receuoir l"
+    },
+    {
+     "id": "1 3 2",
+     "label": "LIVRE SECOND. CHAPITRE PREMIER.",
+     "words": 1669,
+     "heading_words": 2,
+     "begins": "CHAPITRE PREMIER.\nDE L'INCONSTANCE DE NOS ACTIONS.\nCeux qui "
+    },
+    {
+     "id": "1 3 3",
+     "label": "LIVRE SECOND. CHAPITRE DEVXIESME.",
+     "words": 1532,
+     "heading_words": 2,
+     "begins": "CHAPITRE DEVXIESME.\nDE L'YVROGNERIE.\nLe monde n'est que vari"
+    },
+    {
+     "id": "1 3 4",
+     "label": "LIVRE SECOND. CHAPITRE TROISIESME.",
+     "words": 2865,
+     "heading_words": 2,
+     "begins": "CHAPITRE TROISIESME.\nCOVSTVME DE L'ISLE DE CEA.\nSi philosoph"
+    },
+    {
+     "id": "1 3 5",
+     "label": "LIVRE SECOND. CHAPITRE QVATRIESME.",
+     "words": 773,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVATRIESME.\nA DEMAIN LES AFFAIRES.\nIe donne auec gr"
+    },
+    {
+     "id": "1 3 6",
+     "label": "LIVRE SECOND. CHAPITRE CINQVIESME.",
+     "words": 899,
+     "heading_words": 2,
+     "begins": "CHAPITRE CINQVIESME.\nDE LA CONSCIENCE.\nle passois vn iour pa"
+    },
+    {
+     "id": "1 3 7",
+     "label": "LIVRE SECOND. CHAPITRE SIXIESME.",
+     "words": 2664,
+     "heading_words": 2,
+     "begins": "CHAPITRE SIXIESME.\nDE L'EXERCITATION.\nIl est mal aysé que le"
+    },
+    {
+     "id": "1 3 8",
+     "label": "LIVRE SECOND. CHAPITRE SEPTIEME.",
+     "words": 1443,
+     "heading_words": 2,
+     "begins": "CHAPITRE SEPTIEME.\nDES RECOMPENSES D'HONNEVR.\nCeus qui escri"
+    },
+    {
+     "id": "1 3 9",
+     "label": "LIVRE SECOND. CHAPITRE HVITIESME.",
+     "words": 5017,
+     "heading_words": 2,
+     "begins": "CHAPITRE HVITIESME.\nDE L'AFFECTION DES PERES AVS ENFANS,\nA M"
+    },
+    {
+     "id": "1 3 10",
+     "label": "LIVRE SECOND. CHAPITRE NEVFIESME.",
+     "words": 899,
+     "heading_words": 2,
+     "begins": "CHAPITRE NEVFIESME.\nDES ARMES DES PARTHES.\nC'est vne façon v"
+    },
+    {
+     "id": "1 3 11",
+     "label": "LIVRE SECOND. CHAPITRE DIXIESME.",
+     "words": 5164,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXIESME.\nDES LIVRES.\nIe ne fay point de doute qu'i"
+    },
+    {
+     "id": "1 3 12",
+     "label": "LIVRE SECOND. CHAPITRE VNSIESME.",
+     "words": 4265,
+     "heading_words": 2,
+     "begins": "CHAPITRE VNSIESME.\nDE LA CRVAVTÉ.\nIl me semble que la vertu "
+    },
+    {
+     "id": "1 3 13",
+     "label": "LIVRE SECOND. CHAPITRE DOVZIESME.",
+     "words": 44322,
+     "heading_words": 2,
+     "begins": "CHAPITRE DOVZIESME.\nAPOLOGIE DE RAIMOND SEBOND.\nC'est, a la "
+    },
+    {
+     "id": "1 3 14",
+     "label": "LIVRE SECOND. CHAPITRE TREZIESME.",
+     "words": 1622,
+     "heading_words": 2,
+     "begins": "CHAPITRE TREZIESME.\nDE IUGER DE LA MORT D'AUTRUI.\nQuand nous"
+    },
+    {
+     "id": "1 3 15",
+     "label": "LIVRE SECOND. CHAPITRE QVATORZIESME.",
+     "words": 335,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVATORZIESME.\nCOMME NOSTRE ESPRIT S'EMPESCHE SOY ME"
+    },
+    {
+     "id": "1 3 16",
+     "label": "LIVRE SECOND. CHAPITRE QVINZIESME.",
+     "words": 573,
+     "heading_words": 2,
+     "begins": "CHAPITRE QVINZIESME.\nQVE NOSTRE DESIR s'ACCROIT PAR LA MALAI"
+    },
+    {
+     "id": "1 3 17",
+     "label": "LIVRE SECOND. CHAPITRE SEZIESME.",
+     "words": 3253,
+     "heading_words": 2,
+     "begins": "CHAPITRE SEZIESME.\nDE LA GLOIRE.\nIl y a le nom et la chose. "
+    },
+    {
+     "id": "1 3 18",
+     "label": "LIVRE SECOND. CHAPITRE DIXSEPTIESME.",
+     "words": 7676,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXSEPTIESME.\nDE LA PRAESVMPTION.\nIl y a vne autre "
+    },
+    {
+     "id": "1 3 19",
+     "label": "LIVRE SECOND. CHAPITRE DIXHVITIESME.",
+     "words": 1064,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXHVITIESME.\nDV DÉMENTIR.\nVoire mais on me dira qu"
+    },
+    {
+     "id": "1 3 20",
+     "label": "LIVRE SECOND. CHAPITRE DIXNEVFIESME.",
+     "words": 1687,
+     "heading_words": 2,
+     "begins": "CHAPITRE DIXNEVFIESME.\nDE LA LIBERTÉ DE CONSCIENCE.\nIl est o"
+    },
+    {
+     "id": "1 3 21",
+     "label": "LIVRE SECOND. CHAPITRE VINGTIESME.",
+     "words": 171,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTIESME.\nNOVS NE GOVSTONS RIEN DE PVR.\nLa foible"
+    },
+    {
+     "id": "1 3 22",
+     "label": "LIVRE SECOND. CHAPITRE VINGTVNIESME.",
+     "words": 279,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTVNIESME.\nCONTRE LA FAINEANTISE.\nL'Empereur Ves"
+    },
+    {
+     "id": "1 3 23",
+     "label": "LIVRE SECOND. CHAPITRE VINGTDEVSIESME.",
+     "words": 153,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTDEVSIESME.\nDES POSTES.\nIe lisois a cet'heure q"
+    },
+    {
+     "id": "1 3 24",
+     "label": "LIVRE SECOND. CHAPITRE VINGTROISIESME.",
+     "words": 1014,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTROISIESME.\nDES MAVVAIS MOYENS EMPLOIÉS A BONNE"
+    },
+    {
+     "id": "1 3 25",
+     "label": "LIVRE SECOND. CHAPITRE VINTQVATRIESME.",
+     "words": 306,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTQVATRIESME.\nDE LA GRANDEVR ROMAINE.\nIe ne veux "
+    },
+    {
+     "id": "1 3 26",
+     "label": "LIVRE SECOND. CHAPITRE VINGTCINQVIESME.",
+     "words": 786,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTCINQVIESME.\nDE NE CONTREFAIRE LE MALADE.\nIl y "
+    },
+    {
+     "id": "1 3 27",
+     "label": "LIVRE SECOND. CHAPITRE VINTSIXIESME.",
+     "words": 285,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTSIXIESME.\nDES POVCES.\nTacitus recite que, parmy"
+    },
+    {
+     "id": "1 3 28",
+     "label": "LIVRE SECOND. CHAPITRE VINGTSEPTIESME.",
+     "words": 842,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTSEPTIESME.\nCOVARDISE MERE DE LA CRVAVTÉ.\nI'ay "
+    },
+    {
+     "id": "1 3 29",
+     "label": "LIVRE SECOND. CHAPITRE VINGTHVICTIESME.",
+     "words": 360,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINGTHVICTIESME.\nTOVTES CHOSES ONT LEVR SAISON.\nCeu"
+    },
+    {
+     "id": "1 3 30",
+     "label": "LIVRE SECOND. CHAPITRE VINTNEVFIESME.",
+     "words": 1531,
+     "heading_words": 2,
+     "begins": "CHAPITRE VINTNEVFIESME.\nDE LA VERTV.\nIe trouue, par experien"
+    },
+    {
+     "id": "1 3 31",
+     "label": "LIVRE SECOND. CHAPITRE TRENTIESME.",
+     "words": 383,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTIESME.\nD'VN ENFANT MONSTRVEVS.\nCe conte s'en i"
+    },
+    {
+     "id": "1 3 32",
+     "label": "LIVRE SECOND. CHAPITRE TRENT'VNIESME.",
+     "words": 1483,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENT'VNIESME.\nDE LA COLERE.\nPlutarque est admirabl"
+    },
+    {
+     "id": "1 3 33",
+     "label": "LIVRE SECOND. CHAPITRE TRENTEDEVSIESME.",
+     "words": 2185,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTEDEVSIESME.\nDEFENCE DE SENEQVE ET DE PLVTARQVE"
+    },
+    {
+     "id": "1 3 34",
+     "label": "LIVRE SECOND. CHAPITRE TRENTETROISIESME.",
+     "words": 2328,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTETROISIESME.\nL'HISTOIRE DE SPVRINA.\nLa philoso"
+    },
+    {
+     "id": "1 3 35",
+     "label": "LIVRE SECOND. CHAPITRE TRENTEQVATRIESME.",
+     "words": 3106,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTEQVATRIESME.\nOBSERVATIONS SVR LES MOIENS DE FA"
+    },
+    {
+     "id": "1 3 36",
+     "label": "LIVRE SECOND. CHAPITRE TRENTECINQVIESME.",
+     "words": 2783,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTECINQVIESME.\nDE TROIS BONNES FEMMES.\nIl n'en e"
+    },
+    {
+     "id": "1 3 37",
+     "label": "LIVRE SECOND. CHAPITRE TRENTESIXIESME.",
+     "words": 1398,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTESIXIESME.\nDES PLVS EXCELLENS HOMMES.\nSi on me"
+    },
+    {
+     "id": "1 3 38",
+     "label": "LIVRE SECOND. CHAPITRE TRENTESETIESME.",
+     "words": 9809,
+     "heading_words": 2,
+     "begins": "CHAPITRE TRENTESETIESME.\nDE LA RESSEMBLANCE DES ENFANS AVS P"
+    }
+   ]
+  },
+  "1588": {
+   "database": "https://artflsrv04.uchicago.edu/philologic5/montaigne1588/",
+   "dbname": "Les Essais de Montaigne: l’édition l’Angelier de 1588",
+   "year": 1588,
+   "spelling": "original, but u/v and i/j regularised ('un livre', 'je', 'avoir'; 'esté', 'beautez' kept); no '&'",
+   "books": [
+    "LIVRE PREMIER.",
+    "LIVRE SECOND.",
+    "LIVRE TROISIESME"
+   ],
+   "printed_headings_counted": true,
+   "texts": 108,
+   "words": 321637,
+   "heading_words": 216,
+   "spelling_evidence": {
+    "vn": 1,
+    "un": 2987,
+    "ie": 0,
+    "je": 2429,
+    "auoir": 1,
+    "avoir": 567,
+    "&": 0
+   },
+   "items": [
+    {
+     "id": "1 1",
+     "label": "AU LECTEUR",
+     "words": 239,
+     "heading_words": 2,
+     "begins": "AU LECTEUR\nC'EST icy un livre de bonne foy, lecteur. Il t'ad"
+    },
+    {
+     "id": "1 2 2",
+     "label": "LIVRE PREMIER. CHAPITRE PREMIER.",
+     "words": 996,
+     "heading_words": 2,
+     "begins": "CHAPITRE PREMIER.\nPar divers moyens on arrive à pareille fin"
+    },
+    {
+     "id": "1 2 3",
+     "label": "LIVRE PREMIER. CHAPITRE II.",
+     "words": 839,
+     "heading_words": 2,
+     "begins": "CHAPITRE II.\nDe la Tristesse.\nJE suis des plus exempts de ce"
+    },
+    {
+     "id": "1 2 4",
+     "label": "LIVRE PREMIER. CHAPITRE III.",
+     "words": 1368,
+     "heading_words": 2,
+     "begins": "CHAPITRE III.\nNos affections s'emportent au delà de nous.\nCE"
+    },
+    {
+     "id": "1 2 5",
+     "label": "LIVRE PREMIER. CHAPITRE IV.",
+     "words": 600,
+     "heading_words": 2,
+     "begins": "CHAPITRE IV.\nComme l'ame descharge ses passions sur des obje"
+    },
+    {
+     "id": "1 2 6",
+     "label": "LIVRE PREMIER. CHAPITRE V.",
+     "words": 621,
+     "heading_words": 2,
+     "begins": "CHAPITRE V.\nSi le chef d'une place assiegée doit sortir pour"
+    },
+    {
+     "id": "1 2 7",
+     "label": "LIVRE PREMIER. CHAPITRE VI.",
+     "words": 491,
+     "heading_words": 2,
+     "begins": "CHAPITRE VI.\nL'heure des parlemens dangereuse.\nTOUTES-FOIS j"
+    },
+    {
+     "id": "1 2 8",
+     "label": "LIVRE PREMIER. CHAPITRE VII.",
+     "words": 360,
+     "heading_words": 2,
+     "begins": "CHAPITRE VII.\nQue l'intention juge nos actions.\nLA mort, die"
+    },
+    {
+     "id": "1 2 9",
+     "label": "LIVRE PREMIER. CHAPITRE VIII.",
+     "words": 335,
+     "heading_words": 2,
+     "begins": "CHAPITRE VIII.\nDe l'Oisiveté.\nCOMME nous voyons des terres o"
+    },
+    {
+     "id": "1 2 10",
+     "label": "LIVRE PREMIER. CHAPITRE IX.",
+     "words": 1408,
+     "heading_words": 2,
+     "begins": "CHAPITRE IX.\nDes Menteurs.\nIL n'est homme à qui il siese si "
+    },
+    {
+     "id": "1 2 11",
+     "label": "LIVRE PREMIER. CHAPITRE X.",
+     "words": 725,
+     "heading_words": 2,
+     "begins": "CHAPITRE X.\nDu parler prompt ou tardif.\nONC ne furent à tous"
+    },
+    {
+     "id": "1 2 12",
+     "label": "LIVRE PREMIER. CHAPITRE XI.",
+     "words": 616,
+     "heading_words": 2,
+     "begins": "CHAPITRE XI.\nDes prognostications.\nQUANT aux oracles, il est"
+    },
+    {
+     "id": "1 2 13",
+     "label": "LIVRE PREMIER. CHAPITRE XII.",
+     "words": 452,
+     "heading_words": 2,
+     "begins": "CHAPITRE XII.\nDe la Constance.\nLA loy de la resolution et de"
+    },
+    {
+     "id": "1 2 14",
+     "label": "LIVRE PREMIER. CHAPITRE XIII.",
+     "words": 349,
+     "heading_words": 2,
+     "begins": "CHAPITRE XIII.\nCeremonie de l'entreveuë des roys.\nIL n'est s"
+    },
+    {
+     "id": "1 2 15",
+     "label": "LIVRE PREMIER. CHAPITRE XIV.",
+     "words": 4964,
+     "heading_words": 2,
+     "begins": "CHAPITRE XIV.\nQue le goust des biens et des maux depend en b"
+    },
+    {
+     "id": "1 2 16",
+     "label": "LIVRE PREMIER. CHAPITRE XV.",
+     "words": 410,
+     "heading_words": 2,
+     "begins": "CHAPITRE XV.\nOn est puny pour s'opiniastrer à une place sans"
+    },
+    {
+     "id": "1 2 17",
+     "label": "LIVRE PREMIER. CHAPITRE XVI.",
+     "words": 485,
+     "heading_words": 2,
+     "begins": "CHAPITRE XVI.\nDe la punition de la couardise.\nJ'OUY autrefoi"
+    },
+    {
+     "id": "1 2 18",
+     "label": "LIVRE PREMIER. CHAPITRE XVII.",
+     "words": 639,
+     "heading_words": 2,
+     "begins": "CHAPITRE XVII.\nUn traict de quelques ambassadeurs.\nJ'OBSERVE"
+    },
+    {
+     "id": "1 2 19",
+     "label": "LIVRE PREMIER. CHAPITRE XVIII.",
+     "words": 501,
+     "heading_words": 2,
+     "begins": "CHAPITRE XVIII.\nDe la Peur.\nOBSTUPUI, steteruntque comae, et"
+    },
+    {
+     "id": "1 2 20",
+     "label": "LIVRE PREMIER. CHAPITRE XIX.",
+     "words": 823,
+     "heading_words": 2,
+     "begins": "CHAPITRE XIX.\nQu'il ne faut juger de nostre heur qu'aprés la"
+    },
+    {
+     "id": "1 2 21",
+     "label": "LIVRE PREMIER. CHAPITRE XX.",
+     "words": 4036,
+     "heading_words": 2,
+     "begins": "CHAPITRE XX.\nQue philosopher, c'est apprendre à mourir.\nCICE"
+    },
+    {
+     "id": "1 2 22",
+     "label": "LIVRE PREMIER. CHAPITRE XXI.",
+     "words": 1836,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXI.\nDe la force de l'imagination.\nFORTIS imaginati"
+    },
+    {
+     "id": "1 2 23",
+     "label": "LIVRE PREMIER. CHAPITRE XXII.",
+     "words": 242,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXII.\nLe profit de l'un est dommage de l'autre.\nDEM"
+    },
+    {
+     "id": "1 2 24",
+     "label": "LIVRE PREMIER. CHAPITRE XXIII.",
+     "words": 4059,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXIII.\nDe la coustume, et de ne changer aisément un"
+    },
+    {
+     "id": "1 2 25",
+     "label": "LIVRE PREMIER. CHAPITRE XXIIII.",
+     "words": 3623,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXIIII.\nDivers evenemens de mesme conseil.\nJAQUES A"
+    },
+    {
+     "id": "1 2 26",
+     "label": "LIVRE PREMIER. CHAPITRE XXV.",
+     "words": 2876,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXV.\nDu Pedantisme.\nJE me suis souvent despité en m"
+    },
+    {
+     "id": "1 2 27",
+     "label": "LIVRE PREMIER. CHAPITRE XXVI.",
+     "words": 9039,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXVI.\nDe l'Institution des enfans. A Madame Diane d"
+    },
+    {
+     "id": "1 2 28",
+     "label": "LIVRE PREMIER. CHAPITRE XXVII.",
+     "words": 1368,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXVII.\nC'est folie de rapporter le vray et le faux "
+    },
+    {
+     "id": "1 2 29",
+     "label": "LIVRE PREMIER. CHAPITRE XXVIII.",
+     "words": 3383,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXVIII.\nDe l'Amitié.\nCONSIDERANT la conduite de la "
+    },
+    {
+     "id": "1 2 30",
+     "label": "LIVRE PREMIER. CHAPITRE XXIX.",
+     "words": 3573,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXIX.\nVingt et neuf sonnets d'Estienne de la Boetie"
+    },
+    {
+     "id": "1 2 31",
+     "label": "LIVRE PREMIER. CHAPITRE XXX.",
+     "words": 1349,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXX.\nDe la Moderation.\nCOMME si nous avions l'attou"
+    },
+    {
+     "id": "1 2 32",
+     "label": "LIVRE PREMIER. CHAPITRE XXXI.",
+     "words": 4752,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXI.\nDes Cannibales.\nQUAND le roy Pyrrhus passa en"
+    },
+    {
+     "id": "1 2 33",
+     "label": "LIVRE PREMIER. CHAPITRE XXXII.",
+     "words": 597,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXII.\nQu'il faut sobrement se mesler de jug$des\nor"
+    },
+    {
+     "id": "1 2 34",
+     "label": "LIVRE PREMIER. CHAPITRE XXXIII.",
+     "words": 626,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXIII.\nDe fuir les voluptez au pris de la vie.\nJ'A"
+    },
+    {
+     "id": "1 2 35",
+     "label": "LIVRE PREMIER. CHAPITRE XXXIIII.",
+     "words": 847,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXIIII.\nLa fortune se rencontre souvent au train d"
+    },
+    {
+     "id": "1 2 36",
+     "label": "LIVRE PREMIER. CHAPITRE XXXV.",
+     "words": 283,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXV.\nD'un defaut de nos polices.\nFEU mon pere, hom"
+    },
+    {
+     "id": "1 2 37",
+     "label": "LIVRE PREMIER. CHAPITRE XXXVI.",
+     "words": 822,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXVI.\nDe l'usage de se vestir.\nOU que je vueille d"
+    },
+    {
+     "id": "1 2 38",
+     "label": "LIVRE PREMIER. CHAPITRE XXXVII.",
+     "words": 577,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXVII.\nDu Jeune Caton.\nJE n'ay point cette erreur "
+    },
+    {
+     "id": "1 2 39",
+     "label": "LIVRE PREMIER. CHAPITRE XXXVIII.",
+     "words": 845,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXVIII.\nComme nous pleurons et rions d'une mesme c"
+    },
+    {
+     "id": "1 2 40",
+     "label": "LIVRE PREMIER. CHAPITRE XXXIX.",
+     "words": 3373,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXIX.\nDe la Solitude.\nLAISSONS à part ceste longue"
+    },
+    {
+     "id": "1 2 41",
+     "label": "LIVRE PREMIER. CHAPITRE XL.",
+     "words": 1530,
+     "heading_words": 2,
+     "begins": "CHAPITRE XL.\nConsideration sur Ciceron.\nENCOR' un traict à l"
+    },
+    {
+     "id": "1 2 42",
+     "label": "LIVRE PREMIER. CHAPITRE XLI.",
+     "words": 655,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLI.\nDe ne communiquer sa gloire.\nDE toutes les res"
+    },
+    {
+     "id": "1 2 43",
+     "label": "LIVRE PREMIER. CHAPITRE XLII.",
+     "words": 2972,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLII.\nDe l'inequalité qui est entre nous.\nPLUTARQUE"
+    },
+    {
+     "id": "1 2 44",
+     "label": "LIVRE PREMIER. CHAPITRE XLIII.",
+     "words": 699,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLIII.\nDes Loix somptuaires.\nLA façon dequoy nos lo"
+    },
+    {
+     "id": "1 2 45",
+     "label": "LIVRE PREMIER. CHAPITRE XLIIII.",
+     "words": 833,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLIIII.\nDu Dormir.\nLA raison nous ordonne bien d'al"
+    },
+    {
+     "id": "1 2 46",
+     "label": "LIVRE PREMIER. CHAPITRE XLV.",
+     "words": 465,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLV.\nDe la Bataille de Dreux.\nIL y eut tout plein d"
+    },
+    {
+     "id": "1 2 47",
+     "label": "LIVRE PREMIER. CHAPITRE XLVI.",
+     "words": 1582,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLVI.\nDes Noms.\nQUELQUE diversité d'herbes qu'il y "
+    },
+    {
+     "id": "1 2 48",
+     "label": "LIVRE PREMIER. CHAPITRE XLVII.",
+     "words": 2100,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLVII.\nDe l'Incertitude de nostre jugement.\nC'EST b"
+    },
+    {
+     "id": "1 2 49",
+     "label": "LIVRE PREMIER. CHAPITRE XLVIII.",
+     "words": 1540,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLVIII.\nDes Destriers.\nME voicy devenu grammairien,"
+    },
+    {
+     "id": "1 2 50",
+     "label": "LIVRE PREMIER. CHAPITRE XLIX.",
+     "words": 1395,
+     "heading_words": 2,
+     "begins": "CHAPITRE XLIX.\nDes Coustumes anciennes.\nJ'EXCUSEROIS volonti"
+    },
+    {
+     "id": "1 2 51",
+     "label": "LIVRE PREMIER. CHAPITRE L.",
+     "words": 657,
+     "heading_words": 2,
+     "begins": "CHAPITRE L.\nDe Democritus et Heraclitus.\nLE jugement est un "
+    },
+    {
+     "id": "1 2 52",
+     "label": "LIVRE PREMIER. CHAPITRE LI.",
+     "words": 1019,
+     "heading_words": 2,
+     "begins": "CHAPITRE LI.\nDe la Vanité des paroles.\nUN rhetoricien du tem"
+    },
+    {
+     "id": "1 2 53",
+     "label": "LIVRE PREMIER. CHAPITRE LII.",
+     "words": 293,
+     "heading_words": 2,
+     "begins": "CHAPITRE LII.\nDe la Parsimonie des anciens.\nATTILIUS Regulus"
+    },
+    {
+     "id": "1 2 54",
+     "label": "LIVRE PREMIER. CHAPITRE LIII.",
+     "words": 368,
+     "heading_words": 2,
+     "begins": "CHAPITRE LIII.\nD'un Mot de Caesar.\nSI nous nous amusions par"
+    },
+    {
+     "id": "1 2 55",
+     "label": "LIVRE PREMIER. CHAPITRE LIIII.",
+     "words": 892,
+     "heading_words": 2,
+     "begins": "CHAPITRE LIIII.\nDes Vaines Subtilitez.\nIL est de ces subtili"
+    },
+    {
+     "id": "1 2 56",
+     "label": "LIVRE PREMIER. CHAPITRE LV.",
+     "words": 493,
+     "heading_words": 2,
+     "begins": "CHAPITRE LV.\nDes Senteurs.\nIL se dict d'aucuns, comme d'Alex"
+    },
+    {
+     "id": "1 2 57",
+     "label": "LIVRE PREMIER. CHAPITRE LVI.",
+     "words": 1894,
+     "heading_words": 2,
+     "begins": "CHAPITRE LVI.\nDes Prieres.\nJE propose icy des fantasies info"
+    },
+    {
+     "id": "1 2 58",
+     "label": "LIVRE PREMIER. CHAPITRE LVII.",
+     "words": 943,
+     "heading_words": 2,
+     "begins": "CHAPITRE LVII.\nDe l'Aage.\nJE ne puis recevoir la façon dequo"
+    },
+    {
+     "id": "1 3 2",
+     "label": "LIVRE SECOND. CHAPITRE PREMIER.",
+     "words": 2058,
+     "heading_words": 2,
+     "begins": "CHAPITRE PREMIER.\nDe I'Inconstance de nos actions.\nCEUX qui "
+    },
+    {
+     "id": "1 3 3",
+     "label": "LIVRE SECOND. CHAPITRE II.",
+     "words": 1745,
+     "heading_words": 2,
+     "begins": "CHAPITRE II.\nDe l'Yvrongnerie.\nLE monde n'est que varieté et"
+    },
+    {
+     "id": "1 3 4",
+     "label": "LIVRE SECOND. CHAPITRE III.",
+     "words": 3249,
+     "heading_words": 2,
+     "begins": "CHAPITRE III.\nCoustume de l'isle de Cea.\nSI philosopher c'es"
+    },
+    {
+     "id": "1 3 5",
+     "label": "LIVRE SECOND. CHAPITRE IV.",
+     "words": 842,
+     "heading_words": 2,
+     "begins": "CHAPITRE IV.\nA demain les affaires.\nJE donne avec grande rai"
+    },
+    {
+     "id": "1 3 6",
+     "label": "LIVRE SECOND. CHAPITRE V.",
+     "words": 1038,
+     "heading_words": 2,
+     "begins": "CHAPITRE V.\nDe la Conscience.\nVOYAGEANT un jour, mon frere s"
+    },
+    {
+     "id": "1 3 7",
+     "label": "LIVRE SECOND. CHAPITRE VI.",
+     "words": 2921,
+     "heading_words": 2,
+     "begins": "CHAPITRE VI.\nDe l'Exercitation.\nIL est mal aisé que le disco"
+    },
+    {
+     "id": "1 3 8",
+     "label": "LIVRE SECOND. CHAPITRE VII.",
+     "words": 1452,
+     "heading_words": 2,
+     "begins": "CHAPITRE VII.\nDes Recompenses d'honneur.\nCEUX qui escrivent "
+    },
+    {
+     "id": "1 3 9",
+     "label": "LIVRE SECOND. CHAPITRE VIII.",
+     "words": 5867,
+     "heading_words": 2,
+     "begins": "CHAPITRE VIII.\nDe l'Affection des peres aux enfans.\nA MADAME"
+    },
+    {
+     "id": "1 3 10",
+     "label": "LIVRE SECOND. CHAPITRE IX.",
+     "words": 1108,
+     "heading_words": 2,
+     "begins": "CHAPITRE IX.\nDes Armes des Parthes.\nC'EST une façon vitieuse"
+    },
+    {
+     "id": "1 3 11",
+     "label": "LIVRE SECOND. CHAPITRE X.",
+     "words": 5326,
+     "heading_words": 2,
+     "begins": "CHAPITRE X.\nDes Livres.\nJE ne fay point de doute qu'il ne m'"
+    },
+    {
+     "id": "1 3 12",
+     "label": "LIVRE SECOND. CHAPITRE XI.",
+     "words": 4654,
+     "heading_words": 2,
+     "begins": "CHAPITRE XI.\nDe la Cruauté.\nIL me semble que la vertu est ch"
+    },
+    {
+     "id": "1 3 13",
+     "label": "LIVRE SECOND. CHAPITRE XII.",
+     "words": 52610,
+     "heading_words": 2,
+     "begins": "CHAPITRE XII.\nApologie de Raimond Sebond.\nC'EST, à la verité"
+    },
+    {
+     "id": "1 3 14",
+     "label": "LIVRE SECOND. CHAPITRE XIII.",
+     "words": 1814,
+     "heading_words": 2,
+     "begins": "CHAPITRE XIII.\nDe juger de la mort d'autruy.\nQUAND nous juge"
+    },
+    {
+     "id": "1 3 15",
+     "label": "LIVRE SECOND. CHAPITRE XIV.",
+     "words": 331,
+     "heading_words": 2,
+     "begins": "CHAPITRE XIV.\nComme nostre esprit s'empesche soy-mesmes.\nC'E"
+    },
+    {
+     "id": "1 3 16",
+     "label": "LIVRE SECOND. CHAPITRE XV.",
+     "words": 1231,
+     "heading_words": 2,
+     "begins": "CHAPITRE XV.\nQue nostre desir s'accroit par la malaisance.\nI"
+    },
+    {
+     "id": "1 3 17",
+     "label": "LIVRE SECOND. CHAPITRE XVI.",
+     "words": 3844,
+     "heading_words": 2,
+     "begins": "CHAPITRE XVI.\nDe la Gloire.\nIL y a le nom et la chose: le no"
+    },
+    {
+     "id": "1 3 18",
+     "label": "LIVRE SECOND. CHAPITRE XVII.",
+     "words": 9618,
+     "heading_words": 2,
+     "begins": "CHAPITRE XVII.\nDe la Praesumption.\nIL y a une autre sorte de"
+    },
+    {
+     "id": "1 3 19",
+     "label": "LIVRE SECOND. CHAPITRE XVIII.",
+     "words": 1201,
+     "heading_words": 2,
+     "begins": "CHAPITRE XVIII.\nDu Dementir.\nVOIRE mais, on me dira que ce d"
+    },
+    {
+     "id": "1 3 20",
+     "label": "LIVRE SECOND. CHAPITRE XIX",
+     "words": 1607,
+     "heading_words": 2,
+     "begins": "CHAPITRE XIX\nDe la Liberté de conscience.\nIL est ordinaire d"
+    },
+    {
+     "id": "1 3 21",
+     "label": "LIVRE SECOND. CHAPITRE XX.",
+     "words": 745,
+     "heading_words": 2,
+     "begins": "CHAPITRE XX.\nNous ne goustons rien de pur.\nLA foiblesse de n"
+    },
+    {
+     "id": "1 3 22",
+     "label": "LIVRE SECOND. CHAPITRE XXI.",
+     "words": 278,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXI.\nContre la Faineantise.\nL'EMPEREUR Vespasien, e"
+    },
+    {
+     "id": "1 3 23",
+     "label": "LIVRE SECOND. CHAPITRE XXII.",
+     "words": 331,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXII.\nDes Postes.\nJE n'ay pas esté des plus foibles"
+    },
+    {
+     "id": "1 3 24",
+     "label": "LIVRE SECOND. CHAPITRE XXIII.",
+     "words": 1150,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXIII.\nDes mauvais moyens employez à bonne fin.\nIL "
+    },
+    {
+     "id": "1 3 25",
+     "label": "LIVRE SECOND. CHAPITRE XXIIII.",
+     "words": 358,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXIIII.\nDe la Grandeur romaine.\nJE ne veus dire qu'"
+    },
+    {
+     "id": "1 3 26",
+     "label": "LIVRE SECOND. CHAPITRE XXV.",
+     "words": 785,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXV.\nDe ne contrefaire le malade.\nIL y a un epigram"
+    },
+    {
+     "id": "1 3 27",
+     "label": "LIVRE SECOND. CHAPITRE XXVI.",
+     "words": 297,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXVI.\nDes Pouces.\nTACITUS recite que, parmy certain"
+    },
+    {
+     "id": "1 3 28",
+     "label": "LIVRE SECOND. CHAPITRE XXVII.",
+     "words": 2215,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXVII.\nCouardise mere de la cruauté.\nJ'AY souvent o"
+    },
+    {
+     "id": "1 3 29",
+     "label": "LIVRE SECOND. CHAPITRE XXVIII.",
+     "words": 419,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXVIII.\nToutes choses ont leur saison.\nCEUX qui app"
+    },
+    {
+     "id": "1 3 30",
+     "label": "LIVRE SECOND. CHAPITRE XXIX.",
+     "words": 1988,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXIX.\nDe la Vertu.\nJE trouve par experience qu'il y"
+    },
+    {
+     "id": "1 3 31",
+     "label": "LIVRE SECOND. CHAPITRE XXX.",
+     "words": 434,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXX.\nD'un Enfant monstrueux.\nCE conte s'en ira tout"
+    },
+    {
+     "id": "1 3 32",
+     "label": "LIVRE SECOND. CHAPITRE XXXI.",
+     "words": 2654,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXI.\nDe la Colere.\nPLUTARQUE est admirable par tou"
+    },
+    {
+     "id": "1 3 33",
+     "label": "LIVRE SECOND. CHAPITRE XXXII.",
+     "words": 2402,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXII.\nDefence de Seneque et de Plutarque.\nLA famil"
+    },
+    {
+     "id": "1 3 34",
+     "label": "LIVRE SECOND. CHAPITRE XXXIII",
+     "words": 2362,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXIII\nL'Histoire de Spurina.\nLA philosophie ne pen"
+    },
+    {
+     "id": "1 3 35",
+     "label": "LIVRE SECOND. CHAPITRE XXXIIII.",
+     "words": 3204,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXIIII.\nObservations sur les moyens de faire la gu"
+    },
+    {
+     "id": "1 3 36",
+     "label": "LIVRE SECOND. CHAPITRE XXXV.",
+     "words": 3094,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXV.\nDe Trois Bonnes Femmes.\nIL n'en est pas à dou"
+    },
+    {
+     "id": "1 3 37",
+     "label": "LIVRE SECOND. CHAPITRE XXXVI.",
+     "words": 1913,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXVI.\nDes plus excellens hommes.\nSI on me demandoi"
+    },
+    {
+     "id": "1 3 38",
+     "label": "LIVRE SECOND. CHAPITRE XXXVII.",
+     "words": 10709,
+     "heading_words": 2,
+     "begins": "CHAPITRE XXXVII.\nDe la Ressemblance des enfans aux peres.\nCE"
+    },
+    {
+     "id": "1 4 2",
+     "label": "LIVRE TROISIESME CHAPITRE PREMIER.",
+     "words": 4376,
+     "heading_words": 2,
+     "begins": "CHAPITRE PREMIER.\nDe l'Utile et de l'Honneste.\nPERSONNE n'es"
+    },
+    {
+     "id": "1 4 3",
+     "label": "LIVRE TROISIESME CHAPITRE II.",
+     "words": 4093,
+     "heading_words": 2,
+     "begins": "CHAPITRE II.\nDu Repentir.\nLES autres forment l'homme: je le "
+    },
+    {
+     "id": "1 4 4",
+     "label": "LIVRE TROISIESME CHAPITRE III.",
+     "words": 3864,
+     "heading_words": 2,
+     "begins": "CHAPITRE III.\nDe trois commerces.\nIL ne faut pas se clouër s"
+    },
+    {
+     "id": "1 4 5",
+     "label": "LIVRE TROISIESME CHAPITRE IV.",
+     "words": 2745,
+     "heading_words": 2,
+     "begins": "CHAPITRE IV.\nDe la Diversion.\nJAY autresfois esté emploié à "
+    },
+    {
+     "id": "1 4 6",
+     "label": "LIVRE TROISIESME CHAPITRE V.",
+     "words": 16335,
+     "heading_words": 2,
+     "begins": "CHAPITRE V.\nSur des vers de Virgile.\nAmesure que les penseme"
+    },
+    {
+     "id": "1 4 7",
+     "label": "LIVRE TROISIESME CHAPITRE VI.",
+     "words": 5912,
+     "heading_words": 2,
+     "begins": "CHAPITRE VI.\nDes Coches.\nIL est bien aisé à verifier que les"
+    },
+    {
+     "id": "1 4 8",
+     "label": "LIVRE TROISIESME CHAPITRE VII.",
+     "words": 1592,
+     "heading_words": 2,
+     "begins": "CHAPITRE VII.\nDe l'Incommodité de la grandeur.\nPUISQUE nous "
+    },
+    {
+     "id": "1 4 9",
+     "label": "LIVRE TROISIESME CHAPITRE VIII.",
+     "words": 7179,
+     "heading_words": 2,
+     "begins": "CHAPITRE VIII.\nDe l'Art de conferer.\nC'EST un usage de nostr"
+    },
+    {
+     "id": "1 4 10",
+     "label": "LIVRE TROISIESME CHAPITRE IX.",
+     "words": 17286,
+     "heading_words": 2,
+     "begins": "CHAPITRE IX.\nDe la Vanité.\nIL n'en est à l'avanture aucune p"
+    },
+    {
+     "id": "1 4 11",
+     "label": "LIVRE TROISIESME CHAPITRE X",
+     "words": 6785,
+     "heading_words": 2,
+     "begins": "CHAPITRE X\nDe mesnager sa volonté.\nAU pris du commun des hom"
+    },
+    {
+     "id": "1 4 12",
+     "label": "LIVRE TROISIESME CHAPITRE XI",
+     "words": 3731,
+     "heading_words": 2,
+     "begins": "CHAPITRE XI\nDes Boyteux.\nIL y a deux ou trois ans qu'on acou"
+    },
+    {
+     "id": "1 4 13",
+     "label": "LIVRE TROISIESME CHAPITRE XII.",
+     "words": 7106,
+     "heading_words": 2,
+     "begins": "CHAPITRE XII.\nDe la Phisionomie.\nQUASI toutes les opinions q"
+    },
+    {
+     "id": "1 4 14",
+     "label": "LIVRE TROISIESME CHAPITRE XIII",
+     "words": 17122,
+     "heading_words": 2,
+     "begins": "CHAPITRE XIII\nDe l'Experience.\nIL n'est desir plus naturel q"
+    }
+   ]
+  },
+  "bordeaux": {
+   "database": "https://artflsrv04.uchicago.edu/philologic5/montessaisvilley/",
+   "dbname": "L'Exemplaire de Bordeaux",
+   "year": 1588,
+   "spelling": "editorial (Villey-Saulnier): old spelling kept, u/v and i/j regularised, accents added ('dès l'entrée')",
+   "books": [
+    "Livre 1",
+    "Livre 2",
+    "Livre 3"
+   ],
+   "printed_headings_counted": false,
+   "texts": 108,
+   "words": 409262,
+   "heading_words": 0,
+   "spelling_evidence": {
+    "vn": 0,
+    "un": 3814,
+    "ie": 0,
+    "je": 2770,
+    "auoir": 0,
+    "avoir": 722,
+    "&": 0
+   },
+   "items": [
+    {
+     "id": "1 3",
+     "label": "preliminary (Au lecteur)",
+     "words": 237,
+     "heading_words": 0,
+     "begins": "Au Lecteur\nC'est icy un livre de bonne foy, lecteur. Il t'ad"
+    },
+    {
+     "id": "1 3 2",
+     "label": "Livre 1 Chapitre 01",
+     "words": 1396,
+     "heading_words": 0,
+     "begins": "Par Divers Moyens On Arrive à Pareille Fin\nLa plus commune f"
+    },
+    {
+     "id": "1 3 3",
+     "label": "Livre 1 Chapitre 02",
+     "words": 1007,
+     "heading_words": 0,
+     "begins": "De la Tristesse\nJe suis des plus exempts de cette passion,\ne"
+    },
+    {
+     "id": "1 3 4",
+     "label": "Livre 1 Chapitre 03",
+     "words": 2535,
+     "heading_words": 0,
+     "begins": "Nos Affections S'emportent au delà de Nous\nCeux qui accusent"
+    },
+    {
+     "id": "1 3 5",
+     "label": "Livre 1 Chapitre 04",
+     "words": 773,
+     "heading_words": 0,
+     "begins": "Comme l'Ame Descharge ses Passions sur des Objects Faux, Qua"
+    },
+    {
+     "id": "1 3 6",
+     "label": "Livre 1 Chapitre 05",
+     "words": 913,
+     "heading_words": 0,
+     "begins": "Si le Chef d'une Place Assiegée Doit Sortir pour Parlementer"
+    },
+    {
+     "id": "1 3 7",
+     "label": "Livre 1 Chapitre 06",
+     "words": 794,
+     "heading_words": 0,
+     "begins": "L'Heure des Parlemens Dangereuse\nToutes-fois je vis\nderniere"
+    },
+    {
+     "id": "1 3 8",
+     "label": "Livre 1 Chapitre 07",
+     "words": 534,
+     "heading_words": 0,
+     "begins": "Que l'Intention Juge nos Actions\nLa mort, dict-on, nous acqu"
+    },
+    {
+     "id": "1 3 9",
+     "label": "Livre 1 Chapitre 08",
+     "words": 330,
+     "heading_words": 0,
+     "begins": "De l'Oisiveté\nComme nous voyons des terres oysives, si elles"
+    },
+    {
+     "id": "1 3 10",
+     "label": "Livre 1 Chapitre 09",
+     "words": 1995,
+     "heading_words": 0,
+     "begins": "Des Menteurs\nIl n'est homme à qui il siese si mal de se mesl"
+    },
+    {
+     "id": "1 3 11",
+     "label": "Livre 1 Chapitre 10",
+     "words": 838,
+     "heading_words": 0,
+     "begins": "Du Parler Prompt ou Tardif\nOnc ne furent à tous, toutes grac"
+    },
+    {
+     "id": "1 3 12",
+     "label": "Livre 1 Chapitre 11",
+     "words": 1257,
+     "heading_words": 0,
+     "begins": "Des Prognostications\nQuant aux oracles, il est certain que b"
+    },
+    {
+     "id": "1 3 13",
+     "label": "Livre 1 Chapitre 12",
+     "words": 864,
+     "heading_words": 0,
+     "begins": "De la Constance\nLa Loy de la resolution et de la constance n"
+    },
+    {
+     "id": "1 3 14",
+     "label": "Livre 1 Chapitre 13",
+     "words": 498,
+     "heading_words": 0,
+     "begins": "Ceremonie de l'Entreveue des Roys\nIl n'est subject si vain, "
+    },
+    {
+     "id": "1 3 15",
+     "label": "Livre 1 Chapitre 14",
+     "words": 7497,
+     "heading_words": 0,
+     "begins": "Que le Goust des Biens et des Maux Depend en Bonne Partie de"
+    },
+    {
+     "id": "1 3 16",
+     "label": "Livre 1 Chapitre 15",
+     "words": 441,
+     "heading_words": 0,
+     "begins": "On Est Puny pour S'opiniastrer à une Place sans Raison\nLa va"
+    },
+    {
+     "id": "1 3 17",
+     "label": "Livre 1 Chapitre 16",
+     "words": 537,
+     "heading_words": 0,
+     "begins": "De la Punition de la Couardise\nJ'ouy autrefois tenir à un Pr"
+    },
+    {
+     "id": "1 3 18",
+     "label": "Livre 1 Chapitre 17",
+     "words": 1107,
+     "heading_words": 0,
+     "begins": "Un Traict de Quelques Ambassadeurs\nJ'observe en mes voyages "
+    },
+    {
+     "id": "1 3 19",
+     "label": "Livre 1 Chapitre 18",
+     "words": 945,
+     "heading_words": 0,
+     "begins": "De la Peur\nObstupui, steteruntque comae, et vox faucibus hae"
+    },
+    {
+     "id": "1 3 20",
+     "label": "Livre 1 Chapitre 19",
+     "words": 915,
+     "heading_words": 0,
+     "begins": "Qu'Il ne Faut Juger de Nostre Heur, Qu'apres la Mort\nScilice"
+    },
+    {
+     "id": "1 3 21",
+     "label": "Livre 1 Chapitre 20",
+     "words": 5515,
+     "heading_words": 0,
+     "begins": "Que Philosopher C'Est Apprendre à Mourir\nCiceron dit que\nPhi"
+    },
+    {
+     "id": "1 3 22",
+     "label": "Livre 1 Chapitre 21",
+     "words": 4029,
+     "heading_words": 0,
+     "begins": "De la Force de l'Imagination\nFortis imaginatio generat casum"
+    },
+    {
+     "id": "1 3 23",
+     "label": "Livre 1 Chapitre 22",
+     "words": 239,
+     "heading_words": 0,
+     "begins": "Le Profit de l'Un Est Dommage de l'Autre\nDemades Athenien\nco"
+    },
+    {
+     "id": "1 3 24",
+     "label": "Livre 1 Chapitre 23",
+     "words": 6459,
+     "heading_words": 0,
+     "begins": "De la Coustume et de ne Changer Aisément une Loy Receue\nCelu"
+    },
+    {
+     "id": "1 3 25",
+     "label": "Livre 1 Chapitre 24",
+     "words": 3805,
+     "heading_words": 0,
+     "begins": "Divers Evenemens de Mesme Conseil\nJacques Amiot, grand\nAumos"
+    },
+    {
+     "id": "1 3 26",
+     "label": "Livre 1 Chapitre 25",
+     "words": 4475,
+     "heading_words": 0,
+     "begins": "Du Pedantisme\nJe me suis souvent despité, en mon enfance, de"
+    },
+    {
+     "id": "1 3 27",
+     "label": "Livre 1 Chapitre 26",
+     "words": 12941,
+     "heading_words": 0,
+     "begins": "De l'Institution des Enfans\nA Madame Diane de Foix, Contesse"
+    },
+    {
+     "id": "1 3 28",
+     "label": "Livre 1 Chapitre 27",
+     "words": 1477,
+     "heading_words": 0,
+     "begins": "C'Est Folie de Rapporter le Vray et le Faux? a Nostre\nSuffis"
+    },
+    {
+     "id": "1 3 29",
+     "label": "Livre 1 Chapitre 28",
+     "words": 4681,
+     "heading_words": 0,
+     "begins": "De l'Amitié\nConsidérant la conduite de la besongne d'un pein"
+    },
+    {
+     "id": "1 3 30",
+     "label": "Livre 1 Chapitre 29",
+     "words": 295,
+     "heading_words": 0,
+     "begins": "Vingt et Neuf Sonnets d'Estienne de La Boetie\nA Madame de\nGr"
+    },
+    {
+     "id": "1 3 31",
+     "label": "Livre 1 Chapitre 30",
+     "words": 1900,
+     "heading_words": 0,
+     "begins": "De la Moderation\nComme si nous avions l'attouchement infect,"
+    },
+    {
+     "id": "1 3 32",
+     "label": "Livre 1 Chapitre 31",
+     "words": 5334,
+     "heading_words": 0,
+     "begins": "Des Cannibales\nQuand le Roy Pyrrhus passa en Italie, apres\nq"
+    },
+    {
+     "id": "1 3 33",
+     "label": "Livre 1 Chapitre 32",
+     "words": 750,
+     "heading_words": 0,
+     "begins": "Qu'Il Faut Sobrement Se Mesler de Juger des Ordonnances\nDivi"
+    },
+    {
+     "id": "1 3 34",
+     "label": "Livre 1 Chapitre 33",
+     "words": 621,
+     "heading_words": 0,
+     "begins": "De Fuir les Voluptez au Pris de la Vie\nJ'avois bien veu\nconv"
+    },
+    {
+     "id": "1 3 35",
+     "label": "Livre 1 Chapitre 34",
+     "words": 1075,
+     "heading_words": 0,
+     "begins": "La Fortune Se Rencontre Souvent au Train de la Raison\nL'inco"
+    },
+    {
+     "id": "1 3 36",
+     "label": "Livre 1 Chapitre 35",
+     "words": 441,
+     "heading_words": 0,
+     "begins": "D'un Defaut de nos Polices\nFeu mon pere, homme, pour n'estre"
+    },
+    {
+     "id": "1 3 37",
+     "label": "Livre 1 Chapitre 36",
+     "words": 1219,
+     "heading_words": 0,
+     "begins": "De l'Usage de Se Vestir.\nOu que je vueille donner, il me fau"
+    },
+    {
+     "id": "1 3 38",
+     "label": "Livre 1 Chapitre 37",
+     "words": 1351,
+     "heading_words": 0,
+     "begins": "Du Jeune Caton\nJe n'ay point cette erreur commune de juger d"
+    },
+    {
+     "id": "1 3 39",
+     "label": "Livre 1 Chapitre 38",
+     "words": 1007,
+     "heading_words": 0,
+     "begins": "Comme Nous Pleurons et Rions d'une Mesme Chose\nQuand nous\nre"
+    },
+    {
+     "id": "1 3 40",
+     "label": "Livre 1 Chapitre 39",
+     "words": 4020,
+     "heading_words": 0,
+     "begins": "De la Solitude\nLaissons à part cette longue comparaison de l"
+    },
+    {
+     "id": "1 3 41",
+     "label": "Livre 1 Chapitre 40",
+     "words": 1955,
+     "heading_words": 0,
+     "begins": "Consideration sur Cicéron\nEncor'un traict à la comparaison d"
+    },
+    {
+     "id": "1 3 42",
+     "label": "Livre 1 Chapitre 41",
+     "words": 855,
+     "heading_words": 0,
+     "begins": "De ne Communiquer sa Gloire\nDe toutes les resveries du monde"
+    },
+    {
+     "id": "1 3 43",
+     "label": "Livre 1 Chapitre 42",
+     "words": 3126,
+     "heading_words": 0,
+     "begins": "De l'Inequalité Qui Est entre Nous\nPlutarque dit en quelque\n"
+    },
+    {
+     "id": "1 3 44",
+     "label": "Livre 1 Chapitre 43",
+     "words": 813,
+     "heading_words": 0,
+     "begins": "Des Loix Somptuaires\nLa façon dequoy nos loix essayent à reg"
+    },
+    {
+     "id": "1 3 45",
+     "label": "Livre 1 Chapitre 44",
+     "words": 863,
+     "heading_words": 0,
+     "begins": "Du Dormir\nLa raison nous ordonne bien d'aller tousjours mesm"
+    },
+    {
+     "id": "1 3 46",
+     "label": "Livre 1 Chapitre 45",
+     "words": 464,
+     "heading_words": 0,
+     "begins": "De la Bataille de Dreux\nIl y eut tout plein de rares acciden"
+    },
+    {
+     "id": "1 3 47",
+     "label": "Livre 1 Chapitre 46",
+     "words": 1811,
+     "heading_words": 0,
+     "begins": "Des Noms\nQuelque diversité d'herbes qu'il y ait, tout s'enve"
+    },
+    {
+     "id": "1 3 48",
+     "label": "Livre 1 Chapitre 47",
+     "words": 2284,
+     "heading_words": 0,
+     "begins": "De l'Incertitude de Nostre Jugement\nC'est bien ce que dict c"
+    },
+    {
+     "id": "1 3 49",
+     "label": "Livre 1 Chapitre 48",
+     "words": 2899,
+     "heading_words": 0,
+     "begins": "Des Destries\nMe voicy devenu Grammairien, moy qui n'apprins\n"
+    },
+    {
+     "id": "1 3 50",
+     "label": "Livre 1 Chapitre 49",
+     "words": 1466,
+     "heading_words": 0,
+     "begins": "Des Coustumes Anciennes\nJ'excuserois volontiers en nostre pe"
+    },
+    {
+     "id": "1 3 51",
+     "label": "Livre 1 Chapitre 50",
+     "words": 1243,
+     "heading_words": 0,
+     "begins": "De Democritus et Heraclitus\nLe jugement est un util à tous\ns"
+    },
+    {
+     "id": "1 3 52",
+     "label": "Livre 1 Chapitre 51",
+     "words": 1151,
+     "heading_words": 0,
+     "begins": "De la Vanité des Paroles\nUn Rhetoricien du temps passé disoi"
+    },
+    {
+     "id": "1 3 53",
+     "label": "Livre 1 Chapitre 52",
+     "words": 290,
+     "heading_words": 0,
+     "begins": "De la Parsimonie des Anciens\nAttilius Regulus, general de\nl'"
+    },
+    {
+     "id": "1 3 54",
+     "label": "Livre 1 Chapitre 53",
+     "words": 330,
+     "heading_words": 0,
+     "begins": "D'un Mot de Caesar\nSi nous nous amusions par fois à nous\ncon"
+    },
+    {
+     "id": "1 3 55",
+     "label": "Livre 1 Chapitre 54",
+     "words": 1167,
+     "heading_words": 0,
+     "begins": "Des Vaines Subtilitez\nIl est de ces subtilitez frivoles et v"
+    },
+    {
+     "id": "1 3 56",
+     "label": "Livre 1 Chapitre 55",
+     "words": 679,
+     "heading_words": 0,
+     "begins": "Des Senteurs\nIl se dict d'aucuns, comme d'Alexandre le grand"
+    },
+    {
+     "id": "1 3 57",
+     "label": "Livre 1 Chapitre 56",
+     "words": 3227,
+     "heading_words": 0,
+     "begins": "Des Prières\nJe propose des fantasies informes et irresolues,"
+    },
+    {
+     "id": "1 3 58",
+     "label": "Livre 1 Chapitre 57",
+     "words": 985,
+     "heading_words": 0,
+     "begins": "De l'Aage\nJe ne puis recevoir la façon dequoy nous establiss"
+    },
+    {
+     "id": "1 4 2",
+     "label": "Livre 2 Chapitre 01",
+     "words": 2428,
+     "heading_words": 0,
+     "begins": "De l'Inconstance de nos Actions\nCeux qui s'exercent à\ncontre"
+    },
+    {
+     "id": "1 4 3",
+     "label": "Livre 2 Chapitre 02",
+     "words": 3237,
+     "heading_words": 0,
+     "begins": "De l'Yvrongnerie\nLe monde n'est que varieté et dissemblance."
+    },
+    {
+     "id": "1 4 4",
+     "label": "Livre 2 Chapitre 03",
+     "words": 5050,
+     "heading_words": 0,
+     "begins": "Coustume de l'Isle de Cea\nSi philosopher c'est douter, comme"
+    },
+    {
+     "id": "1 4 5",
+     "label": "Livre 2 Chapitre 04",
+     "words": 821,
+     "heading_words": 0,
+     "begins": "A Demain les Affaires\nJe donne avec raison, ce me semble, la"
+    },
+    {
+     "id": "1 4 6",
+     "label": "Livre 2 Chapitre 05",
+     "words": 1324,
+     "heading_words": 0,
+     "begins": "De la Conscience\nVoyageant un jour, mon frere sieur de la Br"
+    },
+    {
+     "id": "1 4 7",
+     "label": "Livre 2 Chapitre 06",
+     "words": 4141,
+     "heading_words": 0,
+     "begins": "De l'Exercitation\nIl est malaisé que le discours et l'instru"
+    },
+    {
+     "id": "1 4 8",
+     "label": "Livre 2 Chapitre 07",
+     "words": 1408,
+     "heading_words": 0,
+     "begins": "Des Récompenses d'Honneur\nCeux qui escrivent la vie d'August"
+    },
+    {
+     "id": "1 4 9",
+     "label": "Livre 2 Chapitre 08",
+     "words": 7797,
+     "heading_words": 0,
+     "begins": "De l'Affection des Pères aux Enfans\nA Madame d'Estissac.\nMad"
+    },
+    {
+     "id": "1 4 10",
+     "label": "Livre 2 Chapitre 09",
+     "words": 1057,
+     "heading_words": 0,
+     "begins": "Des Armes des Parthes\nC'est une façon vitieuse de la nobless"
+    },
+    {
+     "id": "1 4 11",
+     "label": "Livre 2 Chapitre 10",
+     "words": 5403,
+     "heading_words": 0,
+     "begins": "Des Livres\nJe ne fay point de doute qu'il ne m'advienne souv"
+    },
+    {
+     "id": "1 4 12",
+     "label": "Livre 2 Chapitre 11",
+     "words": 5541,
+     "heading_words": 0,
+     "begins": "De la Cruauté\nIl me semble que la vertu est chose autre et p"
+    },
+    {
+     "id": "1 4 13",
+     "label": "Livre 2 Chapitre 12",
+     "words": 65327,
+     "heading_words": 0,
+     "begins": "Apologie de Raimond Sebond\nC'est, à la verité, une tres-util"
+    },
+    {
+     "id": "1 4 14",
+     "label": "Livre 2 Chapitre 13",
+     "words": 2133,
+     "heading_words": 0,
+     "begins": "De Juger de la Mort d'Autruy\nQuand nous jugeons de l'asseura"
+    },
+    {
+     "id": "1 4 15",
+     "label": "Livre 2 Chapitre 14",
+     "words": 311,
+     "heading_words": 0,
+     "begins": "Comme Nostre Esprit S'empesche Soy-mesmes\nC'est une plaisant"
+    },
+    {
+     "id": "1 4 16",
+     "label": "Livre 2 Chapitre 15",
+     "words": 1911,
+     "heading_words": 0,
+     "begins": "Que Nostre Desir S'accroit par la Malaisance\nIl n'y a raison"
+    },
+    {
+     "id": "1 4 17",
+     "label": "Livre 2 Chapitre 16",
+     "words": 4809,
+     "heading_words": 0,
+     "begins": "De la Gloire\nIl y a le nom et la chose: le nom, c'est une vo"
+    },
+    {
+     "id": "1 4 18",
+     "label": "Livre 2 Chapitre 17",
+     "words": 12110,
+     "heading_words": 0,
+     "begins": "De la Praesumption\nIl y a une autre sorte de gloire, qui est"
+    },
+    {
+     "id": "1 4 19",
+     "label": "Livre 2 Chapitre 18",
+     "words": 1647,
+     "heading_words": 0,
+     "begins": "Du Démentir\nVoire mais on me dira que ce dessein de se servi"
+    },
+    {
+     "id": "1 4 20",
+     "label": "Livre 2 Chapitre 19",
+     "words": 1645,
+     "heading_words": 0,
+     "begins": "De la Liberté de Conscience\nIl est ordinaire de voir les bon"
+    },
+    {
+     "id": "1 4 21",
+     "label": "Livre 2 Chapitre 20",
+     "words": 1042,
+     "heading_words": 0,
+     "begins": "Nous ne Goustons Rien de Pur\nLa foiblesse de nostre conditio"
+    },
+    {
+     "id": "1 4 22",
+     "label": "Livre 2 Chapitre 21",
+     "words": 1314,
+     "heading_words": 0,
+     "begins": "Contre la Faineantise\nL'Empereur Vespasien, estant malade de"
+    },
+    {
+     "id": "1 4 23",
+     "label": "Livre 2 Chapitre 22",
+     "words": 450,
+     "heading_words": 0,
+     "begins": "Des Postes\nJe n'ay pas esté des plus foibles en cet exercice"
+    },
+    {
+     "id": "1 4 24",
+     "label": "Livre 2 Chapitre 23",
+     "words": 1139,
+     "heading_words": 0,
+     "begins": "Des Mauvais Moyens Employez à Bonne Fin\nIl se trouve une\nmer"
+    },
+    {
+     "id": "1 4 25",
+     "label": "Livre 2 Chapitre 24",
+     "words": 604,
+     "heading_words": 0,
+     "begins": "De la Grandeur Romaine\nJe ne veus dire qu'un mot de cet argu"
+    },
+    {
+     "id": "1 4 26",
+     "label": "Livre 2 Chapitre 25",
+     "words": 843,
+     "heading_words": 0,
+     "begins": "De ne Contrefaire le Malade\nIl y a un epigramme en Martial, "
+    },
+    {
+     "id": "1 4 27",
+     "label": "Livre 2 Chapitre 26",
+     "words": 299,
+     "heading_words": 0,
+     "begins": "Des Pouces\nTacitus recite que, parmy certains Roys barbares,"
+    },
+    {
+     "id": "1 4 28",
+     "label": "Livre 2 Chapitre 27",
+     "words": 3607,
+     "heading_words": 0,
+     "begins": "Couardise Mere de la Cruauté\nJ'ay souvent ouy dire que la\nco"
+    },
+    {
+     "id": "1 4 29",
+     "label": "Livre 2 Chapitre 28",
+     "words": 685,
+     "heading_words": 0,
+     "begins": "Toutes Choses Ont Leur Saison\nCeux qui apparient Caton le\nce"
+    },
+    {
+     "id": "1 4 30",
+     "label": "Livre 2 Chapitre 29",
+     "words": 2860,
+     "heading_words": 0,
+     "begins": "De la Vertu\nJe trouve par experience qu'il y a bien à dire e"
+    },
+    {
+     "id": "1 4 31",
+     "label": "Livre 2 Chapitre 30",
+     "words": 569,
+     "heading_words": 0,
+     "begins": "D'un Enfant Monstrueux\nCe conte s'en ira tout simple, car je"
+    },
+    {
+     "id": "1 4 32",
+     "label": "Livre 2 Chapitre 31",
+     "words": 2693,
+     "heading_words": 0,
+     "begins": "De la Colere\nPlutarque est admirable par tout, mais principa"
+    },
+    {
+     "id": "1 4 33",
+     "label": "Livre 2 Chapitre 32",
+     "words": 2596,
+     "heading_words": 0,
+     "begins": "Defence de Seneque et de Plutarque\nLa familiarité que j'ay a"
+    },
+    {
+     "id": "1 4 34",
+     "label": "Livre 2 Chapitre 33",
+     "words": 2963,
+     "heading_words": 0,
+     "begins": "L'Histoire de Spurina\nLa philosophie ne pense pas avoir mal\n"
+    },
+    {
+     "id": "1 4 35",
+     "label": "Livre 2 Chapitre 34",
+     "words": 3317,
+     "heading_words": 0,
+     "begins": "Observations sur les Moyens de Faire la Guerre de Julius Cae"
+    },
+    {
+     "id": "1 4 36",
+     "label": "Livre 2 Chapitre 35",
+     "words": 3134,
+     "heading_words": 0,
+     "begins": "De Trois Bonnes Femmes\nIl n'en est pas à douzaines, comme\nch"
+    },
+    {
+     "id": "1 4 37",
+     "label": "Livre 2 Chapitre 36",
+     "words": 2380,
+     "heading_words": 0,
+     "begins": "Des Plus Excellens Hommes\nSi on me demandoit le chois de tou"
+    },
+    {
+     "id": "1 4 38",
+     "label": "Livre 2 Chapitre 37",
+     "words": 11720,
+     "heading_words": 0,
+     "begins": "De la Ressemblance des Enfans aux Peres\nCe fagotage de tant "
+    },
+    {
+     "id": "1 5 2",
+     "label": "Livre 3 Chapitre 01",
+     "words": 5753,
+     "heading_words": 0,
+     "begins": "De l'Utile et de l'Honneste\nPersonne n'est exempt de dire de"
+    },
+    {
+     "id": "1 5 3",
+     "label": "Livre 3 Chapitre 02",
+     "words": 5647,
+     "heading_words": 0,
+     "begins": "Du Repentir\nLes autres forment l'homme; je le recite et en\nr"
+    },
+    {
+     "id": "1 5 4",
+     "label": "Livre 3 Chapitre 03",
+     "words": 4712,
+     "heading_words": 0,
+     "begins": "De Trois Commerces\nIl ne faut pas se clouer si fort à ses\nhu"
+    },
+    {
+     "id": "1 5 5",
+     "label": "Livre 3 Chapitre 04",
+     "words": 3728,
+     "heading_words": 0,
+     "begins": "De la Diversion\nJ'ay autresfois esté emploié à consoler une "
+    },
+    {
+     "id": "1 5 6",
+     "label": "Livre 3 Chapitre 05",
+     "words": 21124,
+     "heading_words": 0,
+     "begins": "Sur des Vers de Virgile\nA mesure que les pensemens utiles so"
+    },
+    {
+     "id": "1 5 7",
+     "label": "Livre 3 Chapitre 06",
+     "words": 7002,
+     "heading_words": 0,
+     "begins": "Des Coches\nIl est bien aisé à verifier que les grands autheu"
+    },
+    {
+     "id": "1 5 8",
+     "label": "Livre 3 Chapitre 07",
+     "words": 1906,
+     "heading_words": 0,
+     "begins": "De l'Incommodité de la Grandeur\nPuisque nous ne la pouvons\na"
+    },
+    {
+     "id": "1 5 9",
+     "label": "Livre 3 Chapitre 08",
+     "words": 9129,
+     "heading_words": 0,
+     "begins": "De l'Art de Conferer\nC'est un usage de nostre justice, d'en\n"
+    },
+    {
+     "id": "1 5 10",
+     "label": "Livre 3 Chapitre 09",
+     "words": 21886,
+     "heading_words": 0,
+     "begins": "De la Vanité\nIl n'en est à l'avanture aucune plus expresse q"
+    },
+    {
+     "id": "1 5 11",
+     "label": "Livre 3 Chapitre 10",
+     "words": 8729,
+     "heading_words": 0,
+     "begins": "De Mesnager sa Volonté\nAu pris du commun des hommes, peu de\n"
+    },
+    {
+     "id": "1 5 12",
+     "label": "Livre 3 Chapitre 11",
+     "words": 4146,
+     "heading_words": 0,
+     "begins": "Des Boyteux\nIl y a deux ou trois ans qu'on acoursit l'an de "
+    },
+    {
+     "id": "1 5 13",
+     "label": "Livre 3 Chapitre 12",
+     "words": 10822,
+     "heading_words": 0,
+     "begins": "De la Phisionomie\nQuasi toutes les opinions que nous avons s"
+    },
+    {
+     "id": "1 5 14",
+     "label": "Livre 3 Chapitre 13",
+     "words": 21708,
+     "heading_words": 0,
+     "begins": "De l'Experience\nIl n'est desir plus naturel que le desir de\n"
+    }
+   ]
+  }
+ },
+ "totals": {
+  "texts": 311,
+  "words": 918433,
+  "words_without_printed_headings": 918027
+ }
+}
