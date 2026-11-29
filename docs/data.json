@@ -7,7 +7,7 @@
    "data": "CC0-1.0",
    "code": "MIT"
   },
-  "version": "1.4.0",
+  "version": "1.5.0",
   "released": "2026-11-29",
   "updated": "2026-11-29",
   "data_commit": {
@@ -585,7 +585,7 @@
    "median_texts": "40",
    "updated_long": "29 November 2026",
    "updated_iso": "2026-11-29",
-   "version": "1.4.0",
+   "version": "1.5.0",
    "data_commit_short": "cb3ff76",
    "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/cb3ff76fc9e6660a0b5c490430bdda60040bc822",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
@@ -603,7 +603,7 @@
    "citation_author_affiliation": "University of St Andrews",
    "citation_author_year": "Godbarge, Clément (2026).",
    "citation_title": "Renascor: An open catalogue of digital editions of Renaissance-era written documents",
-   "citation_tail": "(Version 1.4.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23345610",
+   "citation_tail": "(Version 1.5.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23345610",
    "status_active": "229 resources.",
    "status_archived": "126 resources.",
    "status_discontinued": "7 resources.",
