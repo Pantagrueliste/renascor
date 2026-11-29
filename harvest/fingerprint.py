@@ -51,10 +51,6 @@ def fingerprint(raw: str) -> tuple[int, int, list[int]]:
     return len(ws), exact, sorted(hs)
 
 
-def _key(f: str) -> str:
-    return os.path.basename(f or "").split(".")[0].lower()
-
-
 def _work(task):
     doc, coll, fn, src = task
     try:
@@ -68,15 +64,58 @@ def _work(task):
         return doc, coll, fn, f"error {e}", 0, 0, []
 
 
+UNRESOLVED: list = []  # (collection, filename) of corpus texts whose raw file was not found: left out of the index
+
+
+def rebuild_paths() -> dict:
+    """Raw-file paths recorded by RQ's rebuild databases, for corpus rows whose own path is empty."""
+    out = {}
+    for db in sorted(glob.glob(RQ + "/data/processed/rebuild_*.sqlite")):
+        try:
+            con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+            for c, f, p in con.execute("SELECT collection, filename, path FROM texts WHERE path IS NOT NULL AND path <> ''"):
+                out.setdefault((c, f), p)
+        except sqlite3.Error:
+            continue
+    return out
+
+
+TEXT_EXTS = (".txt", ".xml", ".html", ".htm", ".tei", ".md", ".vrt", ".lem", ".conllu", ".json", ".psd")
+SKIP_EXTS = (".jpg", ".gif", ".png", ".pdf", ".zip", ".gz", ".jsonl", ".tsv", ".sqlite", ".log")
+
+
+def _stem(f: str) -> str:
+    """The whole file name, lower-cased, without a known text extension (never cut at an inner dot)."""
+    b = os.path.basename(f or "").lower()
+    for e in TEXT_EXTS:
+        if b.endswith(e):
+            return b[: -len(e)]
+    return b
+
+
+def _norm(x: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (x or "").lower())
+
+
 def tasks():
+    """Raw text of every in-scope corpus row, resolved without guessing (rules of 29 Nov 2026).
+
+    1. Harvested rows (Renascor_*) are skipped: index_add_harvests.py adds them from their own staging files.
+    2. A staging record is used only for its own (collection, filename).
+    3. A path recorded in the snapshot or in RQ's rebuild databases is used as is.
+    4. Otherwise a raw file with the same whole name (known text extension aside); when several files share
+       it, the one whose path ends with the recorded path, else the row is left unresolved (UNRESOLVED).
+    The previous rule (first dot, first candidate, any collection's staging record of the same file name)
+    fingerprinted thousands of rows with another text.
+    """
     con = sqlite3.connect(f"file:{FROZEN}?mode=ro", uri=True)
-    rows = con.execute("SELECT collection, filename, path FROM texts WHERE in_core=1 AND is_dup=0").fetchall()
+    rows = [r for r in con.execute("SELECT collection, filename, path FROM texts WHERE in_core=1 AND is_dup=0")
+            if not r[0].startswith("Renascor_")]
     want = {(c, f) for c, f, _ in rows}
-    wantf = collections.defaultdict(set)
+    by_name = collections.defaultdict(set)
     for c, f, _ in rows:
-        wantf[f].add(c)
+        by_name[f].add(c)
     done = set()
-    # staging records first (exact (collection, filename) or filename match)
     for p in glob.glob(RQ + "/data/raw/**/*.jsonl", recursive=True):
         if any(t in p for t in SKIP_TAGS):
             continue
@@ -85,30 +124,55 @@ def tasks():
                 r = json.loads(line)
             except Exception:  # noqa: BLE001
                 continue
-            if not isinstance(r, dict) or "filename" not in r or not r.get("raw"):
+            if not isinstance(r, dict) or not r.get("raw") or "filename" not in r:
                 continue
-            fn = r["filename"]
-            cs = [r.get("collection")] if (r.get("collection"), fn) in want else sorted(wantf.get(fn, ()))
-            for c in cs:
-                if (c, fn) not in done:
-                    done.add((c, fn))
-                    yield (c, fn, ("stage", r["raw"]))
+            key = (r.get("collection"), r["filename"])
+            if key not in want:
+                # a staging file of the collection's own raw folder, under a sub-collection name
+                folder = _norm(os.path.basename(os.path.dirname(p)))
+                owners = [c for c in by_name.get(r["filename"], ()) if _norm(c) == folder]
+                if len(owners) == 1:
+                    key = (owners[0], r["filename"])
+            if key in want and key not in done:
+                done.add(key)
+                yield (key[0], key[1], ("stage", r["raw"]))
     files = collections.defaultdict(list)
     for root, _, fs in os.walk(RQ + "/data/raw"):
         if any(t in root for t in SKIP_TAGS):
             continue
         for f in fs:
-            if not f.endswith((".jpg", ".gif", ".png", ".pdf", ".zip", ".gz", ".jsonl", ".tsv")):
-                files[_key(f)].append(os.path.join(root, f))
+            if f.startswith(".") or f.lower().endswith(SKIP_EXTS):
+                continue
+            files[_stem(f)].append(os.path.join(root, f))
+    paths = rebuild_paths()
     for c, f, p in rows:
         if (c, f) in done:
             continue
-        cands = files.get(_key(f)) or files.get(_key(p)) or []
-        # prefer the candidate whose path ends like the recorded path
-        best = [x for x in cands if p and x.endswith(p)] or cands[:1]
-        for x in best[:1]:
+        p = p or paths.get((c, f), "")
+        tries = [p] if os.path.isabs(p) else [os.path.join(RQ, p), os.path.join(RQ, "data", "raw", p)] if p else []
+        exact = next((x for x in tries if os.path.isfile(x) and not os.path.basename(x).startswith(".")), "")
+        if exact:
             done.add((c, f))
-            yield (c, f, ("file", x))
+            yield (c, f, ("file", exact))
+            continue
+        cands = (files.get(_stem(f), []) if _stem(f) else []) or (files.get(_stem(p), []) if _stem(p) else [])
+        hint = {_norm(p.split("/")[0]) if "/" in p else "", _norm(c)} - {""}
+
+        def in_folder(x):  # in the recorded folder, or in a folder named after the collection
+            return (p and x.endswith(p)) or bool(hint & {_norm(d) for d in os.path.relpath(x, RQ + "/data/raw").split(os.sep)[:-1]})
+        if len(cands) > 1:
+            cands = [x for x in cands if in_folder(x)]
+        if not cands:
+            # last resort: the name shortened at its last dots (TCP 'A00001.P5' -> 'A00001'), in the collection's folder only
+            stem = _stem(f)
+            while "." in stem and not cands:
+                stem = stem.rsplit(".", 1)[0]
+                cands = [x for x in files.get(stem, []) if in_folder(x)]
+        if len(cands) != 1:
+            UNRESOLVED.append((c, f))
+            continue
+        done.add((c, f))
+        yield (c, f, ("file", cands[0]))
 
 
 def schema(con):
@@ -132,6 +196,9 @@ def index_rq(out):
                 con.commit()
                 print(k, flush=True)
     con.commit()
+    if UNRESOLVED:
+        json.dump(sorted(UNRESOLVED), open(out + ".unresolved.json", "w"), indent=0)
+        print("unresolved (raw file not found, not indexed):", len(UNRESOLVED), "->", out + ".unresolved.json", flush=True)
     con.execute("CREATE INDEX IF NOT EXISTS sh_h ON sh(h)")
     con.execute("CREATE INDEX IF NOT EXISTS docs_exact ON docs(exact)")
     con.commit()
