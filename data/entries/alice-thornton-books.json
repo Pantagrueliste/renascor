@@ -1,23 +1,27 @@
 {
-  "title": "Alice Thornton's Books",
-  "url": "https://thornton.kdl.kcl.ac.uk/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "17th century",
-  "region": "England",
-  "notes": "an edition of the four autobiographical books written by Alice Thornton, a Yorkshire gentlewoman, in the second half of the seventeenth century biographical britain women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+ "title": "Alice Thornton's Books",
+ "url": "https://thornton.kdl.kcl.ac.uk/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "17th century",
+ "region": "England",
+ "notes": "TEI digital edition of the four autobiographical books of Alice Thornton of Yorkshire (c. 1640-1668), published by King's Digital Lab with the project's own person and place authority files. Openly available on GitHub (CC BY-NC-ND 4.0 per the site footer). Harvested into the Renascor Corpus: 4 texts, 274,638 words in the 1450-1700 window.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+ "words": 274638,
+ "texts": 4,
+ "corpus_statistics": {
+  "snapshot": "v2026.11b",
   "words": 274638,
-  "texts": 4,
-  "corpus_statistics": {
-    "snapshot": "v2026.11b",
-    "words": 274638,
-    "texts": 4
-  },
-  "count_basis": "rq-retained-rows",
-  "license": "Not stated"
+  "texts": 4
+ },
+ "count_basis": "rq-retained-rows",
+ "license": "CC-BY-NC-ND-4.0",
+ "document_types": [
+  "manuscript"
+ ],
+ "license_note": "Stated in the site footer of thornton.kdl.kcl.ac.uk; the GitHub repository carries no LICENSE file."
 }

@@ -1,16 +1,19 @@
 {
-  "title": "Cause Papers in the Church Courts of the diocese of York",
-  "url": "https://www.dhi.ac.uk/causepapers/",
-  "languages": [
-    "English",
-    "Latin"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "14th-19th century (in-window core)",
-  "region": "England",
-  "notes": "a searchable catalogue and scanned images of more than 14,000 cause papers relating to cases heard in the Church Courts of the diocese of York britain courts local government voxpop Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "Cause Papers in the Church Courts of the diocese of York",
+ "url": "https://www.dhi.ac.uk/causepapers/",
+ "languages": [
+  "English",
+  "Latin"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "14th-19th century (in-window core)",
+ "region": "England",
+ "notes": "Searchable catalogue and scanned images of over 14,000 cause papers from the church courts of the diocese of York (Digital Humanities Institute). The DHI site blocks automated access; a mirror exists in the Connected Histories project.",
+ "license": "Not stated",
+ "document_types": [
+  "manuscript"
+ ]
 }

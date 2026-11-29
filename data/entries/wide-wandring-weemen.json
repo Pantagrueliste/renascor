@@ -1,15 +1,18 @@
 {
-  "title": "Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630",
-  "url": "https://travellers.thedevroom.co.uk/#",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "1558-1630",
-  "region": "Europe",
-  "notes": "database that aims to collate all documented instances of travel to Europe by English women during the late sixteenth and early seventeenth centuries europe travel women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630",
+ "url": "https://travellers.thedevroom.co.uk/#",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "1558-1630",
+ "region": "Europe",
+ "notes": "Wide Wandring Weemen: a database collating documented travels to Europe by English women, 1558-1630, drawn from letters and diaries. Offers a single GeoJSON dump of all traveller records at /data; machine-readable.",
+ "license": "Not stated",
+ "document_types": [
+  "manuscript"
+ ]
 }

@@ -1,23 +1,26 @@
 {
-  "title": "The Poly-Olbion Project",
-  "url": "http://poly-olbion.exeter.ac.uk/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "1577 and 1673 editions",
-  "region": "England",
-  "notes": "Poly-Olbion is an expansive poetic journey through the landscape, history, traditions and customs of early modern England and Wales. britain place poetry Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+ "title": "The Poly-Olbion Project",
+ "url": "http://poly-olbion.exeter.ac.uk/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "1577 and 1673 editions",
+ "region": "England",
+ "notes": "Poly-Olbion of Michael Drayton (1577 and 1673 printed editions, University of Exeter), a WordPress edition with a REST API but no TEI. Harvested into the Renascor Corpus: 30 texts, 142,903 words.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+ "words": 142903,
+ "texts": 30,
+ "corpus_statistics": {
+  "snapshot": "v2026.11b",
   "words": 142903,
-  "texts": 30,
-  "corpus_statistics": {
-    "snapshot": "v2026.11b",
-    "words": 142903,
-    "texts": 30
-  },
-  "count_basis": "rq-retained-rows",
-  "license": "Not stated"
+  "texts": 30
+ },
+ "count_basis": "rq-retained-rows",
+ "license": "Not stated",
+ "document_types": [
+  "print"
+ ]
 }

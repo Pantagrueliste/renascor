@@ -1,15 +1,18 @@
 {
-  "title": "The Court of Chivalry 1634-1640",
-  "url": "https://www.british-history.ac.uk/no-series/court-of-chivalry",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "1634-1640",
-  "region": "England",
-  "notes": "records of the Court of Chivalry during its heyday between 1634 and 1640, covering a wide variety of topics relating to the social, political and cultural history of the period britain courts government Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "The Court of Chivalry 1634-1640",
+ "url": "https://www.british-history.ac.uk/no-series/court-of-chivalry",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "1634-1640",
+ "region": "England",
+ "notes": "Records of the Court of Chivalry at its heyday, 1634-1640, published by the Institute of Historical Research as part of British History Online (underlying source: Harley MS 4300). Static HTML pages; no bulk download.",
+ "license": "Not stated",
+ "document_types": [
+  "manuscript"
+ ]
 }

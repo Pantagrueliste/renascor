@@ -1,20 +1,23 @@
 {
-  "title": "Annotated Books Online",
-  "url": "https://www.annotatedbooksonline.com/",
-  "languages": [
-    "English",
-    "French",
-    "German",
-    "Italian",
-    "Latin",
-    "Dutch"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "16th-17th century",
-  "region": "Europe",
-  "notes": "a digital archive of early modern annotated books and virtual research environment for scholars of historical reading practices. books print Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "Annotated Books Online",
+ "url": "https://www.annotatedbooksonline.com/",
+ "languages": [
+  "English",
+  "French",
+  "German",
+  "Italian",
+  "Latin",
+  "Dutch"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "16th-17th century",
+ "region": "Europe",
+ "notes": "Digital library of annotated early modern printed books, with a virtual research environment for studying historical reading practices. Browsing is behind an automated-access challenge, so texts are not machine-harvestable.",
+ "license": "Not stated",
+ "document_types": [
+  "print"
+ ]
 }

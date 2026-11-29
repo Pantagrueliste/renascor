@@ -1,15 +1,18 @@
 {
-  "title": "Intoxicants and Early Modernity, England 1580-1740",
-  "url": "https://www.dhi.ac.uk/intoxicants/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "1580-1700 (core)",
-  "region": "England",
-  "notes": "Intoxicants and Early Modernity explores the period between the introduction of tobacco in the 1570s and the ‘Gin Craze’ of the early eighteenth century. consumption material culture Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "Intoxicants and Early Modernity, England 1580-1740",
+ "url": "https://www.dhi.ac.uk/intoxicants/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "1580-1700 (core)",
+ "region": "England",
+ "notes": "Research project on intoxicants in early modern England (tobacco from the 1570s to the Gin Craze), hosted by the Digital Humanities Institute, which blocks automated access. Essays and source editions as web pages.",
+ "license": "Not stated",
+ "document_types": [
+  "print"
+ ]
 }

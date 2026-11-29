@@ -1,15 +1,18 @@
 {
-  "title": "The Travel Journal of Dr Martin Lister (1639-1712)",
-  "url": "http://lister.history.ox.ac.uk/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "1639-1700",
-  "region": "England",
-  "notes": "Lister's journal of his three years studying medicine in France, enhanced by information about people and places he visited learning medicine travel Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "The Travel Journal of Dr Martin Lister (1639-1712)",
+ "url": "http://lister.history.ox.ac.uk/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "1639-1700",
+ "region": "England",
+ "notes": "The travel journal of Dr Martin Lister (1639-1712), his three years studying medicine in France with people and places annotated (Oxford). The original listing pages return 404 after a site restructure; no verified endpoint.",
+ "license": "Not stated",
+ "document_types": [
+  "manuscript"
+ ]
 }

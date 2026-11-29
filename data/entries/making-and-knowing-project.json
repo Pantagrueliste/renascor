@@ -1,15 +1,18 @@
 {
-  "title": "The Making and Knowing Project",
-  "url": "http://www.makingandknowing.org",
-  "languages": [
-    "French"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "16th-17th century",
-  "region": "France",
-  "notes": "Reconstructing the 16th-century workshop of BNF MS FR 640 at Columbia University material culture work Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "The Making and Knowing Project",
+ "url": "http://www.makingandknowing.org",
+ "languages": [
+  "French"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "16th-17th century",
+ "region": "France",
+ "notes": "Columbia University edition reconstructing the workshop behind BnF MS FR 640 (16th-17th century), published as TEI XML in the cu-mkp GitHub organisation (edition, fieldnotes and manuscript data). Fully machine-readable.",
+ "license": "Not stated",
+ "document_types": [
+  "manuscript"
+ ]
 }

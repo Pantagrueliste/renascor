@@ -1,15 +1,19 @@
 {
-  "title": "Mary Wroth's Poetry: An Electronic Edition",
-  "url": "http://wroth.latrobe.edu.au/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "c. 1620",
-  "region": "England",
-  "notes": "Electronic edition of Mary Wroth's poetry. poetry women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "Mary Wroth's Poetry: An Electronic Edition",
+ "url": "http://wroth.latrobe.edu.au/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "c. 1620",
+ "region": "England",
+ "notes": "Electronic edition of Mary Wroth's poetry (c. 1620), from the manuscript and the 1621 printed pamphlet. Static HTML pages (all-poems.html); crawlable but no bulk export.",
+ "license": "Not stated",
+ "document_types": [
+  "manuscript",
+  "print"
+ ]
 }

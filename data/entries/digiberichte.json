@@ -1,15 +1,18 @@
 {
-  "title": "digiberichte.de",
-  "url": "https://digiberichte.de/",
-  "languages": [
-    "German"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "16th-17th century (core)",
-  "region": "German-speaking Europe",
-  "notes": "Digitized travel accounts of late medieval and early modern Europe europe travel Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "digiberichte.de",
+ "url": "https://digiberichte.de/",
+ "languages": [
+  "German"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "16th-17th century (core)",
+ "region": "German-speaking Europe",
+ "notes": "Digitized travel accounts (Digiberichte) of late medieval and early modern Europe, mostly printed books, published by the Göttingen Academy with an open JSON REST API (FastAPI). Machine-readable via the documented endpoints.",
+ "license": "Not stated",
+ "document_types": [
+  "print"
+ ]
 }

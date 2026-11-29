@@ -1,15 +1,18 @@
 {
-  "title": "Early Print",
-  "url": "https://earlyprint.org/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "16th-17th century",
-  "region": "England",
-  "notes": "developing a digital library of English books published before 1700 and a range of tools for computational exploration and analysis. books print Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "Early Print",
+ "url": "https://earlyprint.org/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "16th-17th century",
+ "region": "England",
+ "notes": "Early English Books Online / ECCO Text Creation Partnership: the TCP SGML/XML text corpora of books printed before 1700 (and 18th-century ECCO), published as git repositories on Bitbucket. Fully machine-readable by cloning the repos.",
+ "license": "Not stated",
+ "document_types": [
+  "print"
+ ]
 }

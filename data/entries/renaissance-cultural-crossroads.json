@@ -1,15 +1,18 @@
 {
-  "title": "Renaissance Cultural Crossroads",
-  "url": "https://www.dhi.ac.uk/rcc/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "16th-17th century",
-  "region": "Europe",
-  "notes": "A list of all translations out of and into all languages printed in England, Scotland, and Ireland before 1641 books language Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "Renaissance Cultural Crossroads",
+ "url": "https://www.dhi.ac.uk/rcc/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "16th-17th century",
+ "region": "Europe",
+ "notes": "Renaissance Cultural Crossroads (DHI): a list of all translations printed in England, Scotland and Ireland before 1641. Web list on a site that blocks automated access; page-crawl only.",
+ "license": "Not stated",
+ "document_types": [
+  "print"
+ ]
 }

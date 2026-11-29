@@ -1,15 +1,18 @@
 {
-  "title": "The Records of London's Livery Companies Online (ROLLCO)",
-  "url": "http://www.londonroll.org/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "15th-17th century",
-  "region": "England",
-  "notes": "website providing records of Apprentices and Freemen in the City of London Livery Companies between 1400 and 1900 urban work Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
-  "license": "Not stated"
+ "title": "The Records of London's Livery Companies Online (ROLLCO)",
+ "url": "http://www.londonroll.org/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "15th-17th century",
+ "region": "England",
+ "notes": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a captcha wall; not machine-harvestable.",
+ "license": "Not stated",
+ "document_types": [
+  "manuscript"
+ ]
 }

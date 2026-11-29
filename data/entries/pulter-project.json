@@ -1,23 +1,27 @@
 {
-  "title": "The Pulter Project: Poet in the Making",
-  "url": "https://pulterproject.northwestern.edu/",
-  "languages": [
-    "English"
-  ],
-  "encoding": "html",
-  "status": "active",
-  "provenance": "discovered",
-  "date_added": "2026-11-28",
-  "period": "1620s-1650s",
-  "region": "England",
-  "notes": "digital edition of the poetry of Hester Pulter, featuring multiple versions and extensive contextualisation manuscript poetry women Freely accessible digital edition/text collection within 1450-1700, listed in the EMR (Early Modern Resources) primary-sources directory.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+ "title": "The Pulter Project: Poet in the Making",
+ "url": "https://pulterproject.northwestern.edu/",
+ "languages": [
+  "English"
+ ],
+ "encoding": "html",
+ "status": "active",
+ "provenance": "discovered",
+ "date_added": "2026-11-28",
+ "period": "1620s-1650s",
+ "region": "England",
+ "notes": "The Pulter Project (Northwestern/Brock): TEI digital edition of the 121 poems of Hester Pulter (1605-1678) from her manuscript, with multiple versions (CC BY-NC-SA 4.0 per the site footer; open on GitHub). Harvested into the Renascor Corpus: 121 texts, 47,503 words (dateless in the headers, counted in-window per the project's documented scope c. 1620s-1650s).\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
+ "words": 47503,
+ "texts": 121,
+ "corpus_statistics": {
+  "snapshot": "v2026.11b",
   "words": 47503,
-  "texts": 121,
-  "corpus_statistics": {
-    "snapshot": "v2026.11b",
-    "words": 47503,
-    "texts": 121
-  },
-  "count_basis": "rq-retained-rows",
-  "license": "Not stated"
+  "texts": 121
+ },
+ "count_basis": "rq-retained-rows",
+ "license": "CC-BY-NC-SA-4.0",
+ "document_types": [
+  "manuscript"
+ ],
+ "license_note": "Stated in the site footer of pulterproject.northwestern.edu; the GitHub repository carries no LICENSE file."
 }
