@@ -5,7 +5,7 @@
     "licence": "CC0-1.0",
     "version": "1.3.0",
     "data_updated": "2026-11-29",
-    "data_commit": "a3f4c6a8a1021b49f58a9dc4b3e0538a5bb91267",
+    "data_commit": "825e10e708ef31cfc42f98bb0d5b2fa09cfc1d75",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11b",
@@ -20,7 +20,7 @@
       "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/rq_statistics.json",
       "database_sha256": "d9da33fcf2036f11b48fb66819cfa120ca83ffb3d568e159d9b1d58a29582fb1"
     },
-    "records": 393,
+    "records": 392,
     "fields": [
       "id",
       "title",
@@ -840,25 +840,6 @@
       ],
       "modernised": true,
       "notes": "Digitised edition of Ludovico Bertonio's Vocabulario de la Lengua Aymara (Juli, 1612), distributed as a StarDict dictionary in the native-dics repository of Amos Batto. The text is not a diplomatic transcription: the orthography was modernised by Radio San Gabriel, and the dictionary was digitised by ILLA-A. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this edition, duplicates included; they may cover only part of it)."
-    },
-    {
-      "id": "bess-of-hardwicks-letters",
-      "title": "Bess of Hardwick's Letters",
-      "url": "https://www.bessofhardwick.org/",
-      "languages": [
-        "English"
-      ],
-      "period": "1550s-1600s",
-      "encoding": "html",
-      "license": "Not stated",
-      "status": "active",
-      "region": "England",
-      "provenance": "discovered",
-      "date_added": "2026-11-28",
-      "document_types": [
-        "manuscript"
-      ],
-      "notes": "Digital edition of the correspondence of Bess of Hardwick (1550s-1600s), one web page per letter. The server returns HTTP 403 to every User-Agent tested (2026-11-28), so the letters are not machine-harvestable without a browser session."
     },
     {
       "id": "bess-of-hardwick-letters",

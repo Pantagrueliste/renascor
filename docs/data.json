@@ -11,8 +11,8 @@
   "released": "2026-11-28",
   "updated": "2026-11-29",
   "data_commit": {
-   "sha": "a3f4c6a8a1021b49f58a9dc4b3e0538a5bb91267",
-   "short": "a3f4c6a"
+   "sha": "825e10e708ef31cfc42f98bb0d5b2fa09cfc1d75",
+   "short": "825e10e"
   },
   "scope": {
    "from": 1450,
@@ -106,15 +106,15 @@
    "notes"
   ],
   "stats": {
-   "editions": 393,
+   "editions": 392,
    "language_labels": 73,
    "languages": 73,
    "pseudo_languages": [],
-   "single_language": 299,
+   "single_language": 298,
    "language_counts": [
     [
      "English",
-     110
+     109
     ],
     [
      "Latin",
@@ -413,13 +413,13 @@
    "median_texts": 40,
    "period": {
     "numeric": 373,
-    "in_words": 20,
+    "in_words": 19,
     "missing": 0
    },
    "figures": {
     "rq": 325,
     "other": 28,
-    "none": 40,
+    "none": 39,
     "other_titles": [
      "1641 Depositions (Trinity College Dublin)",
      "A Digital Anthology of Early Modern English Drama (EMED), Folger Shakespeare Library",
@@ -454,7 +454,6 @@
      "Adams Family Papers: An Electronic Archive",
      "Annotated Books Online",
      "Art of Travel, 1500-1850",
-     "Bess of Hardwick's Letters",
      "Bibliothèque Bleue Online",
      "The Bodin Project",
      "The Breadalbane Collection",
@@ -532,7 +531,7 @@
     }
    ],
    "status": {
-    "active": 265,
+    "active": 264,
     "archived": 121,
     "discontinued": 7
    },
@@ -540,7 +539,7 @@
     "tei": 170,
     "xml": 17,
     "json": 6,
-    "html": 157,
+    "html": 156,
     "wikitext": 9,
     "plain-text": 13,
     "markdown": 1,
@@ -557,12 +556,12 @@
     "other": 12
    },
    "provenance": {
-    "discovered": 205,
+    "discovered": 204,
     "submitted": 188
    },
    "with_last_modified": 65,
    "with_data_url": 231,
-   "with_region": 207,
+   "with_region": 206,
    "with_countries": 138
   },
   "corpus_statistics": {
@@ -617,8 +616,8 @@
    "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/period_word_counts.json"
   },
   "display": {
-   "editions": "393",
-   "editions_label": "393 resources",
+   "editions": "392",
+   "editions_label": "392 resources",
    "languages": "73",
    "language_labels": "73",
    "texts": "311,346",
@@ -629,25 +628,25 @@
    "corpus_words_compact": "2.23 billion",
    "with_words": "335",
    "with_words_editions": "335 resources",
-   "without_words": "58",
+   "without_words": "57",
    "figures_rq": "325",
-   "discovered": "205",
-   "discovered_sentence": "205 of the 393 records were proposed this way",
-   "single_language": "299",
+   "discovered": "204",
+   "discovered_sentence": "204 of the 392 records were proposed this way",
+   "single_language": "298",
    "median_words": "182,943",
    "median_texts": "40",
    "updated_long": "29 November 2026",
    "updated_iso": "2026-11-29",
    "version": "1.3.0",
-   "data_commit_short": "a3f4c6a",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/a3f4c6a8a1021b49f58a9dc4b3e0538a5bb91267",
+   "data_commit_short": "825e10e",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/825e10e708ef31cfc42f98bb0d5b2fa09cfc1d75",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11b",
    "snapshot_frozen_long": "28 November 2026",
    "snapshot_month": "November 2026",
-   "figures_other_sentence": "For 28 resources the counts come from other sources: 1641 Depositions, A Digital Anthology of Early Modern English Drama, Briefwisseling van Constantijn Huygens 1607-1687, Latin Texts of Early Modern Europe, Cause Papers in the Church Courts of the diocese of York, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, digiberichte.de, Digital Corpus of Moses Zacuto's Correspondence, Digital Quaker Collection, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, DutchDraCor, Traduction de l'Énéide par Octovien de Saint-Gelais, Letters of Philip II, King of Spain, 1592-1597, La Mer des histoires, The Power of Petitioning in 17th-Century England, Primeros Libros, Projet Gordes: digital edition of the correspondence received by Bertrand de Simiane, baron de Gordes, Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock, Sefaria, TEI-XML transcriptions of 318 early modern play editions, The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles, Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630, Witches of Lorraine and York's Archbishops Registers. 40 resources have no word or text count.",
+   "figures_other_sentence": "For 28 resources the counts come from other sources: 1641 Depositions, A Digital Anthology of Early Modern English Drama, Briefwisseling van Constantijn Huygens 1607-1687, Latin Texts of Early Modern Europe, Cause Papers in the Church Courts of the diocese of York, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, digiberichte.de, Digital Corpus of Moses Zacuto's Correspondence, Digital Quaker Collection, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, DutchDraCor, Traduction de l'Énéide par Octovien de Saint-Gelais, Letters of Philip II, King of Spain, 1592-1597, La Mer des histoires, The Power of Petitioning in 17th-Century England, Primeros Libros, Projet Gordes: digital edition of the correspondence received by Bertrand de Simiane, baron de Gordes, Rostocker Matrikelportal: database edition of the matriculation of students at the University of Rostock, Sefaria, TEI-XML transcriptions of 318 early modern play editions, The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles, Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630, Witches of Lorraine and York's Archbishops Registers. 39 resources have no word or text count.",
    "largest_share": "54%",
-   "share_note": "Shares of the 2,476,173,876 words recorded for 335 resources; 58 resources have no word count. Collection totals include overlapping texts.",
+   "share_note": "Shares of the 2,476,173,876 words recorded for 335 resources; 57 resources have no word count. Collection totals include overlapping texts.",
    "with_last_modified": "65 resources",
    "with_data_url": "231 resources",
    "with_countries": "138 resources",
@@ -657,13 +656,13 @@
    "citation_author_year": "Godbarge, Clément (2026).",
    "citation_title": "Renascor: An open catalogue of digital editions of Renaissance-era written documents",
    "citation_tail": "(Version 1.3.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23345610",
-   "status_active": "265 resources.",
+   "status_active": "264 resources.",
    "status_archived": "121 resources.",
    "status_discontinued": "7 resources.",
    "encoding_tei": "170 resources.",
    "encoding_xml": "17 resources.",
    "encoding_json": "6 resources.",
-   "encoding_html": "157 resources.",
+   "encoding_html": "156 resources.",
    "encoding_wikitext": "9 resources.",
    "encoding_plain_text": "13 resources.",
    "encoding_markdown": "1 resource.",
@@ -1965,24 +1964,6 @@
     "texts": 234
    },
    "count_basis": "rq-retained-rows"
-  },
-  {
-   "title": "Bess of Hardwick's Letters",
-   "url": "https://www.bessofhardwick.org/",
-   "languages": [
-    "English"
-   ],
-   "encoding": "html",
-   "status": "active",
-   "provenance": "discovered",
-   "date_added": "2026-11-28",
-   "period": "1550s-1600s",
-   "region": "England",
-   "notes": "Digital edition of the correspondence of Bess of Hardwick (1550s-1600s), one web page per letter. The server returns HTTP 403 to every User-Agent tested (2026-11-28), so the letters are not machine-harvestable without a browser session.",
-   "license": "Not stated",
-   "document_types": [
-    "manuscript"
-   ]
   },
   {
    "title": "BetaMasaheft Geez",
@@ -16881,29 +16862,6 @@
     "undated": 0,
     "estimated_range": null
    }
-  },
-  {
-   "id": "bess-of-hardwicks-letters",
-   "sort_title": "bess of hardwick's letters",
-   "host": "bessofhardwick.org",
-   "url_display": "bessofhardwick.org",
-   "archived_copy": null,
-   "data_display": null,
-   "period": {
-    "raw": "1550s-1600s",
-    "label": "1550s-1600s",
-    "start": null,
-    "end": null,
-    "approx": false,
-    "kind": "text",
-    "note": null,
-    "beyond_scope": false
-   },
-   "size_band": null,
-   "figures": "none",
-   "snapshot": null,
-   "notes_display": "Digital edition of the correspondence of Bess of Hardwick (1550s-1600s), one web page per letter. The server returns HTTP 403 to every User-Agent tested (2026-11-28), so the letters are not machine-harvestable without a browser session.",
-   "period_words": null
   },
   {
    "id": "betamasaheft-geez",
