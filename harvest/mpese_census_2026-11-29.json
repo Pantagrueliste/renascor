@@ -1,0 +1,2814 @@
+{
+ "resource": "mpese",
+ "source": "https://github.com/mpese/data",
+ "commit": "b687d6cd0dcfc4d371046a85fa9b307b41b425a1",
+ "commit_date": "2018-10-08T12:06:06+01:00",
+ "files": 535,
+ "stale_duplicates": [
+  "BaconSpeechJones.xml",
+  "PoorMansPetition1603.xml",
+  "PseudoLennox1638.xml",
+  "TomTellTroth1622.xml"
+ ],
+ "files_without_transcription": 335,
+ "texts_with_transcription": 196,
+ "texts": 189,
+ "words": 461570,
+ "date_range": [
+  1572,
+  1641
+ ],
+ "undated": [
+  [
+   "ArgumentCommonsLiberties.xml",
+   6924
+  ],
+  [
+   "CharacterLadyCarlisleEarlNorthumberland.xml",
+   2772
+  ],
+  [
+   "CokeTreatiseBailMainprise.xml",
+   6917
+  ],
+  [
+   "LetterGentService.xml",
+   296
+  ],
+  [
+   "ProphecyJohnCyprianus.xml",
+   1231
+  ],
+  [
+   "SpelmanDeSepultura.xml",
+   9379
+  ],
+  [
+   "WayDuelsBeforeKing.xml",
+   3474
+  ]
+ ],
+ "outside_1450_1700": [],
+ "texts_by_header_langUsage": {
+  "EN+LA": 91,
+  "EN": 94,
+  "EN+LA+FR": 1,
+  "LA+EN": 2,
+  "none": 1
+ },
+ "words_by_header_langUsage": {
+  "EN+LA": 331098,
+  "EN": 118211,
+  "EN+LA+FR": 8636,
+  "LA+EN": 1668,
+  "none": 1957
+ },
+ "words_in_foreign_by_xml_lang": {
+  "la": 2988,
+  "fr": 135,
+  "fe": 19,
+  "sp": 14
+ },
+ "method": "Counts the transcribed period text in texts/*.xml, following the project's\nown display stylesheet (mpese/app, modules/xsl/corpus-text-html.xsl):\n- only <text> is read; teiHeader and facsimile are ignored;\n- kept: all manuscript text, including manuscript headings (<head>, <title>,\n  <trailer>...), scribal additions <add> of every place (interlinear,\n  marginal, page header), <unclear>, <ex> expansions (letters only, they\n  never split a word), cross-references <ref> and inline <note> (the only\n  five are a period annotator's commentary, transcribed with <ex> and <lb>);\n- dropped: <del> (struck out), <fw> catchwords (repeat the next word),\n  <supplied> (editorial restoration), <figDesc>, and in <choice> the\n  editorial member: <sic> and <abbr> are kept (what the site shows),\n  <corr> and <expan> are dropped;\n- <lb break=\"no\"/> joins the word halves and drops the = or - at the break.\nA file is a text if this leaves at least one word; X.xml is skipped when\nXv1.xml exists (a stale duplicate of the same witness). Date: creation/date/@when\n(not type=\"claimed\"); kept if 1450-1700. Words: [^\\W\\d_]+(?:['’][^\\W\\d_]+)*",
+ "per_text": [
+  {
+   "file": "AbbotJamesNullity1613.xml",
+   "words": 2924,
+   "year": 1613,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 227
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "AccountProceedingsParliament1628.xml",
+   "words": 1112,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "drafted",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AccountSpanishArmado1639.xml",
+   "words": 940,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AdvertisementsLoyalSubject1603v1.xml",
+   "words": 1676,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 11
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AdvertisementsLoyalSubject1603v2.xml",
+   "words": 1738,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AdvicesMotives1639.xml",
+   "words": 2774,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AluredLetterBuckingham1620v1.xml",
+   "words": 3234,
+   "year": 1620,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AluredLetterBuckingham1620v2.xml",
+   "words": 3187,
+   "year": 1620,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AluredLetterBuckingham1620v3.xml",
+   "words": 1646,
+   "year": 1620,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AnswerSlanderElizabethI.xml",
+   "words": 6981,
+   "year": 1600,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ArraignmentCastlehaven1631.xml",
+   "words": 11394,
+   "year": 1631,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 14
+   },
+   "status": [
+    "draft",
+    "spotchecked",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ArticlesAgainstMelvin1628.xml",
+   "words": 538,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ArticlesBritainFrance1624.xml",
+   "words": 1721,
+   "year": 1624,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ArticlesUnionEnglandScotland.xml",
+   "words": 6435,
+   "year": 1604,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "AstonMemorial1624.xml",
+   "words": 1443,
+   "year": 1624,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconLordKeeperArgumentsChancery.xml",
+   "words": 690,
+   "year": 1572,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 7
+   },
+   "status": [
+    "drafted",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconRelationDesperateEstateFrancisSpira.xml",
+   "words": 10820,
+   "year": 1635,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSpeechChancery1617v1.xml",
+   "words": 3878,
+   "year": 1617,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 13
+   },
+   "status": [
+    "draft"
+   ]
+  },
+  {
+   "file": "BaconSpeechDenham1617v1.xml",
+   "words": 713,
+   "year": 1617,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSpeechHutton.xml",
+   "words": 560,
+   "year": 1617,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSpeechJonesv1.xml",
+   "words": 783,
+   "year": 1617,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSpeechJonesv2.xml",
+   "words": 780,
+   "year": 1617,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSpeechSanquhar1612.xml",
+   "words": 1113,
+   "year": 1612,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSpeechTrinityTerm1617.xml",
+   "words": 1333,
+   "year": 1617,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSupplicationLords1621.xml",
+   "words": 1218,
+   "year": 1621,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BaconSuttonCharity.xml",
+   "words": 2458,
+   "year": 1618,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 21
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BerkshirePetition1640v1.xml",
+   "words": 504,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BerkshirePetition1640v2.xml",
+   "words": 477,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BlountMarriageLadyRich1606.xml",
+   "words": 7605,
+   "year": 1606,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BodleyLetterBacon1607.xml",
+   "words": 2832,
+   "year": 1607,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 64
+   },
+   "status": [
+    "draft",
+    "transcript"
+   ]
+  },
+  {
+   "file": "BriefRelationCensureBurtonBastwickPrynne1637.xml",
+   "words": 13203,
+   "year": 1637,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BrownriggConsiderations1640.xml",
+   "words": 1195,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v1.xml",
+   "words": 378,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v2.xml",
+   "words": 364,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v3.xml",
+   "words": 1952,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v4.xml",
+   "words": 2241,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v5.xml",
+   "words": 2198,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v6.xml",
+   "words": 386,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v7.xml",
+   "words": 2162,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BruceSackvilleChallenges1613v8.xml",
+   "words": 2026,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "BrulartLetterFrance1616.xml",
+   "words": 1485,
+   "year": 1616,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CanvasCambridge1626.xml",
+   "words": 4846,
+   "year": 1626,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 14
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CaryPetitionSon1630v1.xml",
+   "words": 239,
+   "year": 1630,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CaryPetitionSon1630v2.xml",
+   "words": 231,
+   "year": 1630,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CatalogueStraffordFriends1641.xml",
+   "words": 252,
+   "year": 1641,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CatholicsLetterJamesI1603v1.xml",
+   "words": 1101,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 21
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CatholicsLetterJamesI1603v2.xml",
+   "words": 1224,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CecilCollectionOfferedJamesCallingParliament1608.xml",
+   "words": 7782,
+   "year": 1608,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 145
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesAnswerCovenanters1639.xml",
+   "words": 1306,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesBuckinghamBerkshireLettersCambridge1626.xml",
+   "words": 960,
+   "year": 1626,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesInstructionsKnighthoodCoronation1630.xml",
+   "words": 864,
+   "year": 1630,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesInstructionsLecturers1629v1.xml",
+   "words": 408,
+   "year": 1629,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesInstructionsLecturers1629v2.xml",
+   "words": 552,
+   "year": 1629,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesLetterBristol1626.xml",
+   "words": 286,
+   "year": 1626,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesLetterJudges1637.xml",
+   "words": 1703,
+   "year": 1637,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesLetterLondon1640.xml",
+   "words": 321,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesLetterShahSafi1630.xml",
+   "words": 486,
+   "year": 1630,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CharlesSpeechYork1640v1.xml",
+   "words": 436,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "CharlesSpeechYork1640v2.xml",
+   "words": 413,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "ConferenceCastleAngelo.xml",
+   "words": 1249,
+   "year": 1619,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": []
+  },
+  {
+   "file": "ConsiderationsTreatyMarriageEnglandSpainv1.xml",
+   "words": 3727,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ConsiderationsTreatyMarriageEnglandSpainv2.xml",
+   "words": 3739,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 13
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ConwayNorthernExpedition1640.xml",
+   "words": 7186,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CopeIlDiLodaLaSera1612.xml",
+   "words": 4006,
+   "year": 1612,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 14
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisApology1614.xml",
+   "words": 2589,
+   "year": 1614,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 6
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisCertainRemembrancesPrinceCharles1614.xml",
+   "words": 5064,
+   "year": 1614,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "spotcheck",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisCouncilStateSpain.xml",
+   "words": 2235,
+   "year": 1605,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisDiscourseIreland1613.xml",
+   "words": 2599,
+   "year": 1613,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisDiscourseSpain1607.xml",
+   "words": 13108,
+   "year": 1607,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisDiscourseSpanishEnglishMarriage1607.xml",
+   "words": 3050,
+   "year": 1607,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisLettersKingSpain1608.xml",
+   "words": 3821,
+   "year": 1608,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CornwallisMarriageHenry1610.xml",
+   "words": 1427,
+   "year": 1610,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CottonCoin1626.xml",
+   "words": 963,
+   "year": 1626,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CottonDanger1626v1.xml",
+   "words": 1806,
+   "year": 1628,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "CottonDanger1626v2.xml",
+   "words": 2907,
+   "year": 1628,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 16
+   },
+   "status": [
+    "draft"
+   ]
+  },
+  {
+   "file": "CottonDeclarationKingsEstates1612.xml",
+   "words": 8636,
+   "year": 1612,
+   "langs": [
+    "EN",
+    "LA",
+    "FR"
+   ],
+   "foreign": {
+    "la": 612,
+    "fr": 127,
+    "fe": 19
+   },
+   "status": [
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CottonSuppressionJesuits.xml",
+   "words": 11216,
+   "year": 1613,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 193
+   },
+   "status": [
+    "draft"
+   ]
+  },
+  {
+   "file": "CovenantersExplanationPacificationBerwick1639.xml",
+   "words": 532,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": []
+  },
+  {
+   "file": "CovenantersLetterEssex1639.xml",
+   "words": 926,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CoventrySpeechFinch1634.xml",
+   "words": 1438,
+   "year": 1634,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 67
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "CrokeShipMoney1638.xml",
+   "words": 1053,
+   "year": 1638,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 24
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "DeclarationDiggersWarwickshire1607.xml",
+   "words": 421,
+   "year": 1607,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "DenmarkToJamesI1606.xml",
+   "words": 323,
+   "year": 1606,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 301
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "DescriptionAnHieroglyphicalWatchClock1622.xml",
+   "words": 687,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 53
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "DevilLetterPope1629.xml",
+   "words": 457,
+   "year": 1629,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "DevonshireClergyEtcOath1640.xml",
+   "words": 263,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "DialogueZealots1640.xml",
+   "words": 490,
+   "year": 1640,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 6
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "DigbyRelationCarriageMarriage1625.xml",
+   "words": 6207,
+   "year": 1625,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "DiscourseMarriagePrinceHenrySavoy.xml",
+   "words": 5908,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "EgertonPrerogative1604.xml",
+   "words": 1074,
+   "year": 1604,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "EglishamForerunnerRevenge1626.xml",
+   "words": 8322,
+   "year": 1626,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "EliotCase1629.xml",
+   "words": 640,
+   "year": 1628,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 3
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "FeltonStatement1628v1.xml",
+   "words": 101,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "FeltonStatement1628v2.xml",
+   "words": 463,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "FeltonStatement1628v3.xml",
+   "words": 151,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "FisherLetterDispute1623.xml",
+   "words": 742,
+   "year": 1623,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "FiveYearsKingJames1625-8.xml",
+   "words": 23400,
+   "year": 1625,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 199
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "FleetwoodToFleetwood1632.xml",
+   "words": 2889,
+   "year": 1632,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "FleetwoodUnhappyViewWholeBehaviourBuckinghamFrenchIsland1627.xml",
+   "words": 3141,
+   "year": 1627,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "FormKirkScotland.xml",
+   "words": 1190,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "GregoryXVPrinceCharlesLetters1623v1.xml",
+   "words": 539,
+   "year": 1623,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "GregoryXVPrinceCharlesLetters1623v2.xml",
+   "words": 711,
+   "year": 1623,
+   "langs": [
+    "LA",
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "GregoryXVPrinceCharlesLetters1623v3.xml",
+   "words": 957,
+   "year": 1623,
+   "langs": [
+    "LA",
+    "EN"
+   ],
+   "foreign": {
+    "sp": 14
+   },
+   "status": [
+    "draft"
+   ]
+  },
+  {
+   "file": "HabeasCorpus1627.xml",
+   "words": 6507,
+   "year": 1627,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 256
+   },
+   "status": []
+  },
+  {
+   "file": "HaskinsLetter1640.xml",
+   "words": 264,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "HeathInformationAgainstCotton1629.xml",
+   "words": 4422,
+   "year": 1629,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "HenriettaMariaCatholicsEngland1639.xml",
+   "words": 633,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "HuntlyOathCovenanters.xml",
+   "words": 173,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "JamesBohemiaLetters1622.xml",
+   "words": 2850,
+   "year": 1622,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "JamesDirectionsPreachers1622.xml",
+   "words": 2102,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 13
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "JamesILetterNewcastle1603.xml",
+   "words": 811,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "JamesIMarriageCharles1622.xml",
+   "words": 1604,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "KentClergyQueriesEtcOath1640.xml",
+   "words": 303,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": []
+  },
+  {
+   "file": "LaudianArticles1633v1.xml",
+   "words": 733,
+   "year": 1633,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft"
+   ]
+  },
+  {
+   "file": "LaudianArticles1633v2.xml",
+   "words": 265,
+   "year": 1633,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "LaudianArticles1633v3.xml",
+   "words": 247,
+   "year": 1633,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "LetterEventsParliamentLondon.xml",
+   "words": 421,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "drafted",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "LetterYork1640.xml",
+   "words": 974,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "LiliumRengnans1622.xml",
+   "words": 370,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "LordsPetition1640v1.xml",
+   "words": 587,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "LordsPetition1640v2.xml",
+   "words": 624,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": []
+  },
+  {
+   "file": "LordsPetition1640v3.xml",
+   "words": 570,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "LushingtonsSermons1629v2.xml",
+   "words": 179,
+   "year": 1629,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": []
+  },
+  {
+   "file": "MannerSicknessDeathPrinceHenry.xml",
+   "words": 4431,
+   "year": 1612,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "MatchPrincessElizabethPrincePiedmont.xml",
+   "words": 5153,
+   "year": 1611,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "MaynardLetterJesuit1628v1.xml",
+   "words": 773,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": []
+  },
+  {
+   "file": "MaynardLetterJesuit1628v2.xml",
+   "words": 1789,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": []
+  },
+  {
+   "file": "MilitaryOath1639v1.xml",
+   "words": 477,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "MilitaryOath1639v2.xml",
+   "words": 194,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "MontaguLetterFather1635.xml",
+   "words": 2578,
+   "year": 1635,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 5
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "MoroccoLetterCharles1637.xml",
+   "words": 657,
+   "year": 1637,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "NauntonFragmentaRegalia.xml",
+   "words": 18339,
+   "year": 1632,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 104
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "NevilleColletionSomeGraces1614.xml",
+   "words": 1337,
+   "year": 1614,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "drafted",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "NorfolkMinistersEtcOath1640.xml",
+   "words": 743,
+   "year": 1640,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 10
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "NorthamptonshireClergyAgainstEtcOath1640.xml",
+   "words": 748,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "OathScotsLondon1639.xml",
+   "words": 416,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "OathToProtestantsPalatinate.xml",
+   "words": 136,
+   "year": 1623,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "OfThomasLordCoventry1640.xml",
+   "words": 2450,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {
+    "la": 23
+   },
+   "status": [
+    "drafted",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "OfferArchdukes1607.xml",
+   "words": 14643,
+   "year": 1607,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "PercyVereChallenges1602.xml",
+   "words": 3228,
+   "year": 1602,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "PetitionLordDeputy1639.xml",
+   "words": 834,
+   "year": 1639,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "PhellipsPetitionHisBrother1622.xml",
+   "words": 1988,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 3
+   },
+   "status": [
+    "drafted",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "PoorMansPetition1603v1.xml",
+   "words": 428,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "PoorMansPetition1603v2.xml",
+   "words": 288,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "PricesDuringSiegeLaRochelle.xml",
+   "words": 255,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "drafted",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "PrivyCouncilScotlandLetterKing1637.xml",
+   "words": 393,
+   "year": 1637,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 4
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "ProceedingsDivorceHowardEssex.xml",
+   "words": 7756,
+   "year": 1615,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 146
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "Prognostication1629v1.xml",
+   "words": 180,
+   "year": 1629,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "Prognostication1629v2.xml",
+   "words": 364,
+   "year": 1629,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ProphecyAbbeyNorfolk1623.xml",
+   "words": 758,
+   "year": 1623,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 4
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "ProphecyMerlin1622.xml",
+   "words": 568,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 4
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "PseudoAbbot1623v1.xml",
+   "words": 439,
+   "year": 1623,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "PseudoAbbot1623v2.xml",
+   "words": 438,
+   "year": 1623,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft"
+   ]
+  },
+  {
+   "file": "PseudoLennox1638v1.xml",
+   "words": 1535,
+   "year": 1638,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 16
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "PseudoLennox1638v2.xml",
+   "words": 1650,
+   "year": 1638,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "drafted",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "QueriesClergyLondonOath1640.xml",
+   "words": 1957,
+   "year": 1640,
+   "langs": [],
+   "foreign": {
+    "la": 144
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "RaleighLetterCondemnation1604.xml",
+   "words": 420,
+   "year": 1604,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "RaleighLetterJames1603.xml",
+   "words": 445,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 22
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "RaleighSpeechDeath1618.xml",
+   "words": 606,
+   "year": 1618,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "RandolphThePeddler1627.xml",
+   "words": 3698,
+   "year": 1627,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 4
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "RelationPrague1621.xml",
+   "words": 754,
+   "year": 1620,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "RelationTreatyBrussels1622.xml",
+   "words": 7224,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "RemebrancesCommissionersTreatyScots1640.xml",
+   "words": 340,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "RemonstranceScotland1637.xml",
+   "words": 999,
+   "year": 1637,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "RothesPembrokeLetters1640.xml",
+   "words": 1101,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "SMChurchGovernment1640.xml",
+   "words": 1003,
+   "year": 1640,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 87
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "ScotsAgainstServiceBook1637.xml",
+   "words": 1131,
+   "year": 1637,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "ScottVoxPopuli1620.xml",
+   "words": 9294,
+   "year": 1620,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "SeparateCataloguev1.xml",
+   "words": 1009,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 5
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "SeymourSpeechCommons1627.xml",
+   "words": 507,
+   "year": 1627,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "StJohnLetterMayorMarlborough1614.xml",
+   "words": 615,
+   "year": 1614,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "drafted",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "StarkeyCataloguev1.xml",
+   "words": 2663,
+   "year": 1617,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "TiltingChallenge1606.xml",
+   "words": 351,
+   "year": 1606,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "TomTellTroth1622v1.xml",
+   "words": 13614,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 8,
+    "fr": 8
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "TomTellTroth1622v2.xml",
+   "words": 13192,
+   "year": 1622,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 13
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "TwoKingdomsOneKing.xml",
+   "words": 5308,
+   "year": 1603,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "VilliersProceedingsCouncilTable1628v1.xml",
+   "words": 1801,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "VilliersProceedingsCouncilTable1628v2.xml",
+   "words": 644,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "VilliersProclamationSailors1628.xml",
+   "words": 243,
+   "year": 1628,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "WeldonLetterLeith1617.xml",
+   "words": 2012,
+   "year": 1617,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "WentworthSpeechCommons1627.xml",
+   "words": 588,
+   "year": 1627,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "WilliamsLetterVicarGrantham1627.xml",
+   "words": 2167,
+   "year": 1627,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 18
+   },
+   "status": [
+    "draft",
+    "proofread"
+   ]
+  },
+  {
+   "file": "WilliamsPetitionCharles1640.xml",
+   "words": 309,
+   "year": 1640,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "WilliamsSpeechCommissionersGuildhall1621.xml",
+   "words": 1902,
+   "year": 1621,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "draft",
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "WottonLetterWeston.xml",
+   "words": 820,
+   "year": 1633,
+   "langs": [
+    "EN"
+   ],
+   "foreign": {
+    "la": 5
+   },
+   "status": [
+    "draft",
+    "proofread",
+    "transcript"
+   ]
+  },
+  {
+   "file": "WottonParallelEssexBuckingham.xml",
+   "words": 6221,
+   "year": 1633,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 26
+   },
+   "status": [
+    "draft",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "YorkshirePetition1640v1.xml",
+   "words": 407,
+   "year": 1640,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {
+    "la": 2
+   },
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "YorkshirePetition1640v2.xml",
+   "words": 393,
+   "year": 1640,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "proofread",
+    "transcribed"
+   ]
+  },
+  {
+   "file": "YorkshirePetition1640v3.xml",
+   "words": 367,
+   "year": 1640,
+   "langs": [
+    "EN",
+    "LA"
+   ],
+   "foreign": {},
+   "status": [
+    "drafted",
+    "proofread",
+    "transcribed"
+   ]
+  }
+ ],
+ "choice_member_kept": "sic and abbr (the semi-diplomatic reading mpese.ac.uk displays); corr and expan dropped. Only 13 <choice> in the corpus.",
+ "with_undated_included": {
+  "texts": 196,
+  "words": 492563,
+  "note": "7 transcribed texts have an empty <creation><date/> in the header (titles and authors, e.g. Coke, Spelman, suggest early Stuart, but not verified)"
+ },
+ "sensitivity": {
+  "drop_ex": {
+   "texts": 189,
+   "words": 461539
+  },
+  "keep_del": {
+   "texts": 190,
+   "words": 463097
+  },
+  "keep_fw": {
+   "texts": 189,
+   "words": 462723
+  },
+  "keep_supplied": {
+   "texts": 189,
+   "words": 461594
+  },
+  "drop_margin_add": {
+   "texts": 189,
+   "words": 455603
+  },
+  "drop_header_add": {
+   "texts": 189,
+   "words": 461120
+  },
+  "drop_head": {
+   "texts": 189,
+   "words": 458692
+  },
+  "drop_note": {
+   "texts": 189,
+   "words": 461485
+  },
+  "corr_not_sic": {
+   "texts": 189,
+   "words": 461461
+  }
+ },
+ "live_site_check": {
+  "date": "2026-11-29",
+  "site_texts": 532,
+  "site_with_transcript": 198,
+  "live_xml_census": {
+   "texts": 190,
+   "words": 463398,
+   "texts_with_undated": 197
+  },
+  "difference": "live site = repo minus the 4 stale duplicates, plus WeldonLetterLeith1617v2 (1617, 1,831 words, not in the 2018 GitHub snapshot), plus JamesWilliamsLettersRecusants1622 (entirely struck through, 0 words under the del rule); two other texts differ by 1-2 words"
+ },
+ "excluded": {
+  "stale_duplicates": "X.xml where Xv1.xml exists: same witness, identical or near-identical body, not served by the site (404); 16,360 words",
+  "all_deleted": "JamesWilliamsLettersRecusants1622.xml: whole text in <del> (about 120 words if counted)"
+ },
+ "previous_check_note": "the earlier ~587k figure joined itertext() with spaces, splitting every <ex> expansion into extra tokens (wh[i]ch -> 3), and included the 4 stale duplicates, deletions, catchwords and undated texts"
+}

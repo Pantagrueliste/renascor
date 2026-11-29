@@ -1,0 +1,1228 @@
+{
+ "pulter-project": {
+  "texts": 120,
+  "words": 38373,
+  "previous": {
+   "texts": 121,
+   "words": 47503,
+   "words_same_tokenizer": 47549
+  },
+  "method": "TEI files pulter-poems/pulter_001-120.xml from the harvested master tarball; in every <app> only the rdg with wit='#ft' (manuscript transcription) is kept, apps without an #ft reading are dropped; <note>, <teiHeader>, <front>, <back> and XML comments are excluded. Deletions, insertions, page numbers and catchwords of the transcription are kept; the insertion caret '^' is removed so a word with an interlinear insertion counts once, and the encoders' placeholders 'PG#' and 'CATCHWORD' in <fw> are dropped.",
+  "excluded": [
+   "_pulter_000.xml (encoding template, 29 words)",
+   "XML comments taken in by the harvest: c. 8,700 words, mostly 706 copies of the 12-word comment 'ff ligature, representing capital modern day capital F, here represented as ff' carried by the &ff; entity, plus comments such as 'in ink'",
+   "227 words of modernised (#ee) readings and an editors' comment (pulter_058) that the harvest's first-reading rule took from apps with no #ft reading (pulter_010, 057, 058, 078, 111)",
+   "78 encoder placeholders ('PG#' x77 in pulter_012 etc., 'CATCHWORD' in pulter_020)"
+  ],
+  "checks": "The harvest already excluded <note> (physical, gloss, editorialnote, headnote), the header and the #ee/#ae readings where an #ft reading exists (xml_text skips note/front/back/teiHeader and keeps only the first rdg, which is #ft in 5,745 of 5,916 apps). It did not exclude XML comments and, where an app lacks #ft, it took the modern reading.",
+  "kept_notable": {
+   "deleted_words_in_ft": 210,
+   "catchwords": 133
+  },
+  "source_files": [
+   "$RQ_ROOT/data/raw/renascor_2026-11b/pulter-project/files/pulter-master.tar.gz"
+  ],
+  "script": "harvest/scripts/pulter-project-census.py"
+ },
+ "alice-thornton-books": {
+  "texts": 4,
+  "words": 263190,
+  "previous": {
+   "texts": 4,
+   "words": 274638,
+   "words_same_tokenizer": 260376
+  },
+  "variants": {
+   "without_Thornton_marginal_notes": 261341,
+   "body_only_as_harvest_scope": 254328
+  },
+  "per_file": {
+   "00_book_of_remembrances/book_of_remembrances.xml": 26480,
+   "01_book_one/book_one.xml": 92489,
+   "02_book_two/book_two.xml": 59098,
+   "03_book_three/book_three.xml": 85123
+  },
+  "method": "The four TEI books (texts/*/*.xml, 'edition' branch tarball), counting what the edition's semi-diplomatic view displays: in <choice> the <abbr>/<sic> member is kept and <expan>/<corr> dropped, <supplied reason='mod'> (modernisation) and reason='omitted' (editorial restoration) dropped, <surplus>, <del>, <add> and the original content of <w>/<pc> (not @norm) kept. XML comments, the header, <figure> captions and the standOff editorial notes are excluded; front and back matter (Thornton's title pages, dedications, prayers, her indexes and later additions) and Thornton's own marginal <note resp='#awt1'> are counted; words split at <lb break='no'/> are rejoined.",
+  "choice_member_kept": "abbr and sic (no orig/reg pairs occur). Reason: the edition's viewer stylesheet (main branch, frontend/assets/css/text-viewer2.scss, .view-semidip) hides .tei-expan, .tei-corr and supplied[reason=mod] in the semi-diplomatic view and hides .tei-abbr, .tei-sic and surplus in the modernised view; the encoding guidelines (documentation/atb_guidelines.pdf, 'Modernisation: method and markup') describe <choice> sic/corr and abbr/expan, <supplied reason='mod'> and <surplus> as the parallel markup that produces the modernised version (e.g. Hon.rd -> honoured, Kingome -> kingdom). So abbr/sic is the period text as the SD edition shows it.",
+  "excluded": [
+   "XML comments inside <text> (6,803 words: 1,738 / 2,288 / 1,548 / 1,229 by book)",
+   "<expan> (1,187 words) and <corr> (474)",
+   "<supplied reason='mod'> (132 words, mostly punctuation) and reason='omitted' (60)",
+   "<figure> image captions (485 words)",
+   "standOff endnotes (never in the harvest)"
+  ],
+  "added_vs_harvest": [
+   "front and back matter, which the harvest's extractor skipped (9,125 words incl. 485 caption words): title pages, dedication and prayers, Thornton's indexes, the 'Later Additions' of the Book of Remembrances",
+   "Thornton's marginal notes (1,849 words; the harvest skipped all <note>)"
+  ],
+  "vs_project_figure": "263,190 is 2.5% below the project's 'c. 270,000 words' (254,328, 5.8% below, if front/back matter is left out as in the harvest). The project does not say how it counted; a word-processor count of the SD text with numerals, or of the text with both choice members, would come out higher.",
+  "source_files": [
+   "$RQ_ROOT/data/raw/renascor_2026-11b/alice-thornton-books/files/alice-thornton-edition.tar.gz",
+   "$RQ_ROOT/data/raw/renascor_2026-11b/alice-thornton-books/files/alice-thornton-main.tar.gz (viewer stylesheet, checked only)"
+  ],
+  "script": "harvest/scripts/alice-thornton-books-census.py"
+ },
+ "dulwich-manor-court-rolls": {
+  "texts": 115,
+  "words": 111027,
+  "previous": {
+   "texts": 119,
+   "words": 120304,
+   "words_same_tokenizer": 113976,
+   "per_language": {
+    "Latin": 94848,
+    "English": 25456
+   }
+  },
+  "per_language": {
+   "English": {
+    "texts": 19,
+    "words": 21472
+   },
+   "Latin": {
+    "texts": 96,
+    "words": 89555
+   }
+  },
+  "per_language_note": "words are assigned line by line (Latin vs English function words, a line with neither inherits the previous line's language); texts by the majority of their words. Many rolls are mixed (Latin court formulae with English presentments, deeds and orders, from the 1530s on).",
+  "method": "From the harvest's staging.jsonl (pdftotext of the 197 transcript PDFs, already cleaned of the colour key and short bracketed notes), the 119 transcripts dated 1450-1700 are taken; the four lost-roll transcripts that consist only of the editor's modern-English summary are dropped, and summary paragraphs and lead-ins inside other lost-roll transcripts are removed by their wording. Editorial furniture the harvest left is also removed: roll/side/part/page headings, the editor's date headings ('[Thursday] 16 Apr 1579 (continued)'), 'cf Roll'/'N.B.'/'End of' lines and the tails of long bracketed notes whose '[' the harvest had stripped (2,463 words in all).",
+  "excluded": [
+   {
+    "text": "1454-11.txt",
+    "words_removed": 22,
+    "reason": "editor's modern-English summary of a lost roll"
+   },
+   {
+    "text": "1465-11.txt",
+    "words_removed": 137,
+    "reason": "editor's modern-English summary of a lost roll"
+   },
+   {
+    "text": "1471-07.txt",
+    "words_removed": 30,
+    "reason": "editor's modern-English summary of a lost roll"
+   },
+   {
+    "text": "1596-12.txt",
+    "words_removed": 297,
+    "reason": "editor's modern-English summary of a lost roll"
+   },
+   {
+    "text": "1458-11.txt",
+    "removed": "lead-in 'The following extract is Muniments 286 & 287 in Warner's Catalogue, not yet transcribed :' and the English calendar entry 'Surrender by Rogerus Underwode alias Tornour of 1 1/2 acres ... to the use of Elizabeth, widow of Willelmus Knyght.'",
+    "reason": "editor's summary; the Latin extract (70 words) is kept"
+   },
+   {
+    "text": "1453-06.txt / 1471-10.txt",
+    "removed": "lead-in 'The following extract is Muniment 270/294 in Warner's Catalogue :'",
+    "reason": "editorial"
+   },
+   {
+    "text": "1472-10.txt",
+    "removed": "lead-in 'The following is from Roll F2 (recto), ll. 57-61, for 17 January 1521 ...' and the English paraphrase 'Hugo Alstone and his wife Matilda surrendered' inside the Latin extract",
+    "reason": "editorial"
+   },
+   {
+    "text": "1576-10.txt",
+    "removed": "'No Roll between March 1576 and April 1578 is extant, but that 1578 Roll ... namely ...' and 'Muniment 365 is stated to be an extract from the non-extant Roll for 11 October 1576, recording the admission of Katherine Wright ...'",
+    "reason": "editor's summary/note; the Latin items quoted from Roll J4 are kept"
+   },
+   {
+    "text": "1595-10.txt",
+    "removed": "'This Roll, or a later one in early 1596, must also have included orders made by the Homage (1) to John Garrett ... and neither order had been carried out.'",
+    "reason": "editor's summary"
+   }
+  ],
+  "language_changes_vs_harvest": [
+   "1458-11.txt: English -> Latin (its only English was the editor's calendar entry)"
+  ],
+  "per_text": {
+   "1453-06.txt": {
+    "words": 108,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 108
+    },
+    "editorial_words_removed": 10
+   },
+   "1457-12.txt": {
+    "words": 94,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 94
+    },
+    "editorial_words_removed": 2
+   },
+   "1458-11.txt": {
+    "words": 70,
+    "language": "Latin",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 70
+    },
+    "editorial_words_removed": 62
+   },
+   "1466-12.txt": {
+    "words": 76,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 76
+    },
+    "editorial_words_removed": 2
+   },
+   "1467-06.txt": {
+    "words": 202,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 202
+    },
+    "editorial_words_removed": 2
+   },
+   "1467-10.txt": {
+    "words": 35,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 35
+    },
+    "editorial_words_removed": 2
+   },
+   "1468-05-d1.txt": {
+    "words": 618,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 613,
+     "English": 5
+    },
+    "editorial_words_removed": 47
+   },
+   "1469-10-d2.txt": {
+    "words": 209,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 209
+    },
+    "editorial_words_removed": 10
+   },
+   "1471-10.txt": {
+    "words": 94,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 94
+    },
+    "editorial_words_removed": 10
+   },
+   "1472-04-d3.txt": {
+    "words": 497,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 497
+    },
+    "editorial_words_removed": 22
+   },
+   "1472-10.txt": {
+    "words": 95,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 95
+    },
+    "editorial_words_removed": 28
+   },
+   "1475-11.txt": {
+    "words": 74,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 74
+    },
+    "editorial_words_removed": 2
+   },
+   "1481-05.txt": {
+    "words": 107,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 107
+    },
+    "editorial_words_removed": 2
+   },
+   "1486-01-e1.txt": {
+    "words": 1779,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1774,
+     "English": 5
+    },
+    "editorial_words_removed": 20
+   },
+   "1488-12-e2.txt": {
+    "words": 1453,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1453
+    },
+    "editorial_words_removed": 17
+   },
+   "1492-10-e3.txt": {
+    "words": 532,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 531,
+     "English": 1
+    },
+    "editorial_words_removed": 12
+   },
+   "1493-10-e4.txt": {
+    "words": 840,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 840
+    },
+    "editorial_words_removed": 10
+   },
+   "1494-04-e5.txt": {
+    "words": 341,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 341
+    },
+    "editorial_words_removed": 12
+   },
+   "1494-10-e6.txt": {
+    "words": 718,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 718
+    },
+    "editorial_words_removed": 18
+   },
+   "1495-10-e7.txt": {
+    "words": 356,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 356
+    },
+    "editorial_words_removed": 10
+   },
+   "1497-07-e8.txt": {
+    "words": 808,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 808
+    },
+    "editorial_words_removed": 12
+   },
+   "1503-11.txt": {
+    "words": 214,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 214
+    },
+    "editorial_words_removed": 1
+   },
+   "1506-11.txt": {
+    "words": 140,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 140
+    },
+    "editorial_words_removed": 1
+   },
+   "1507-10.txt": {
+    "words": 388,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 388
+    },
+    "editorial_words_removed": 3
+   },
+   "1519-12-f1.txt": {
+    "words": 1263,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1253,
+     "English": 10
+    },
+    "editorial_words_removed": 23
+   },
+   "1521-01-f2.txt": {
+    "words": 1449,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1431,
+     "English": 18
+    },
+    "editorial_words_removed": 23
+   },
+   "1523-11-f3.txt": {
+    "words": 1379,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1379
+    },
+    "editorial_words_removed": 41
+   },
+   "1533-01-g1.txt": {
+    "words": 1751,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1751
+    },
+    "editorial_words_removed": 31
+   },
+   "1534-10-g2.txt": {
+    "words": 1786,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1782,
+     "English": 4
+    },
+    "editorial_words_removed": 52
+   },
+   "1536-01-g3.txt": {
+    "words": 2330,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 980,
+     "English": 1350
+    },
+    "editorial_words_removed": 70
+   },
+   "1536-02-g4.txt": {
+    "words": 1816,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1463,
+     "English": 353
+    },
+    "editorial_words_removed": 27
+   },
+   "1537-11-g5.txt": {
+    "words": 2116,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 982,
+     "English": 1134
+    },
+    "editorial_words_removed": 26
+   },
+   "1538-05-g6.txt": {
+    "words": 911,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "English": 226,
+     "Latin": 685
+    },
+    "editorial_words_removed": 17
+   },
+   "1546-11-h1.txt": {
+    "words": 866,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 866
+    },
+    "editorial_words_removed": 13
+   },
+   "1552-05-i1.txt": {
+    "words": 1894,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1894
+    },
+    "editorial_words_removed": 28
+   },
+   "1553-06-i2.txt": {
+    "words": 1433,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1398,
+     "English": 35
+    },
+    "editorial_words_removed": 31
+   },
+   "1556-03-i3.txt": {
+    "words": 2111,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 2111
+    },
+    "editorial_words_removed": 23
+   },
+   "1561-10-i4.txt": {
+    "words": 630,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 630
+    },
+    "editorial_words_removed": 17
+   },
+   "1562-04-i5.txt": {
+    "words": 1602,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1592,
+     "English": 10
+    },
+    "editorial_words_removed": 13
+   },
+   "1563-ish-i6.txt": {
+    "words": 880,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 880
+    },
+    "editorial_words_removed": 45
+   },
+   "1564-05-i7.txt": {
+    "words": 770,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 766,
+     "English": 4
+    },
+    "editorial_words_removed": 13
+   },
+   "1564-05-i8.txt": {
+    "words": 1034,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1025,
+     "English": 9
+    },
+    "editorial_words_removed": 26
+   },
+   "1566-11-i9.txt": {
+    "words": 1020,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1020
+    },
+    "editorial_words_removed": 13
+   },
+   "1568-10-i10.txt": {
+    "words": 1219,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1219
+    },
+    "editorial_words_removed": 11
+   },
+   "1572-10-j1.txt": {
+    "words": 1753,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1718,
+     "English": 35
+    },
+    "editorial_words_removed": 30
+   },
+   "1574-02-j2.txt": {
+    "words": 2703,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 2698,
+     "English": 5
+    },
+    "editorial_words_removed": 19
+   },
+   "1576-03-j3.txt": {
+    "words": 1087,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1068,
+     "English": 19
+    },
+    "editorial_words_removed": 20
+   },
+   "1576-10.txt": {
+    "words": 105,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 105
+    },
+    "editorial_words_removed": 68
+   },
+   "1578-04-j4.txt": {
+    "words": 1458,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1458
+    },
+    "editorial_words_removed": 16
+   },
+   "1579-04-j5.txt": {
+    "words": 283,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 283
+    },
+    "editorial_words_removed": 11
+   },
+   "1579-12-j6.txt": {
+    "words": 298,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 298
+    },
+    "editorial_words_removed": 27
+   },
+   "1581-04-j7.txt": {
+    "words": 891,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 875,
+     "English": 16
+    },
+    "editorial_words_removed": 9
+   },
+   "1581-06-j8.txt": {
+    "words": 489,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 489
+    },
+    "editorial_words_removed": 10
+   },
+   "1582-04.txt": {
+    "words": 56,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 56
+    },
+    "editorial_words_removed": 2
+   },
+   "1584-10-j9.txt": {
+    "words": 1330,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1322,
+     "English": 8
+    },
+    "editorial_words_removed": 22
+   },
+   "1586-10-j10.txt": {
+    "words": 1571,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1571
+    },
+    "editorial_words_removed": 22
+   },
+   "1587-10-j11.txt": {
+    "words": 865,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 671,
+     "English": 194
+    },
+    "editorial_words_removed": 13
+   },
+   "1588-04-j12-front.txt": {
+    "words": 189,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 189
+    },
+    "editorial_words_removed": 5
+   },
+   "1590-04-j13.txt": {
+    "words": 1189,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1174,
+     "English": 15
+    },
+    "editorial_words_removed": 11
+   },
+   "1590-11.txt": {
+    "words": 399,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 399
+    },
+    "editorial_words_removed": 2
+   },
+   "1590-12.txt": {
+    "words": 1079,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1079
+    },
+    "editorial_words_removed": 2
+   },
+   "1592-04.txt": {
+    "words": 881,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 881
+    },
+    "editorial_words_removed": 2
+   },
+   "1592-11-j12-back.txt": {
+    "words": 196,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 196
+    },
+    "editorial_words_removed": 5
+   },
+   "1595-05.txt": {
+    "words": 215,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 215
+    },
+    "editorial_words_removed": 3
+   },
+   "1595-10.txt": {
+    "words": 387,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 387
+    },
+    "editorial_words_removed": 86
+   },
+   "1596-10-j14.txt": {
+    "words": 908,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 908
+    },
+    "editorial_words_removed": 9
+   },
+   "1600-10-k1.txt": {
+    "words": 1919,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1919
+    },
+    "editorial_words_removed": 16
+   },
+   "1604-10-k2.txt": {
+    "words": 255,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 255
+    },
+    "editorial_words_removed": 11
+   },
+   "1604-10-k3.txt": {
+    "words": 1760,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1760
+    },
+    "editorial_words_removed": 50
+   },
+   "1605-03-k4.txt": {
+    "words": 482,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 482
+    },
+    "editorial_words_removed": 11
+   },
+   "1606-10-k5.txt": {
+    "words": 1771,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1771
+    },
+    "editorial_words_removed": 17
+   },
+   "1608-12-k6.txt": {
+    "words": 1589,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1572,
+     "English": 17
+    },
+    "editorial_words_removed": 18
+   },
+   "1610-05-k7.txt": {
+    "words": 1611,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 676,
+     "English": 935
+    },
+    "editorial_words_removed": 18
+   },
+   "1611-04-k8.txt": {
+    "words": 1495,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 294,
+     "English": 1201
+    },
+    "editorial_words_removed": 18
+   },
+   "1613-12-k9.txt": {
+    "words": 1952,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1526,
+     "English": 426
+    },
+    "editorial_words_removed": 17
+   },
+   "1619-09-l1.txt": {
+    "words": 1444,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1431,
+     "English": 13
+    },
+    "editorial_words_removed": 18
+   },
+   "1620-04-l2.txt": {
+    "words": 921,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 921
+    },
+    "editorial_words_removed": 16
+   },
+   "1621-04-l3.txt": {
+    "words": 1570,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1570
+    },
+    "editorial_words_removed": 16
+   },
+   "1622-04-l4.txt": {
+    "words": 1525,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1500,
+     "English": 25
+    },
+    "editorial_words_removed": 16
+   },
+   "1623-10-l5.txt": {
+    "words": 1006,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 232,
+     "English": 774
+    },
+    "editorial_words_removed": 16
+   },
+   "1626-04-l6.txt": {
+    "words": 1058,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1036,
+     "English": 22
+    },
+    "editorial_words_removed": 28
+   },
+   "1626-10-l7.txt": {
+    "words": 438,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 438
+    },
+    "editorial_words_removed": 11
+   },
+   "1627-10-l8.txt": {
+    "words": 450,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 450
+    },
+    "editorial_words_removed": 25
+   },
+   "1629-04-l9.txt": {
+    "words": 1496,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 143,
+     "English": 1353
+    },
+    "editorial_words_removed": 18
+   },
+   "1630-10-l10.txt": {
+    "words": 1803,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 138,
+     "English": 1665
+    },
+    "editorial_words_removed": 26
+   },
+   "1630-10-l11.txt": {
+    "words": 142,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 137,
+     "Latin": 5
+    },
+    "editorial_words_removed": 49
+   },
+   "1631-10-l12.txt": {
+    "words": 1106,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "Latin": 171,
+     "English": 935
+    },
+    "editorial_words_removed": 13
+   },
+   "1633-05-l13.txt": {
+    "words": 1845,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1845
+    },
+    "editorial_words_removed": 21
+   },
+   "1634-04-l14.txt": {
+    "words": 1195,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1195
+    },
+    "editorial_words_removed": 32
+   },
+   "1635-04-l15.txt": {
+    "words": 826,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 826
+    },
+    "editorial_words_removed": 18
+   },
+   "1636-04-l16.txt": {
+    "words": 1191,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1191
+    },
+    "editorial_words_removed": 37
+   },
+   "1641-05-m1.txt": {
+    "words": 729,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 681,
+     "English": 48
+    },
+    "editorial_words_removed": 28
+   },
+   "1645-04-n1.txt": {
+    "words": 1442,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1442
+    },
+    "editorial_words_removed": 26
+   },
+   "1647-05-n2.txt": {
+    "words": 1572,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1545,
+     "English": 27
+    },
+    "editorial_words_removed": 26
+   },
+   "1649-04-n3.txt": {
+    "words": 1451,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1189,
+     "English": 262
+    },
+    "editorial_words_removed": 37
+   },
+   "1652-05-n4.txt": {
+    "words": 2061,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 2057,
+     "Latin": 4
+    },
+    "editorial_words_removed": 58
+   },
+   "1655-05-n5.txt": {
+    "words": 2525,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 2523,
+     "Latin": 2
+    },
+    "editorial_words_removed": 23
+   },
+   "1657-04-n6.txt": {
+    "words": 2289,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 2289
+    },
+    "editorial_words_removed": 26
+   },
+   "1659-04-n7.txt": {
+    "words": 1840,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 1550,
+     "Latin": 290
+    },
+    "editorial_words_removed": 29
+   },
+   "1663-05-n8.txt": {
+    "words": 1418,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1364,
+     "English": 54
+    },
+    "editorial_words_removed": 27
+   },
+   "1668-04-n9.txt": {
+    "words": 2712,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 2440,
+     "English": 272
+    },
+    "editorial_words_removed": 32
+   },
+   "1673-04-n10.txt": {
+    "words": 533,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 524,
+     "English": 9
+    },
+    "editorial_words_removed": 34
+   },
+   "1675-05-n11.txt": {
+    "words": 1061,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1060,
+     "English": 1
+    },
+    "editorial_words_removed": 120
+   },
+   "1676-05-n12.txt": {
+    "words": 133,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 111,
+     "Latin": 22
+    },
+    "editorial_words_removed": 24
+   },
+   "1677-05-n13.txt": {
+    "words": 348,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 321,
+     "English": 27
+    },
+    "editorial_words_removed": 37
+   },
+   "1678-04-n14.txt": {
+    "words": 130,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 129,
+     "English": 1
+    },
+    "editorial_words_removed": 21
+   },
+   "1679-05-n15.txt": {
+    "words": 55,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 55
+    },
+    "editorial_words_removed": 11
+   },
+   "1680-04-n16.txt": {
+    "words": 160,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 160
+    },
+    "editorial_words_removed": 3
+   },
+   "1680-04-n17.txt": {
+    "words": 111,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 111
+    },
+    "editorial_words_removed": 16
+   },
+   "1681-01.txt": {
+    "words": 167,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 167
+    },
+    "editorial_words_removed": 1
+   },
+   "1681-ish-n18.txt": {
+    "words": 83,
+    "language": "English",
+    "harvest_language": "English",
+    "by_language": {
+     "English": 83
+    },
+    "editorial_words_removed": 3
+   },
+   "1682-05-n19.txt": {
+    "words": 107,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 107
+    },
+    "editorial_words_removed": 3
+   },
+   "1685-05-n20.txt": {
+    "words": 510,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 510
+    },
+    "editorial_words_removed": 20
+   },
+   "1685-05-n21.txt": {
+    "words": 1791,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 1791
+    },
+    "editorial_words_removed": 32
+   },
+   "1693-05-o1.txt": {
+    "words": 509,
+    "language": "Latin",
+    "harvest_language": "Latin",
+    "by_language": {
+     "Latin": 509
+    },
+    "editorial_words_removed": 36
+   }
+  },
+  "source_files": [
+   "$RQ_ROOT/data/raw/renascor_2026-11c/dulwich-manor-court-rolls/staging.jsonl",
+   "$RQ_ROOT/data/raw/renascor_2026-11c/dulwich-manor-court-rolls/files/*-transcript.pdf (consulted for the N.B. notes the harvest removed)"
+  ],
+  "script": "harvest/scripts/dulwich-manor-court-rolls-census.py"
+ }
+}

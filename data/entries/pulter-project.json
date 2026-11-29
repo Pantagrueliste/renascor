@@ -28,15 +28,20 @@
     "start": 2015,
     "end": "ongoing"
   },
-  "notes": "Edition of the poems of Hester Pulter (1605-1678), which survive in one manuscript, Leeds, Brotherton Library, BC MS Lt q 32: a fair copy made by a scribe in the 1660s, with corrections probably in Pulter's hand, of poems written in the 1640s and 1650s (a few dated in the 1660s). General editors Leah Knight and Wendy Wall (suggested citation; published 2018); their collaboration began in 2015. Each of the 120 poems is given as a transcription of the manuscript (original spelling, punctuation and capitals, abbreviations not expanded, superscripts and thorns kept, cancellations and insertions shown), an Elemental Edition modernised to current American spelling and punctuation, and in almost all cases an Amplified Edition by a contributing editor, with notes and zoomable images supplied by the Brotherton Library. The prose romance 'The Unfortunate Florinda' in the same volume is not edited. The TEI P5 files (one per poem, the versions in parallel <app>/<rdg> cells) are public in the GitHub repository MADStudioNU/the-pulter-project, folder pulter-poems; the site's poem manifest lists 120 published poems. Counts come from our harvest of the master branch (tarball): the 121 XML files of that folder, keeping only the first reading of each apparatus entry, which is the manuscript transcription. One of the 121 files, _pulter_000.xml, is an encoding template of a few words with no poem, so the edition itself has 120 poems. The files carry no date; they were counted within 1450-1700 on the documented date of the manuscript. Sources: https://pulterproject.northwestern.edu/about-hester-pulter-and-the-manuscript.html, https://pulterproject.northwestern.edu/about-the-project.html, https://pulterproject.northwestern.edu/about-project-conventions.html.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-  "words": 47503,
-  "texts": 121,
+  "notes": "Edition of the poems of Hester Pulter (1605-1678), which survive in one manuscript, Leeds, Brotherton Library, BC MS Lt q 32: a fair copy made by a scribe in the 1660s, with corrections probably in Pulter's hand, of poems written in the 1640s and 1650s (a few dated in the 1660s). General editors Leah Knight and Wendy Wall (suggested citation; published 2018); their collaboration began in 2015. Each of the 120 poems is given as a transcription of the manuscript (original spelling, punctuation and capitals, abbreviations not expanded, superscripts and thorns kept, cancellations and insertions shown), an Elemental Edition modernised to current American spelling and punctuation, and in almost all cases an Amplified Edition by a contributing editor, with notes and zoomable images supplied by the Brotherton Library. The prose romance 'The Unfortunate Florinda' in the same volume is not edited. The TEI P5 files (one per poem, the versions in parallel <app>/<rdg> cells) are public in the GitHub repository MADStudioNU/the-pulter-project, folder pulter-poems; the site's poem manifest lists 120 published poems. Counts (census of 29 November 2026 from our harvest of the master branch): the 120 poems, without the template file _pulter_000.xml; in each apparatus entry the manuscript-transcription reading (#ft) only; XML comments, encoders' placeholders, notes and the header left out; deletions and catchwords kept, as the transcription shows them. The files carry no date; they are counted within 1450-1700 on the documented date of the manuscript. Sources: https://pulterproject.northwestern.edu/about-hester-pulter-and-the-manuscript.html, https://pulterproject.northwestern.edu/about-the-project.html, https://pulterproject.northwestern.edu/about-project-conventions.html.",
+  "words": 38373,
+  "texts": 120,
   "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 47503,
     "texts": 121
   },
   "count_basis": "rq-retained-rows",
+  "resource_statistics": {
+    "url": "https://github.com/MADStudioNU/the-pulter-project/tree/master/pulter-poems",
+    "date": "2026-11-29",
+    "note": "Census of the 120 poem files: #ft readings only, comments and placeholders removed. Script harvest/scripts/pulter-project-census.py; results harvest/small_recounts_2026-11-29.json. The November harvest (121 texts, 47,503 words) included the template, XML comments carried in by the &ff; entity and some modernised readings."
+  },
   "license": "CC-BY-NC-SA-4.0",
   "license_url": "https://pulterproject.northwestern.edu/how-to-cite-the-pulter-project.html",
   "document_types": [

@@ -397,34 +397,38 @@
      1
     ]
    ],
-   "texts": 244970,
-   "words": 2449402773,
-   "with_texts": 355,
-   "with_words": 353,
-   "median_words": 187423,
-   "median_texts": 39,
+   "texts": 245155,
+   "words": 2449836316,
+   "with_texts": 356,
+   "with_words": 354,
+   "median_words": 188234,
+   "median_texts": 40,
    "period": {
     "numeric": 349,
     "in_words": 13,
     "missing": 0
    },
    "figures": {
-    "rq": 342,
-    "other": 14,
-    "none": 6,
+    "rq": 339,
+    "other": 18,
+    "none": 5,
     "other_titles": [
      "1641 Depositions (Trinity College Dublin)",
+     "Alice Thornton's Books",
      "Briefwisseling van Constantijn Huygens 1607-1687",
      "The Chymistry of Isaac Newton",
      "CODEA+ 2022 — Corpus de documentos españoles anteriores a 1900",
      "COR2 — Édition numérique de la correspondance de Pierre Corneille",
      "Court Depositions of South West England, 1500-1700",
      "Die Chronyk van Hollandt, Zeelandt ende Vriesland (Divisiekroniek) of Cornelius Aurelius, 1517",
+     "Dulwich Manor Court Rolls",
      "Traduction de l'Énéide par Octovien de Saint-Gelais (Le Miroir des classiques), École des chartes (ELEC)",
      "Glasgow University Emblem Website (Alciato and French Emblems projects)",
      "La Mer des histoires (Paris, Pierre Le Rouge for Vincent Commin, 1488-1489)",
      "The Montaigne Project",
+     "Manuscript Pamphleteering in Early Stuart England (MPESE)",
      "The Power of Petitioning in Seventeenth-Century England",
+     "The Pulter Project: Poet in the Making",
      "Sefaria",
      "The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles"
     ],
@@ -432,7 +436,6 @@
      "EarlyPrint",
      "The Unabridged Acts and Monuments Online (TAMO)",
      "Mary Wroth's Poetry: An Electronic Edition",
-     "Manuscript Pamphleteering in Early Stuart England (MPESE)",
      "RENUMAR — De minute en minute 2.0 (Ressources numériques pour l'édition des archives de la Renaissance)",
      "The Travel Journal of Dr Martin Lister (1639-1712)"
     ]
@@ -441,14 +444,14 @@
     "id": "eebo-text-creation-partnership",
     "title": "EEBO Text Creation Partnership",
     "words": 1348840666,
-    "share": 0.5507
+    "share": 0.5506
    },
    "top_by_words": [
     {
      "id": "eebo-text-creation-partnership",
      "label": "EEBO Text Creation Partnership",
      "words": 1348840666,
-     "share": 0.5507
+     "share": 0.5506
     },
     {
      "id": "openiti",
@@ -565,21 +568,21 @@
    "editions_label": "362 resources",
    "languages": "71",
    "language_labels": "71",
-   "texts": "244,970",
-   "words": "2,449,402,773",
+   "texts": "245,155",
+   "words": "2,449,836,316",
    "words_compact": "2.45 billion",
    "corpus_texts": "233,418",
    "corpus_words": "2,250,900,603",
    "corpus_words_compact": "2.25 billion",
-   "with_words": "353",
-   "with_words_editions": "353 resources",
-   "without_words": "9",
-   "figures_rq": "342",
+   "with_words": "354",
+   "with_words_editions": "354 resources",
+   "without_words": "8",
+   "figures_rq": "339",
    "discovered": "174",
    "discovered_sentence": "174 of the 362 records were proposed this way",
    "single_language": "274",
-   "median_words": "187,423",
-   "median_texts": "39",
+   "median_words": "188,234",
+   "median_texts": "40",
    "updated_long": "29 November 2026",
    "updated_iso": "2026-11-29",
    "version": "1.3.0",
@@ -589,9 +592,9 @@
    "snapshot_version": "v2026.11c",
    "snapshot_frozen_long": "29 November 2026",
    "snapshot_month": "November 2026",
-   "figures_other_sentence": "For 14 resources the counts come from other sources: 1641 Depositions, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Traduction de l'Énéide par Octovien de Saint-Gelais, Glasgow University Emblem Website, La Mer des histoires, The Montaigne Project, The Power of Petitioning in Seventeenth-Century England, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 6 resources have no word or text count.",
+   "figures_other_sentence": "For 18 resources the counts come from other sources: 1641 Depositions, Alice Thornton's Books, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, Traduction de l'Énéide par Octovien de Saint-Gelais, Glasgow University Emblem Website, La Mer des histoires, The Montaigne Project, Manuscript Pamphleteering in Early Stuart England, The Power of Petitioning in Seventeenth-Century England, The Pulter Project: Poet in the Making, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 5 resources have no word or text count.",
    "largest_share": "55%",
-   "share_note": "Shares of the 2,449,402,773 words recorded for 353 resources; 9 resources have no word count. Collection totals include overlapping texts.",
+   "share_note": "Shares of the 2,449,836,316 words recorded for 354 resources; 8 resources have no word count. Collection totals include overlapping texts.",
    "with_last_modified": "66 resources",
    "with_data_url": "236 resources",
    "with_countries": "161 resources",
@@ -1400,8 +1403,8 @@
     "start": 2021,
     "end": 2025
    },
-   "notes": "Digital scholarly edition of the four autobiographical manuscript books of Alice Thornton (1626-1707), written in Yorkshire c. 1659-1696: the Book of Remembrances (Durham Cathedral Library, Dean Comber Collection, CCOM 38; c. 1659-73), Book 1 (British Library, Add MS 88897/1; c. 1668-87), Book 2 (Durham Cathedral Library, CCOM 7; c. 1685-95) and Book 3 (British Library, Add MS 88897/2; c. 1692-96). The editors and dates are those of the citation given in the edition viewer. Each book is given in full in a semi-diplomatic version (original spelling, punctuation, capitalisation and lineation, authorial insertions and deletions; u/v, i/j and long s silently regularised, common contractions expanded) and a modernised version (UK spelling and punctuation), with editorial notes, glosses and entries for persons, places and events; only sample page images are shown. A partial release (Book of Remembrances, pp. 1-22) went online on 30 May 2023 and the full edition on 24 February 2025 (1,019 pages, c. 270,000 words, according to the project). The TEI P5 files of the four books are public in the 'edition' branch of the GitHub repository kingsdigitallab/alice-thornton. Counts come from our harvest of that branch (tarball): 4 TEI files, all text of each <text> element, which also takes in the encoders' XML comments and both members of the abbreviation/expansion and sic/corr pairs, so it slightly overstates Thornton's own words; the total is close to the project's own figure. Sources: https://thornton.kdl.kcl.ac.uk/about/, https://thornton.kdl.kcl.ac.uk/books/, https://thornton.kdl.kcl.ac.uk/edition/guidelines/, https://thornton.kdl.kcl.ac.uk/posts/news/2025-02-24-final-edition/.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-   "words": 274638,
+   "notes": "Digital scholarly edition of the four autobiographical manuscript books of Alice Thornton (1626-1707), written in Yorkshire c. 1659-1696: the Book of Remembrances (Durham Cathedral Library, Dean Comber Collection, CCOM 38; c. 1659-73), Book 1 (British Library, Add MS 88897/1; c. 1668-87), Book 2 (Durham Cathedral Library, CCOM 7; c. 1685-95) and Book 3 (British Library, Add MS 88897/2; c. 1692-96). The editors and dates are those of the citation given in the edition viewer. Each book is given in full in a semi-diplomatic version (original spelling, punctuation, capitalisation and lineation, authorial insertions and deletions; u/v, i/j and long s silently regularised, common contractions expanded) and a modernised version (UK spelling and punctuation), with editorial notes, glosses and entries for persons, places and events; only sample page images are shown. A partial release (Book of Remembrances, pp. 1-22) went online on 30 May 2023 and the full edition on 24 February 2025 (1,019 pages, c. 270,000 words, according to the project). The TEI P5 files of the four books are public in the 'edition' branch of the GitHub repository kingsdigitallab/alice-thornton. Counts (census of 29 November 2026 from our harvest of that branch): the semi-diplomatic text as the viewer shows it, keeping abbreviations and sic readings and leaving out expansions, corrections, modernising additions, encoders' comments and image captions; Thornton's own front and back matter, indexes, later additions and marginal notes are counted. Total 263,190 words in 4 texts, 2.5% below the project's round figure. Sources: https://thornton.kdl.kcl.ac.uk/about/, https://thornton.kdl.kcl.ac.uk/books/, https://thornton.kdl.kcl.ac.uk/edition/guidelines/, https://thornton.kdl.kcl.ac.uk/posts/news/2025-02-24-final-edition/.",
+   "words": 263190,
    "texts": 4,
    "corpus_statistics": {
     "snapshot": "v2026.11c",
@@ -1409,6 +1412,11 @@
     "texts": 4
    },
    "count_basis": "rq-retained-rows",
+   "resource_statistics": {
+    "url": "https://github.com/kingsdigitallab/alice-thornton/tree/edition/texts",
+    "date": "2026-11-29",
+    "note": "Census of the 4 TEI files: abbr and sic kept, expan, corr, editorial additions, comments and figure captions removed; front and back matter and Thornton's marginal notes included (1,849 words). Script harvest/scripts/alice-thornton-books-census.py; results harvest/small_recounts_2026-11-29.json."
+   },
    "license": "Not stated",
    "document_types": [
     "manuscript"
@@ -4962,20 +4970,25 @@
    "countries": [
     "GB-ENG"
    ],
-   "notes": "Transcriptions, English translations and photographs of the court rolls of the manor of Dulwich, kept in the Archive Room at Dulwich College: a nearly continuous series from 1333 to 1903, in Latin (with occasional legal French) until the 18th century and in English afterwards (Patrick Darby, introductory essay, 2022, https://www.dulwichsociety.com/pdf/courtrolls/court-rolls-essay.pdf). Dulwich College digitised the rolls; Patrick Darby transcribed them and translated those up to 1732. Each roll has a transcript PDF, a translation PDF up to 1732, and JPEG images. The transcripts are semi-diplomatic: a colour key in each PDF marks letters supplied in abbreviations (green), text lost or illegible in the original (red), doubtful readings (grey) and later additions (brown or blue). For 34 lost rolls the PDF gives what can be recovered from references elsewhere, sometimes only an editor's summary. No bulk download. The counts come from our download in November 2026 of all 197 transcript PDFs on the page (of 363 PDFs: 197 transcripts, 165 translations, 1 essay), text extracted with pdftotext, colour key and bracketed transcriber's notes removed; translations were not counted. The 119 transcripts dated 1453-1693 are counted, the other 78 being before 1450 or after 1700. Language was assigned per transcript by function words (Latin 94,848 words, English 25,456); the few editor's summaries of lost rolls count as English. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+   "notes": "Transcriptions, English translations and photographs of the court rolls of the manor of Dulwich, kept in the Archive Room at Dulwich College: a nearly continuous series from 1333 to 1903, in Latin (with occasional legal French) until the 18th century and in English afterwards (Patrick Darby, introductory essay, 2022, https://www.dulwichsociety.com/pdf/courtrolls/court-rolls-essay.pdf). Dulwich College digitised the rolls; Patrick Darby transcribed them and translated those up to 1732. Each roll has a transcript PDF, a translation PDF up to 1732, and JPEG images. The transcripts are semi-diplomatic: a colour key in each PDF marks letters supplied in abbreviations (green), text lost or illegible in the original (red), doubtful readings (grey) and later additions (brown or blue). For 34 lost rolls the PDF gives what can be recovered from references elsewhere, sometimes only an editor's summary. No bulk download. The counts come from our download in November 2026 of all 197 transcript PDFs on the page (of 363 PDFs: 197 transcripts, 165 translations, 1 essay), text extracted with pdftotext, colour key and bracketed transcriber's notes removed; translations were not counted. Census of 29 November 2026 from that download: 115 transcripts dated 1453-1693, 111,027 words, the others being before 1450 or after 1700. The editor's summaries of four lost rolls (1454-11, 1465-11, 1471-07, 1596-12) are not counted, nor the summaries, lead-ins, headings and notes inside other transcripts; about 50 words of notes interleaved with the Latin of four rolls remain. Language by line, from function words: Latin 96 texts, 89,555 words; English 19 texts, 21,472 words.\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
    "license": "Not stated",
    "license_note": "No terms are given for the transcriptions, translations or images; the site footer reads '© The Dulwich Society'.",
    "document_types": [
     "manuscript"
    ],
-   "texts": 119,
+   "texts": 115,
    "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 120304,
     "texts": 119
    },
-   "words": 120304,
-   "count_basis": "rq-retained-rows"
+   "words": 111027,
+   "count_basis": "rq-retained-rows",
+   "resource_statistics": {
+    "url": "https://www.dulwichsociety.com/courtrolls",
+    "date": "2026-11-29",
+    "note": "Census of the 197 transcript PDFs (text via pdftotext): editor's summaries and editorial passages removed (list in the script), language assigned line by line. Script harvest/scripts/dulwich-manor-court-rolls-census.py; results harvest/small_recounts_2026-11-29.json."
+   }
   },
   {
    "title": "DutchDraCor — KB corpus of 180 early modern Dutch plays (TEI XML)",
@@ -9899,13 +9912,20 @@
     "start": 2017,
     "end": 2018
    },
-   "notes": "Database of manuscript pamphlets (speeches, letters, petitions, briefs, treatises, dialogues and other political texts copied and circulated by hand) in England before the Civil War, made by an AHRC-funded project of the Universities of Birmingham and Bristol with the British Library (PI Noah Millstone, Co-I Sebastiaan Verweij; April 2017-October 2018) and published online in November 2018. The home page lists 532 texts. For each, the database records the known manuscript witnesses (about 4,000, from more than 50 archives in the UK and USA, including the British Library, Bodleian, Folger, Huntington, Lambeth Palace and The National Archives) and print exemplars, but only 'over 200' exemplars are transcribed in full, most with images; the other witnesses are catalogue entries. Transcriptions are semi-diplomatic: original spelling, capitalisation, punctuation and u/v, i/j kept, contractions expanded in square brackets, thorn given as [th]; VARD 2 modern spellings are used only for searching. In the TEI data, composition dates run from c.1558 to 1641, nearly all after 1600. The texts are English; about half also contain Latin, one French. Each text can be downloaded as TEI XML, plain text, simplified XML or PDF by changing the extension of its URL, and the TEI data are on GitHub (https://github.com/mpese/data, last updated October 2018: 535 text files, 201 of them with a transcription, by our check, and 1,477 manuscript descriptions). No count is recorded: the resource was not harvested and the project gives only 'over 200' transcribed exemplars. Sources: https://mpese.ac.uk/scope.html, https://mpese.ac.uk/conventions.html, https://mpese.ac.uk/technical.html, https://mpese.ac.uk/about.html, https://www.birmingham.ac.uk/news-archive/2018/university-of-birmingham-research-sheds-light-on-early-stuart-england-pamphleteering, https://research-information.bris.ac.uk/en/publications/manuscript-pamphleteering-in-early-stuart-england/.",
+   "notes": "Database of manuscript pamphlets (speeches, letters, petitions, treatises and other political texts circulated by hand) in England before the Civil War, by an AHRC project of the Universities of Birmingham and Bristol with the British Library (PI Noah Millstone, Co-I Sebastiaan Verweij; 2017-2018), published in November 2018. It lists 532 texts and about 4,000 manuscript witnesses from more than 50 archives; only some exemplars are transcribed in full, most with images. Transcriptions are semi-diplomatic: original spelling, capitals, punctuation and u/v, i/j kept, contractions expanded in square brackets; VARD 2 modern spellings serve only for searching. The texts are English, about half with Latin, one with French. Each text downloads as TEI XML, plain text, simplified XML or PDF, and the TEI data are on GitHub (https://github.com/mpese/data, October 2018). Counts (census of 29 November 2026 of the 532 TEI files served by the site): 190 transcribed texts dated 1572-1641, 463,398 words; seven undated transcriptions (30,993 words) are not counted. Counted: the transcription as the site displays it, with manuscript headings, scribal additions and the period annotator's notes; left out: deletions, catchwords, supplied text, the editorial member of each choice and four stale duplicate files. The GitHub snapshot gives 189 texts, one letter having been added since. Sources: https://mpese.ac.uk/scope.html, https://mpese.ac.uk/conventions.html, https://mpese.ac.uk/technical.html, https://www.birmingham.ac.uk/news-archive/2018/university-of-birmingham-research-sheds-light-on-early-stuart-england-pamphleteering.",
    "license": "CC-BY-4.0",
    "license_url": "https://mpese.ac.uk/copyright.html",
    "license_note": "Copyright page: transcripts and metadata '© University of Birmingham and University of Bristol, © 2017–2026' under CC BY 4.0 (the GitHub data README gives the same licence). Images are for research, private study or education only, copyright of the holding archives (British Library, Surrey History Centre, Norfolk Record Office).",
    "document_types": [
     "manuscript"
-   ]
+   ],
+   "words": 463398,
+   "texts": 190,
+   "resource_statistics": {
+    "url": "https://mpese.ac.uk/",
+    "date": "2026-11-29",
+    "note": "Census of the TEI XML of the 532 texts listed by the site (the GitHub repository at commit b687d6c, 2018-10-08, gives 189 texts, 461,570 words). Script harvest/scripts/mpese-census.py; results harvest/mpese_census_2026-11-29.json."
+   }
   },
   {
    "title": "Muysc cubun — Lengua Muisca (Manuscrito 158 BNC; Gramática de Lugo; Colección Mutis MS 2922 BPRM)",
@@ -11419,15 +11439,20 @@
     "start": 2015,
     "end": "ongoing"
    },
-   "notes": "Edition of the poems of Hester Pulter (1605-1678), which survive in one manuscript, Leeds, Brotherton Library, BC MS Lt q 32: a fair copy made by a scribe in the 1660s, with corrections probably in Pulter's hand, of poems written in the 1640s and 1650s (a few dated in the 1660s). General editors Leah Knight and Wendy Wall (suggested citation; published 2018); their collaboration began in 2015. Each of the 120 poems is given as a transcription of the manuscript (original spelling, punctuation and capitals, abbreviations not expanded, superscripts and thorns kept, cancellations and insertions shown), an Elemental Edition modernised to current American spelling and punctuation, and in almost all cases an Amplified Edition by a contributing editor, with notes and zoomable images supplied by the Brotherton Library. The prose romance 'The Unfortunate Florinda' in the same volume is not edited. The TEI P5 files (one per poem, the versions in parallel <app>/<rdg> cells) are public in the GitHub repository MADStudioNU/the-pulter-project, folder pulter-poems; the site's poem manifest lists 120 published poems. Counts come from our harvest of the master branch (tarball): the 121 XML files of that folder, keeping only the first reading of each apparatus entry, which is the manuscript transcription. One of the 121 files, _pulter_000.xml, is an encoding template of a few words with no poem, so the edition itself has 120 poems. The files carry no date; they were counted within 1450-1700 on the documented date of the manuscript. Sources: https://pulterproject.northwestern.edu/about-hester-pulter-and-the-manuscript.html, https://pulterproject.northwestern.edu/about-the-project.html, https://pulterproject.northwestern.edu/about-project-conventions.html.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-   "words": 47503,
-   "texts": 121,
+   "notes": "Edition of the poems of Hester Pulter (1605-1678), which survive in one manuscript, Leeds, Brotherton Library, BC MS Lt q 32: a fair copy made by a scribe in the 1660s, with corrections probably in Pulter's hand, of poems written in the 1640s and 1650s (a few dated in the 1660s). General editors Leah Knight and Wendy Wall (suggested citation; published 2018); their collaboration began in 2015. Each of the 120 poems is given as a transcription of the manuscript (original spelling, punctuation and capitals, abbreviations not expanded, superscripts and thorns kept, cancellations and insertions shown), an Elemental Edition modernised to current American spelling and punctuation, and in almost all cases an Amplified Edition by a contributing editor, with notes and zoomable images supplied by the Brotherton Library. The prose romance 'The Unfortunate Florinda' in the same volume is not edited. The TEI P5 files (one per poem, the versions in parallel <app>/<rdg> cells) are public in the GitHub repository MADStudioNU/the-pulter-project, folder pulter-poems; the site's poem manifest lists 120 published poems. Counts (census of 29 November 2026 from our harvest of the master branch): the 120 poems, without the template file _pulter_000.xml; in each apparatus entry the manuscript-transcription reading (#ft) only; XML comments, encoders' placeholders, notes and the header left out; deletions and catchwords kept, as the transcription shows them. The files carry no date; they are counted within 1450-1700 on the documented date of the manuscript. Sources: https://pulterproject.northwestern.edu/about-hester-pulter-and-the-manuscript.html, https://pulterproject.northwestern.edu/about-the-project.html, https://pulterproject.northwestern.edu/about-project-conventions.html.",
+   "words": 38373,
+   "texts": 120,
    "corpus_statistics": {
     "snapshot": "v2026.11c",
     "words": 47503,
     "texts": 121
    },
    "count_basis": "rq-retained-rows",
+   "resource_statistics": {
+    "url": "https://github.com/MADStudioNU/the-pulter-project/tree/master/pulter-poems",
+    "date": "2026-11-29",
+    "note": "Census of the 120 poem files: #ft readings only, comments and placeholders removed. Script harvest/scripts/pulter-project-census.py; results harvest/small_recounts_2026-11-29.json. The November harvest (121 texts, 47,503 words) included the template, XML comments carried in by the &ff; entity and some modernised readings."
+   },
    "license": "CC-BY-NC-SA-4.0",
    "license_url": "https://pulterproject.northwestern.edu/how-to-cite-the-pulter-project.html",
    "document_types": [
@@ -15517,9 +15542,9 @@
     "beyond_scope": false
    },
    "size_band": "100k-1m",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Digital scholarly edition of the four autobiographical manuscript books of Alice Thornton (1626-1707), written in Yorkshire c. 1659-1696: the Book of Remembrances (Durham Cathedral Library, Dean Comber Collection, CCOM 38; c. 1659-73), Book 1 (British Library, Add MS 88897/1; c. 1668-87), Book 2 (Durham Cathedral Library, CCOM 7; c. 1685-95) and Book 3 (British Library, Add MS 88897/2; c. 1692-96). The editors and dates are those of the citation given in the edition viewer. Each book is given in full in a semi-diplomatic version (original spelling, punctuation, capitalisation and lineation, authorial insertions and deletions; u/v, i/j and long s silently regularised, common contractions expanded) and a modernised version (UK spelling and punctuation), with editorial notes, glosses and entries for persons, places and events; only sample page images are shown. A partial release (Book of Remembrances, pp. 1-22) went online on 30 May 2023 and the full edition on 24 February 2025 (1,019 pages, c. 270,000 words, according to the project). The TEI P5 files of the four books are public in the 'edition' branch of the GitHub repository kingsdigitallab/alice-thornton. Counts come from our harvest of that branch (tarball): 4 TEI files, all text of each <text> element, which also takes in the encoders' XML comments and both members of the abbreviation/expansion and sic/corr pairs, so it slightly overstates Thornton's own words; the total is close to the project's own figure. Sources: https://thornton.kdl.kcl.ac.uk/about/, https://thornton.kdl.kcl.ac.uk/books/, https://thornton.kdl.kcl.ac.uk/edition/guidelines/, https://thornton.kdl.kcl.ac.uk/posts/news/2025-02-24-final-edition/.",
+   "figures": "other",
+   "snapshot": null,
+   "notes_display": "Digital scholarly edition of the four autobiographical manuscript books of Alice Thornton (1626-1707), written in Yorkshire c. 1659-1696: the Book of Remembrances (Durham Cathedral Library, Dean Comber Collection, CCOM 38; c. 1659-73), Book 1 (British Library, Add MS 88897/1; c. 1668-87), Book 2 (Durham Cathedral Library, CCOM 7; c. 1685-95) and Book 3 (British Library, Add MS 88897/2; c. 1692-96). The editors and dates are those of the citation given in the edition viewer. Each book is given in full in a semi-diplomatic version (original spelling, punctuation, capitalisation and lineation, authorial insertions and deletions; u/v, i/j and long s silently regularised, common contractions expanded) and a modernised version (UK spelling and punctuation), with editorial notes, glosses and entries for persons, places and events; only sample page images are shown. A partial release (Book of Remembrances, pp. 1-22) went online on 30 May 2023 and the full edition on 24 February 2025 (1,019 pages, c. 270,000 words, according to the project). The TEI P5 files of the four books are public in the 'edition' branch of the GitHub repository kingsdigitallab/alice-thornton. Counts (census of 29 November 2026 from our harvest of that branch): the semi-diplomatic text as the viewer shows it, keeping abbreviations and sic readings and leaving out expansions, corrections, modernising additions, encoders' comments and image captions; Thornton's own front and back matter, indexes, later additions and marginal notes are counted. Total 263,190 words in 4 texts, 2.5% below the project's round figure. Sources: https://thornton.kdl.kcl.ac.uk/about/, https://thornton.kdl.kcl.ac.uk/books/, https://thornton.kdl.kcl.ac.uk/edition/guidelines/, https://thornton.kdl.kcl.ac.uk/posts/news/2025-02-24-final-edition/.",
    "period_words": {
     "decades": [
      274638,
@@ -22778,9 +22803,9 @@
     "beyond_scope": true
    },
    "size_band": "100k-1m",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Transcriptions, English translations and photographs of the court rolls of the manor of Dulwich, kept in the Archive Room at Dulwich College: a nearly continuous series from 1333 to 1903, in Latin (with occasional legal French) until the 18th century and in English afterwards (Patrick Darby, introductory essay, 2022, https://www.dulwichsociety.com/pdf/courtrolls/court-rolls-essay.pdf). Dulwich College digitised the rolls; Patrick Darby transcribed them and translated those up to 1732. Each roll has a transcript PDF, a translation PDF up to 1732, and JPEG images. The transcripts are semi-diplomatic: a colour key in each PDF marks letters supplied in abbreviations (green), text lost or illegible in the original (red), doubtful readings (grey) and later additions (brown or blue). For 34 lost rolls the PDF gives what can be recovered from references elsewhere, sometimes only an editor's summary. No bulk download. The counts come from our download in November 2026 of all 197 transcript PDFs on the page (of 363 PDFs: 197 transcripts, 165 translations, 1 essay), text extracted with pdftotext, colour key and bracketed transcriber's notes removed; translations were not counted. The 119 transcripts dated 1453-1693 are counted, the other 78 being before 1450 or after 1700. Language was assigned per transcript by function words (Latin 94,848 words, English 25,456); the few editor's summaries of lost rolls count as English.",
+   "figures": "other",
+   "snapshot": null,
+   "notes_display": "Transcriptions, English translations and photographs of the court rolls of the manor of Dulwich, kept in the Archive Room at Dulwich College: a nearly continuous series from 1333 to 1903, in Latin (with occasional legal French) until the 18th century and in English afterwards (Patrick Darby, introductory essay, 2022, https://www.dulwichsociety.com/pdf/courtrolls/court-rolls-essay.pdf). Dulwich College digitised the rolls; Patrick Darby transcribed them and translated those up to 1732. Each roll has a transcript PDF, a translation PDF up to 1732, and JPEG images. The transcripts are semi-diplomatic: a colour key in each PDF marks letters supplied in abbreviations (green), text lost or illegible in the original (red), doubtful readings (grey) and later additions (brown or blue). For 34 lost rolls the PDF gives what can be recovered from references elsewhere, sometimes only an editor's summary. No bulk download. The counts come from our download in November 2026 of all 197 transcript PDFs on the page (of 363 PDFs: 197 transcripts, 165 translations, 1 essay), text extracted with pdftotext, colour key and bracketed transcriber's notes removed; translations were not counted. Census of 29 November 2026 from that download: 115 transcripts dated 1453-1693, 111,027 words, the others being before 1450 or after 1700. The editor's summaries of four lost rolls (1454-11, 1465-11, 1471-07, 1596-12) are not counted, nor the summaries, lead-ins, headings and notes inside other transcripts; about 50 words of notes interleaved with the Latin of four rolls remain. Language by line, from function words: Latin 96 texts, 89,555 words; English 19 texts, 21,472 words.",
    "period_words": {
     "decades": [
      413,
@@ -32427,10 +32452,10 @@
     "note": null,
     "beyond_scope": false
    },
-   "size_band": null,
-   "figures": "none",
+   "size_band": "100k-1m",
+   "figures": "other",
    "snapshot": null,
-   "notes_display": "Database of manuscript pamphlets (speeches, letters, petitions, briefs, treatises, dialogues and other political texts copied and circulated by hand) in England before the Civil War, made by an AHRC-funded project of the Universities of Birmingham and Bristol with the British Library (PI Noah Millstone, Co-I Sebastiaan Verweij; April 2017-October 2018) and published online in November 2018. The home page lists 532 texts. For each, the database records the known manuscript witnesses (about 4,000, from more than 50 archives in the UK and USA, including the British Library, Bodleian, Folger, Huntington, Lambeth Palace and The National Archives) and print exemplars, but only 'over 200' exemplars are transcribed in full, most with images; the other witnesses are catalogue entries. Transcriptions are semi-diplomatic: original spelling, capitalisation, punctuation and u/v, i/j kept, contractions expanded in square brackets, thorn given as [th]; VARD 2 modern spellings are used only for searching. In the TEI data, composition dates run from c.1558 to 1641, nearly all after 1600. The texts are English; about half also contain Latin, one French. Each text can be downloaded as TEI XML, plain text, simplified XML or PDF by changing the extension of its URL, and the TEI data are on GitHub (https://github.com/mpese/data, last updated October 2018: 535 text files, 201 of them with a transcription, by our check, and 1,477 manuscript descriptions). No count is recorded: the resource was not harvested and the project gives only 'over 200' transcribed exemplars. Sources: https://mpese.ac.uk/scope.html, https://mpese.ac.uk/conventions.html, https://mpese.ac.uk/technical.html, https://mpese.ac.uk/about.html, https://www.birmingham.ac.uk/news-archive/2018/university-of-birmingham-research-sheds-light-on-early-stuart-england-pamphleteering, https://research-information.bris.ac.uk/en/publications/manuscript-pamphleteering-in-early-stuart-england/.",
+   "notes_display": "Database of manuscript pamphlets (speeches, letters, petitions, treatises and other political texts circulated by hand) in England before the Civil War, by an AHRC project of the Universities of Birmingham and Bristol with the British Library (PI Noah Millstone, Co-I Sebastiaan Verweij; 2017-2018), published in November 2018. It lists 532 texts and about 4,000 manuscript witnesses from more than 50 archives; only some exemplars are transcribed in full, most with images. Transcriptions are semi-diplomatic: original spelling, capitals, punctuation and u/v, i/j kept, contractions expanded in square brackets; VARD 2 modern spellings serve only for searching. The texts are English, about half with Latin, one with French. Each text downloads as TEI XML, plain text, simplified XML or PDF, and the TEI data are on GitHub (https://github.com/mpese/data, October 2018). Counts (census of 29 November 2026 of the 532 TEI files served by the site): 190 transcribed texts dated 1572-1641, 463,398 words; seven undated transcriptions (30,993 words) are not counted. Counted: the transcription as the site displays it, with manuscript headings, scribal additions and the period annotator's notes; left out: deletions, catchwords, supplied text, the editorial member of each choice and four stale duplicate files. The GitHub snapshot gives 189 texts, one letter having been added since. Sources: https://mpese.ac.uk/scope.html, https://mpese.ac.uk/conventions.html, https://mpese.ac.uk/technical.html, https://www.birmingham.ac.uk/news-archive/2018/university-of-birmingham-research-sheds-light-on-early-stuart-england-pamphleteering.",
    "period_words": null
   },
   {
@@ -35464,9 +35489,9 @@
     "beyond_scope": false
    },
    "size_band": "10k-100k",
-   "figures": "rq",
-   "snapshot": "v2026.11c",
-   "notes_display": "Edition of the poems of Hester Pulter (1605-1678), which survive in one manuscript, Leeds, Brotherton Library, BC MS Lt q 32: a fair copy made by a scribe in the 1660s, with corrections probably in Pulter's hand, of poems written in the 1640s and 1650s (a few dated in the 1660s). General editors Leah Knight and Wendy Wall (suggested citation; published 2018); their collaboration began in 2015. Each of the 120 poems is given as a transcription of the manuscript (original spelling, punctuation and capitals, abbreviations not expanded, superscripts and thorns kept, cancellations and insertions shown), an Elemental Edition modernised to current American spelling and punctuation, and in almost all cases an Amplified Edition by a contributing editor, with notes and zoomable images supplied by the Brotherton Library. The prose romance 'The Unfortunate Florinda' in the same volume is not edited. The TEI P5 files (one per poem, the versions in parallel <app>/<rdg> cells) are public in the GitHub repository MADStudioNU/the-pulter-project, folder pulter-poems; the site's poem manifest lists 120 published poems. Counts come from our harvest of the master branch (tarball): the 121 XML files of that folder, keeping only the first reading of each apparatus entry, which is the manuscript transcription. One of the 121 files, _pulter_000.xml, is an encoding template of a few words with no poem, so the edition itself has 120 poems. The files carry no date; they were counted within 1450-1700 on the documented date of the manuscript. Sources: https://pulterproject.northwestern.edu/about-hester-pulter-and-the-manuscript.html, https://pulterproject.northwestern.edu/about-the-project.html, https://pulterproject.northwestern.edu/about-project-conventions.html.",
+   "figures": "other",
+   "snapshot": null,
+   "notes_display": "Edition of the poems of Hester Pulter (1605-1678), which survive in one manuscript, Leeds, Brotherton Library, BC MS Lt q 32: a fair copy made by a scribe in the 1660s, with corrections probably in Pulter's hand, of poems written in the 1640s and 1650s (a few dated in the 1660s). General editors Leah Knight and Wendy Wall (suggested citation; published 2018); their collaboration began in 2015. Each of the 120 poems is given as a transcription of the manuscript (original spelling, punctuation and capitals, abbreviations not expanded, superscripts and thorns kept, cancellations and insertions shown), an Elemental Edition modernised to current American spelling and punctuation, and in almost all cases an Amplified Edition by a contributing editor, with notes and zoomable images supplied by the Brotherton Library. The prose romance 'The Unfortunate Florinda' in the same volume is not edited. The TEI P5 files (one per poem, the versions in parallel <app>/<rdg> cells) are public in the GitHub repository MADStudioNU/the-pulter-project, folder pulter-poems; the site's poem manifest lists 120 published poems. Counts (census of 29 November 2026 from our harvest of the master branch): the 120 poems, without the template file _pulter_000.xml; in each apparatus entry the manuscript-transcription reading (#ft) only; XML comments, encoders' placeholders, notes and the header left out; deletions and catchwords kept, as the transcription shows them. The files carry no date; they are counted within 1450-1700 on the documented date of the manuscript. Sources: https://pulterproject.northwestern.edu/about-hester-pulter-and-the-manuscript.html, https://pulterproject.northwestern.edu/about-the-project.html, https://pulterproject.northwestern.edu/about-project-conventions.html.",
    "period_words": {
     "decades": [
      0,

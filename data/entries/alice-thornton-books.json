@@ -36,8 +36,8 @@
     "start": 2021,
     "end": 2025
   },
-  "notes": "Digital scholarly edition of the four autobiographical manuscript books of Alice Thornton (1626-1707), written in Yorkshire c. 1659-1696: the Book of Remembrances (Durham Cathedral Library, Dean Comber Collection, CCOM 38; c. 1659-73), Book 1 (British Library, Add MS 88897/1; c. 1668-87), Book 2 (Durham Cathedral Library, CCOM 7; c. 1685-95) and Book 3 (British Library, Add MS 88897/2; c. 1692-96). The editors and dates are those of the citation given in the edition viewer. Each book is given in full in a semi-diplomatic version (original spelling, punctuation, capitalisation and lineation, authorial insertions and deletions; u/v, i/j and long s silently regularised, common contractions expanded) and a modernised version (UK spelling and punctuation), with editorial notes, glosses and entries for persons, places and events; only sample page images are shown. A partial release (Book of Remembrances, pp. 1-22) went online on 30 May 2023 and the full edition on 24 February 2025 (1,019 pages, c. 270,000 words, according to the project). The TEI P5 files of the four books are public in the 'edition' branch of the GitHub repository kingsdigitallab/alice-thornton. Counts come from our harvest of that branch (tarball): 4 TEI files, all text of each <text> element, which also takes in the encoders' XML comments and both members of the abbreviation/expansion and sic/corr pairs, so it slightly overstates Thornton's own words; the total is close to the project's own figure. Sources: https://thornton.kdl.kcl.ac.uk/about/, https://thornton.kdl.kcl.ac.uk/books/, https://thornton.kdl.kcl.ac.uk/edition/guidelines/, https://thornton.kdl.kcl.ac.uk/posts/news/2025-02-24-final-edition/.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
-  "words": 274638,
+  "notes": "Digital scholarly edition of the four autobiographical manuscript books of Alice Thornton (1626-1707), written in Yorkshire c. 1659-1696: the Book of Remembrances (Durham Cathedral Library, Dean Comber Collection, CCOM 38; c. 1659-73), Book 1 (British Library, Add MS 88897/1; c. 1668-87), Book 2 (Durham Cathedral Library, CCOM 7; c. 1685-95) and Book 3 (British Library, Add MS 88897/2; c. 1692-96). The editors and dates are those of the citation given in the edition viewer. Each book is given in full in a semi-diplomatic version (original spelling, punctuation, capitalisation and lineation, authorial insertions and deletions; u/v, i/j and long s silently regularised, common contractions expanded) and a modernised version (UK spelling and punctuation), with editorial notes, glosses and entries for persons, places and events; only sample page images are shown. A partial release (Book of Remembrances, pp. 1-22) went online on 30 May 2023 and the full edition on 24 February 2025 (1,019 pages, c. 270,000 words, according to the project). The TEI P5 files of the four books are public in the 'edition' branch of the GitHub repository kingsdigitallab/alice-thornton. Counts (census of 29 November 2026 from our harvest of that branch): the semi-diplomatic text as the viewer shows it, keeping abbreviations and sic readings and leaving out expansions, corrections, modernising additions, encoders' comments and image captions; Thornton's own front and back matter, indexes, later additions and marginal notes are counted. Total 263,190 words in 4 texts, 2.5% below the project's round figure. Sources: https://thornton.kdl.kcl.ac.uk/about/, https://thornton.kdl.kcl.ac.uk/books/, https://thornton.kdl.kcl.ac.uk/edition/guidelines/, https://thornton.kdl.kcl.ac.uk/posts/news/2025-02-24-final-edition/.",
+  "words": 263190,
   "texts": 4,
   "corpus_statistics": {
     "snapshot": "v2026.11c",
@@ -45,6 +45,11 @@
     "texts": 4
   },
   "count_basis": "rq-retained-rows",
+  "resource_statistics": {
+    "url": "https://github.com/kingsdigitallab/alice-thornton/tree/edition/texts",
+    "date": "2026-11-29",
+    "note": "Census of the 4 TEI files: abbr and sic kept, expan, corr, editorial additions, comments and figure captions removed; front and back matter and Thornton's marginal notes included (1,849 words). Script harvest/scripts/alice-thornton-books-census.py; results harvest/small_recounts_2026-11-29.json."
+  },
   "license": "Not stated",
   "document_types": [
     "manuscript"
