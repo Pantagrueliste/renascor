@@ -10,7 +10,7 @@
  "date_added": "2026-11-28",
  "period": "1550s-1603",
  "region": "England",
- "notes": "Indexes and some transcriptions of Elizabethan Star Chamber cases, 1550s-1603 (University of Houston, work in progress), on a MediaWiki behind an automated-access challenge. Not machine-harvestable.",
+ "notes": "Indexes and some transcriptions of Elizabethan Star Chamber cases, 1550s-1603 (University of Houston, work in progress), on a MediaWiki behind an Anubis proof-of-work challenge (tested 2026-11-28). Not machine-harvestable.",
  "license": "Not stated",
  "document_types": [
   "manuscript"

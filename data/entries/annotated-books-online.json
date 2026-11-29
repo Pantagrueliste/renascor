@@ -15,7 +15,7 @@
  "date_added": "2026-11-28",
  "period": "16th-17th century",
  "region": "Europe",
- "notes": "Digital library of annotated early modern printed books, with a virtual research environment for studying historical reading practices. Browsing is behind an automated-access challenge, so texts are not machine-harvestable.",
+ "notes": "Digital library of annotated early modern printed books, with a virtual research environment for studying historical reading practices. Non-browser clients get an Anubis proof-of-work challenge page instead of the text (HTTP 200 + challenge, tested 2026-11-28), so the texts are not machine-harvestable.",
  "license": "Not stated",
  "document_types": [
   "print"

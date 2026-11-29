@@ -10,7 +10,7 @@
  "date_added": "2026-11-28",
  "period": "15th-17th century",
  "region": "England",
- "notes": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a captcha wall; not machine-harvestable.",
+ "notes": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a Cloudflare Turnstile challenge (tested 2026-11-28); not machine-harvestable.",
  "license": "Not stated",
  "document_types": [
   "manuscript"

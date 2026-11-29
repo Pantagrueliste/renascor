@@ -10,7 +10,7 @@
  "date_added": "2026-11-28",
  "period": "16th-17th century",
  "region": "Europe",
- "notes": "Renaissance Cultural Crossroads (DHI): a list of all translations printed in England, Scotland and Ireland before 1641. Web list on a site that blocks automated access; page-crawl only.",
+ "notes": "Renaissance Cultural Crossroads (DHI): a list of all translations printed in England, Scotland and Ireland before 1641. Web list on dhi.ac.uk, which returns HTTP 403 to every User-Agent tested (2026-11-28); page-crawl only.",
  "license": "Not stated",
  "document_types": [
   "print"

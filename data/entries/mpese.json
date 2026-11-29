@@ -10,7 +10,7 @@
  "date_added": "2026-11-28",
  "period": "1570s-1620s",
  "region": "England",
- "notes": "Database of early Stuart manuscript pamphlet literature (1570s-1620s). The eXist-db backend exists but requires authentication; not publicly harvestable.",
+ "notes": "Database of early Stuart manuscript pamphlet literature (1570s-1620s). The eXist-db backend answers HTTP 401 with WWW-Authenticate: Basic realm=\"exist\" (tested 2026-11-28); not publicly harvestable.",
  "license": "Not stated",
  "document_types": [
   "manuscript"

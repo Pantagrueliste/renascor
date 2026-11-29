@@ -11,8 +11,8 @@
   "released": "2026-11-28",
   "updated": "2026-11-29",
   "data_commit": {
-   "sha": "4760a0858a1454e8849f8542a7dd1201a2943a4c",
-   "short": "4760a08"
+   "sha": "a3f4c6a8a1021b49f58a9dc4b3e0538a5bb91267",
+   "short": "a3f4c6a"
   },
   "scope": {
    "from": 1450,
@@ -639,8 +639,8 @@
    "updated_long": "29 November 2026",
    "updated_iso": "2026-11-29",
    "version": "1.3.0",
-   "data_commit_short": "4760a08",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/4760a0858a1454e8849f8542a7dd1201a2943a4c",
+   "data_commit_short": "a3f4c6a",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/a3f4c6a8a1021b49f58a9dc4b3e0538a5bb91267",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11b",
    "snapshot_frozen_long": "28 November 2026",
@@ -1507,7 +1507,7 @@
    "date_added": "2026-11-28",
    "period": "16th-17th century",
    "region": "Europe",
-   "notes": "Digital library of annotated early modern printed books, with a virtual research environment for studying historical reading practices. Browsing is behind an automated-access challenge, so texts are not machine-harvestable.",
+   "notes": "Digital library of annotated early modern printed books, with a virtual research environment for studying historical reading practices. Non-browser clients get an Anubis proof-of-work challenge page instead of the text (HTTP 200 + challenge, tested 2026-11-28), so the texts are not machine-harvestable.",
    "license": "Not stated",
    "document_types": [
     "print"
@@ -1978,7 +1978,7 @@
    "date_added": "2026-11-28",
    "period": "1550s-1600s",
    "region": "England",
-   "notes": "Digital edition of the correspondence of Bess of Hardwick (1550s-1600s), one web page per letter. The site blocks automated access, so the letters are not machine-harvestable without a browser session.",
+   "notes": "Digital edition of the correspondence of Bess of Hardwick (1550s-1600s), one web page per letter. The server returns HTTP 403 to every User-Agent tested (2026-11-28), so the letters are not machine-harvestable without a browser session.",
    "license": "Not stated",
    "document_types": [
     "manuscript"
@@ -2195,7 +2195,7 @@
    "date_added": "2026-11-28",
    "period": "16th century",
    "region": "France",
-   "notes": "Harvard-hosted project publishing Jean Bodin's works and related materials, mainly as PDF scans of the printed editions. The site blocks automated access; no TEI or bulk dump.",
+   "notes": "Harvard-hosted project publishing Jean Bodin's works and related materials, mainly as PDF scans of the printed editions. The Harvard hsites server returns HTTP 403 to every User-Agent tested (2026-11-28); no TEI or bulk dump.",
    "license": "Not stated",
    "document_types": [
     "print"
@@ -2784,7 +2784,7 @@
    "date_added": "2026-11-28",
    "period": "14th-19th century (in-window core)",
    "region": "England",
-   "notes": "Searchable catalogue and scanned images of over 14,000 cause papers from the church courts of the diocese of York (Digital Humanities Institute). The DHI site blocks automated access; a mirror exists in the Connected Histories project.",
+   "notes": "Searchable catalogue and scanned images of over 14,000 cause papers from the church courts of the diocese of York (Digital Humanities Institute). dhi.ac.uk returns HTTP 403 to every User-Agent tested (2026-11-28); a mirror exists in the Connected Histories project.",
    "license": "Not stated",
    "document_types": [
     "manuscript"
@@ -5873,7 +5873,7 @@
    "date_added": "2026-11-28",
    "period": "1550s-1603",
    "region": "England",
-   "notes": "Indexes and some transcriptions of Elizabethan Star Chamber cases, 1550s-1603 (University of Houston, work in progress), on a MediaWiki behind an automated-access challenge. Not machine-harvestable.",
+   "notes": "Indexes and some transcriptions of Elizabethan Star Chamber cases, 1550s-1603 (University of Houston, work in progress), on a MediaWiki behind an Anubis proof-of-work challenge (tested 2026-11-28). Not machine-harvestable.",
    "license": "Not stated",
    "document_types": [
     "manuscript"
@@ -6743,7 +6743,7 @@
    "date_added": "2026-11-28",
    "period": "1563-1684",
    "region": "England",
-   "notes": "Online edition of Foxe's Acts and Monuments (the 16th-century printed martyrology) hosted by the Digital Humanities Institute. The bulk data service is documented but blocks automated access; browser-only.",
+   "notes": "Online edition of Foxe's Acts and Monuments (the 16th-century printed martyrology) hosted by the Digital Humanities Institute. The bulk data service is documented but returns HTTP 403 to every User-Agent tested (2026-11-28); browser-only.",
    "license": "Not stated",
    "document_types": [
     "print"
@@ -8181,7 +8181,7 @@
    "date_added": "2026-11-28",
    "period": "1580-1700 (core)",
    "region": "England",
-   "notes": "Research project on intoxicants in early modern England (tobacco from the 1570s to the Gin Craze), hosted by the Digital Humanities Institute, which blocks automated access. Essays and source editions as web pages.",
+   "notes": "Research project on intoxicants in early modern England (tobacco from the 1570s to the Gin Craze), hosted by the Digital Humanities Institute, which returns HTTP 403 to every User-Agent tested (2026-11-28). Essays and source editions as web pages.",
    "license": "Not stated",
    "document_types": [
     "print"
@@ -10021,7 +10021,7 @@
    "date_added": "2026-11-28",
    "period": "1570s-1620s",
    "region": "England",
-   "notes": "Database of early Stuart manuscript pamphlet literature (1570s-1620s). The eXist-db backend exists but requires authentication; not publicly harvestable.",
+   "notes": "Database of early Stuart manuscript pamphlet literature (1570s-1620s). The eXist-db backend answers HTTP 401 with WWW-Authenticate: Basic realm=\"exist\" (tested 2026-11-28); not publicly harvestable.",
    "license": "Not stated",
    "document_types": [
     "manuscript"
@@ -11307,7 +11307,7 @@
    "date_added": "2026-11-28",
    "period": "1543-1700",
    "region": "Americas",
-   "notes": "Digital collection of the first books printed in Mexico before 1601. Free to read, but the site sits behind an automated-access challenge; not machine-harvestable.",
+   "notes": "Digital collection of the first books printed in Mexico before 1601. Free to read, but non-browser clients get an Anubis proof-of-work challenge page (tested 2026-11-28); not machine-harvestable.",
    "license": "Not stated",
    "document_types": [
     "print"
@@ -12011,7 +12011,7 @@
    "date_added": "2026-11-28",
    "period": "16th-17th century",
    "region": "Europe",
-   "notes": "Renaissance Cultural Crossroads (DHI): a list of all translations printed in England, Scotland and Ireland before 1641. Web list on a site that blocks automated access; page-crawl only.",
+   "notes": "Renaissance Cultural Crossroads (DHI): a list of all translations printed in England, Scotland and Ireland before 1641. Web list on dhi.ac.uk, which returns HTTP 403 to every User-Agent tested (2026-11-28); page-crawl only.",
    "license": "Not stated",
    "document_types": [
     "print"
@@ -12376,7 +12376,7 @@
    "date_added": "2026-11-28",
    "period": "15th-17th century",
    "region": "England",
-   "notes": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a captcha wall; not machine-harvestable.",
+   "notes": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a Cloudflare Turnstile challenge (tested 2026-11-28); not machine-harvestable.",
    "license": "Not stated",
    "document_types": [
     "manuscript"
@@ -15896,7 +15896,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Digital library of annotated early modern printed books, with a virtual research environment for studying historical reading practices. Browsing is behind an automated-access challenge, so texts are not machine-harvestable.",
+   "notes_display": "Digital library of annotated early modern printed books, with a virtual research environment for studying historical reading practices. Non-browser clients get an Anubis proof-of-work challenge page instead of the text (HTTP 200 + challenge, tested 2026-11-28), so the texts are not machine-harvestable.",
    "period_words": null
   },
   {
@@ -16902,7 +16902,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Digital edition of the correspondence of Bess of Hardwick (1550s-1600s), one web page per letter. The site blocks automated access, so the letters are not machine-harvestable without a browser session.",
+   "notes_display": "Digital edition of the correspondence of Bess of Hardwick (1550s-1600s), one web page per letter. The server returns HTTP 403 to every User-Agent tested (2026-11-28), so the letters are not machine-harvestable without a browser session.",
    "period_words": null
   },
   {
@@ -17348,7 +17348,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Harvard-hosted project publishing Jean Bodin's works and related materials, mainly as PDF scans of the printed editions. The site blocks automated access; no TEI or bulk dump.",
+   "notes_display": "Harvard-hosted project publishing Jean Bodin's works and related materials, mainly as PDF scans of the printed editions. The Harvard hsites server returns HTTP 403 to every User-Agent tested (2026-11-28); no TEI or bulk dump.",
    "period_words": null
   },
   {
@@ -18480,7 +18480,7 @@
    "size_band": null,
    "figures": "other",
    "snapshot": null,
-   "notes_display": "Searchable catalogue and scanned images of over 14,000 cause papers from the church courts of the diocese of York (Digital Humanities Institute). The DHI site blocks automated access; a mirror exists in the Connected Histories project.",
+   "notes_display": "Searchable catalogue and scanned images of over 14,000 cause papers from the church courts of the diocese of York (Digital Humanities Institute). dhi.ac.uk returns HTTP 403 to every User-Agent tested (2026-11-28); a mirror exists in the Connected Histories project.",
    "period_words": null
   },
   {
@@ -24109,7 +24109,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Indexes and some transcriptions of Elizabethan Star Chamber cases, 1550s-1603 (University of Houston, work in progress), on a MediaWiki behind an automated-access challenge. Not machine-harvestable.",
+   "notes_display": "Indexes and some transcriptions of Elizabethan Star Chamber cases, 1550s-1603 (University of Houston, work in progress), on a MediaWiki behind an Anubis proof-of-work challenge (tested 2026-11-28). Not machine-harvestable.",
    "period_words": null
   },
   {
@@ -25892,7 +25892,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Online edition of Foxe's Acts and Monuments (the 16th-century printed martyrology) hosted by the Digital Humanities Institute. The bulk data service is documented but blocks automated access; browser-only.",
+   "notes_display": "Online edition of Foxe's Acts and Monuments (the 16th-century printed martyrology) hosted by the Digital Humanities Institute. The bulk data service is documented but returns HTTP 403 to every User-Agent tested (2026-11-28); browser-only.",
    "period_words": null
   },
   {
@@ -28784,7 +28784,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Research project on intoxicants in early modern England (tobacco from the 1570s to the Gin Craze), hosted by the Digital Humanities Institute, which blocks automated access. Essays and source editions as web pages.",
+   "notes_display": "Research project on intoxicants in early modern England (tobacco from the 1570s to the Gin Craze), hosted by the Digital Humanities Institute, which returns HTTP 403 to every User-Agent tested (2026-11-28). Essays and source editions as web pages.",
    "period_words": null
   },
   {
@@ -32309,7 +32309,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Database of early Stuart manuscript pamphlet literature (1570s-1620s). The eXist-db backend exists but requires authentication; not publicly harvestable.",
+   "notes_display": "Database of early Stuart manuscript pamphlet literature (1570s-1620s). The eXist-db backend answers HTTP 401 with WWW-Authenticate: Basic realm=\"exist\" (tested 2026-11-28); not publicly harvestable.",
    "period_words": null
   },
   {
@@ -34984,7 +34984,7 @@
    "size_band": null,
    "figures": "other",
    "snapshot": null,
-   "notes_display": "Digital collection of the first books printed in Mexico before 1601. Free to read, but the site sits behind an automated-access challenge; not machine-harvestable.",
+   "notes_display": "Digital collection of the first books printed in Mexico before 1601. Free to read, but non-browser clients get an Anubis proof-of-work challenge page (tested 2026-11-28); not machine-harvestable.",
    "period_words": null
   },
   {
@@ -36180,7 +36180,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Renaissance Cultural Crossroads (DHI): a list of all translations printed in England, Scotland and Ireland before 1641. Web list on a site that blocks automated access; page-crawl only.",
+   "notes_display": "Renaissance Cultural Crossroads (DHI): a list of all translations printed in England, Scotland and Ireland before 1641. Web list on dhi.ac.uk, which returns HTTP 403 to every User-Agent tested (2026-11-28); page-crawl only.",
    "period_words": null
   },
   {
@@ -36889,7 +36889,7 @@
    "size_band": null,
    "figures": "none",
    "snapshot": null,
-   "notes_display": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a captcha wall; not machine-harvestable.",
+   "notes_display": "Records of London's Livery Companies Online (ROLLCO): apprentices and freemen records, 1400-1900. Search pages sit behind a Cloudflare Turnstile challenge (tested 2026-11-28); not machine-harvestable.",
    "period_words": null
   },
   {
