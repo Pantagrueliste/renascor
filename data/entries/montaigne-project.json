@@ -22,9 +22,9 @@
   "words": 918433,
   "texts": 311,
   "corpus_statistics": {
-    "snapshot": "v2026.11e",
-    "words": 897621,
-    "texts": 292
+    "snapshot": "v2026.11f",
+    "words": 839242,
+    "texts": 229
   },
   "count_basis": "rq-retained-rows",
   "resource_statistics": {

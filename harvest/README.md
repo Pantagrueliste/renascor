@@ -123,3 +123,9 @@ python3 harvest/build_snapshot.py empty.json $RQ_ROOT/data/backups/corpus_master
 ```
 
 Heavy steps accept `RQ_WORKERS` (default 8); on a laptop, `RQ_WORKERS=3 taskpolicy -c background nice -n 19 ...` keeps the fans quiet.
+
+## Restored texts and incremental pass (snapshot v2026.11f, 2026-11-29)
+
+About 17,800 corpus rows had no raw file on the maintainer's laptop, so the pass of v2026.11e could not compare them. Their texts were restored from two backups: the per-collection Parquet files of snapshot v2026.10 on the external disk Pollux (`RQ-backup/2026-10-14/corpus_private/v2026.10/`, the exact text of each row; 14,372 rows) and, for rows missing there, the archives read by the Atlas NER pipeline on Hypatia (`renascor-atlas-data/ner/layer_v1/archive_in`, checksums verified; 693 rows, matched by file name and accepted only when the word count agrees within 3%, `restore_raw_staging.py`). They are written as staging records (`$RQ_ROOT/data/raw/restored_pollux/restored.jsonl`, `restored_hypatia/_staging/restored_complement.jsonl`). 2,683 rows remain without a text anywhere ([unresolved_raw_2026-11-29.json](unresolved_raw_2026-11-29.json): part of Liber Liber, 189 Wikisource Bibles, SENIE, ReF, the Latin Library...).
+
+The pass ran on Hypatia ([slurm/dedup_incremental.sbatch](slurm/dedup_incremental.sbatch), 6 minutes on 16 cores): `add_restored_docs.py` adds the restored texts to the v2026.11d index, `cross_dedup.py` with `RQ_ONLY_DOCS` finds the duplicates that involve them in both directions, and `resolve_dups.py` applies the same policy. 1,845 texts (11.9 million words) are marked as duplicates ([dedup_resolved_restored_2026-11-29.json](dedup_resolved_restored_2026-11-29.json), [corrections_2026-11f.json](corrections_2026-11f.json)). The deduplicated corpus holds 224,816 texts and 2,194 million words.

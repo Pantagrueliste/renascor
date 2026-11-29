@@ -33,12 +33,12 @@
     "start": 2002,
     "end": "ongoing"
   },
-  "notes": "Keyed and corrected TEI XML transcriptions of Early English Books Online (EEBO) texts. Produces scholarly digital editions of early printed books. EEBO-TCP Phase I and II texts have been free of restrictions since 1 August 2020 (CC0). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11e (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Keyed and corrected TEI XML transcriptions of Early English Books Online (EEBO) texts. Produces scholarly digital editions of early printed books. EEBO-TCP Phase I and II texts have been free of restrictions since 1 August 2020 (CC0). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11f (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "texts": 50486,
   "corpus_statistics": {
-    "snapshot": "v2026.11e",
-    "words": 1337582651,
-    "texts": 49001
+    "snapshot": "v2026.11f",
+    "words": 1337330577,
+    "texts": 48955
   },
   "count_basis": "rq-retained-rows",
   "license": "CC0-1.0",
@@ -49,22 +49,22 @@
       "language": "English",
       "texts": 49482,
       "words": 1316770075,
-      "corpus_texts": 48246,
-      "corpus_words": 1312446943
+      "corpus_texts": 48202,
+      "corpus_words": 1312346353
     },
     {
       "language": "Latin",
       "texts": 589,
       "words": 16706385,
-      "corpus_texts": 479,
-      "corpus_words": 14453499
+      "corpus_texts": 478,
+      "corpus_words": 14302330
     },
     {
       "language": "Welsh",
       "texts": 141,
       "words": 9324752,
-      "corpus_texts": 100,
-      "corpus_words": 5954398
+      "corpus_texts": 99,
+      "corpus_words": 5954083
     },
     {
       "language": "French",

@@ -78,6 +78,10 @@ python3 scripts/corpus_timeline.py --db /path/to/corpus_master.2026-11-29.v2026.
 python3 scripts/build_site.py
 ```
 
+## Snapshot v2026.11f
+
+Snapshot v2026.11f is v2026.11e with the incremental duplicate pass for the restored texts (see [harvest/README.md](../harvest/README.md#restored-texts-and-incremental-pass-snapshot-v2026-11f-2026-11-29)), built with `RQ_CORRECTIONS=harvest/corrections_2026-11f.json` and recounted with `--snapshot v2026.11f --dedup-changed harvest/dedup_changed_2026-11f.json`. A recount of a frozen record also rewrites its period from the texts left after deduplication: restore a curated period afterwards (done for estilometria-siglooro and fabulasmitologicas).
+
 ## Period graph
 
 The graph uses deduplicated words from the same working snapshot. Recorded harvest years, which can themselves be inferred, remain separate from newly estimated dates. Dates are not consistently composition or publication dates. Other filters select catalogue collections, including all languages in a multilingual collection.

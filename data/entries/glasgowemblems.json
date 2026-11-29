@@ -20,9 +20,9 @@
   "period": "1531-1621",
   "notes": "Digitised emblem books of the Stirling Maxwell Collection, Glasgow University Library, with transcribed texts, translations and images. The site brings together the French Emblems project, the Italian emblem project and the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), with Mignault's treatise on the emblem edited by Denis Drysdall. French Emblems at Glasgow (https://www.emblems.arts.gla.ac.uk/french/), led by Alison Adams and published in 2006 with AHRC funding, transcribes 28 French emblem books and their Latin versions, from Paris 1536 to Geneva/Cologny 1615, printed in Paris, Lyon, Metz, Geneva, Antwerp, Zurich and Frankfurt; text is keyed as printed, with errata applied, simple misprints corrected, i/j and u/v normalised and æ written ae (https://www.emblems.arts.gla.ac.uk/french/help.php). English translations, annotations and Iconclass keywords are not counted. Run by the University of Glasgow (Special Collections and the Stirling Maxwell Centre; Laurence Grove, Luis Gomes, Alison Adams) with partners including Emblematica Online, the Universidade da Coruña and the Herzog August Bibliothek. Counts (29 November 2026): the Alciato editions as harvested for the Renascor Corpus, one text per emblem (3,470 texts, 200,123 words), plus the 28 French books from a complete crawl of November 2026, one text per book with prefatory and back matter (503,415 words); the emblems of 21 French books in the earlier harvest are not counted twice. The record french-emblems-glasgow was merged here on 29 November 2026.",
   "corpus_statistics": {
-    "snapshot": "v2026.11e",
-    "words": 625158,
-    "texts": 5250
+    "snapshot": "v2026.11f",
+    "words": 618112,
+    "texts": 5214
   },
   "count_basis": "rq-retained-rows-and-staging",
   "resource_statistics": {
@@ -39,15 +39,15 @@
       "language": "French",
       "texts": 2496,
       "words": 349459,
-      "corpus_texts": 2390,
-      "corpus_words": 343783
+      "corpus_texts": 2358,
+      "corpus_words": 336907
     },
     {
       "language": "Latin",
       "texts": 2755,
       "words": 153971,
-      "corpus_texts": 2141,
-      "corpus_words": 127115
+      "corpus_texts": 2137,
+      "corpus_words": 126945
     },
     {
       "language": "German",

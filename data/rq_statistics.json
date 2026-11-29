@@ -1,7 +1,7 @@
 {
-  "snapshot": "v2026.11e",
+  "snapshot": "v2026.11f",
   "source": "https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md",
-  "database_sha256": "20696c2f0fc6abbe7262810e9f3f8e71d0e7f1c9add580cec0b54a62dd841538",
+  "database_sha256": "e2cee9ec5cf544a6455e56145b4393b2f243dac743556e5ae84c87f3a360720e",
   "scope": [
     1450,
     1700
@@ -441,8 +441,8 @@
     "BibIT": {
       "texts": 974,
       "words": 29844182,
-      "corpus_texts": 961,
-      "corpus_words": 29558628,
+      "corpus_texts": 901,
+      "corpus_words": 28762883,
       "languages": [
         "Italian",
         "Latin"
@@ -542,8 +542,8 @@
     "BullingerLetters": {
       "texts": 12482,
       "words": 5030220,
-      "corpus_texts": 12481,
-      "corpus_words": 5030164,
+      "corpus_texts": 12476,
+      "corpus_words": 5028781,
       "languages": [
         "French",
         "German",
@@ -611,8 +611,8 @@
     "CAMENA": {
       "texts": 394,
       "words": 13558651,
-      "corpus_texts": 394,
-      "corpus_words": 13558651,
+      "corpus_texts": 393,
+      "corpus_words": 13449203,
       "languages": [
         "Latin"
       ],
@@ -781,8 +781,8 @@
     "CERA": {
       "texts": 91,
       "words": 8593600,
-      "corpus_texts": 91,
-      "corpus_words": 8593600,
+      "corpus_texts": 89,
+      "corpus_words": 8559118,
       "languages": [
         "Latin"
       ],
@@ -918,8 +918,8 @@
     "CORPUS17_French": {
       "texts": 15,
       "words": 149810,
-      "corpus_texts": 15,
-      "corpus_words": 149810,
+      "corpus_texts": 13,
+      "corpus_words": 149672,
       "languages": [
         "French"
       ],
@@ -944,8 +944,8 @@
     "Calvin_Institutio": {
       "texts": 162,
       "words": 1053747,
-      "corpus_texts": 162,
-      "corpus_words": 1053747,
+      "corpus_texts": 125,
+      "corpus_words": 801811,
       "languages": [
         "French",
         "Latin"
@@ -1196,8 +1196,8 @@
     "CorpusCorp": {
       "texts": 953,
       "words": 19091970,
-      "corpus_texts": 953,
-      "corpus_words": 19091970,
+      "corpus_texts": 867,
+      "corpus_words": 18527848,
       "languages": [
         "Latin"
       ],
@@ -1398,8 +1398,8 @@
     "CroALa": {
       "texts": 394,
       "words": 3545403,
-      "corpus_texts": 391,
-      "corpus_words": 3541111,
+      "corpus_texts": 390,
+      "corpus_words": 3531131,
       "languages": [
         "Latin"
       ],
@@ -1547,8 +1547,8 @@
     "Czech_tei2019": {
       "texts": 1,
       "words": 69891,
-      "corpus_texts": 1,
-      "corpus_words": 69891,
+      "corpus_texts": 0,
+      "corpus_words": 0,
       "languages": [
         "Czech"
       ],
@@ -1965,8 +1965,8 @@
     "DTA": {
       "texts": 555,
       "words": 27371321,
-      "corpus_texts": 551,
-      "corpus_words": 26960450,
+      "corpus_texts": 549,
+      "corpus_words": 26956655,
       "languages": [
         "German"
       ],
@@ -2446,8 +2446,8 @@
     "DocumentaCatholicaOmnia": {
       "texts": 40,
       "words": 2487100,
-      "corpus_texts": 23,
-      "corpus_words": 1641032,
+      "corpus_texts": 22,
+      "corpus_words": 1635281,
       "languages": [
         "Latin"
       ],
@@ -2486,8 +2486,8 @@
     "DraCorCalderon": {
       "texts": 182,
       "words": 2640246,
-      "corpus_texts": 182,
-      "corpus_words": 2640246,
+      "corpus_texts": 156,
+      "corpus_words": 2204990,
       "languages": [
         "Spanish"
       ],
@@ -2556,8 +2556,8 @@
     "DraCorDutch_GH": {
       "texts": 193,
       "words": 2259478,
-      "corpus_texts": 193,
-      "corpus_words": 2259478,
+      "corpus_texts": 37,
+      "corpus_words": 404537,
       "languages": [
         "Dutch"
       ],
@@ -2779,8 +2779,8 @@
     "DraCorFrench": {
       "texts": 660,
       "words": 7204995,
-      "corpus_texts": 629,
-      "corpus_words": 6732275,
+      "corpus_texts": 605,
+      "corpus_words": 6412688,
       "languages": [
         "French"
       ],
@@ -2885,8 +2885,8 @@
     "DraCorGerman": {
       "texts": 23,
       "words": 400119,
-      "corpus_texts": 23,
-      "corpus_words": 400119,
+      "corpus_texts": 17,
+      "corpus_words": 302105,
       "languages": [
         "German"
       ],
@@ -2917,8 +2917,8 @@
     "DraCorItalian": {
       "texts": 78,
       "words": 1222226,
-      "corpus_texts": 78,
-      "corpus_words": 1222226,
+      "corpus_texts": 28,
+      "corpus_words": 560463,
       "languages": [
         "Italian"
       ],
@@ -3219,8 +3219,8 @@
     "EEBO_TCP_fill": {
       "texts": 24774,
       "words": 719548033,
-      "corpus_texts": 23677,
-      "corpus_words": 716047105,
+      "corpus_texts": 23661,
+      "corpus_words": 716017826,
       "languages": [
         "English"
       ],
@@ -3454,8 +3454,8 @@
     "EEBOphase2": {
       "texts": 24966,
       "words": 604971237,
-      "corpus_texts": 24818,
-      "corpus_words": 604135644,
+      "corpus_texts": 24790,
+      "corpus_words": 604064333,
       "languages": [
         "Dutch",
         "English",
@@ -3696,8 +3696,8 @@
     "ELAN_crenum": {
       "texts": 5,
       "words": 192178,
-      "corpus_texts": 5,
-      "corpus_words": 192178,
+      "corpus_texts": 2,
+      "corpus_words": 80220,
       "languages": [
         "French"
       ],
@@ -3826,8 +3826,8 @@
     "EMOTHE": {
       "texts": 47,
       "words": 842260,
-      "corpus_texts": 47,
-      "corpus_words": 842260,
+      "corpus_texts": 44,
+      "corpus_words": 777745,
       "languages": [
         "English",
         "French",
@@ -3957,8 +3957,8 @@
     "Estilometria_SigloOro": {
       "texts": 371,
       "words": 7188629,
-      "corpus_texts": 371,
-      "corpus_words": 7188629,
+      "corpus_texts": 308,
+      "corpus_words": 6172990,
       "languages": [
         "Spanish"
       ],
@@ -4097,8 +4097,8 @@
     "FabulasMitologicas": {
       "texts": 26,
       "words": 164959,
-      "corpus_texts": 26,
-      "corpus_words": 164959,
+      "corpus_texts": 24,
+      "corpus_words": 160473,
       "languages": [
         "Spanish"
       ],
@@ -4209,8 +4209,8 @@
     "FreEM": {
       "texts": 1207,
       "words": 25609193,
-      "corpus_texts": 937,
-      "corpus_words": 22938745,
+      "corpus_texts": 933,
+      "corpus_words": 22898396,
       "languages": [
         "French"
       ],
@@ -4432,8 +4432,8 @@
     "GAMS_BaselRecords": {
       "texts": 76,
       "words": 926956,
-      "corpus_texts": 76,
-      "corpus_words": 926956,
+      "corpus_texts": 13,
+      "corpus_words": 211819,
       "languages": [
         "German"
       ],
@@ -4656,8 +4656,8 @@
     "GerManC": {
       "texts": 117,
       "words": 230403,
-      "corpus_texts": 117,
-      "corpus_words": 230403,
+      "corpus_texts": 116,
+      "corpus_words": 229659,
       "languages": [
         "German"
       ],
@@ -4755,8 +4755,8 @@
     "GlasgowEmblems": {
       "texts": 6515,
       "words": 553323,
-      "corpus_texts": 5243,
-      "corpus_words": 516928,
+      "corpus_texts": 5207,
+      "corpus_words": 509882,
       "languages": [
         "French",
         "German",
@@ -4930,8 +4930,8 @@
     "GutenbergESr": {
       "texts": 45,
       "words": 4279929,
-      "corpus_texts": 45,
-      "corpus_words": 4279929,
+      "corpus_texts": 44,
+      "corpus_words": 3893315,
       "languages": [
         "Spanish"
       ],
@@ -4966,8 +4966,8 @@
     "GutenbergIT": {
       "texts": 21,
       "words": 1256844,
-      "corpus_texts": 19,
-      "corpus_words": 742418,
+      "corpus_texts": 18,
+      "corpus_words": 650231,
       "languages": [
         "Italian"
       ],
@@ -5506,8 +5506,8 @@
     "KorBa_Polish": {
       "texts": 532,
       "words": 229840,
-      "corpus_texts": 99,
-      "corpus_words": 90943,
+      "corpus_texts": 59,
+      "corpus_words": 57167,
       "languages": [
         "Polish"
       ],
@@ -5966,8 +5966,8 @@
     "LatinEEBO": {
       "texts": 486,
       "words": 15162781,
-      "corpus_texts": 376,
-      "corpus_words": 12909895,
+      "corpus_texts": 375,
+      "corpus_words": 12758726,
       "languages": [
         "Latin",
         "Multilingual",
@@ -6187,8 +6187,8 @@
     "LatinWikisource": {
       "texts": 352,
       "words": 2637578,
-      "corpus_texts": 301,
-      "corpus_words": 2085614,
+      "corpus_texts": 300,
+      "corpus_words": 2084819,
       "languages": [
         "Latin"
       ],
@@ -6338,8 +6338,8 @@
     "LiberLiber": {
       "texts": 310,
       "words": 28388618,
-      "corpus_texts": 297,
-      "corpus_words": 28072662,
+      "corpus_texts": 275,
+      "corpus_words": 25746592,
       "languages": [
         "Italian",
         "Latin",
@@ -6470,8 +6470,8 @@
     "Mazarinades": {
       "texts": 3064,
       "words": 10122051,
-      "corpus_texts": 3064,
-      "corpus_words": 10122051,
+      "corpus_texts": 3063,
+      "corpus_words": 10121036,
       "languages": [
         "French"
       ],
@@ -6573,8 +6573,8 @@
     "NOSCEMUS": {
       "texts": 678,
       "words": 82381900,
-      "corpus_texts": 678,
-      "corpus_words": 82381900,
+      "corpus_texts": 676,
+      "corpus_words": 82355066,
       "languages": [
         "Latin"
       ],
@@ -6823,8 +6823,8 @@
     "Nakala": {
       "texts": 109,
       "words": 2904654,
-      "corpus_texts": 109,
-      "corpus_words": 2904654,
+      "corpus_texts": 91,
+      "corpus_words": 2589693,
       "languages": [
         "French",
         "Latin"
@@ -7103,8 +7103,8 @@
     "OSTA": {
       "texts": 375,
       "words": 21519708,
-      "corpus_texts": 375,
-      "corpus_words": 21519708,
+      "corpus_texts": 374,
+      "corpus_words": 21506541,
       "languages": [
         "Aragonese",
         "Latin",
@@ -7253,8 +7253,8 @@
     "OldBaileyOnline": {
       "texts": 198,
       "words": 924767,
-      "corpus_texts": 198,
-      "corpus_words": 924767,
+      "corpus_texts": 184,
+      "corpus_words": 851472,
       "languages": [
         "English"
       ],
@@ -9312,8 +9312,8 @@
     "Renascor_cordiam": {
       "texts": 7334,
       "words": 8083708,
-      "corpus_texts": 6654,
-      "corpus_words": 7135610,
+      "corpus_texts": 6604,
+      "corpus_words": 7064145,
       "languages": [
         "Spanish"
       ],
@@ -10298,8 +10298,8 @@
     "Renascor_dutchdracor-kb-corpus-of-180-early-modern-dutch-plays-tei-xml": {
       "texts": 193,
       "words": 2259478,
-      "corpus_texts": 158,
-      "corpus_words": 1755414,
+      "corpus_texts": 156,
+      "corpus_words": 1740367,
       "languages": [
         "Dutch"
       ],
@@ -11067,8 +11067,8 @@
     "Renascor_fruchtbringende-gesellschaft-briefe-1617-1626": {
       "texts": 91,
       "words": 48046,
-      "corpus_texts": 91,
-      "corpus_words": 48046,
+      "corpus_texts": 90,
+      "corpus_words": 47745,
       "languages": [
         "German"
       ],
@@ -11156,8 +11156,8 @@
     "Renascor_grotius-correspondence-huygens": {
       "texts": 7801,
       "words": 3552730,
-      "corpus_texts": 7749,
-      "corpus_words": 3531293,
+      "corpus_texts": 7664,
+      "corpus_words": 3471604,
       "languages": [
         "Dutch",
         "French",
@@ -12734,8 +12734,8 @@
     "Renascor_montaigne-project": {
       "texts": 311,
       "words": 918433,
-      "corpus_texts": 292,
-      "corpus_words": 897621,
+      "corpus_texts": 229,
+      "corpus_words": 839242,
       "languages": [
         "French"
       ],
@@ -13016,8 +13016,8 @@
     "Renascor_philological-museum-library-of-humanistic-texts": {
       "texts": 152,
       "words": 2903307,
-      "corpus_texts": 150,
-      "corpus_words": 2901068,
+      "corpus_texts": 149,
+      "corpus_words": 2887398,
       "languages": [
         "Latin"
       ],
@@ -13156,8 +13156,8 @@
     "Renascor_poeti-d-italia-in-lingua-latina": {
       "texts": 639,
       "words": 1096721,
-      "corpus_texts": 290,
-      "corpus_words": 116709,
+      "corpus_texts": 289,
+      "corpus_words": 116505,
       "languages": [
         "Latin"
       ],
@@ -13515,8 +13515,8 @@
     "Renascor_records-parliaments-scotland": {
       "texts": 10902,
       "words": 6828568,
-      "corpus_texts": 10838,
-      "corpus_words": 6805361,
+      "corpus_texts": 10811,
+      "corpus_words": 6796007,
       "languages": [
         "Latin",
         "Scots"
@@ -13701,8 +13701,8 @@
     "Renascor_regi-magyar-exemplumadatbazis": {
       "texts": 461,
       "words": 130280,
-      "corpus_texts": 461,
-      "corpus_words": 130280,
+      "corpus_texts": 449,
+      "corpus_words": 127324,
       "languages": [
         "Hungarian"
       ],
@@ -14290,8 +14290,8 @@
     "Renascor_sozinianische-briefwechsel": {
       "texts": 2226,
       "words": 1356281,
-      "corpus_texts": 2011,
-      "corpus_words": 1117920,
+      "corpus_texts": 1913,
+      "corpus_words": 1017149,
       "languages": [
         "Dutch",
         "French",
@@ -14760,8 +14760,8 @@
     "Renascor_textgrid-repository": {
       "texts": 14576,
       "words": 13060849,
-      "corpus_texts": 12874,
-      "corpus_words": 6694868,
+      "corpus_texts": 12532,
+      "corpus_words": 6619283,
       "languages": [
         "French",
         "German",
@@ -14950,8 +14950,8 @@
     "Renascor_urfehdebuecher-basel-x": {
       "texts": 621,
       "words": 85455,
-      "corpus_texts": 621,
-      "corpus_words": 85455,
+      "corpus_texts": 452,
+      "corpus_words": 52789,
       "languages": [
         "German"
       ],
@@ -15489,8 +15489,8 @@
     "SPXVI_Polish16c": {
       "texts": 187,
       "words": 6962996,
-      "corpus_texts": 187,
-      "corpus_words": 6962996,
+      "corpus_texts": 186,
+      "corpus_words": 6923155,
       "languages": [
         "Polish"
       ],
@@ -15726,8 +15726,8 @@
     "SloveneIMP": {
       "texts": 2,
       "words": 14669,
-      "corpus_texts": 2,
-      "corpus_words": 14669,
+      "corpus_texts": 0,
+      "corpus_words": 0,
       "languages": [
         "Slovenian"
       ],
@@ -15741,8 +15741,8 @@
     "SonetosSiglodeOro": {
       "texts": 5078,
       "words": 466011,
-      "corpus_texts": 5078,
-      "corpus_words": 466011,
+      "corpus_texts": 5052,
+      "corpus_words": 463611,
       "languages": [
         "Spanish"
       ],
@@ -15849,8 +15849,8 @@
     "TBSO_GH": {
       "texts": 40,
       "words": 47933,
-      "corpus_texts": 40,
-      "corpus_words": 47933,
+      "corpus_texts": 39,
+      "corpus_words": 46256,
       "languages": [
         "Spanish"
       ],
@@ -16112,8 +16112,8 @@
     "TML": {
       "texts": 219,
       "words": 1789274,
-      "corpus_texts": 219,
-      "corpus_words": 1789274,
+      "corpus_texts": 206,
+      "corpus_words": 1691240,
       "languages": [
         "Latin"
       ],
@@ -16142,8 +16142,8 @@
     "TextGrid_German": {
       "texts": 530,
       "words": 8745487,
-      "corpus_texts": 469,
-      "corpus_words": 5230231,
+      "corpus_texts": 468,
+      "corpus_words": 5200291,
       "languages": [
         "German"
       ],
@@ -16561,8 +16561,8 @@
     "WelshEEBO": {
       "texts": 100,
       "words": 5954398,
-      "corpus_texts": 59,
-      "corpus_words": 2584044,
+      "corpus_texts": 58,
+      "corpus_words": 2583729,
       "languages": [
         "Welsh"
       ],
@@ -16625,8 +16625,8 @@
     "WelshHCWL": {
       "texts": 18,
       "words": 276280,
-      "corpus_texts": 18,
-      "corpus_words": 276280,
+      "corpus_texts": 17,
+      "corpus_words": 258200,
       "languages": [
         "Welsh"
       ],
@@ -16702,8 +16702,8 @@
     "WikisourceBibles_Renaissance": {
       "texts": 894,
       "words": 2300668,
-      "corpus_texts": 826,
-      "corpus_words": 2084757,
+      "corpus_texts": 722,
+      "corpus_words": 1628982,
       "languages": [
         "English",
         "German",
@@ -16737,8 +16737,8 @@
     "WikisourceCS_Renaissance": {
       "texts": 2,
       "words": 13094,
-      "corpus_texts": 2,
-      "corpus_words": 13094,
+      "corpus_texts": 1,
+      "corpus_words": 2120,
       "languages": [
         "Czech"
       ],
@@ -16951,8 +16951,8 @@
     "WikisourceES_Renaissance": {
       "texts": 114,
       "words": 245836,
-      "corpus_texts": 109,
-      "corpus_words": 243292,
+      "corpus_texts": 80,
+      "corpus_words": 175896,
       "languages": [
         "Spanish"
       ],
@@ -16975,8 +16975,8 @@
     "WikisourceFR_Renaissance": {
       "texts": 607,
       "words": 1047901,
-      "corpus_texts": 540,
-      "corpus_words": 944638,
+      "corpus_texts": 539,
+      "corpus_words": 925936,
       "languages": [
         "French"
       ],
@@ -17030,8 +17030,8 @@
     "WikisourceHR_Renaissance": {
       "texts": 104,
       "words": 193285,
-      "corpus_texts": 104,
-      "corpus_words": 193285,
+      "corpus_texts": 103,
+      "corpus_words": 188257,
       "languages": [
         "Croatian"
       ],
@@ -17051,8 +17051,8 @@
     "WikisourceHU_Renaissance": {
       "texts": 42,
       "words": 56611,
-      "corpus_texts": 42,
-      "corpus_words": 56611,
+      "corpus_texts": 23,
+      "corpus_words": 50495,
       "languages": [
         "Hungarian"
       ],
@@ -17084,8 +17084,8 @@
     "WikisourceIT_Renaissance": {
       "texts": 114,
       "words": 169145,
-      "corpus_texts": 113,
-      "corpus_words": 165109,
+      "corpus_texts": 107,
+      "corpus_words": 142384,
       "languages": [
         "Italian"
       ],
@@ -17122,8 +17122,8 @@
     "WikisourcePL_Renaissance": {
       "texts": 124,
       "words": 96181,
-      "corpus_texts": 114,
-      "corpus_words": 76620,
+      "corpus_texts": 109,
+      "corpus_words": 74362,
       "languages": [
         "Polish"
       ],
@@ -17196,8 +17196,8 @@
     "Wikisource_cs_nearzero": {
       "texts": 103,
       "words": 82029,
-      "corpus_texts": 102,
-      "corpus_words": 71069,
+      "corpus_texts": 101,
+      "corpus_words": 68965,
       "languages": [
         "Czech"
       ],
