@@ -344,7 +344,7 @@ def candidate_to_entry(candidate: dict) -> dict:
     }
     # Optional fields.
     for field in ["institution", "period", "region", "words", "texts", "years_active", "notes",
-                  "doi", "license", "license_url", "license_note", "data_formats", "api_url"]:
+                  "doi", "license", "license_url", "license_note", "data_formats", "api_url", "document_types"]:
         if candidate.get(field) is not None:
             entry[field] = candidate[field]
     if candidate.get("data_url"):

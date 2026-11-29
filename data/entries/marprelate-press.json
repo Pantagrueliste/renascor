@@ -1,18 +1,26 @@
 {
- "title": "The Martin Marprelate Press: A Documentary History",
- "url": "http://people.umass.edu/marprelate/index.html",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1588-1589",
- "region": "England",
- "notes": "Primary documents on the hunt for the press behind the Martin Marprelate tracts (1588-89). Static HTML pages; the tracts themselves are also on archive.org.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "The Martin Marprelate Press: A Documentary History",
+  "url": "http://people.umass.edu/marprelate/index.html",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "1588-1589",
+  "region": "England",
+  "notes": "Primary documents on the hunt for the press behind the Martin Marprelate tracts (1588-89). Static HTML pages; the tracts themselves are also on archive.org. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "print"
+  ],
+  "words": 32588,
+  "texts": 20,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 32588,
+    "texts": 20
+  },
+  "count_basis": "rq-retained-rows"
 }

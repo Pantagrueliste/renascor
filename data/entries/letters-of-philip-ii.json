@@ -1,24 +1,26 @@
 {
- "title": "Letters of Philip II, King of Spain, 1592-1597",
- "url": "https://digitalcollections.lib.byu.edu/",
- "languages": [
-  "Spanish"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1592-1597",
- "region": "Spain",
- "notes": "174 letters of Philip II of Spain from the naval-war years 1592-1597 (Brigham Young University), exposed through a CONTENTdm JSON API with IIIF facsimiles. Machine-readable metadata and images; transcriptions via the API.",
- "license": "Not stated",
- "document_types": [
-  "manuscript"
- ],
- "texts": 174,
- "resource_statistics": {
-  "url": "https://contentdm.lib.byu.edu/digital/collection/Philip2Corr/",
-  "date": "2026-11-28",
-  "note": "Project states 174 letters of Philip II (1592-1597); CONTENTdm JSON API gives metadata and IIIF facsimiles per letter."
- }
+  "title": "Letters of Philip II, King of Spain, 1592-1597",
+  "url": "https://digitalcollections.lib.byu.edu/",
+  "languages": [
+    "Spanish"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "1592-1597",
+  "region": "Spain",
+  "notes": "174 letters of Philip II of Spain from the naval-war years 1592-1597 (Brigham Young University), exposed through a CONTENTdm JSON API with IIIF facsimiles. Machine-readable metadata and images; transcriptions via the API. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "manuscript"
+  ],
+  "texts": 176,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 53702,
+    "texts": 176
+  },
+  "words": 53702,
+  "count_basis": "rq-retained-rows"
 }

@@ -1,18 +1,26 @@
 {
- "title": "The Journeys of George Fox 1652-53",
- "url": "https://www.lancaster.ac.uk/quakers/01_quakers_home.html",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1652-1653",
- "region": "England",
- "notes": "Edition of the journals of George Fox's travels in 1652-53 (Lancaster University Quaker collection). Static pages; no bulk download.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "The Journeys of George Fox 1652-53",
+  "url": "https://www.lancaster.ac.uk/quakers/01_quakers_home.html",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "1652-1653",
+  "region": "England",
+  "notes": "Edition of the journals of George Fox's travels in 1652-53 (Lancaster University Quaker collection). Static pages; no bulk download. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "print"
+  ],
+  "words": 82336,
+  "texts": 213,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 73634,
+    "texts": 183
+  },
+  "count_basis": "rq-retained-rows"
 }

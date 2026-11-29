@@ -333,7 +333,7 @@
    "id": "digiberichte",
    "title": "Digitale Reiseberichte (digiberichte.de)",
    "url": "http://www.digiberichte.de/",
-   "reason": "Bibliographical database of about 375 European travel accounts with links to editions and literature, not a collection of transcribed texts.",
+   "reason": "Bibliographical database of about 375 European travel accounts with links to editions and literature, not a collection of transcribed texts. Re-added by discovery under https://digiberichte.de/ and removed again on 2026-11-29 at the owner's request; harvest renascor_2026-11c confirmed that the API serves bibliographic records only (0 words).",
    "source_url": "https://digiberichte.adw-goe.de/home",
    "date": "2026-10-13"
   },
@@ -446,6 +446,126 @@
    "reason": "All rights reserved: the edition publishes a Copyright and Citation Guide (footer of bessofhardwick.org) and states no open licence; the texts are copyrighted transcriptions. Does not meet the catalogue's free-access/open-licence requirement. The server also returns HTTP 403 to non-browser clients (tested 2026-11-28).",
    "source_url": "https://www.bessofhardwick.org/",
    "date": "2026-11-29"
+  },
+  {
+   "id": "adams-family-papers",
+   "title": "Adams Family Papers: An Electronic Archive",
+   "url": "https://www.masshist.org/digitaladams/archive/",
+   "reason": "Papers of John and Abigail Adams and their family, c. 1750s-1800s: outside the 1450-1700 window (the record's period '1607-1700' was wrong). Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "curious-travellers",
+   "title": "Curious Travellers",
+   "url": "https://editions.curioustravellers.ac.uk/",
+   "reason": "Thomas Pennant's tours and correspondence and other travellers in Wales and Scotland, c. 1760-1820: outside the 1450-1700 window (the record's period '17th century' was wrong). Found via the EMR primary-sources list; removed on 2026-11-29 in the same scope review."
+  },
+  {
+   "id": "annotated-books-online",
+   "title": "Annotated Books Online",
+   "url": "https://www.annotatedbooksonline.com/",
+   "reason": "Facsimiles (page images) of annotated early modern printed books, not a collection of transcribed texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "breadalbane-collection",
+   "title": "The Breadalbane Collection",
+   "url": "http://www.ed.ac.uk/schools-departments/divinity/research/resources/breadalbane",
+   "reason": "Facsimile PDFs of the Campbell of Glenorchy documents with a collection guide; no transcribed texts. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "york-archbishops-registers",
+   "title": "York's Archbishops Registers",
+   "url": "http://archbishopsregisters.york.ac.uk/",
+   "reason": "Register images (IIIF) with a searchable index; the registers' text is not transcribed. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "cause-papers-york",
+   "title": "Cause Papers in the Church Courts of the diocese of York",
+   "url": "https://www.dhi.ac.uk/causepapers/",
+   "reason": "A catalogue of the cause papers with scanned images; no transcriptions of the documents. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "bodin-project",
+   "title": "The Bodin Project",
+   "url": "https://bodinproject.hsites.harvard.edu/",
+   "reason": "PDF scans of the printed editions of Jean Bodin's works (facsimiles); no transcribed text. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "sloane-letters-project",
+   "title": "The Sloane Letters Project",
+   "url": "http://sloaneletters.com/",
+   "reason": "Descriptions and metadata of Sir Hans Sloane's correspondence, not transcriptions of the letters (and the site is no longer reachable). The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "recirc",
+   "title": "The Reception and Circulation of Early Modern Women's Writing, 1550-1700",
+   "url": "https://recirc.universityofgalway.ie/",
+   "reason": "A database of reception records (which female authors were read, by whom), built from book records: metadata, not texts. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "wide-wandring-weemen",
+   "title": "Wide Wandring Weemen: English Women Travellers to Europe, 1558-1630",
+   "url": "https://travellers.thedevroom.co.uk/#",
+   "reason": "A database of documented travels by English women (traveller records and places), not transcribed texts. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "renaissance-cultural-crossroads",
+   "title": "Renaissance Cultural Crossroads",
+   "url": "https://www.dhi.ac.uk/rcc/",
+   "reason": "A bibliographic list of translations printed in England, Scotland and Ireland; no transcribed texts. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "hookes-books",
+   "title": "Robert Hooke's Books",
+   "url": "http://www.hookesbooks.com/",
+   "reason": "A catalogue of Robert Hooke's library with editors' introductions; no transcribed period texts. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "witches-of-lorraine",
+   "title": "Witches of Lorraine",
+   "url": "https://witchcraft.history.ox.ac.uk/",
+   "reason": "Modern English abstracts of witchcraft trials (summaries), not transcriptions of the trial records. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "intoxicants-early-modernity",
+   "title": "Intoxicants and Early Modernity, England 1580-1740",
+   "url": "https://www.dhi.ac.uk/intoxicants/",
+   "reason": "A research project website on intoxicants in early modern England; no collection of transcribed texts. The catalogue requires transcribed or edited texts. Found via the EMR primary-sources list; removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "machyn-chronicle",
+   "title": "A London Provisioner's Chronicle, 1550-1563",
+   "url": "http://www.hti.umich.edu/m/machyn/",
+   "reason": "Duplicate of the catalogue record machyn-provisioners-chronicle (the same University of Michigan edition of Machyn's chronicle, at its old hti.umich.edu address), already harvested and counted. Found via the EMR primary-sources list; removed on 2026-11-29."
+  },
+  {
+   "id": "art-of-travel",
+   "title": "Art of Travel, 1500-1850",
+   "url": "https://artoftravel.universityofgalway.ie/",
+   "reason": "A bibliographic database of travel-advice literature (records with links to page images on EEBO, Google Books and others); no transcribed period text (harvest renascor_2026-11c: 0 words). Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "correspondence-william-of-orange",
+   "title": "Correspondence of William of Orange 1549-1584",
+   "url": "https://resources.huygens.knaw.nl/wvo/en",
+   "reason": "The letters are offered as PDF images of the printed editions and the server refuses automated clients (HTTP 403); no transcribed text could be counted (harvest renascor_2026-11c: 0 words). Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "library-of-digital-latin-texts-ldlt-digital-latin-library",
+   "title": "Library of Digital Latin Texts (LDLT) — Digital Latin Library",
+   "url": "https://ldlt.digitallatin.org/",
+   "reason": "All 23 published or sample LDLT editions are classical or medieval texts; the announced Renaissance series has no published edition yet, so nothing falls within 1450-1700 (harvest renascor_2026-11c: 0 words in window). Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "konde-kontextualisierung-von-reiseberichten-digital-corpus-of-early-modern-travel-accounts",
+   "title": "KONDE — Kontextualisierung von Reiseberichten (digital corpus of early modern travel accounts)",
+   "url": "https://www.digitale-edition.at/archive/objects/o:konde.p18/",
+   "reason": "The record points to the general digitale-edition.at platform rather than to an identified travel-accounts corpus, and the host's robots.txt disallows all crawling; nothing could be verified or counted (harvest renascor_2026-11c: 0 words). Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "primeros-libros",
+   "title": "Primeros Libros",
+   "url": "http://primeroslibros.org/",
+   "reason": "Facsimiles of books printed in the Americas before 1601; the only text is uncorrected automatic OCR (Ocular), which the catalogue excludes. Removed on 2026-11-29 at the owner's request."
   }
  ],
  "review_pending": [

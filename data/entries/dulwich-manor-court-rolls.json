@@ -1,24 +1,26 @@
 {
- "title": "Dulwich Manor Court Rolls",
- "url": "https://www.dulwichsociety.com/courtrolls",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "16th-17th century",
- "region": "England",
- "notes": "Images, transcriptions and translations of the Dulwich College manor court rolls (16th-17th centuries), one PDF per record (363 files). Bulk-crawlable PDFs, but no single archive.",
- "license": "Not stated",
- "document_types": [
-  "manuscript"
- ],
- "texts": 363,
- "resource_statistics": {
-  "url": "https://dulwichsociety.com/courtrolls",
-  "date": "2026-11-28",
-  "note": "363 per-record PDFs (transcription + translation pairs) enumerated on the collection page; no single archive, so no word count."
- }
+  "title": "Dulwich Manor Court Rolls",
+  "url": "https://www.dulwichsociety.com/courtrolls",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "16th-17th century",
+  "region": "England",
+  "notes": "Images, transcriptions and translations of the Dulwich College manor court rolls (16th-17th centuries), one PDF per record (363 files). Bulk-crawlable PDFs, but no single archive. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "manuscript"
+  ],
+  "texts": 119,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 120304,
+    "texts": 119
+  },
+  "words": 120304,
+  "count_basis": "rq-retained-rows"
 }

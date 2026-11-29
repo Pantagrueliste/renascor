@@ -1,18 +1,27 @@
 {
- "title": "Margaret Cavendish's Poems and Fancies",
- "url": "https://library2.utm.utoronto.ca/poemsandfancies/",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "c. 1653-1668",
- "region": "England",
- "notes": "Critical edition of Margaret Cavendish's Poems and Fancies (c. 1653-1668), annotating the variant readings of the three published editions. Available as WordPress pages and via the WP REST API, but without TEI markup.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "Margaret Cavendish's Poems and Fancies",
+  "url": "https://library2.utm.utoronto.ca/poemsandfancies/",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "c. 1653-1668",
+  "region": "England",
+  "notes": "Critical edition of Margaret Cavendish's Poems and Fancies (c. 1653-1668), annotating the variant readings of the three published editions. Available as WordPress pages and via the WP REST API, but without TEI markup. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "print"
+  ],
+  "words": 79488,
+  "texts": 304,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 79488,
+    "texts": 304
+  },
+  "count_basis": "rq-retained-rows",
+  "modernised": true
 }

@@ -27,7 +27,8 @@ NBSP = " "
 def entry(**fields) -> dict:
     """A minimal valid entry."""
     base = {"title": "A Test Edition", "url": "https://example.org/edition/", "languages": ["Latin"],
-            "encoding": "tei", "status": "active", "provenance": "submitted", "date_added": "2026-10-07"}
+            "encoding": "tei", "status": "active", "provenance": "submitted", "date_added": "2026-10-07",
+            "document_types": ["print"]}
     base.update(fields)
     return base
 

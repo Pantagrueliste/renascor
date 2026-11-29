@@ -14,8 +14,18 @@
   "institution": "Folger Shakespeare Library",
   "period": "1576-1642 (plays printed before 1660)",
   "region": "England",
-  "texts": 403,
-  "notes": "Corpus of 403 plays first professionally performed in London 1576-1642 and printed before 1660 (count per EMED/Folgerpedia documentation): 343 plays transcribed from EEBO-TCP texts (via Martin Mueller's Shakespeare His Contemporaries corpus) plus about 30 consistently encoded in TEI P5 as documentary editions; TEI XML files downloadable from the project data page. Coverage of full TEI encoding is partial, so the 403 count covers the whole corpus, not only the TEI-encoded subset. First-publication year not verified; project documentation consulted 2026.\n\nJustification: A freely accessible TEI digital anthology of early modern English drama with downloadable XML, within 1450-1700 and not in the catalogue (EEBO-TCP and the Folger Shakespeare are catalogued separately). Found via Folgerpedia's listing of early modern drama projects and the EMED data page.\nFound at: https://folgerpedia.folger.edu/A_Digital_Anthology_of_Early_Modern_English_Drama",
+  "texts": 349,
+  "notes": "Corpus of 403 plays first professionally performed in London 1576-1642 and printed before 1660 (count per EMED/Folgerpedia documentation): 343 plays transcribed from EEBO-TCP texts (via Martin Mueller's Shakespeare His Contemporaries corpus) plus about 30 consistently encoded in TEI P5 as documentary editions; TEI XML files downloadable from the project data page. Coverage of full TEI encoding is partial, so the 403 count covers the whole corpus, not only the TEI-encoded subset. First-publication year not verified; project documentation consulted 2026. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nJustification: A freely accessible TEI digital anthology of early modern English drama with downloadable XML, within 1450-1700 and not in the catalogue (EEBO-TCP and the Folger Shakespeare are catalogued separately). Found via Folgerpedia's listing of early modern drama projects and the EMED data page.\nFound at: https://folgerpedia.folger.edu/A_Digital_Anthology_of_Early_Modern_English_Drama",
   "data_url": "https://emed.folger.edu/research-resources/data",
-  "data_format": "tei"
+  "data_format": "tei",
+  "document_types": [
+    "print"
+  ],
+  "words": 6927554,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 6927554,
+    "texts": 349
+  },
+  "count_basis": "rq-retained-rows"
 }

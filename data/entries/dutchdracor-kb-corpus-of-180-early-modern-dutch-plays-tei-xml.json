@@ -14,8 +14,18 @@
   "institution": "KB — National Library of the Netherlands (KB LAB)",
   "period": "16th–17th century",
   "region": "Low Countries",
-  "texts": 180,
+  "texts": 193,
   "data_url": "https://github.com/dracor-org/dutchdracor",
   "data_format": "tei",
-  "notes": "Corpus of 180 early modern Dutch plays fully encoded and annotated in TEI XML following DraCor standards, drawing on DBNL and Ceneton transcriptions; available through the DraCor infrastructure with a standalone Zenodo version announced. The stable project URL beyond the KB LAB announcement was not verified in this run; this is a distinct Dutch-language collection, not the catalogued DraCor record itself.\n\nJustification: Identifiable TEI XML text collection of 180 early modern Dutch plays within 1450–1700, freely accessible; found via a web search for new DraCor-family corpora announced on Zenodo and KB LAB.\nFound at: https://lab.kb.nl/about-us/blog/presenting-dutchdracor-new-kb-dataset-computational-approaches-early-modern-dutch"
+  "notes": "Corpus of 180 early modern Dutch plays fully encoded and annotated in TEI XML following DraCor standards, drawing on DBNL and Ceneton transcriptions; available through the DraCor infrastructure with a standalone Zenodo version announced. The stable project URL beyond the KB LAB announcement was not verified in this run; this is a distinct Dutch-language collection, not the catalogued DraCor record itself. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nJustification: Identifiable TEI XML text collection of 180 early modern Dutch plays within 1450–1700, freely accessible; found via a web search for new DraCor-family corpora announced on Zenodo and KB LAB.\nFound at: https://lab.kb.nl/about-us/blog/presenting-dutchdracor-new-kb-dataset-computational-approaches-early-modern-dutch",
+  "document_types": [
+    "print"
+  ],
+  "words": 2259478,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 2259478,
+    "texts": 193
+  },
+  "count_basis": "rq-retained-rows"
 }

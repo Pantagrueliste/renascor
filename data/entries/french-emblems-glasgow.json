@@ -1,18 +1,26 @@
 {
- "title": "French Emblems at Glasgow",
- "url": "http://www.emblems.arts.gla.ac.uk/french/",
- "languages": [
-  "French"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "16th-17th century",
- "region": "France",
- "notes": "The 16th-century French emblem books with their Latin versions (University of Glasgow), one HTML page per book. Crawlable page by page; no bulk download.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "French Emblems at Glasgow",
+  "url": "http://www.emblems.arts.gla.ac.uk/french/",
+  "languages": [
+    "French"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "16th-17th century",
+  "region": "France",
+  "notes": "The 16th-century French emblem books with their Latin versions (University of Glasgow), one HTML page per book. Crawlable page by page; no bulk download. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "print"
+  ],
+  "words": 503415,
+  "texts": 28,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 503415,
+    "texts": 28
+  },
+  "count_basis": "rq-retained-rows"
 }

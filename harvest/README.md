@@ -59,3 +59,26 @@ python3 scripts/language_breakdown.py --db ...   # same db
 python3 scripts/corpus_timeline.py --db ...       # same db
 python3 scripts/build_site.py
 ```
+
+## Batch renascor_2026-11c (2026-11-29)
+
+Third November harvest: the catalogue records still without a count after 11b — eight TEI records discovered between 9 and 23 November that had never been harvested, and the EMR records with a machine-readable source or public pages. Six harvest agents followed `HARVEST.md` with two overrides: a 300 MB cap per resource (the disk was nearly full) and robots.txt honoured for every host. 23 resources contributed in-window texts (32.6 million words before deduplication; 14,272 unique texts and 18.5 million unique words after it). Reports: `$RQ_ROOT/data/raw/renascor_2026-11c/<id>/report.json`; deduplication: [duplicates_2026-11c.json](duplicates_2026-11c.json).
+
+Not counted, with the reason in each report: Mary Wroth's Poetry and KONDE (robots.txt disallows the whole site), COR2 (server unreachable on 2026-11-29; re-run its script), the Library of Digital Latin Texts (no edition composed 1450-1700 published yet), digiberichte and Art of Travel (bibliographic records only), Correspondence of William of Orange (HTTP 403), Early Print (the EEBO-TCP repositories are tens of GB; their texts are already in the corpus as the EEBO-TCP collections). machyn-chronicle turned out to duplicate the record machyn-provisioners-chronicle and was moved to `data/rejected.json`. After the harvest, the owner removed KONDE, the Library of Digital Latin Texts, digiberichte, Art of Travel, Correspondence of William of Orange and Primeros Libros (uncorrected OCR only) from the catalogue; their reasons are in `data/rejected.json`, and their harvest scripts are kept as a record of the attempt.
+
+The fingerprint index of 11b (`fingerprint.py index-rq` with `RQ_SKIP_TAGS`) held only 9,250 of the 95,568 harvested texts kept in snapshot v2026.11b, because the staging files of the skipped tags are not read. `index_add_harvests.py` adds those texts before deduplicating, so that a new harvest is also compared with the earlier ones.
+
+```bash
+mv /tmp/rq_index_v2026.11.sqlite /tmp/rq_index_v2026.11b.sqlite        # the index built for 11b
+python3 harvest/index_add_harvests.py /tmp/rq_index_v2026.11b.sqlite $RQ_ROOT/data/backups/corpus_master.2026-11-28.v2026.11b.sqlite \
+    renascor_2026-10,renascor_2026-11,renascor_2026-11b
+RQ_HARVEST_TAG=renascor_2026-11c python3 harvest/dedup.py /tmp/rq_index_v2026.11b.sqlite harvest/duplicates_2026-11c.json
+RQ_BASE_DB=$RQ_ROOT/data/backups/corpus_master.2026-11-28.v2026.11b.sqlite RQ_HARVEST_TAG=renascor_2026-11c \
+python3 harvest/build_snapshot.py harvest/duplicates_2026-11c.json $RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11c.sqlite
+python3 scripts/rq_statistics.py --db $RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11c.sqlite --rq-root $RQ_ROOT --snapshot v2026.11c --source https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md
+python3 scripts/language_breakdown.py --db ...   # same db
+python3 scripts/corpus_timeline.py --db ...       # same db
+python3 scripts/build_site.py
+```
+
+Records whose only size was a project-stated census (`resource_statistics`) and that are now harvested (Digital Quaker Collection, Letters of Philip II, Dulwich Manor Court Rolls) take their counts from the harvest; the census was removed.

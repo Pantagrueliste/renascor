@@ -1,18 +1,26 @@
 {
- "title": "Bibliothèque Bleue Online",
- "url": "https://artfl-project.uchicago.edu/bibliotheque-bleue",
- "languages": [
-  "French"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "17th-18th century (in-window core)",
- "region": "France",
- "notes": "Digitized editions of the cheap popular French chapbooks of the Bibliothèque bleue (17th-18th centuries), a PhiloLogic search interface over the ARTFL corpus. Queryable online; no bulk download offered.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "Bibliothèque Bleue Online",
+  "url": "https://artfl-project.uchicago.edu/bibliotheque-bleue",
+  "languages": [
+    "French"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "17th-18th century (in-window core)",
+  "region": "France",
+  "notes": "Digitized editions of the cheap popular French chapbooks of the Bibliothèque bleue (17th-18th centuries), a PhiloLogic search interface over the ARTFL corpus. Queryable online; no bulk download offered. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "print"
+  ],
+  "words": 1709845,
+  "texts": 59,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 1685356,
+    "texts": 57
+  },
+  "count_basis": "rq-retained-rows"
 }

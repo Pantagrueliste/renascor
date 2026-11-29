@@ -58,6 +58,19 @@ body:
       required: true
 
   - type: dropdown
+    id: document_types
+    attributes:
+      label: Document type(s)
+      description: What are the edition's documents? Choose every kind it holds.
+      multiple: true
+      options:
+        - Manuscripts (handwritten originals and archival documents and letters)
+        - Printed works (books and pamphlets and broadsides)
+        - Inscriptions (monuments and gravestones and buildings and objects)
+    validations:
+      required: true
+
+  - type: dropdown
     id: encoding
     attributes:
       label: Encoding format

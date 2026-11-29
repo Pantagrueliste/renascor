@@ -105,6 +105,11 @@ def fields_to_entry(fields: dict, submitted_by: str = "") -> dict:
         if words_match:
             words = int(words_match.group(0).replace(",", ""))
 
+    # Document types (required by the schema): the multiple dropdown gives its choices joined by ", ".
+    types_raw = fields.get("document type(s)", "").lower()
+    document_types = [t for t, key in (("manuscript", "manuscript"), ("print", "printed"), ("inscription", "inscription"))
+                      if key in types_raw]
+
     entry = {
         "title": fields.get("project name", "Untitled"),
         "url": fields.get("url", ""),
@@ -114,6 +119,8 @@ def fields_to_entry(fields: dict, submitted_by: str = "") -> dict:
         "provenance": "submitted",
         "date_added": date.today().isoformat(),
     }
+    if document_types:
+        entry["document_types"] = document_types   # absent: the schema check of the workflow stops the entry
 
     # Optional fields.
     if fields.get("collection doi"):

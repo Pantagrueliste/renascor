@@ -1,18 +1,26 @@
 {
- "title": "Digital Cavendish",
- "url": "http://digitalcavendish.org/",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "17th century",
- "region": "England",
- "notes": "Scholarly editions of the published works of Margaret Cavendish plus research resources (University of Toronto). WordPress site with a WP REST API, but no TEI markup.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ]
+  "title": "Digital Cavendish",
+  "url": "http://digitalcavendish.org/",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "17th century",
+  "region": "England",
+  "notes": "Scholarly editions of the published works of Margaret Cavendish plus research resources (University of Toronto). WordPress site with a WP REST API, but no TEI markup. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "print"
+  ],
+  "words": 397609,
+  "texts": 10,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 397609,
+    "texts": 10
+  },
+  "count_basis": "rq-retained-rows"
 }

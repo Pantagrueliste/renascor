@@ -1,0 +1,3313 @@
+{
+ "a-digital-anthology-of-early-modern-english-drama-emed-folger-shakespeare-library": {
+  "texts": 349,
+  "words": 6927554,
+  "dup_texts": 195,
+  "dup_words": 3817820,
+  "against": {
+   "RQ:EEBO_TCP_fill": 148,
+   "RQ:DraCorEnglish": 27,
+   "RQ:Renascor_richard-brome-online": 13,
+   "RQ:EEBOphase2": 6,
+   "RQ:Renascor_internet-shakespeare-editions": 1
+  },
+  "unique_texts": 154,
+  "unique_words": 3109734,
+  "dups": [
+   {
+    "filename": "all__A06270.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13141
+   },
+   {
+    "filename": "aglaura__A13125.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19949
+   },
+   {
+    "filename": "alwal__A01777.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 11074
+   },
+   {
+    "filename": "af__A18400.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19462
+   },
+   {
+    "filename": "afm__A06480.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16421
+   },
+   {
+    "filename": "aeg__A31675.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21421
+   },
+   {
+    "filename": "aka__A02091.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 11848
+   },
+   {
+    "filename": "amends__A00723.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18933
+   },
+   {
+    "filename": "antip__A16923.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 23826
+   },
+   {
+    "filename": "1antmel__A07063.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13901
+   },
+   {
+    "filename": "2antmel__A07064.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16332
+   },
+   {
+    "filename": "appvir__A65360.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19353
+   },
+   {
+    "filename": "arc__A12149.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18736
+   },
+   {
+    "filename": "arden__A20951.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21048
+   },
+   {
+    "filename": "argpar__A01772.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13175
+   },
+   {
+    "filename": "at__A13840.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21801
+   },
+   {
+    "filename": "bl__163-A50093_01.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 20323
+   },
+   {
+    "filename": "alcazar__A09221.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 11559
+   },
+   {
+    "filename": "bbro__A00958.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20314
+   },
+   {
+    "filename": "blurt__A07492.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17957
+   },
+   {
+    "filename": "bondman__A07234.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21032
+   },
+   {
+    "filename": "ba__A03189.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21607
+   },
+   {
+    "filename": "brenn__A61942.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 12680
+   },
+   {
+    "filename": "bride__A07970.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16450
+   },
+   {
+    "filename": "bda__A18403.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20489
+   },
+   {
+    "filename": "caepom__A18425.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17820
+   },
+   {
+    "filename": "cs__A41366.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16645
+   },
+   {
+    "filename": "chc__A04640.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 29665
+   },
+   {
+    "filename": "1cid__A19346.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 14068
+   },
+   {
+    "filename": "citywit__163-A77565_04.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 24143
+   },
+   {
+    "filename": "cleo__A07330.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 15212
+   },
+   {
+    "filename": "cp__A15515.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13489
+   },
+   {
+    "filename": "consp__A04824.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 33713
+   },
+   {
+    "filename": "ccdb__160-A18404_01.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16755
+   },
+   {
+    "filename": "cb__A19876.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18417
+   },
+   {
+    "filename": "cl__A29620.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20172
+   },
+   {
+    "filename": "cuprev__A06177.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22017
+   },
+   {
+    "filename": "cupwhi__A12074.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 24206
+   },
+   {
+    "filename": "cc__162-A27177_04.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 24157
+   },
+   {
+    "filename": "cr__A04653.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 23853
+   },
+   {
+    "filename": "2rh__A07897.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 23462
+   },
+   {
+    "filename": "devils__A04539.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 24879
+   },
+   {
+    "filename": "dlc__A14869.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 24045
+   },
+   {
+    "filename": "dido__A07023.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 14157
+   },
+   {
+    "filename": "dmarr__162-A27177_21.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 24489
+   },
+   {
+    "filename": "dh__A93170.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 19086
+   },
+   {
+    "filename": "dos__A20866.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17621
+   },
+   {
+    "filename": "dom__A07237.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21848
+   },
+   {
+    "filename": "dumb__A06975.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19570
+   },
+   {
+    "filename": "dc__160-A07065.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 19161
+   },
+   {
+    "filename": "eastho__A18407.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 25131
+   },
+   {
+    "filename": "1ed4__159-A03224_01.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 24272
+   },
+   {
+    "filename": "2ed4__159-A03224_02.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 26044
+   },
+   {
+    "filename": "eb__A00960.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20007
+   },
+   {
+    "filename": "empeast__A07238.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20858
+   },
+   {
+    "filename": "endy__A06589.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19433
+   },
+   {
+    "filename": "em__163-A77567_01.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 23708
+   },
+   {
+    "filename": "emm__A02800.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22700
+   },
+   {
+    "filename": "fairem__A21328.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 12514
+   },
+   {
+    "filename": "fmi__162-A27177_32.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 21843
+   },
+   {
+    "filename": "fs__A00962.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20745
+   },
+   {
+    "filename": "fo__162-A27177_09.xml",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 20177
+   },
+   {
+    "filename": "fl__A07495.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20861
+   },
+   {
+    "filename": "fhstw__A20096.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 11456
+   },
+   {
+    "filename": "fpl__A03202.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22809
+   },
+   {
+    "filename": "gal__A06619.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13932
+   },
+   {
+    "filename": "gag__A02070.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 8700
+   },
+   {
+    "filename": "ga__A03205.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19450
+   },
+   {
+    "filename": "gdf__A07239.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19448
+   },
+   {
+    "filename": "guard__163-A50093_02.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 21024
+   },
+   {
+    "filename": "hansci__A07974.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16350
+   },
+   {
+    "filename": "heir__A07326.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17211
+   },
+   {
+    "filename": "ha__A06982.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 23524
+   },
+   {
+    "filename": "hist__A03405.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 14083
+   },
+   {
+    "filename": "hoff__A18596.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20617
+   },
+   {
+    "filename": "holl__A01773.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20887
+   },
+   {
+    "filename": "honlaw__161-A68683.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 22036
+   },
+   {
+    "filename": "hmf__161-A27177_26.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 23909
+   },
+   {
+    "filename": "hmmc__A19183.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22777
+   },
+   {
+    "filename": "2iyknm__A03217.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22899
+   },
+   {
+    "filename": "ic__A07067.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21523
+   },
+   {
+    "filename": "1ia__161-A03223_01.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 19648
+   },
+   {
+    "filename": "2ia__161-A03223_02.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 18087
+   },
+   {
+    "filename": "ip__162-A27177_14.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 23731
+   },
+   {
+    "filename": "jdrum__A20867.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17379
+   },
+   {
+    "filename": "jc__A29637.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 26916
+   },
+   {
+    "filename": "julia__A07332.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19256
+   },
+   {
+    "filename": "kjm__A37212.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17856
+   },
+   {
+    "filename": "knkn__A04888.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17064
+   },
+   {
+    "filename": "kom__161-A27177_23.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 24269
+   },
+   {
+    "filename": "kbp__A06252.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22232
+   },
+   {
+    "filename": "lp__A01775.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 15715
+   },
+   {
+    "filename": "lt__A01052.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17823
+   },
+   {
+    "filename": "llw__A03258.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 22863
+   },
+   {
+    "filename": "candy__161-A27177_12.xml",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 16857
+   },
+   {
+    "filename": "locrine__A11262.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16669
+   },
+   {
+    "filename": "ll__A08731.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22026
+   },
+   {
+    "filename": "lovehon__A69900.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20188
+   },
+   {
+    "filename": "ldfb__A09228.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 15721
+   },
+   {
+    "filename": "lovcru__A12143.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17509
+   },
+   {
+    "filename": "lovcure__160-A27177_25.xml",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 20702
+   },
+   {
+    "filename": "lovmeta__A06620.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 10727
+   },
+   {
+    "filename": "lovmist__A03235.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13124
+   },
+   {
+    "filename": "ls__A01056.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22008
+   },
+   {
+    "filename": "lovesick__163-A77567_02.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 21207
+   },
+   {
+    "filename": "mcwm__163-A77565_01.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 27955
+   },
+   {
+    "filename": "mmeta__A06742.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 14750
+   },
+   {
+    "filename": "mr__A12145.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18778
+   },
+   {
+    "filename": "maidst__A06289.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22684
+   },
+   {
+    "filename": "ms__A12127.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17483
+   },
+   {
+    "filename": "mp__A07003.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 10746
+   },
+   {
+    "filename": "md__A18415.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 24239
+   },
+   {
+    "filename": "mde__A21136.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 12551
+   },
+   {
+    "filename": "mre__A68655.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16765
+   },
+   {
+    "filename": "micro__A07975.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 11494
+   },
+   {
+    "filename": "midas__A06621.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 15828
+   },
+   {
+    "filename": "mrdo__A69093.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18161
+   },
+   {
+    "filename": "mdbw__161-A50799_01.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 20002
+   },
+   {
+    "filename": "newac__165-A77567_04.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 26955
+   },
+   {
+    "filename": "nwpod__A07241.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21143
+   },
+   {
+    "filename": "nov__163-A77565_02.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 18902
+   },
+   {
+    "filename": "oldfort__A20076.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 24803
+   },
+   {
+    "filename": "orlando__A02125.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 11560
+   },
+   {
+    "filename": "ogt__A34249.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17977
+   },
+   {
+    "filename": "parasit__A07077.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 23232
+   },
+   {
+    "filename": "perkin__A01047.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20507
+   },
+   {
+    "filename": "phil__A06343.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20876
+   },
+   {
+    "filename": "philotas__160-A19812_03.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 17082
+   },
+   {
+    "filename": "pic__A07245.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 23085
+   },
+   {
+    "filename": "proph__162-A27177_18.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 19743
+   },
+   {
+    "filename": "qc__165-A77567_05.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 32764
+   },
+   {
+    "filename": "qoa__A02455.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18097
+   },
+   {
+    "filename": "qoc__161-A27177_27.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 21581
+   },
+   {
+    "filename": "qe__A29644.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 22749
+   },
+   {
+    "filename": "queen__A56872.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20906
+   },
+   {
+    "filename": "rebel__A10495.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17268
+   },
+   {
+    "filename": "rke3__159-A21144.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_internet-shakespeare-editions",
+    "words": 20457
+   },
+   {
+    "filename": "ren__A07246.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20760
+   },
+   {
+    "filename": "rh__A31672.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18065
+   },
+   {
+    "filename": "robda__A18421.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20603
+   },
+   {
+    "filename": "ra__A07247.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18811
+   },
+   {
+    "filename": "rkls__A03248.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20635
+   },
+   {
+    "filename": "rs__A18083.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13865
+   },
+   {
+    "filename": "1stp__A12151.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17705
+   },
+   {
+    "filename": "sap__A06625.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13812
+   },
+   {
+    "filename": "satiro__A20081.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 23354
+   },
+   {
+    "filename": "shj4__A02168.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21606
+   },
+   {
+    "filename": "seavoy__161-A27177_20.xml",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 17890
+   },
+   {
+    "filename": "scc__A04874.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22470
+   },
+   {
+    "filename": "shephol__163-A11205.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 20851
+   },
+   {
+    "filename": "shoegent__A11152.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 21548
+   },
+   {
+    "filename": "1sjo__A08469.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22730
+   },
+   {
+    "filename": "soliper__A12578.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18793
+   },
+   {
+    "filename": "sophy__A35657.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18629
+   },
+   {
+    "filename": "sc__162-A27177_02.xml",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 23861
+   },
+   {
+    "filename": "st__A04942.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22127
+   },
+   {
+    "filename": "sg__A16927.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 26966
+   },
+   {
+    "filename": "slwt__A08009.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16596
+   },
+   {
+    "filename": "1tam__158-A07004_01_0.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 18193
+   },
+   {
+    "filename": "2tam__158-A07004_02_0.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 18543
+   },
+   {
+    "filename": "ashrew__A13358.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13298
+   },
+   {
+    "filename": "thitheo__A00968.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20212
+   },
+   {
+    "filename": "tlc__A11265.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 14217
+   },
+   {
+    "filename": "tltl__A15517.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22157
+   },
+   {
+    "filename": "ttnm__A14715.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 15465
+   },
+   {
+    "filename": "tcdb__160-A18404_02.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19165
+   },
+   {
+    "filename": "tteb__A19978.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17088
+   },
+   {
+    "filename": "toc__A68191.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20358
+   },
+   {
+    "filename": "tckl__A05206.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22606
+   },
+   {
+    "filename": "ttrt__A10730.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20031
+   },
+   {
+    "filename": "turk__A07217.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18189
+   },
+   {
+    "filename": "tlt__A15814.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19885
+   },
+   {
+    "filename": "ul__A37192.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16853
+   },
+   {
+    "filename": "uncombat__A07248.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 19721
+   },
+   {
+    "filename": "valen__161-A27177_31.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 25872
+   },
+   {
+    "filename": "valwelsh__A05801_0.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17243
+   },
+   {
+    "filename": "virgmar__A07249.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22558
+   },
+   {
+    "filename": "wl__162-A27177_13.xml",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 22092
+   },
+   {
+    "filename": "cyrus__A19738.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13503
+   },
+   {
+    "filename": "wcg__163-A77567_03.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_richard-brome-online",
+    "words": 25540
+   },
+   {
+    "filename": "wyw__A07081.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18134
+   },
+   {
+    "filename": "wd__A14875.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 26224
+   },
+   {
+    "filename": "wob__A20092.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22310
+   },
+   {
+    "filename": "wt__A18426.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 22489
+   },
+   {
+    "filename": "wifemo__162-A27177_29.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 22491
+   },
+   {
+    "filename": "wilybe__A15549.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20292
+   },
+   {
+    "filename": "witconst__A01779.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16264
+   },
+   {
+    "filename": "woe__A57764.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20719
+   },
+   {
+    "filename": "woha__A06458.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 23680
+   },
+   {
+    "filename": "weathercock__A00725.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17573
+   },
+   {
+    "filename": "wkk__A03256.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 17154
+   },
+   {
+    "filename": "wbw__162-A50799_02.xml",
+    "kind": "near",
+    "against": "RQ:DraCorEnglish",
+    "words": 26079
+   },
+   {
+    "filename": "wow__A07083.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 13916
+   },
+   {
+    "filename": "wtat__A07525.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 8426
+   },
+   {
+    "filename": "wcw__A06184.xml",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 20493
+   }
+  ]
+ },
+ "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university": {
+  "texts": 287,
+  "words": 5897424,
+  "dup_texts": 11,
+  "dup_words": 233069,
+  "against": {
+   "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university": 9,
+   "RQ:Renascor_folger-shakespeare": 2
+  },
+  "unique_texts": 276,
+  "unique_words": 5664355,
+  "dups": [
+   {
+    "filename": "1_Henry_4 _Q6_1613.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/1HenryIV_1598.xml",
+    "words": 25521
+   },
+   {
+    "filename": "ComedyofErrors_SilentReg_1623.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_folger-shakespeare",
+    "words": 14786
+   },
+   {
+    "filename": "JuliusCaesar_SilentReg_1623.xml",
+    "kind": "near",
+    "against": "RQ:Renascor_folger-shakespeare",
+    "words": 19648
+   },
+   {
+    "filename": "MerchantofVenice_1623.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/MerchantofVenice_1600.xml",
+    "words": 22016
+   },
+   {
+    "filename": "MidSummerNightsDream_1600.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/MND_Q2_1619.xml",
+    "words": 17007
+   },
+   {
+    "filename": "MidsummerNightsDream_1623.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/MND_Q2_1619.xml",
+    "words": 17010
+   },
+   {
+    "filename": "MuchAdoAboutNothing_1623.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/MuchAdoAboutNothing_1600.xml",
+    "words": 22142
+   },
+   {
+    "filename": "RichardII_1598_Q3_v3.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/RichardII_1597.xml",
+    "words": 21443
+   },
+   {
+    "filename": "RichardII_1608_Q4.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/RichardII_1597.xml",
+    "words": 22747
+   },
+   {
+    "filename": "RomeoandJuliet_1599.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/RomeoAndJuliet_1609_Q3.xml",
+    "words": 25399
+   },
+   {
+    "filename": "RomeoandJuliet_1623.xml",
+    "kind": "near",
+    "against": "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university/RomeoAndJuliet_1609_Q3.xml",
+    "words": 25350
+   }
+  ]
+ },
+ "dutchdracor-kb-corpus-of-180-early-modern-dutch-plays-tei-xml": {
+  "texts": 193,
+  "words": 2259478,
+  "dup_texts": 23,
+  "dup_words": 329015,
+  "against": {
+   "RQ:DBNL_pd": 23
+  },
+  "unique_texts": 170,
+  "unique_words": 1930463,
+  "dups": [
+   {
+    "filename": "tei/asselijn-de-kwakzalver.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 7947
+   },
+   {
+    "filename": "tei/bidloo-fabius-severus.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 16509
+   },
+   {
+    "filename": "tei/boelens-bedrooge-vryer.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 6035
+   },
+   {
+    "filename": "tei/breda-krispyn.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 7972
+   },
+   {
+    "filename": "tei/breton-hauteroche-vermakelyke-rouw.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 5208
+   },
+   {
+    "filename": "tei/corneille-de-cid.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 18865
+   },
+   {
+    "filename": "tei/corneille-de-dood-van-pompeus.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 18478
+   },
+   {
+    "filename": "tei/croix-de-gewaande-advocaat.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 7325
+   },
+   {
+    "filename": "tei/croix-de-meid-juffrouw.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 5733
+   },
+   {
+    "filename": "tei/gilbert-de-liefde-van-diana-en-endimion.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 19632
+   },
+   {
+    "filename": "tei/graef-alcinea.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 15585
+   },
+   {
+    "filename": "tei/lingelbach-appollonius.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 17149
+   },
+   {
+    "filename": "tei/lingelbach-cleomenes.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 17254
+   },
+   {
+    "filename": "tei/lingelbach-sardanapalus.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 16226
+   },
+   {
+    "filename": "tei/mira-de-amescua-verwarde-hof.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 18912
+   },
+   {
+    "filename": "tei/mol-bedrogen-lichtmis.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 5062
+   },
+   {
+    "filename": "tei/nva-cinna.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 17691
+   },
+   {
+    "filename": "tei/nva-de-gelyke-tweelingen.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 21811
+   },
+   {
+    "filename": "tei/nva-ifigenia.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 18218
+   },
+   {
+    "filename": "tei/vondel-het-pascha.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 17609
+   },
+   {
+    "filename": "tei/vondel-hiervsalem-verwoest.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 19824
+   },
+   {
+    "filename": "tei/vondel-maeghden.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 15315
+   },
+   {
+    "filename": "tei/vondel-peter-en-pauwels.xml",
+    "kind": "near",
+    "against": "RQ:DBNL_pd",
+    "words": 14655
+   }
+  ]
+ },
+ "digital-quaker-collection": {
+  "texts": 79,
+  "words": 2005267,
+  "dup_texts": 35,
+  "dup_words": 783142,
+  "against": {
+   "RQ:EEBO_TCP_fill": 18,
+   "RQ:EEBOphase2": 17
+  },
+  "unique_texts": 44,
+  "unique_words": 1222125,
+  "dups": [
+   {
+    "filename": "E10518852",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 2374
+   },
+   {
+    "filename": "E10636835",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 1982
+   },
+   {
+    "filename": "E10682982",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 12011
+   },
+   {
+    "filename": "E10690396",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 19564
+   },
+   {
+    "filename": "E10765490",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 13986
+   },
+   {
+    "filename": "E10765503",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 7353
+   },
+   {
+    "filename": "E11266118",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 1930
+   },
+   {
+    "filename": "E11266148",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18838
+   },
+   {
+    "filename": "E11385439",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 6511
+   },
+   {
+    "filename": "E11619553",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 1896
+   },
+   {
+    "filename": "E11619642",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 4397
+   },
+   {
+    "filename": "E11652006",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 4120
+   },
+   {
+    "filename": "E11936588",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 46606
+   },
+   {
+    "filename": "E11962921",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 3267
+   },
+   {
+    "filename": "E11982960",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 41297
+   },
+   {
+    "filename": "E12071029",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 3888
+   },
+   {
+    "filename": "E13091440",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 93372
+   },
+   {
+    "filename": "E14139226",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 3765
+   },
+   {
+    "filename": "E14349207",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 15917
+   },
+   {
+    "filename": "E14369995",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 5917
+   },
+   {
+    "filename": "E27658342",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 1977
+   },
+   {
+    "filename": "E27658436",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 2523
+   },
+   {
+    "filename": "E27689372",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 3719
+   },
+   {
+    "filename": "E27763157",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 3154
+   },
+   {
+    "filename": "E27763295",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 3951
+   },
+   {
+    "filename": "E27763404",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 6639
+   },
+   {
+    "filename": "E27763745",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 14763
+   },
+   {
+    "filename": "E2785708",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 2343
+   },
+   {
+    "filename": "E4831602",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 343100
+   },
+   {
+    "filename": "E4961109",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 3083
+   },
+   {
+    "filename": "E5178914",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 2780
+   },
+   {
+    "filename": "E6778645",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 7313
+   },
+   {
+    "filename": "E6778855",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 54113
+   },
+   {
+    "filename": "E7263124",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 18305
+   },
+   {
+    "filename": "E9515298",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 6388
+   }
+  ]
+ },
+ "bibliotheque-bleue-online": {
+  "texts": 59,
+  "words": 1709845,
+  "dup_texts": 2,
+  "dup_words": 24489,
+  "against": {
+   "bibliotheque-bleue-online": 2
+  },
+  "unique_texts": 57,
+  "unique_words": 1685356,
+  "dups": [
+   {
+    "filename": "029_Bbl585.txt",
+    "kind": "near",
+    "against": "bibliotheque-bleue-online/028_Bbl205.txt",
+    "words": 16862
+   },
+   {
+    "filename": "032_Bbl206.txt",
+    "kind": "near",
+    "against": "bibliotheque-bleue-online/031_Bbl367.txt",
+    "words": 7627
+   }
+  ]
+ },
+ "virtual-jamestown": {
+  "texts": 887,
+  "words": 1628051,
+  "dup_texts": 23,
+  "dup_words": 137193,
+  "against": {
+   "RQ:EEBO_TCP_fill": 3,
+   "RQ:Renascor_early-americas-digital-archive": 7,
+   "RQ:Hakluyt_English": 5,
+   "RQ:EEBOphase2": 3,
+   "virtual-jamestown": 5
+  },
+  "junk_texts": 4,
+  "junk_words": 49,
+  "unique_texts": 864,
+  "unique_words": 1490858,
+  "dups": [
+   {
+    "filename": "J1013.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 2567
+   },
+   {
+    "filename": "J1014.txt",
+    "kind": "near",
+    "against": "RQ:Renascor_early-americas-digital-archive",
+    "words": 4825
+   },
+   {
+    "filename": "J1010.txt",
+    "kind": "near",
+    "against": "RQ:Renascor_early-americas-digital-archive",
+    "words": 5203
+   },
+   {
+    "filename": "J1015.txt",
+    "kind": "near",
+    "against": "RQ:Hakluyt_English",
+    "words": 2288
+   },
+   {
+    "filename": "J1016.txt",
+    "kind": "near",
+    "against": "RQ:Hakluyt_English",
+    "words": 9169
+   },
+   {
+    "filename": "J1017.txt",
+    "kind": "near",
+    "against": "RQ:Hakluyt_English",
+    "words": 753
+   },
+   {
+    "filename": "J1018.txt",
+    "kind": "near",
+    "against": "RQ:Hakluyt_English",
+    "words": 5436
+   },
+   {
+    "filename": "J1009.txt",
+    "kind": "near",
+    "against": "RQ:Renascor_early-americas-digital-archive",
+    "words": 13431
+   },
+   {
+    "filename": "J1019.txt",
+    "kind": "near",
+    "against": "RQ:Hakluyt_English",
+    "words": 5776
+   },
+   {
+    "filename": "J1007.txt",
+    "kind": "near",
+    "against": "RQ:Renascor_early-americas-digital-archive",
+    "words": 13854
+   },
+   {
+    "filename": "J1008.txt",
+    "kind": "near",
+    "against": "RQ:Renascor_early-americas-digital-archive",
+    "words": 14415
+   },
+   {
+    "filename": "J1049.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 7414
+   },
+   {
+    "filename": "J1080.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 6356
+   },
+   {
+    "filename": "J1081.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 16005
+   },
+   {
+    "filename": "J1003.txt",
+    "kind": "near",
+    "against": "RQ:Renascor_early-americas-digital-archive",
+    "words": 4440
+   },
+   {
+    "filename": "J1048.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 802
+   },
+   {
+    "filename": "servlaws_1.txt",
+    "kind": "near",
+    "against": "virtual-jamestown/J1036.txt",
+    "words": 140
+   },
+   {
+    "filename": "rlaws_2.txt",
+    "kind": "near",
+    "against": "virtual-jamestown/J1036.txt",
+    "words": 347
+   },
+   {
+    "filename": "rlaws1_3.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 288
+   },
+   {
+    "filename": "york_runaways_b9_010.txt",
+    "kind": "near",
+    "against": "virtual-jamestown/york_indentures_b9_004.txt",
+    "words": 214
+   },
+   {
+    "filename": "vco_v3_documents_065.txt",
+    "kind": "near",
+    "against": "virtual-jamestown/J1036.txt",
+    "words": 9367
+   },
+   {
+    "filename": "vco_v3_documents_087.txt",
+    "kind": "near",
+    "against": "virtual-jamestown/vco_v3_documents_086.txt",
+    "words": 145
+   },
+   {
+    "filename": "smith_A_True_Relation.txt",
+    "kind": "near",
+    "against": "RQ:Renascor_early-americas-digital-archive",
+    "words": 13958
+   }
+  ]
+ },
+ "earls-colne-records": {
+  "texts": 4574,
+  "words": 594493,
+  "dup_texts": 8,
+  "dup_words": 1819,
+  "against": {
+   "RQ:BullingerLetters": 1,
+   "earls-colne-records": 7
+  },
+  "junk_texts": 671,
+  "junk_words": 9176,
+  "unique_texts": 4566,
+  "unique_words": 592674,
+  "dups": [
+   {
+    "filename": "diary_70004625.txt",
+    "kind": "exact",
+    "against": "RQ:BullingerLetters",
+    "words": 118
+   },
+   {
+    "filename": "probate_5100094.txt",
+    "kind": "exact",
+    "against": "earls-colne-records/probate_5100271.txt",
+    "words": 20
+   },
+   {
+    "filename": "quaker_9700522.txt",
+    "kind": "near",
+    "against": "earls-colne-records/quaker_9700185.txt",
+    "words": 229
+   },
+   {
+    "filename": "quaker_9700638.txt",
+    "kind": "near",
+    "against": "earls-colne-records/quaker_9700185.txt",
+    "words": 221
+   },
+   {
+    "filename": "quaker_9800178.txt",
+    "kind": "near",
+    "against": "earls-colne-records/quaker_9700962.txt",
+    "words": 256
+   },
+   {
+    "filename": "quaker_9800571.txt",
+    "kind": "near",
+    "against": "earls-colne-records/quaker_9800077.txt",
+    "words": 334
+   },
+   {
+    "filename": "quaker_9801014.txt",
+    "kind": "near",
+    "against": "earls-colne-records/quaker_9800077.txt",
+    "words": 322
+   },
+   {
+    "filename": "quaker_9900005.txt",
+    "kind": "near",
+    "against": "earls-colne-records/quaker_9800077.txt",
+    "words": 319
+   }
+  ]
+ },
+ "french-emblems-glasgow": {
+  "texts": 28,
+  "words": 503415,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 28,
+  "unique_words": 503415,
+  "dups": []
+ },
+ "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576": {
+  "texts": 1750,
+  "words": 532393,
+  "dup_texts": 9,
+  "dup_words": 2445,
+  "against": {
+   "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576": 9
+  },
+  "junk_texts": 2,
+  "junk_words": 9,
+  "unique_texts": 1741,
+  "unique_words": 529948,
+  "dups": [
+   {
+    "filename": "lettre-303",
+    "kind": "exact",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-302",
+    "words": 202
+   },
+   {
+    "filename": "lettre-468",
+    "kind": "exact",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-467",
+    "words": 363
+   },
+   {
+    "filename": "lettre-914",
+    "kind": "exact",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-913",
+    "words": 322
+   },
+   {
+    "filename": "lettre-1367",
+    "kind": "near",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-1361",
+    "words": 267
+   },
+   {
+    "filename": "lettre-1738",
+    "kind": "exact",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-1737",
+    "words": 113
+   },
+   {
+    "filename": "lettre-1772",
+    "kind": "exact",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-1770",
+    "words": 346
+   },
+   {
+    "filename": "lettre-1268",
+    "kind": "exact",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-1269",
+    "words": 243
+   },
+   {
+    "filename": "lettre-1459",
+    "kind": "exact",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-1460",
+    "words": 425
+   },
+   {
+    "filename": "lettre-1475",
+    "kind": "near",
+    "against": "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576/lettre-1479",
+    "words": 164
+   }
+  ]
+ },
+ "civil-war-petitions": {
+  "texts": 2168,
+  "words": 486376,
+  "dup_texts": 6,
+  "dup_words": 1248,
+  "against": {
+   "civil-war-petitions": 6
+  },
+  "unique_texts": 2162,
+  "unique_words": 485128,
+  "dups": [
+   {
+    "filename": "the-petition-of-mary-burton-of-stansty-denbighshire-undated.txt",
+    "kind": "near",
+    "against": "civil-war-petitions/the-petition-of-mary-burton-of-stansty-denbighshire-c-1645-2.txt",
+    "words": 165
+   },
+   {
+    "filename": "the-petition-of-richard-chaffer-of-farleton-lancashire-midsummer-1674.txt",
+    "kind": "near",
+    "against": "civil-war-petitions/the-petition-of-thomas-brad-of-thurnham-lancashire-midsummer-1674.txt",
+    "words": 185
+   },
+   {
+    "filename": "the-petition-of-thomas-clarke-of-cockerham-lancashire-midsummer-1674.txt",
+    "kind": "near",
+    "against": "civil-war-petitions/the-petition-of-thomas-brad-of-thurnham-lancashire-midsummer-1674.txt",
+    "words": 185
+   },
+   {
+    "filename": "the-petition-of-henry-locke-of-north-molton-devon-october-1660.txt",
+    "kind": "near",
+    "against": "civil-war-petitions/the-petition-of-thomas-bushton-of-north-molton-devon-october-1660.txt",
+    "words": 346
+   },
+   {
+    "filename": "the-first-petition-of-william-starre-husbandman-of-westbury-wiltshire-easter-1661.txt",
+    "kind": "near",
+    "against": "civil-war-petitions/the-second-petition-of-william-starre-of-westbury-wiltshire-easter-1661.txt",
+    "words": 182
+   },
+   {
+    "filename": "the-petition-of-john-walker-of-thurnham-lancashire-midsummer-1674.txt",
+    "kind": "near",
+    "against": "civil-war-petitions/the-petition-of-thomas-brad-of-thurnham-lancashire-midsummer-1674.txt",
+    "words": 185
+   }
+  ]
+ },
+ "montaigne-project": {
+  "texts": 108,
+  "words": 409262,
+  "dup_texts": 82,
+  "dup_words": 345172,
+  "against": {
+   "RQ:GutenbergFR": 82
+  },
+  "unique_texts": 26,
+  "unique_words": 64090,
+  "dups": [
+   {
+    "filename": "Essais_Au_Lecteur.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 237
+   },
+   {
+    "filename": "Essais_L1_ch01.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1396
+   },
+   {
+    "filename": "Essais_L1_ch02.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1007
+   },
+   {
+    "filename": "Essais_L1_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2535
+   },
+   {
+    "filename": "Essais_L1_ch04.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 773
+   },
+   {
+    "filename": "Essais_L1_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 913
+   },
+   {
+    "filename": "Essais_L1_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 794
+   },
+   {
+    "filename": "Essais_L1_ch09.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1995
+   },
+   {
+    "filename": "Essais_L1_ch11.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1257
+   },
+   {
+    "filename": "Essais_L1_ch14.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 7497
+   },
+   {
+    "filename": "Essais_L1_ch16.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 537
+   },
+   {
+    "filename": "Essais_L1_ch17.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1107
+   },
+   {
+    "filename": "Essais_L1_ch18.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 945
+   },
+   {
+    "filename": "Essais_L1_ch19.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 915
+   },
+   {
+    "filename": "Essais_L1_ch20.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5515
+   },
+   {
+    "filename": "Essais_L1_ch21.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4029
+   },
+   {
+    "filename": "Essais_L1_ch22.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 239
+   },
+   {
+    "filename": "Essais_L1_ch24.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3805
+   },
+   {
+    "filename": "Essais_L1_ch25.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4475
+   },
+   {
+    "filename": "Essais_L1_ch26.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 12941
+   },
+   {
+    "filename": "Essais_L1_ch27.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1477
+   },
+   {
+    "filename": "Essais_L1_ch28.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4681
+   },
+   {
+    "filename": "Essais_L1_ch29.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 295
+   },
+   {
+    "filename": "Essais_L1_ch30.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1900
+   },
+   {
+    "filename": "Essais_L1_ch31.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5334
+   },
+   {
+    "filename": "Essais_L1_ch32.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 750
+   },
+   {
+    "filename": "Essais_L1_ch33.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 621
+   },
+   {
+    "filename": "Essais_L1_ch34.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1075
+   },
+   {
+    "filename": "Essais_L1_ch35.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 441
+   },
+   {
+    "filename": "Essais_L1_ch36.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1219
+   },
+   {
+    "filename": "Essais_L1_ch37.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1351
+   },
+   {
+    "filename": "Essais_L1_ch38.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1007
+   },
+   {
+    "filename": "Essais_L1_ch39.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4020
+   },
+   {
+    "filename": "Essais_L1_ch40.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1955
+   },
+   {
+    "filename": "Essais_L1_ch42.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3126
+   },
+   {
+    "filename": "Essais_L1_ch43.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 813
+   },
+   {
+    "filename": "Essais_L1_ch44.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 863
+   },
+   {
+    "filename": "Essais_L1_ch46.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1811
+   },
+   {
+    "filename": "Essais_L1_ch47.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2284
+   },
+   {
+    "filename": "Essais_L1_ch49.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1466
+   },
+   {
+    "filename": "Essais_L1_ch50.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1243
+   },
+   {
+    "filename": "Essais_L1_ch51.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1151
+   },
+   {
+    "filename": "Essais_L1_ch52.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 290
+   },
+   {
+    "filename": "Essais_L1_ch53.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 330
+   },
+   {
+    "filename": "Essais_L1_ch57.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 985
+   },
+   {
+    "filename": "Essais_L2_ch01.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2428
+   },
+   {
+    "filename": "Essais_L2_ch02.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3237
+   },
+   {
+    "filename": "Essais_L2_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5050
+   },
+   {
+    "filename": "Essais_L2_ch04.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 821
+   },
+   {
+    "filename": "Essais_L2_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1324
+   },
+   {
+    "filename": "Essais_L2_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4141
+   },
+   {
+    "filename": "Essais_L2_ch07.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1408
+   },
+   {
+    "filename": "Essais_L2_ch09.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1057
+   },
+   {
+    "filename": "Essais_L2_ch10.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5403
+   },
+   {
+    "filename": "Essais_L2_ch12.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 65327
+   },
+   {
+    "filename": "Essais_L2_ch13.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2133
+   },
+   {
+    "filename": "Essais_L2_ch16.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4809
+   },
+   {
+    "filename": "Essais_L2_ch17.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 12110
+   },
+   {
+    "filename": "Essais_L2_ch18.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1647
+   },
+   {
+    "filename": "Essais_L2_ch20.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1042
+   },
+   {
+    "filename": "Essais_L2_ch22.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 450
+   },
+   {
+    "filename": "Essais_L2_ch24.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 604
+   },
+   {
+    "filename": "Essais_L2_ch26.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 299
+   },
+   {
+    "filename": "Essais_L2_ch28.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 685
+   },
+   {
+    "filename": "Essais_L2_ch30.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 569
+   },
+   {
+    "filename": "Essais_L2_ch31.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2693
+   },
+   {
+    "filename": "Essais_L2_ch32.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2596
+   },
+   {
+    "filename": "Essais_L2_ch33.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2963
+   },
+   {
+    "filename": "Essais_L2_ch35.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 3134
+   },
+   {
+    "filename": "Essais_L2_ch36.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 2380
+   },
+   {
+    "filename": "Essais_L2_ch37.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 11720
+   },
+   {
+    "filename": "Essais_L3_ch01.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5753
+   },
+   {
+    "filename": "Essais_L3_ch02.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 5647
+   },
+   {
+    "filename": "Essais_L3_ch03.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4712
+   },
+   {
+    "filename": "Essais_L3_ch05.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 21124
+   },
+   {
+    "filename": "Essais_L3_ch06.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 7002
+   },
+   {
+    "filename": "Essais_L3_ch07.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 1906
+   },
+   {
+    "filename": "Essais_L3_ch08.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 9129
+   },
+   {
+    "filename": "Essais_L3_ch09.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 21886
+   },
+   {
+    "filename": "Essais_L3_ch10.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 8729
+   },
+   {
+    "filename": "Essais_L3_ch11.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 4146
+   },
+   {
+    "filename": "Essais_L3_ch13.txt",
+    "kind": "near",
+    "against": "RQ:GutenbergFR",
+    "words": 21708
+   }
+  ]
+ },
+ "digital-cavendish": {
+  "texts": 10,
+  "words": 397609,
+  "dup_texts": 3,
+  "dup_words": 242538,
+  "against": {
+   "RQ:EEBO_TCP_fill": 3
+  },
+  "unique_texts": 7,
+  "unique_words": 155071,
+  "dups": [
+   {
+    "filename": "1336_worlds-olio-1655.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 96814
+   },
+   {
+    "filename": "1394_sociable-letters.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 105267
+   },
+   {
+    "filename": "1149_the-blazing-world-1668.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 40457
+   }
+  ]
+ },
+ "court-of-chivalry": {
+  "texts": 1924,
+  "words": 298010,
+  "dup_texts": 1,
+  "dup_words": 231,
+  "against": {
+   "court-of-chivalry": 1
+  },
+  "junk_texts": 523,
+  "junk_words": 6696,
+  "unique_texts": 1923,
+  "unique_words": 297779,
+  "dups": [
+   {
+    "filename": "727-woodhall-morris__01.txt",
+    "kind": "near",
+    "against": "court-of-chivalry/5-andrews-morris__01.txt",
+    "words": 231
+   }
+  ]
+ },
+ "dulwich-manor-court-rolls": {
+  "texts": 119,
+  "words": 120304,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 119,
+  "unique_words": 120304,
+  "dups": []
+ },
+ "plymouth-colony-archive": {
+  "texts": 168,
+  "words": 153274,
+  "dup_texts": 2,
+  "dup_words": 2315,
+  "against": {
+   "plymouth-colony-archive": 1,
+   "RQ:EvansTCP_American": 1
+  },
+  "unique_texts": 166,
+  "unique_words": 150959,
+  "dups": [
+   {
+    "filename": "JRogers1.txt",
+    "kind": "near",
+    "against": "plymouth-colony-archive/JRogers2.txt",
+    "words": 1140
+   },
+   {
+    "filename": "fund.txt",
+    "kind": "near",
+    "against": "RQ:EvansTCP_American",
+    "words": 1175
+   }
+  ]
+ },
+ "making-and-knowing-project": {
+  "texts": 857,
+  "words": 122999,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "junk_texts": 71,
+  "junk_words": 985,
+  "unique_texts": 857,
+  "unique_words": 122999,
+  "dups": []
+ },
+ "early-stuart-libels": {
+  "texts": 348,
+  "words": 95908,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "junk_texts": 20,
+  "junk_words": 276,
+  "unique_texts": 348,
+  "unique_words": 95908,
+  "dups": []
+ },
+ "cavendish-poems-fancies": {
+  "texts": 304,
+  "words": 79488,
+  "dup_texts": 2,
+  "dup_words": 835,
+  "against": {
+   "RQ:EEBO_TCP_fill": 2
+  },
+  "unique_texts": 302,
+  "unique_words": 78653,
+  "dups": [
+   {
+    "filename": "1296.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 524
+   },
+   {
+    "filename": "2771.txt",
+    "kind": "near",
+    "against": "RQ:EEBO_TCP_fill",
+    "words": 311
+   }
+  ]
+ },
+ "journeys-of-george-fox": {
+  "texts": 213,
+  "words": 82336,
+  "dup_texts": 84,
+  "dup_words": 41113,
+  "against": {
+   "journeys-of-george-fox": 30,
+   "RQ:EEBOphase2": 54
+  },
+  "junk_texts": 1,
+  "junk_words": 18,
+  "unique_texts": 129,
+  "unique_words": 41223,
+  "dups": [
+   {
+    "filename": "spence_52a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_51a.txt",
+    "words": 49
+   },
+   {
+    "filename": "spence_52b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_51b.txt",
+    "words": 46
+   },
+   {
+    "filename": "spence_53a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_35a.txt",
+    "words": 425
+   },
+   {
+    "filename": "spence_53b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_35b.txt",
+    "words": 433
+   },
+   {
+    "filename": "spence_54a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_45a.txt",
+    "words": 165
+   },
+   {
+    "filename": "spence_54b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_45b.txt",
+    "words": 70
+   },
+   {
+    "filename": "spence_59a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_51a.txt",
+    "words": 49
+   },
+   {
+    "filename": "spence_59b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_55b.txt",
+    "words": 49
+   },
+   {
+    "filename": "spence_61b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_60b.txt",
+    "words": 55
+   },
+   {
+    "filename": "spence_62a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_61a.txt",
+    "words": 55
+   },
+   {
+    "filename": "spence_62b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_60b.txt",
+    "words": 55
+   },
+   {
+    "filename": "spence_63a.txt",
+    "kind": "near",
+    "against": "journeys-of-george-fox/spence_36a.txt",
+    "words": 824
+   },
+   {
+    "filename": "spence_63b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_36b.txt",
+    "words": 48
+   },
+   {
+    "filename": "spence_65a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_56a.txt",
+    "words": 574
+   },
+   {
+    "filename": "spence_65b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_56b.txt",
+    "words": 561
+   },
+   {
+    "filename": "spence_69a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_61a.txt",
+    "words": 55
+   },
+   {
+    "filename": "spence_71b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_70b.txt",
+    "words": 61
+   },
+   {
+    "filename": "spence_72a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_71a.txt",
+    "words": 61
+   },
+   {
+    "filename": "spence_72b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_70b.txt",
+    "words": 61
+   },
+   {
+    "filename": "spence_74a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_47a.txt",
+    "words": 550
+   },
+   {
+    "filename": "spence_74b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_47b.txt",
+    "words": 497
+   },
+   {
+    "filename": "spence_75a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_57a.txt",
+    "words": 432
+   },
+   {
+    "filename": "spence_75b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_57b.txt",
+    "words": 380
+   },
+   {
+    "filename": "spence_76a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_67a.txt",
+    "words": 368
+   },
+   {
+    "filename": "spence_76b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_67b.txt",
+    "words": 419
+   },
+   {
+    "filename": "spence_83b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_83a.txt",
+    "words": 312
+   },
+   {
+    "filename": "spence_85a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_58a.txt",
+    "words": 910
+   },
+   {
+    "filename": "spence_85b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_58b.txt",
+    "words": 392
+   },
+   {
+    "filename": "spence_86a.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_68a.txt",
+    "words": 399
+   },
+   {
+    "filename": "spence_86b.txt",
+    "kind": "exact",
+    "against": "journeys-of-george-fox/spence_68b.txt",
+    "words": 347
+   },
+   {
+    "filename": "1694_72.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 630
+   },
+   {
+    "filename": "1694_73.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 612
+   },
+   {
+    "filename": "1694_74.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 635
+   },
+   {
+    "filename": "1694_75.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 584
+   },
+   {
+    "filename": "1694_76.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 592
+   },
+   {
+    "filename": "1694_77.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 597
+   },
+   {
+    "filename": "1694_78.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 634
+   },
+   {
+    "filename": "1694_79.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 576
+   },
+   {
+    "filename": "1694_80.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 615
+   },
+   {
+    "filename": "1694_81.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 605
+   },
+   {
+    "filename": "1694_82.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 572
+   },
+   {
+    "filename": "1694_85.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 625
+   },
+   {
+    "filename": "1694_86.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 659
+   },
+   {
+    "filename": "1694_87.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 631
+   },
+   {
+    "filename": "1694_88.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 617
+   },
+   {
+    "filename": "1694_89.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 643
+   },
+   {
+    "filename": "1694_90.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 570
+   },
+   {
+    "filename": "1694_91.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 638
+   },
+   {
+    "filename": "1694_92.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 590
+   },
+   {
+    "filename": "1694_93.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 623
+   },
+   {
+    "filename": "1694_94.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 540
+   },
+   {
+    "filename": "1694_95.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 532
+   },
+   {
+    "filename": "1694_96.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 523
+   },
+   {
+    "filename": "1694_97.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 614
+   },
+   {
+    "filename": "1694_98.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 544
+   },
+   {
+    "filename": "1694_99.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 520
+   },
+   {
+    "filename": "1694_100.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 546
+   },
+   {
+    "filename": "1694_101.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 554
+   },
+   {
+    "filename": "1694_102.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 655
+   },
+   {
+    "filename": "1694_103.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 633
+   },
+   {
+    "filename": "1694_104.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 648
+   },
+   {
+    "filename": "1694_105.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 658
+   },
+   {
+    "filename": "1694_106.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 630
+   },
+   {
+    "filename": "1694_107.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 627
+   },
+   {
+    "filename": "1694_108.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 639
+   },
+   {
+    "filename": "1694_109.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 633
+   },
+   {
+    "filename": "1694_110.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 552
+   },
+   {
+    "filename": "1694_111.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 559
+   },
+   {
+    "filename": "1694_112.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 677
+   },
+   {
+    "filename": "1694_113.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 514
+   },
+   {
+    "filename": "1694_114.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 580
+   },
+   {
+    "filename": "1694_115.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 645
+   },
+   {
+    "filename": "1694_116.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 570
+   },
+   {
+    "filename": "1694_117.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 559
+   },
+   {
+    "filename": "1694_118.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 602
+   },
+   {
+    "filename": "1694_119.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 619
+   },
+   {
+    "filename": "1694_120.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 602
+   },
+   {
+    "filename": "1694_121.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 619
+   },
+   {
+    "filename": "1694_122.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 607
+   },
+   {
+    "filename": "1694_123.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 565
+   },
+   {
+    "filename": "1694_124.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 545
+   },
+   {
+    "filename": "1694_125.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 622
+   },
+   {
+    "filename": "1694_126.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 647
+   },
+   {
+    "filename": "1694_127.txt",
+    "kind": "near",
+    "against": "RQ:EEBOphase2",
+    "words": 583
+   }
+  ]
+ },
+ "letters-of-philip-ii": {
+  "texts": 176,
+  "words": 53702,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 176,
+  "unique_words": 53702,
+  "dups": []
+ },
+ "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names": {
+  "texts": 114,
+  "words": 56981,
+  "dup_texts": 3,
+  "dup_words": 827,
+  "against": {
+   "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names": 3
+  },
+  "unique_texts": 111,
+  "unique_words": 56154,
+  "dups": [
+   {
+    "filename": "letters/ZT152.xml",
+    "kind": "exact",
+    "against": "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names/letters/ZT151.xml",
+    "words": 290
+   },
+   {
+    "filename": "letters/ZT204.xml",
+    "kind": "exact",
+    "against": "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names/letters/ZT151.xml",
+    "words": 180
+   },
+   {
+    "filename": "letters/ZT125.xml",
+    "kind": "exact",
+    "against": "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names/letters/ZT151.xml",
+    "words": 357
+   }
+  ]
+ },
+ "marprelate-press": {
+  "texts": 20,
+  "words": 32588,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 20,
+  "unique_words": 32588,
+  "dups": []
+ },
+ "material-cultures-womens-writing": {
+  "texts": 26,
+  "words": 31013,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "junk_texts": 1,
+  "junk_words": 19,
+  "unique_texts": 26,
+  "unique_words": 31013,
+  "dups": []
+ },
+ "art-of-travel": {
+  "texts": 0,
+  "words": 0,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 0,
+  "unique_words": 0,
+  "dups": []
+ },
+ "cor2-dition-num-rique-de-la-correspondance-de-pierre-corneille": {
+  "texts": 0,
+  "words": 0,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 0,
+  "unique_words": 0,
+  "dups": []
+ },
+ "correspondence-william-of-orange": {
+  "texts": 0,
+  "words": 0,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 0,
+  "unique_words": 0,
+  "dups": []
+ },
+ "early-print": {
+  "texts": 0,
+  "words": 0,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 0,
+  "unique_words": 0,
+  "dups": []
+ },
+ "konde-kontextualisierung-von-reiseberichten-digital-corpus-of-early-modern-travel-accounts": {
+  "texts": 0,
+  "words": 0,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 0,
+  "unique_words": 0,
+  "dups": []
+ },
+ "library-of-digital-latin-texts-ldlt-digital-latin-library": {
+  "texts": 0,
+  "words": 0,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 0,
+  "unique_words": 0,
+  "dups": []
+ },
+ "mary-wroth-poetry": {
+  "texts": 0,
+  "words": 0,
+  "dup_texts": 0,
+  "dup_words": 0,
+  "against": {},
+  "unique_texts": 0,
+  "unique_words": 0,
+  "dups": []
+ }
+}

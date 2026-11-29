@@ -28,10 +28,10 @@ SOURCE = "https://github.com/Pantagrueliste/rq-open-corpus/releases/tag/v2026.06
 # Collections added by the catalogue harvest (RQ/data/raw/renascor_2026-10): Renascor_<record id>.
 HARVEST_PREFIX = "Renascor_"
 def harvest_scope(snapshot: str) -> str:
-    """Month name of a vYYYY.MM snapshot for the harvest note, e.g. v2026.11 -> November 2026."""
+    """Month name of a vYYYY.MM[x] snapshot for the harvest note, e.g. v2026.11 or v2026.11c -> November 2026."""
     month = {"01": "January", "02": "February", "03": "March", "04": "April", "05": "May",
              "06": "June", "07": "July", "08": "August", "09": "September", "10": "October",
-             "11": "November", "12": "December"}.get(snapshot.split(".")[-1], snapshot)
+             "11": "November", "12": "December"}.get(re.match(r"\d*", snapshot.split(".")[-1]).group(0), snapshot)  # v2026.11c -> November
     year = snapshot.split(".")[0][1:]
     return f"texts harvested from this resource in {month} {year}, duplicates included; they may cover only part of it"
 # Frozen texts dated outside 1450-1700 after the freeze; build_snapshot.py takes them out of scope.
@@ -225,8 +225,11 @@ def refresh_entries(entries_dir: Path, stats: dict, families: dict, licenses: di
             if re.search(r"(?:Renascor Corpus|RQ Open Corpus) snapshot v[\w.]+", notes):
                 notes = re.sub(r"((?:Renascor Corpus|RQ Open Corpus) snapshot )v[\w.]+", rf"\g<1>{snapshot}", notes)
             elif harvest and not entry.get("resource_statistics"):
-                notes = (notes.rstrip() + " " if notes.strip() else "") + \
-                    f"Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot {snapshot} ({harvest_scope(snapshot)})."
+                sentence = f"Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot {snapshot} ({harvest_scope(snapshot)})."
+                # before the discovery agent's 'Justification: / Found at:' paragraph, which the site does not display
+                tail = re.search(r"\n\s*\n\s*(?:Justification:|Found at:)[\s\S]*$", notes)
+                head, rest = (notes[:tail.start()], notes[tail.start():]) if tail else (notes, "")
+                notes = (head.rstrip() + " " if head.strip() else "") + sentence + rest
             if notes:
                 entry["notes"] = notes
         verified = licenses.get(path.stem)

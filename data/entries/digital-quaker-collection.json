@@ -1,24 +1,26 @@
 {
- "title": "Digital Quaker Collection",
- "url": "http://esr.earlham.edu/dqc/",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "17th-18th century (in-window core)",
- "region": "England and North America",
- "notes": "Digital Quaker Collection (Earlham College): full text and page images of over 500 Quaker works of the 17th-18th centuries, on an open eXist-db instance answering XQuery over REST. Machine-readable XML.",
- "license": "Not stated",
- "document_types": [
-  "print"
- ],
- "texts": 500,
- "resource_statistics": {
-  "url": "https://esr.earlham.edu/dqc/",
-  "date": "2026-11-28",
-  "note": "Project states over 500 individual Quaker works of the 17th-18th centuries (count recorded as 500); full text via an open eXist-db XQuery endpoint."
- }
+  "title": "Digital Quaker Collection",
+  "url": "http://esr.earlham.edu/dqc/",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "17th-18th century (in-window core)",
+  "region": "England and North America",
+  "notes": "Digital Quaker Collection (Earlham College): full text and page images of over 500 Quaker works of the 17th-18th centuries, on an open eXist-db instance answering XQuery over REST. Machine-readable XML. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "print"
+  ],
+  "texts": 79,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 2005267,
+    "texts": 79
+  },
+  "words": 2005267,
+  "count_basis": "rq-retained-rows"
 }

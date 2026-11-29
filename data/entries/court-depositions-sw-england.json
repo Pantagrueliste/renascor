@@ -1,31 +1,31 @@
 {
- "title": "Court Depositions of South West England, 1500-1700",
- "url": "http://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1500-1700",
- "region": "England",
- "notes": "Digital edition of 80 fully transcribed depositions from 20 cases in church courts and Quarter Sessions of south-west England, 1556-1694 (University of Exeter, Women's Work project). The transcriptions are offered as a single downloadable ZIP. Harvested into the Renascor Corpus: 22 texts, 67,049 words in the window.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11b (texts harvested from this resource in v2026.11b 2026, duplicates included; they may cover only part of it).",
- "words": 67049,
- "texts": 80,
- "corpus_statistics": {
-  "snapshot": "v2026.11b",
+  "title": "Court Depositions of South West England, 1500-1700",
+  "url": "http://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "1500-1700",
+  "region": "England",
+  "notes": "Digital edition of 80 fully transcribed depositions from 20 cases in church courts and Quarter Sessions of south-west England, 1556-1694 (University of Exeter, Women's Work project). The transcriptions are offered as a single downloadable ZIP. Harvested into the Renascor Corpus: 22 texts, 67,049 words in the window.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "words": 67049,
-  "texts": 22
- },
- "count_basis": "rq-retained-rows",
- "license": "Not stated",
- "document_types": [
-  "manuscript"
- ],
- "resource_statistics": {
-  "url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
-  "date": "2026-11-28",
-  "note": "Project states 80 fully transcribed depositions in 20 cases (1556-1694); the single downloadable ZIP was harvested into the corpus (22 in-window texts retained after dedup)."
- }
+  "texts": 80,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 67049,
+    "texts": 22
+  },
+  "count_basis": "rq-retained-rows",
+  "license": "Not stated",
+  "document_types": [
+    "manuscript"
+  ],
+  "resource_statistics": {
+    "url": "https://humanities-research.exeter.ac.uk/womenswork/courtdepositions",
+    "date": "2026-11-28",
+    "note": "Project states 80 fully transcribed depositions in 20 cases (1556-1694); the single downloadable ZIP was harvested into the corpus (22 in-window texts retained after dedup)."
+  }
 }

@@ -1,18 +1,26 @@
 {
- "title": "Plymouth colony archive",
- "url": "http://www.histarch.illinois.edu/plymouth/index.html",
- "languages": [
-  "English"
- ],
- "encoding": "html",
- "status": "active",
- "provenance": "discovered",
- "date_added": "2026-11-28",
- "period": "1620-1691",
- "region": "North America (English colonies)",
- "notes": "Searchable collection on Plymouth Colony (1620-1691): court records, wills, maps, town plans and material-culture studies (University of Illinois). Static pages; no bulk export.",
- "license": "Not stated",
- "document_types": [
-  "manuscript"
- ]
+  "title": "Plymouth colony archive",
+  "url": "http://www.histarch.illinois.edu/plymouth/index.html",
+  "languages": [
+    "English"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-28",
+  "period": "1620-1691",
+  "region": "North America (English colonies)",
+  "notes": "Searchable collection on Plymouth Colony (1620-1691): court records, wills, maps, town plans and material-culture studies (University of Illinois). Static pages; no bulk export. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "license": "Not stated",
+  "document_types": [
+    "manuscript"
+  ],
+  "words": 153274,
+  "texts": 168,
+  "corpus_statistics": {
+    "snapshot": "v2026.11c",
+    "words": 152134,
+    "texts": 167
+  },
+  "count_basis": "rq-retained-rows"
 }

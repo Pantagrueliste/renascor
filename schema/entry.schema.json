@@ -11,7 +11,8 @@
     "encoding",
     "status",
     "provenance",
-    "date_added"
+    "date_added",
+    "document_types"
   ],
   "additionalProperties": false,
   "properties": {
@@ -81,7 +82,7 @@
     },
     "document_types": {
       "type": "array",
-      "description": "Kinds of document the edition's texts are: manuscript (handwritten originals, archival documents, letters), print (printed books, pamphlets, broadsides) and inscription (texts on monuments, gravestones, buildings and objects). Optional.",
+      "description": "Kinds of document the edition's texts are: manuscript (handwritten originals, archival documents, letters), print (printed books, pamphlets, broadsides) and inscription (texts on monuments, gravestones, buildings and objects). Required: every record says what its documents are.",
       "minItems": 1,
       "uniqueItems": true,
       "items": {"type": "string", "enum": ["manuscript", "print", "inscription"]}
