@@ -68,7 +68,7 @@ Return your findings as a JSON array. Each element must be an object with exactl
 ```json
 {
   "title": "string, the name of the project or collection",
-  "url": "string, the main URL where the edition can be found",
+  "url": "string, the address of the project's own website where the edition is read (not a Zenodo or other repository record, unless no website exists)",
   "doi": "string, optional, verified DOI of the collection, edition or archived text dataset release, without the resolver prefix",
   "data_url": "string, optional, where the machine-readable files can be downloaded (repository, download page, dataset record)",
   "data_format": "tei | xml | json | html | plain-text | wikitext | markdown | other, required if data_url is given",
@@ -96,6 +96,7 @@ Rules for the output:
 - `doi`: verify that the identifier belongs to the collection, edition or archived text dataset, not a grant, article or poster about it. Omit unverified identifiers.
 - `title`, `url`, `languages`, `encoding`, `status` are **required**.
 - `encoding` must be one of: `tei`, `xml`, `json`, `html`, `plain-text`, `wikitext`, `markdown`, `other`. Use `tei` for TEI XML, `xml` for other (non-TEI) XML, `json` for structured JSON exports, `html` for HTML editions, `plain-text` for plain text, `wikitext` for wiki markup, `markdown` for Markdown, `other` for anything else. If the project offers several formats, give the richest one (TEI first, then other XML, JSON, HTML, wiki markup, plain text, Markdown). Do not infer the format from how the texts are displayed: check what the project actually publishes (download links, repository files, documentation).
+- `url`: give the project's own website. When you find a resource through a Zenodo, GitHub or other repository record, read the record's description and links to find the edition's website, put that website in `url` and the repository record in `data_url`. Use the repository record as `url` only when you have looked and found no website, and say so in `notes`.
 - `data_url`: if the texts can be downloaded as files (TEI XML above all, but also other XML or plain text), give the address of the repository, download page or dataset record, and set `data_format` to the format of those files. Omit both fields if no files are available or you could not find them.
 - `status` must be `active`, `archived` (still online but no longer maintained) or `discontinued` (no longer online). Use `active` unless you have evidence the project is no longer maintained.
 - `languages` must be an array of human-readable names (e.g. `["Latin", "French"]`), not ISO codes.
