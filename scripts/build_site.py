@@ -59,7 +59,8 @@ SNAPSHOTS = {"v2026.06": {"frozen": "2026-06-26"},      # add a line for each ne
              "v2026.11c": {"frozen": "2026-11-29"},
              "v2026.11d": {"frozen": "2026-11-29"},
              "v2026.11e": {"frozen": "2026-11-29"},
-             "v2026.11f": {"frozen": "2026-11-29"}}
+             "v2026.11f": {"frozen": "2026-11-29"},
+             "v2026.11g": {"frozen": "2026-11-30"}}
 SNAPSHOT_NAME = "Renascor Corpus"
 SNAPSHOT_SCOPE = "texts harvested from each resource, duplicates included"
 PSEUDO_LANGUAGES = {"Multilingual", "Romance (other)"}

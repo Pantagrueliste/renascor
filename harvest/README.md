@@ -129,3 +129,16 @@ Heavy steps accept `RQ_WORKERS` (default 8); on a laptop, `RQ_WORKERS=3 taskpoli
 About 17,800 corpus rows had no raw file on the maintainer's laptop, so the pass of v2026.11e could not compare them. Their texts were restored from two backups: the per-collection Parquet files of snapshot v2026.10 on the external disk Pollux (`RQ-backup/2026-10-14/corpus_private/v2026.10/`, the exact text of each row; 14,372 rows) and, for rows missing there, the archives read by the Atlas NER pipeline on Hypatia (`renascor-atlas-data/ner/layer_v1/archive_in`, checksums verified; 693 rows, matched by file name and accepted only when the word count agrees within 3%, `restore_raw_staging.py`). They are written as staging records (`$RQ_ROOT/data/raw/restored_pollux/restored.jsonl`, `restored_hypatia/_staging/restored_complement.jsonl`). 2,683 rows remain without a text anywhere ([unresolved_raw_2026-11-29.json](unresolved_raw_2026-11-29.json): part of Liber Liber, 189 Wikisource Bibles, SENIE, ReF, the Latin Library...).
 
 The pass ran on Hypatia ([slurm/dedup_incremental.sbatch](slurm/dedup_incremental.sbatch), 6 minutes on 16 cores): `add_restored_docs.py` adds the restored texts to the v2026.11d index, `cross_dedup.py` with `RQ_ONLY_DOCS` finds the duplicates that involve them in both directions, and `resolve_dups.py` applies the same policy. 1,845 texts (11.9 million words) are marked as duplicates ([dedup_resolved_restored_2026-11-29.json](dedup_resolved_restored_2026-11-29.json), [corrections_2026-11f.json](corrections_2026-11f.json)). The deduplicated corpus holds 224,816 texts and 2,194 million words.
+
+## Batch renascor_2026-11g (2026-11-30)
+
+One resource: `artempire`, the database of the ERC project ArtEmpire (Universidad Pablo de Olavide). Its site has no robots.txt and reads its records from a JSON service that needs no login; `scripts/artempire.py` lists the 3,352 historical documents in one request and fetches each record at one request per second. Only the transcription field is staged (the summaries are modern): 1,498 documents have one, 1,494 of them dated 1450–1700 (559,450 words). The database marks most transcriptions as partial. The batch is staged in `$RQ_ROOT/data/raw/renascor_2026-11g/artempire/`; the record carries the size of the resource in `resource_statistics`.
+
+Deduplication ran against the fingerprint index of v2026.11d ([duplicates_2026-11g.json](duplicates_2026-11g.json)); the texts restored for v2026.11f are not in the local copy of that index and were not compared. 73 texts under 20 words are filtered out; of the 1,421 others, none matches a text of another collection and 9 repeat another ArtEmpire record (3 exact, 6 near) and are marked `is_dup=1`. Snapshot v2026.11g is v2026.11f plus these rows: 1,412 unique texts and 552,289 unique words added, for a deduplicated corpus of 226,228 texts and 2,194 million words.
+
+```bash
+RQ_HARVEST_TAG=renascor_2026-11g python3 harvest/scripts/artempire.py
+RQ_HARVEST_TAG=renascor_2026-11g python3 harvest/dedup.py $RQ_ROOT/data/backups/rq_index_v2026.11d.sqlite harvest/duplicates_2026-11g.json
+RQ_BASE_DB=$RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11f.sqlite RQ_HARVEST_TAG=renascor_2026-11g \
+python3 harvest/build_snapshot.py harvest/duplicates_2026-11g.json $RQ_ROOT/data/backups/corpus_master.2026-11-30.v2026.11g.sqlite
+```

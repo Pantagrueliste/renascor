@@ -82,6 +82,10 @@ python3 scripts/build_site.py
 
 Snapshot v2026.11f is v2026.11e with the incremental duplicate pass for the restored texts (see [harvest/README.md](../harvest/README.md#restored-texts-and-incremental-pass-snapshot-v2026-11f-2026-11-29)), built with `RQ_CORRECTIONS=harvest/corrections_2026-11f.json` and recounted with `--snapshot v2026.11f --dedup-changed harvest/dedup_changed_2026-11f.json`. A recount of a frozen record also rewrites its period from the texts left after deduplication: restore a curated period afterwards (done for estilometria-siglooro and fabulasmitologicas).
 
+## Snapshot v2026.11g
+
+Snapshot v2026.11g is v2026.11f plus the harvest of `artempire` (batch `renascor_2026-11g`, see [harvest/README.md](../harvest/README.md#batch-renascor_2026-11g-2026-11-30)). No duplicate flag of an earlier collection changes, so the recount needs no `--dedup-changed` list and only relabels the other records (`--snapshot v2026.11g`).
+
 ## Period graph
 
 The graph uses deduplicated words from the same working snapshot. Recorded harvest years, which can themselves be inferred, remain separate from newly estimated dates. Dates are not consistently composition or publication dates. Other filters select catalogue collections, including all languages in a multilingual collection.

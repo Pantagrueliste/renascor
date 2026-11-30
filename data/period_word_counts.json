@@ -1,10 +1,10 @@
 {
-  "snapshot": "v2026.11f",
+  "snapshot": "v2026.11g",
   "scope": [
     1450,
     1700
   ],
-  "database_sha256": "e2cee9ec5cf544a6455e56145b4393b2f243dac743556e5ae84c87f3a360720e",
+  "database_sha256": "e87dfebc238a6bfed50c5e32ad0414aa227fd912e8f185a98d608d0ce1996861",
   "decade_starts": [
     1450,
     1460,
@@ -584,8 +584,8 @@
       "texts": 3
     },
     "inferred": {
-      "words": 213749680,
-      "texts": 132779
+      "words": 214301969,
+      "texts": 134191
     },
     "inferred_per_work": {
       "words": 1462832,
@@ -15805,6 +15805,67 @@
       "undated_words": 0,
       "date_estimates": [],
       "entry": "apw-acta-pacis-westphalicae"
+    },
+    "Renascor_artempire": {
+      "words": 552289,
+      "texts": 1412,
+      "decade_words": [
+        527,
+        530,
+        0,
+        1116,
+        3100,
+        1582,
+        61426,
+        113298,
+        63065,
+        28065,
+        27157,
+        13689,
+        55951,
+        18791,
+        15197,
+        27247,
+        23045,
+        36156,
+        14833,
+        17168,
+        13961,
+        10983,
+        4310,
+        1092,
+        0
+      ],
+      "estimated_decade_words": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "undated_words": 0,
+      "date_estimates": [],
+      "entry": "artempire"
     },
     "Renascor_bakfj-friedrich-johann": {
       "words": 122554,
