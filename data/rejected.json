@@ -620,6 +620,12 @@
    "title": "Elizabethan Star Chamber Project",
    "url": "https://waalt.uh.edu/index.php/Elizabethan_Star_Chamber_Project",
    "reason": "Mainly a finding aid to Star Chamber cases (STAC 5): an archived list gives 216 transcriptions of uneven quality, some in original spelling and some modernised, on a wiki behind an anti-bot challenge. Removed on 2026-11-29 at the owner's request."
+  },
+  {
+   "id": "lymbus-magyars-gtudom-nyi-forr-sk-zlem-nyek-complete-source-edition-of-ferdinand-i-s-letter-to-giovanni-battista-castaldo-vienna-15-october-1552-biblioteca-ambrosiana-g-275-inf",
+   "title": "Lymbus – Magyarságtudományi Forrásközlemények: complete source edition of Ferdinand I's letter to Giovanni Battista Castaldo, Vienna, 15 October 1552 (Biblioteca Ambrosiana, G 275 inf.)",
+   "url": "https://zenodo.org/records/24572097",
+   "reason": "A single letter deposited on Zenodo as two PDF files, with no project website; the link to the Lymbus series is not stated on the record. Removed on 2026-11-30 at the owner's request."
   }
  ],
  "review_pending": [

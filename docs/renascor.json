@@ -5,7 +5,7 @@
     "licence": "CC0-1.0",
     "version": "1.7.1",
     "data_updated": "2026-11-30",
-    "data_commit": "e419e23264fbdfa2f7b09c0a7b9533ece80cd301",
+    "data_commit": "bf91f4c0ca65970393b142aa748b4f5e093cbed0",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11g",
@@ -20,7 +20,7 @@
       "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/rq_statistics.json",
       "database_sha256": "e87dfebc238a6bfed50c5e32ad0414aa227fd912e8f185a98d608d0ce1996861"
     },
-    "records": 363,
+    "records": 364,
     "fields": [
       "id",
       "title",
@@ -370,6 +370,35 @@
         "manuscript"
       ],
       "notes": "Transcribed archival documents from the 13th to the 19th century from archives of the Comunidad de Madrid (Archivo Regional, Archivo de la Villa, municipal, ecclesiastical and private archives), with paleographic and critical presentation and facsimiles, searchable and mappable without login. Same search engine as CODEA+ 2022; about a third of the regestos coincide with CODEA+ 2022 documents. No bulk download found. About a third of its document summaries coincide with CODEA+ 2022. Twelve documents without a date and three without paleographic text are not in the counts. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "algunas-cosas-de-hern-n-cort-s-y-m-xico-a-digital-edition-version-1-0",
+      "title": "Algunas cosas de Hernán Cortés y México: A Digital Scholarly Edition",
+      "url": "https://elarchivo.net/cortes/s/manuscript",
+      "doi": "10.5281/zenodo.24430605",
+      "data_url": "https://zenodo.org/records/24430605",
+      "data_format": "plain-text",
+      "editors": [
+        "David Farnsworth"
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "period": "1526-1533 (copy of c. 1788)",
+      "encoding": "plain-text",
+      "license": "Not stated",
+      "status": "active",
+      "region": "Mexico (New Spain)",
+      "years_active": {
+        "start": 2026,
+        "end": "ongoing"
+      },
+      "provenance": "discovered",
+      "date_added": "2026-11-30",
+      "document_types": [
+        "manuscript"
+      ],
+      "notes": "Edition of Algunas cosas de Hernán Cortés y México, a text attributed to the humanist Fernán Pérez de Oliva and composed between 1526 and 1533, from a manuscript copy made about 1788 and held at the Gilcrease Museum, Tulsa. The site gives, for each of the 46 folios, an English translation, a photograph, a diplomatic transcription of the Spanish and notes. The Zenodo deposit (version 1.0, November 2026) holds the complete transcription and translation as PDF and plain text. No count is given.\n\nJustification: Brand-new (November 2026) freely accessible digital edition with a human-made diplomatic transcription of a 16th-century manuscript documenting the Spanish-Mexican colonial encounter, squarely within 1450-1700 and not in the catalogue; found via a Zenodo search for digital-edition deposits of November 2026.\nFound at: https://zenodo.org/records/24430605"
     },
     {
       "id": "alice-thornton-books",
@@ -6451,7 +6480,7 @@
     {
       "id": "grand-tour-digital-tei-dataset-of-early-modern-travel-testimonies-grand-tour-tei",
       "title": "Grand Tour digital — TEI dataset of early modern travel testimonies (Grand Tour TEI)",
-      "url": "https://zenodo.org/records/23055358",
+      "url": "http://selbstzeugnisse.hab.de/edition_grand_tour",
       "doi": "10.5281/zenodo.23055357",
       "data_url": "https://zenodo.org/records/23055358",
       "data_format": "tei",
@@ -6488,7 +6517,7 @@
       "document_types": [
         "manuscript"
       ],
-      "notes": "TEI-XML files underlying the digital edition of a corpus of early modern travel testimonies (Reiseselbstzeugnisse). Full text was created with Transkribus HTR plus NER, i.e. project-released corrected machine text, published as an open dataset (CC BY-SA 4.0) on 30 September 2026. The corpus spans the 16th–18th centuries, so only part falls within the catalogue window; the edition website is http://selbstzeugnisse.hab.de/edition_grand_tour, and the Zenodo deposit (with the git.hab.de repository it points to) is the stable access point for the TEI files. The counts cover the four travel journals in the deposit, of which three are dated within 1450-1700 (the fourth is dated 1701-1702). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+      "notes": "TEI-XML files underlying the digital edition of a corpus of early modern travel testimonies (Reiseselbstzeugnisse). Full text was created with Transkribus HTR plus NER, i.e. project-released corrected machine text, published as an open dataset (CC BY-SA 4.0) on 30 September 2026. The corpus spans the 16th–18th centuries, so only part falls within the catalogue window; the edition is read on the Herzog August Bibliothek's site, and the TEI files are on Zenodo. On 30 November 2026 the edition site answered 'Access Denied' to our requests; the Internet Archive holds a copy of August 2026. The counts cover the four travel journals in the deposit, of which three are dated within 1450-1700 (the fourth is dated 1701-1702). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
     },
     {
       "id": "gutorglyn-welsh",

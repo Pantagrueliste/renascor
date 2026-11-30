@@ -11,8 +11,8 @@
   "released": "2026-11-30",
   "updated": "2026-11-30",
   "data_commit": {
-   "sha": "e419e23264fbdfa2f7b09c0a7b9533ece80cd301",
-   "short": "e419e23"
+   "sha": "bf91f4c0ca65970393b142aa748b4f5e093cbed0",
+   "short": "bf91f4c"
   },
   "scope": {
    "from": 1450,
@@ -106,11 +106,11 @@
    "notes"
   ],
   "stats": {
-   "editions": 363,
+   "editions": 364,
    "language_labels": 70,
    "languages": 70,
    "pseudo_languages": [],
-   "single_language": 275,
+   "single_language": 276,
    "language_counts": [
     [
      "Latin",
@@ -130,7 +130,7 @@
     ],
     [
      "Spanish",
-     53
+     54
     ],
     [
      "Italian",
@@ -400,14 +400,14 @@
    "median_words": 189045,
    "median_texts": 40,
    "period": {
-    "numeric": 350,
+    "numeric": 351,
     "in_words": 13,
     "missing": 0
    },
    "figures": {
     "rq": 339,
     "other": 19,
-    "none": 5,
+    "none": 6,
     "other_titles": [
      "1641 Depositions (Trinity College Dublin)",
      "Alice Thornton's Books",
@@ -430,6 +430,7 @@
      "The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles"
     ],
     "none_titles": [
+     "Algunas cosas de Hernán Cortés y México: A Digital Scholarly Edition",
      "EarlyPrint",
      "The Unabridged Acts and Monuments Online (TAMO)",
      "Mary Wroth's Poetry: An Electronic Edition",
@@ -476,7 +477,7 @@
     }
    ],
    "status": {
-    "active": 230,
+    "active": 231,
     "archived": 126,
     "discontinued": 7
    },
@@ -486,7 +487,7 @@
     "json": 7,
     "html": 122,
     "wikitext": 9,
-    "plain-text": 13,
+    "plain-text": 14,
     "markdown": 1,
     "other": 21
    },
@@ -496,17 +497,17 @@
     "json": 6,
     "html": 12,
     "wikitext": 7,
-    "plain-text": 16,
+    "plain-text": 17,
     "markdown": 1,
     "other": 12
    },
    "provenance": {
-    "discovered": 175,
+    "discovered": 176,
     "submitted": 188
    },
    "with_last_modified": 66,
-   "with_data_url": 236,
-   "with_region": 178,
+   "with_data_url": 237,
+   "with_region": 179,
    "with_countries": 162
   },
   "corpus_statistics": {
@@ -561,8 +562,8 @@
    "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/period_word_counts.json"
   },
   "display": {
-   "editions": "363",
-   "editions_label": "363 resources",
+   "editions": "364",
+   "editions_label": "364 resources",
    "languages": "70",
    "language_labels": "70",
    "texts": "246,649",
@@ -573,27 +574,27 @@
    "corpus_words_compact": "2.19 billion",
    "with_words": "355",
    "with_words_editions": "355 resources",
-   "without_words": "8",
+   "without_words": "9",
    "figures_rq": "339",
-   "discovered": "175",
-   "discovered_sentence": "175 of the 363 records were proposed this way",
-   "single_language": "275",
+   "discovered": "176",
+   "discovered_sentence": "176 of the 364 records were proposed this way",
+   "single_language": "276",
    "median_words": "189,045",
    "median_texts": "40",
    "updated_long": "30 November 2026",
    "updated_iso": "2026-11-30",
    "version": "1.7.1",
-   "data_commit_short": "e419e23",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/e419e23264fbdfa2f7b09c0a7b9533ece80cd301",
+   "data_commit_short": "bf91f4c",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/bf91f4c0ca65970393b142aa748b4f5e093cbed0",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11g",
    "snapshot_frozen_long": "30 November 2026",
    "snapshot_month": "November 2026",
-   "figures_other_sentence": "For 19 resources the counts come from other sources: 1641 Depositions, Alice Thornton's Books, ArtEmpire, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, Traduction de l'Énéide par Octovien de Saint-Gelais, Glasgow University Emblem Website, La Mer des histoires, The Montaigne Project, Manuscript Pamphleteering in Early Stuart England, The Power of Petitioning in Seventeenth-Century England, The Pulter Project: Poet in the Making, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 5 resources have no word or text count.",
+   "figures_other_sentence": "For 19 resources the counts come from other sources: 1641 Depositions, Alice Thornton's Books, ArtEmpire, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, Traduction de l'Énéide par Octovien de Saint-Gelais, Glasgow University Emblem Website, La Mer des histoires, The Montaigne Project, Manuscript Pamphleteering in Early Stuart England, The Power of Petitioning in Seventeenth-Century England, The Pulter Project: Poet in the Making, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 6 resources have no word or text count.",
    "largest_share": "55%",
-   "share_note": "Shares of the 2,450,395,766 words recorded for 355 resources; 8 resources have no word count. Collection totals include overlapping texts.",
+   "share_note": "Shares of the 2,450,395,766 words recorded for 355 resources; 9 resources have no word count. Collection totals include overlapping texts.",
    "with_last_modified": "66 resources",
-   "with_data_url": "236 resources",
+   "with_data_url": "237 resources",
    "with_countries": "162 resources",
    "areas_list": "British Isles, France, Low Countries, Holy Roman Empire, Italian Peninsula, Iberian Peninsula, Scandinavia, Central and Eastern Europe, Balkans and Greece, Ottoman Empire and Near East, Americas, Asia and Africa",
    "citation_author": "Clément Godbarge",
@@ -601,7 +602,7 @@
    "citation_author_year": "Godbarge, Clément (2026).",
    "citation_title": "Renascor: An open catalogue of digital editions of Renaissance-era written documents",
    "citation_tail": "(Version 1.7.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23345610",
-   "status_active": "230 resources.",
+   "status_active": "231 resources.",
    "status_archived": "126 resources.",
    "status_discontinued": "7 resources.",
    "encoding_tei": "173 resources.",
@@ -609,7 +610,7 @@
    "encoding_json": "7 resources.",
    "encoding_html": "122 resources.",
    "encoding_wikitext": "9 resources.",
-   "encoding_plain_text": "13 resources.",
+   "encoding_plain_text": "14 resources.",
    "encoding_markdown": "1 resource.",
    "encoding_other": "21 resources."
   },
@@ -1361,6 +1362,34 @@
    },
    "count_basis": "rq-retained-rows",
    "license_note": "No licence or terms on the ALDICAM-CM query page, its help/info tabs or the project blog. The sister corpus CODEA+ 2022 on corpuscodea.es has \"Condiciones de uso\" allowing free consultation and use for teaching and research but forbidding commercial use; this is not stated for ALDICAM itself (checked 2026-10-13)."
+  },
+  {
+   "title": "Algunas cosas de Hernán Cortés y México: A Digital Scholarly Edition",
+   "url": "https://elarchivo.net/cortes/s/manuscript",
+   "languages": [
+    "Spanish"
+   ],
+   "encoding": "plain-text",
+   "status": "active",
+   "provenance": "discovered",
+   "date_added": "2026-11-30",
+   "period": "1526-1533 (copy of c. 1788)",
+   "region": "Mexico (New Spain)",
+   "years_active": {
+    "start": 2026,
+    "end": "ongoing"
+   },
+   "notes": "Edition of Algunas cosas de Hernán Cortés y México, a text attributed to the humanist Fernán Pérez de Oliva and composed between 1526 and 1533, from a manuscript copy made about 1788 and held at the Gilcrease Museum, Tulsa. The site gives, for each of the 46 folios, an English translation, a photograph, a diplomatic transcription of the Spanish and notes. The Zenodo deposit (version 1.0, November 2026) holds the complete transcription and translation as PDF and plain text. No count is given.\n\nJustification: Brand-new (November 2026) freely accessible digital edition with a human-made diplomatic transcription of a 16th-century manuscript documenting the Spanish-Mexican colonial encounter, squarely within 1450-1700 and not in the catalogue; found via a Zenodo search for digital-edition deposits of November 2026.\nFound at: https://zenodo.org/records/24430605",
+   "doi": "10.5281/zenodo.24430605",
+   "license": "Not stated",
+   "document_types": [
+    "manuscript"
+   ],
+   "data_url": "https://zenodo.org/records/24430605",
+   "data_format": "plain-text",
+   "editors": [
+    "David Farnsworth"
+   ]
   },
   {
    "title": "Alice Thornton's Books",
@@ -7369,7 +7398,7 @@
   },
   {
    "title": "Grand Tour digital — TEI dataset of early modern travel testimonies (Grand Tour TEI)",
-   "url": "https://zenodo.org/records/23055358",
+   "url": "http://selbstzeugnisse.hab.de/edition_grand_tour",
    "data_url": "https://zenodo.org/records/23055358",
    "data_format": "tei",
    "languages": [
@@ -7394,7 +7423,7 @@
     "start": 2022,
     "end": 2026
    },
-   "notes": "TEI-XML files underlying the digital edition of a corpus of early modern travel testimonies (Reiseselbstzeugnisse). Full text was created with Transkribus HTR plus NER, i.e. project-released corrected machine text, published as an open dataset (CC BY-SA 4.0) on 30 September 2026. The corpus spans the 16th–18th centuries, so only part falls within the catalogue window; the edition website is http://selbstzeugnisse.hab.de/edition_grand_tour, and the Zenodo deposit (with the git.hab.de repository it points to) is the stable access point for the TEI files. The counts cover the four travel journals in the deposit, of which three are dated within 1450-1700 (the fourth is dated 1701-1702). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
+   "notes": "TEI-XML files underlying the digital edition of a corpus of early modern travel testimonies (Reiseselbstzeugnisse). Full text was created with Transkribus HTR plus NER, i.e. project-released corrected machine text, published as an open dataset (CC BY-SA 4.0) on 30 September 2026. The corpus spans the 16th–18th centuries, so only part falls within the catalogue window; the edition is read on the Herzog August Bibliothek's site, and the TEI files are on Zenodo. On 30 November 2026 the edition site answered 'Access Denied' to our requests; the Internet Archive holds a copy of August 2026. The counts cover the four travel journals in the deposit, of which three are dated within 1450-1700 (the fourth is dated 1701-1702). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "license": "CC-BY-SA-4.0",
    "doi": "10.5281/zenodo.23055357",
    "words": 93954,
@@ -15824,6 +15853,29 @@
     "undated": 0,
     "estimated_range": null
    }
+  },
+  {
+   "id": "algunas-cosas-de-hern-n-cort-s-y-m-xico-a-digital-edition-version-1-0",
+   "sort_title": "algunas cosas de hernan cortes y mexico: a digital scholarly edition",
+   "host": "elarchivo.net",
+   "url_display": "elarchivo.net/cortes/s/manuscript",
+   "archived_copy": null,
+   "data_display": "zenodo.org/records/24430605",
+   "period": {
+    "raw": "1526-1533 (copy of c. 1788)",
+    "label": "1526–1533",
+    "start": 1526,
+    "end": 1533,
+    "approx": false,
+    "kind": "range",
+    "note": "copy of c. 1788",
+    "beyond_scope": false
+   },
+   "size_band": null,
+   "figures": "none",
+   "snapshot": null,
+   "notes_display": "Edition of Algunas cosas de Hernán Cortés y México, a text attributed to the humanist Fernán Pérez de Oliva and composed between 1526 and 1533, from a manuscript copy made about 1788 and held at the Gilcrease Museum, Tulsa. The site gives, for each of the 46 folios, an English translation, a photograph, a diplomatic transcription of the Spanish and notes. The Zenodo deposit (version 1.0, November 2026) holds the complete transcription and translation as PDF and plain text. No count is given.",
+   "period_words": null
   },
   {
    "id": "alice-thornton-books",
@@ -27421,8 +27473,8 @@
   {
    "id": "grand-tour-digital-tei-dataset-of-early-modern-travel-testimonies-grand-tour-tei",
    "sort_title": "grand tour digital — tei dataset of early modern travel testimonies (grand tour tei)",
-   "host": "zenodo.org",
-   "url_display": "zenodo.org/records/23055358",
+   "host": "selbstzeugnisse.hab.de",
+   "url_display": "selbstzeugnisse.hab.de/edition_grand_tour",
    "archived_copy": null,
    "data_display": "zenodo.org/records/23055358",
    "period": {
@@ -27438,7 +27490,7 @@
    "size_band": "10k-100k",
    "figures": "rq",
    "snapshot": "v2026.11g",
-   "notes_display": "TEI-XML files underlying the digital edition of a corpus of early modern travel testimonies (Reiseselbstzeugnisse). Full text was created with Transkribus HTR plus NER, i.e. project-released corrected machine text, published as an open dataset (CC BY-SA 4.0) on 30 September 2026. The corpus spans the 16th–18th centuries, so only part falls within the catalogue window; the edition website is http://selbstzeugnisse.hab.de/edition_grand_tour, and the Zenodo deposit (with the git.hab.de repository it points to) is the stable access point for the TEI files. The counts cover the four travel journals in the deposit, of which three are dated within 1450-1700 (the fourth is dated 1701-1702).",
+   "notes_display": "TEI-XML files underlying the digital edition of a corpus of early modern travel testimonies (Reiseselbstzeugnisse). Full text was created with Transkribus HTR plus NER, i.e. project-released corrected machine text, published as an open dataset (CC BY-SA 4.0) on 30 September 2026. The corpus spans the 16th–18th centuries, so only part falls within the catalogue window; the edition is read on the Herzog August Bibliothek's site, and the TEI files are on Zenodo. On 30 November 2026 the edition site answered 'Access Denied' to our requests; the Internet Archive holds a copy of August 2026. The counts cover the four travel journals in the deposit, of which three are dated within 1450-1700 (the fourth is dated 1701-1702).",
    "period_words": {
     "decades": [
      0,
