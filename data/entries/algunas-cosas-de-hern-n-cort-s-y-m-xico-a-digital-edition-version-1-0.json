@@ -1,0 +1,25 @@
+{
+  "title": "Algunas cosas de Hernán Cortés y México: A Digital Edition, Version 1.0",
+  "url": "https://zenodo.org/records/24430605",
+  "languages": [
+    "Spanish"
+  ],
+  "encoding": "plain-text",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-11-30",
+  "period": "16th century",
+  "region": "Mexico (New Spain)",
+  "years_active": {
+    "start": 2026,
+    "end": "ongoing"
+  },
+  "notes": "Deposit files frozen 19 November 2026: complete diplomatic transcription plus English translation in PDF/A and plain text (UTF-8), one annotation PDF per folio, and Omeka S JSON-LD exports; manuscript images (Gilcrease Museum) not included. Exact date of the manuscript not verified on the record (16th-century Cortés-related document). Whether a public Omeka S site exists beyond the Zenodo deposit is unverified; the Zenodo record is the stable access point. Word/text counts not stated.\n\nJustification: Brand-new (November 2026) freely accessible digital edition with a human-made diplomatic transcription of a 16th-century manuscript documenting the Spanish-Mexican colonial encounter, squarely within 1450-1700 and not in the catalogue; found via a Zenodo search for digital-edition deposits of November 2026.\nFound at: https://zenodo.org/records/24430605",
+  "doi": "10.5281/zenodo.24430605",
+  "license": "Not stated",
+  "document_types": [
+    "manuscript"
+  ],
+  "data_url": "https://zenodo.org/records/24430605",
+  "data_format": "plain-text"
+}
