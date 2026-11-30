@@ -11,8 +11,8 @@
   "released": "2026-11-30",
   "updated": "2026-11-30",
   "data_commit": {
-   "sha": "df10a174942ddb28e909fc23e48d2d5bcf7ed508",
-   "short": "df10a17"
+   "sha": "066814798f927db96422fe0f5a47717c98919e4f",
+   "short": "0668147"
   },
   "scope": {
    "from": 1450,
@@ -107,8 +107,8 @@
   ],
   "stats": {
    "editions": 363,
-   "language_labels": 71,
-   "languages": 71,
+   "language_labels": 70,
+   "languages": 70,
    "pseudo_languages": [],
    "single_language": 275,
    "language_counts": [
@@ -229,6 +229,10 @@
      2
     ],
     [
+     "Galician",
+     2
+    ],
+    [
      "Irish",
      2
     ],
@@ -286,14 +290,6 @@
     ],
     [
      "Frisian",
-     1
-    ],
-    [
-     "Galician",
-     1
-    ],
-    [
-     "Galician-Portuguese",
      1
     ],
     [
@@ -567,8 +563,8 @@
   "display": {
    "editions": "363",
    "editions_label": "363 resources",
-   "languages": "71",
-   "language_labels": "71",
+   "languages": "70",
+   "language_labels": "70",
    "texts": "246,649",
    "words": "2,450,395,766",
    "words_compact": "2.45 billion",
@@ -587,8 +583,8 @@
    "updated_long": "30 November 2026",
    "updated_iso": "2026-11-30",
    "version": "1.7.0",
-   "data_commit_short": "df10a17",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/df10a174942ddb28e909fc23e48d2d5bcf7ed508",
+   "data_commit_short": "0668147",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/066814798f927db96422fe0f5a47717c98919e4f",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11g",
    "snapshot_frozen_long": "30 November 2026",
@@ -5636,7 +5632,7 @@
    "data_url": "https://corpora.uah.es/egpa/index.php?action=files",
    "data_format": "tei",
    "languages": [
-    "Galician-Portuguese",
+    "Galician",
     "Spanish",
     "Latin"
    ],
