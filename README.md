@@ -49,7 +49,7 @@ Please cite the catalogue when using it in research. Every release is archived o
 
 Use the buttons above to suggest a collection or report a correction. You can also edit a JSON file in [data/entries](data/entries) and open a pull request — [CONTRIBUTING.md](CONTRIBUTING.md) explains how, and the [schema guide](schema/README.md) describes the fields. Make sure also to read our [Code of Conduct](https://www.gutenberg.org/files/67799/67799-h/67799-h.htm)
 
-Every addition is reviewed by a human. Weekly automated searches use [Mistral Large 4](https://mistral.ai/news/mistral-large-4/), chosen for its multilingual capabilities and planned open-weight release.
+Every addition is reviewed by a human. Weekly automated searches use [Mistral Large 4](https://mistral.ai/news/mistral-large-4/), chosen for its multilingual capabilities and open weights.
 
 ### Support the project
 

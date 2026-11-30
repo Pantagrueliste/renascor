@@ -26,7 +26,7 @@
     "FR"
   ],
   "period": "c. 1500-1510",
-  "notes": "Complete critical edition of the French verse translation of Virgil's Aeneid that Octovien de Saint-Gelais finished for Louis XII in 1500: a prose prologue and twelve books in decasyllabic couplets (about 24,000 lines). The base text is Philadelphia, University of Pennsylvania, Ms. Codex 909 (dated c. 1505-1510 by Penn, 1450-1510 by Digital Scriptorium), corrected from Paris, BnF, français 861 (the 1500 presentation copy), with variants, notes and an index of names. The full TEI XML (eneide_B.xml) and a separate editorial introduction (eneide_intro.xml) are free on GitHub. The TEI gives http://elec.enc.sorbonne.fr/miroir/eneide_B as its address and the ENC reading app is configured for dev.chartes.psl.eu, but neither host answered from here (2026-10-26), so the entry points to the repository. The repository's other files are bibliographic notices on medieval French translations of the classics, with only short excerpts, and are not counted. Last push 2026-08-26, so marked active. The word count covers the edited text only (see resource_statistics).",
+  "notes": "Critical edition of the French verse translation of Virgil's Aeneid that Octovien de Saint-Gelais finished for Louis XII in 1500 (about 24,000 lines). The base text is University of Pennsylvania Ms. Codex 909, corrected from BnF français 861, with variants, notes and an index of names. The TEI XML is on GitHub; the reading sites did not answer on 2026-10-26, so the record points to the repository. Counts: the edited text only.",
   "last_modified": "2026-08-26",
   "license": "CC-BY-NC-SA-4.0",
   "license_url": "https://github.com/chartes/miroir/blob/master/data/editions_miroir/eneide/eneide_B.xml",
