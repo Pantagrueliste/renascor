@@ -5,7 +5,7 @@
     "licence": "CC0-1.0",
     "version": "1.7.1",
     "data_updated": "2026-11-30",
-    "data_commit": "a868faf79b317060aaf0e2ac4bda326049b0aee2",
+    "data_commit": "9d36e6dccbc745f92c113dcab29e5c5f10373691",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11g",
@@ -586,7 +586,7 @@
       "id": "artempire",
       "title": "ArtEmpire — database of the project An ARTery of EMPIRE: Conquest, Commerce, Crisis, Culture and the Panamanian Junction (1513-1671)",
       "url": "https://artempire.cica.es/",
-      "institution": "Universidad Pablo de Olavide, Seville (principal investigator Bethany Aram), with the Patronato Panamá Viejo; hosted by the Centro Informático Científico de Andalucía (CICA)",
+      "institution": "Universidad Pablo de Olavide, Seville, with the Patronato Panamá Viejo",
       "languages": [
         "Spanish"
       ],
@@ -601,12 +601,12 @@
       "resource_statistics": {
         "url": "https://artempire.cica.es/historic/documents/list",
         "date": "2026-11-30",
-        "note": "Complete harvest of 30 November 2026 through the JSON service that the site's own pages read: one request listed the 3,352 historical documents, one request per document gave its record. Only the transcription field was kept and counted with the corpus word counter; year from the date of issue. 1,498 documents have a transcription (559,981 words), 1,494 of them within 1450-1700 (559,450 words). 73 of these have fewer than 20 words and are left out of the corpus, which holds 1,421 texts (558,606 words); none duplicates a text of another corpus collection, and 9 repeat another ArtEmpire record (harvest/duplicates_2026-11g.json). Script: harvest/scripts/artempire.py."
+        "note": "Complete harvest through the site's JSON service: 3,352 documents listed, 1,498 with a transcription (559,981 words), 1,494 of them dated 1450-1700 (559,450 words). Script: harvest/scripts/artempire.py."
       },
       "encoding": "json",
       "license": "CC BY-NC (version not stated)",
       "license_url": "https://artempire.cica.es/",
-      "license_note": "The footer of every page shows the Creative Commons BY-NC badge as an image, with no version number, no link to a licence text and no statement of what it covers. The 'Cite us' notice reads: 'ArtEmpire. (2017, July 28). Intellectual Property: SE-645-17. Recovered by: http://artempire.cica.es'.",
+      "license_note": "Creative Commons BY-NC badge shown as an image in the page footer, with no version number and no link to a licence text.",
       "status": "active",
       "region": "Isthmus of Panama (Castilla del Oro, Tierra Firme) and Spain",
       "countries": [
@@ -618,7 +618,7 @@
       "document_types": [
         "manuscript"
       ],
-      "notes": "Research database of the ERC project ArtEmpire (ERC CoG 648535, Horizon 2020), which joins history, archaeology, stable isotopes and ancient DNA for the Isthmus of Panama. Its history section (https://artempire.cica.es/historic/documents/list) describes 3,352 archival documents, 3,075 of them from the Archivo General de Indias (AGI), the rest from the cathedral and diocesan archives ACP and AAL, Simancas, the Archivo Histórico Nacional and others: letters and royal cédulas (about 1,780), appointments to office, acts and sentences, treasury accounts, interrogatories, consultas, wills, lawsuits, inventories of goods and auctions. Each record has a title, shelfmark, date, a modern summary and a transcription field, and is linked in the database to the persons, places and goods it mentions. The transcription field holds text for 1,498 documents; the database marks 1,287 of these as partial and 76 as complete, and gives no mark for 135. Partial transcriptions are passages chosen and quoted by the researchers, often with folio references and now and then a remark in modern Spanish between the quotations; the median text has about 180 words and the longest about 12,000. Spelling is not uniform: some transcriptions keep the original spelling and expand abbreviations in square brackets, others use modern spelling. The records are plain database fields served as JSON, with no markup in the text; there is no TEI and no published export of the whole database (none on Zenodo or in the university repository, which holds only the user guide, http://hdl.handle.net/10433/8268). The search page can export result tables to Excel. Counts are for the documents with a transcription dated 1450-1700 (1,494 of the 1,498; four are of 1765-1787), summaries excluded."
+      "notes": "Research database of the ERC project ArtEmpire (CoG 648535, led by Bethany Aram) on the Isthmus of Panama. Its history section describes 3,352 archival documents, 3,075 of them from the Archivo General de Indias: letters, royal cédulas, appointments, accounts, interrogatories, wills. 1,498 have a transcription; the database marks 1,287 as partial (passages chosen by the researchers) and 76 as complete. Spelling is original in some transcriptions and modern in others. Records are served as JSON without markup; there is no TEI and no export of the whole database. Counts: transcriptions dated 1450-1700, summaries excluded."
     },
     {
       "id": "kircher-briefe-herzog-august",
