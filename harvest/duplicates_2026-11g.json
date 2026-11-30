@@ -1,0 +1,71 @@
+{
+ "artempire": {
+  "texts": 1421,
+  "words": 558606,
+  "dup_texts": 9,
+  "dup_words": 6317,
+  "against": {
+   "artempire": 9
+  },
+  "junk_texts": 73,
+  "junk_words": 844,
+  "unique_texts": 1412,
+  "unique_words": 552289,
+  "dups": [
+   {
+    "filename": "documento/452",
+    "kind": "exact",
+    "against": "artempire/documento/2864",
+    "words": 519
+   },
+   {
+    "filename": "documento/2841",
+    "kind": "exact",
+    "against": "artempire/documento/2839",
+    "words": 677
+   },
+   {
+    "filename": "documento/3605",
+    "kind": "near",
+    "against": "artempire/documento/3604",
+    "words": 169
+   },
+   {
+    "filename": "documento/2337",
+    "kind": "near",
+    "against": "artempire/documento/2116",
+    "words": 1284
+   },
+   {
+    "filename": "documento/3624",
+    "kind": "near",
+    "against": "artempire/documento/3628",
+    "words": 2142
+   },
+   {
+    "filename": "documento/323",
+    "kind": "near",
+    "against": "artempire/documento/325",
+    "words": 346
+   },
+   {
+    "filename": "documento/2816",
+    "kind": "near",
+    "against": "artempire/documento/4365",
+    "words": 323
+   },
+   {
+    "filename": "documento/2379",
+    "kind": "exact",
+    "against": "artempire/documento/2375",
+    "words": 546
+   },
+   {
+    "filename": "documento/3584",
+    "kind": "near",
+    "against": "artempire/documento/3804",
+    "words": 311
+   }
+  ]
+ }
+}
