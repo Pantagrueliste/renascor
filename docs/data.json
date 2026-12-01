@@ -9,10 +9,10 @@
   },
   "version": "1.7.2",
   "released": "2026-12-01",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "data_commit": {
-   "sha": "f172c5344aa7c89a89a8255df347b05adf96962b",
-   "short": "f172c53"
+   "sha": "f27b6cbda800685d90e8cde70f770cd8a31034c4",
+   "short": "f27b6cb"
   },
   "scope": {
    "from": 1450,
@@ -581,11 +581,11 @@
    "single_language": "276",
    "median_words": "189,045",
    "median_texts": "40",
-   "updated_long": "30 November 2026",
-   "updated_iso": "2026-11-30",
+   "updated_long": "1 December 2026",
+   "updated_iso": "2026-12-01",
    "version": "1.7.2",
-   "data_commit_short": "f172c53",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/f172c5344aa7c89a89a8255df347b05adf96962b",
+   "data_commit_short": "f27b6cb",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/f27b6cbda800685d90e8cde70f770cd8a31034c4",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11g",
    "snapshot_frozen_long": "30 November 2026",
@@ -3741,8 +3741,8 @@
    ],
    "period": "1483-1951",
    "notes": "123 TEITOK documents (stats page 'action=stats', checked 2026-10-12): non-literary manuscripts edited following the CHARTA criteria (palaeographic and critical presentation, TEI XML with lemma/POS). Raw TEI XML is served per document. Part of the CHARTA network. The counts cover the 27 documents dated within 1450-1700, but 70 of the 123 documents have no date in their TEI header, so the period share is understated, and the corpus is under construction. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
-   "license": "Custom terms",
-   "license_note": "The TEI headers of sample files (COSUIZA-0001, -0025, coll_ed_favre_35_f101r) say only '<availability><p>Licencia CREATIVE COMMONS</p>' with no licence variant or URL; the site home page shows '© GRAFILA, Université de Lausanne' and no terms. A Creative Commons licence is therefore claimed, but its conditions cannot be determined.",
+   "license": "Creative Commons (variant not stated)",
+   "license_note": "The TEI headers say 'Licencia CREATIVE COMMONS' without naming a variant. The project team confirmed the Creative Commons licence to the catalogue editor in December 2026.",
    "words": 8892,
    "texts": 27,
    "corpus_statistics": {

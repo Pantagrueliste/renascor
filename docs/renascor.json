@@ -4,8 +4,8 @@
     "source": "https://github.com/Pantagrueliste/renascor",
     "licence": "CC0-1.0",
     "version": "1.7.2",
-    "data_updated": "2026-11-30",
-    "data_commit": "f172c5344aa7c89a89a8255df347b05adf96962b",
+    "data_updated": "2026-12-01",
+    "data_commit": "f27b6cbda800685d90e8cde70f770cd8a31034c4",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11g",
@@ -2694,9 +2694,9 @@
       },
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
-      "license": "Custom terms",
+      "license": "Creative Commons (variant not stated)",
       "license_url": "https://grafila.unil.ch/cosuiza/xmlfiles/COSUIZA-0025.xml",
-      "license_note": "The TEI headers of sample files (COSUIZA-0001, -0025, coll_ed_favre_35_f101r) say only '<availability><p>Licencia CREATIVE COMMONS</p>' with no licence variant or URL; the site home page shows '© GRAFILA, Université de Lausanne' and no terms. A Creative Commons licence is therefore claimed, but its conditions cannot be determined.",
+      "license_note": "The TEI headers say 'Licencia CREATIVE COMMONS' without naming a variant. The project team confirmed the Creative Commons licence to the catalogue editor in December 2026.",
       "status": "active",
       "region": "Documents kept in Swiss archives (Basel, Fribourg, Bern, Geneva, Valais, Vaud, Lausanne), written mostly in Spain and Spanish America",
       "countries": [

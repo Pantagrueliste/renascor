@@ -2,7 +2,7 @@
 
 > Renascor is an open catalogue of freely accessible digital editions and text collections of written documents from 1450 to 1700 (manuscripts, printed works, correspondence, inscriptions). Each record describes the project behind a collection: scope, period, languages, format, licence and access links. The catalogue metadata is licensed CC0 1.0.
 
-Version 1.7.2, data updated 2026-11-30: 364 catalogued resources in 70 languages.
+Version 1.7.2, data updated 2026-12-01: 364 catalogued resources in 70 languages.
 
 ## Catalogue
 
