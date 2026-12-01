@@ -514,7 +514,7 @@ class BuildTests(unittest.TestCase):
         self.assertIn("nope", err)
 
     def test_invalid_entry_fails_validation(self):
-        (self.entries / "bad.json").write_text(json.dumps(entry(status="lost")), encoding="utf-8")
+        (self.entries / "bad.json").write_text(json.dumps(entry(status="vanished")), encoding="utf-8")
         code, _, err = self.run_build()
         self.assertEqual(code, 1)
         self.assertIn("bad.json", err)

@@ -7,10 +7,10 @@
 | Field | Type | Description |
 |-------|------|-------------|
 | `title` | string | Name of the edition project or collection. |
-| `url` | string (URI) | URL where the edition can be found. Must resolve. |
+| `url` | string (URI) | URL where the edition can be found. Must resolve, except for `lost` entries, where it records the last known address. |
 | `languages` | array of strings | Languages of the texts, as human-readable names. At least one. |
 | `encoding` | string | Primary encoding format of the edition (see below). |
-| `status` | string | One of: `active`, `archived`, `discontinued`. |
+| `status` | string | One of: `active`, `archived`, `discontinued`, `lost`. |
 | `provenance` | string | One of: `submitted` (human contributor), `discovered` (automated search). |
 | `date_added` | string (date) | Date the entry was added, in `YYYY-MM-DD` format. |
 
@@ -51,7 +51,7 @@
   - `plain-text`: plain text
   - `markdown`: Markdown, including dialects such as OpenITI mARkdown
   - `other`: anything else (e.g. TSV or CoNLL-U)
-- **status**: `active` (online and maintained), `archived` (still online but no longer maintained), `discontinued` (no longer online; the URL may point to an archived copy)
+- **status**: `active` (online and maintained), `archived` (still online but no longer maintained), `discontinued` (no longer online, but the texts survive in an archived copy; the URL may point to it), `lost` (no longer online, and no copy of the texts can be found in a web archive or a data deposit (the URL records the last known address))
 - **provenance**: `submitted`, `discovered`
 
 The encoding describes what the edition publishes, not how the text happens to be displayed or how a third party harvested it. Check the project's download links, repository files or documentation before choosing.

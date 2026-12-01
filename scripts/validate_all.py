@@ -59,7 +59,11 @@ def validate_countries(entries: list[tuple[str, dict]]) -> list[str]:
 
 
 def check_urls(entries: list[tuple[str, dict]], timeout: float = 10.0) -> list[str]:
-    """Check that entry URLs resolve. Returns warning messages."""
+    """Check that entry URLs resolve. Returns warning messages.
+
+    Entries with status 'lost' are skipped: their URL records the last known
+    address of an edition that is no longer online.
+    """
     try:
         import requests
     except ImportError:
@@ -67,7 +71,7 @@ def check_urls(entries: list[tuple[str, dict]], timeout: float = 10.0) -> list[s
         return []
 
     warnings = []
-    urls = [(filename, url) for filename, entry in entries
+    urls = [(filename, url) for filename, entry in entries if entry.get("status") != "lost"
             for url in (entry.get("url", ""), entry.get("data_url", "")) if url]
     for filename, url in urls:
         try:

@@ -76,7 +76,7 @@ Return your findings as a JSON array. Each element must be an object with exactl
   "document_types": ["manuscript | print | inscription", "one or more"],
   "modernised": "boolean, optional, true only when the texts are given with normalised spelling only (language unchanged)",
   "encoding": "tei | xml | json | html | plain-text | wikitext | markdown | other",
-  "status": "active | archived | discontinued",
+  "status": "active | archived | discontinued | lost",
   "institution": "string, optional, the institution or team behind the edition",
   "editors": ["optional: people named as editors or authors in the edition's own suggested citation, in order, as 'Given Family'"],
   "published": "integer, optional, year the edition was first published online",
@@ -98,7 +98,7 @@ Rules for the output:
 - `encoding` must be one of: `tei`, `xml`, `json`, `html`, `plain-text`, `wikitext`, `markdown`, `other`. Use `tei` for TEI XML, `xml` for other (non-TEI) XML, `json` for structured JSON exports, `html` for HTML editions, `plain-text` for plain text, `wikitext` for wiki markup, `markdown` for Markdown, `other` for anything else. If the project offers several formats, give the richest one (TEI first, then other XML, JSON, HTML, wiki markup, plain text, Markdown). Do not infer the format from how the texts are displayed: check what the project actually publishes (download links, repository files, documentation).
 - `url`: give the project's own website. When you find a resource through a Zenodo, GitHub or other repository record, read the record's description and links to find the edition's website, put that website in `url` and the repository record in `data_url`. Use the repository record as `url` only when you have looked and found no website, and say so in `notes`.
 - `data_url`: if the texts can be downloaded as files (TEI XML above all, but also other XML or plain text), give the address of the repository, download page or dataset record, and set `data_format` to the format of those files. Omit both fields if no files are available or you could not find them.
-- `status` must be `active`, `archived` (still online but no longer maintained) or `discontinued` (no longer online). Use `active` unless you have evidence the project is no longer maintained.
+- `status` must be `active`, `archived` (still online but no longer maintained) `discontinued` (no longer online, but the texts survive in an archived copy, such as the Wayback Machine) or `lost` (no longer online, and no copy of the texts can be found in a web archive or a data deposit). Use `active` unless you have evidence the project is no longer maintained.
 - `languages` must be an array of human-readable names (e.g. `["Latin", "French"]`), not ISO codes.
 - Use `Greek` for both Ancient and Modern Greek. List identified languages rather than `Multilingual`, `Romance` or `Romance (other)`.
 - `words` and `texts` must be integers when supplied. Count resource text instances before content deduplication, within 1450–1700; give source, method and coverage in `notes`. Omit unknown counts.
