@@ -3,9 +3,9 @@
     "title": "Renascor",
     "source": "https://github.com/Pantagrueliste/renascor",
     "licence": "CC0-1.0",
-    "version": "1.7.1",
+    "version": "1.7.2",
     "data_updated": "2026-11-30",
-    "data_commit": "4fd965dc8f9f7ed2f319d9fb17a7f964bd0329aa",
+    "data_commit": "f172c5344aa7c89a89a8255df347b05adf96962b",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11g",
