@@ -51,7 +51,7 @@
   - `plain-text`: plain text
   - `markdown`: Markdown, including dialects such as OpenITI mARkdown
   - `other`: anything else (e.g. TSV or CoNLL-U)
-- **status**: `active` (online and maintained), `archived` (still online but no longer maintained), `discontinued` (no longer online, but the texts survive in an archived copy; the URL may point to it), `lost` (no longer online, and no copy of the texts can be found in a web archive or a data deposit (the URL records the last known address))
+- **status**: `active` (online and maintained), `archived` (still online but no longer maintained), `discontinued` (no longer online, but its texts can be recovered in full from an archived copy or a data deposit; the URL may point to it), `lost` (no longer online, and its texts or encoded data cannot be recovered from a web archive or a data deposit, or only in part; the URL records the last known address)
 - **provenance**: `submitted`, `discovered`
 
 The encoding describes what the edition publishes, not how the text happens to be displayed or how a third party harvested it. Check the project's download links, repository files or documentation before choosing.

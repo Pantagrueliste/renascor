@@ -1,0 +1,27 @@
+{
+  "title": "Clavius on the Web",
+  "url": "http://claviusontheweb.it/",
+  "languages": [
+    "Latin",
+    "Italian"
+  ],
+  "document_types": [
+    "manuscript"
+  ],
+  "encoding": "tei",
+  "status": "lost",
+  "author": "Christoph Clavius",
+  "institution": "Istituto di Linguistica Computazionale 'Antonio Zampolli' and Istituto di Informatica e Telematica, CNR, Pisa, with the Archivio storico della Pontificia Università Gregoriana",
+  "years_active": {
+    "start": 2012
+  },
+  "region": "Rome",
+  "countries": [
+    "IT"
+  ],
+  "period": "Late 16th to early 17th century",
+  "notes": "Web platform for the correspondence of Christoph Clavius (codices APUG 529-530, Archivio storico della Pontificia Università Gregoriana), presenting a selection of letters encoded in TEI, with tokenisation and CTS URNs, lemmatisation, a lexicon and a domain ontology linked to DBpedia and VIAF. Started in 2012 by two CNR institutes with the APUG, funded by Registro.it, and extended with Rome high schools as Clavius@School. Responsible persons in the 2013 project report (IRIS CNR): Angelo Mario Del Grosso, Emiliano Giovannetti, Silvia Piccini. The site no longer responds. The Wayback Machine holds captures of 2013-2021, including RDF and Turtle files and the API pages of 34 letters, but the letter page checked (2021) shows only a database error, so the letter texts were not captured. GitHub holds the platform's code (literarycomputinglab/ClaviusWeb, 2023) but not the TEI files, and no deposit was found in ILC4CLARIN, Zenodo or IRIS. Status lost: the encoded letters cannot be recovered.",
+  "provenance": "submitted",
+  "date_added": "2026-12-01",
+  "license": "Not stated"
+}

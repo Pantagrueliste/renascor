@@ -106,15 +106,15 @@
    "notes"
   ],
   "stats": {
-   "editions": 364,
+   "editions": 366,
    "language_labels": 70,
    "languages": 70,
    "pseudo_languages": [],
-   "single_language": 276,
+   "single_language": 277,
    "language_counts": [
     [
      "Latin",
-     98
+     99
     ],
     [
      "English",
@@ -134,7 +134,7 @@
     ],
     [
      "Italian",
-     37
+     39
     ],
     [
      "Dutch",
@@ -400,14 +400,14 @@
    "median_words": 189045,
    "median_texts": 40,
    "period": {
-    "numeric": 351,
-    "in_words": 13,
+    "numeric": 352,
+    "in_words": 14,
     "missing": 0
    },
    "figures": {
     "rq": 339,
     "other": 19,
-    "none": 6,
+    "none": 8,
     "other_titles": [
      "1641 Depositions (Trinity College Dublin)",
      "Alice Thornton's Books",
@@ -431,6 +431,8 @@
     ],
     "none_titles": [
      "Algunas cosas de Hernán Cortés y México: A Digital Scholarly Edition",
+     "L'officina scrittoria di Anton Francesco Doni: Archivio multimediale di stampe e manoscritti (AFDMATS)",
+     "Clavius on the Web",
      "EarlyPrint",
      "The Unabridged Acts and Monuments Online (TAMO)",
      "Mary Wroth's Poetry: An Electronic Edition",
@@ -480,10 +482,10 @@
     "active": 231,
     "archived": 126,
     "discontinued": 7,
-    "lost": 0
+    "lost": 2
    },
    "encoding": {
-    "tei": 173,
+    "tei": 175,
     "xml": 17,
     "json": 7,
     "html": 122,
@@ -504,12 +506,12 @@
    },
    "provenance": {
     "discovered": 176,
-    "submitted": 188
+    "submitted": 190
    },
    "with_last_modified": 66,
    "with_data_url": 237,
-   "with_region": 179,
-   "with_countries": 162
+   "with_region": 181,
+   "with_countries": 164
   },
   "corpus_statistics": {
    "name": "Renascor Corpus",
@@ -563,8 +565,8 @@
    "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/period_word_counts.json"
   },
   "display": {
-   "editions": "364",
-   "editions_label": "364 resources",
+   "editions": "366",
+   "editions_label": "366 resources",
    "languages": "70",
    "language_labels": "70",
    "texts": "246,649",
@@ -575,11 +577,11 @@
    "corpus_words_compact": "2.19 billion",
    "with_words": "355",
    "with_words_editions": "355 resources",
-   "without_words": "9",
+   "without_words": "11",
    "figures_rq": "339",
    "discovered": "176",
-   "discovered_sentence": "176 of the 364 records were proposed this way",
-   "single_language": "276",
+   "discovered_sentence": "176 of the 366 records were proposed this way",
+   "single_language": "277",
    "median_words": "189,045",
    "median_texts": "40",
    "updated_long": "1 December 2026",
@@ -591,12 +593,12 @@
    "snapshot_version": "v2026.11g",
    "snapshot_frozen_long": "30 November 2026",
    "snapshot_month": "November 2026",
-   "figures_other_sentence": "For 19 resources the counts come from other sources: 1641 Depositions, Alice Thornton's Books, ArtEmpire, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, Traduction de l'Énéide par Octovien de Saint-Gelais, Glasgow University Emblem Website, La Mer des histoires, The Montaigne Project, Manuscript Pamphleteering in Early Stuart England, The Power of Petitioning in Seventeenth-Century England, The Pulter Project: Poet in the Making, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 6 resources have no word or text count.",
+   "figures_other_sentence": "For 19 resources the counts come from other sources: 1641 Depositions, Alice Thornton's Books, ArtEmpire, Briefwisseling van Constantijn Huygens 1607-1687, The Chymistry of Isaac Newton, CODEA+ 2022, COR2, Court Depositions of South West England, 1500-1700, Die Chronyk van Hollandt, Zeelandt ende Vriesland, Dulwich Manor Court Rolls, Traduction de l'Énéide par Octovien de Saint-Gelais, Glasgow University Emblem Website, La Mer des histoires, The Montaigne Project, Manuscript Pamphleteering in Early Stuart England, The Power of Petitioning in Seventeenth-Century England, The Pulter Project: Poet in the Making, Sefaria and The Holinshed Project: parallel old-spelling digital edition of the 1577 and 1587 Chronicles. 8 resources have no word or text count.",
    "largest_share": "55%",
-   "share_note": "Shares of the 2,450,395,766 words recorded for 355 resources; 9 resources have no word count. Collection totals include overlapping texts.",
+   "share_note": "Shares of the 2,450,395,766 words recorded for 355 resources; 11 resources have no word count. Collection totals include overlapping texts.",
    "with_last_modified": "66 resources",
    "with_data_url": "237 resources",
-   "with_countries": "162 resources",
+   "with_countries": "164 resources",
    "areas_list": "British Isles, France, Low Countries, Holy Roman Empire, Italian Peninsula, Iberian Peninsula, Scandinavia, Central and Eastern Europe, Balkans and Greece, Ottoman Empire and Near East, Americas, Asia and Africa",
    "citation_author": "Clément Godbarge",
    "citation_author_affiliation": "University of St Andrews",
@@ -606,8 +608,8 @@
    "status_active": "231 resources.",
    "status_archived": "126 resources.",
    "status_discontinued": "7 resources.",
-   "status_lost": "None at present.",
-   "encoding_tei": "173 resources.",
+   "status_lost": "2 resources.",
+   "encoding_tei": "175 resources.",
    "encoding_xml": "17 resources.",
    "encoding_json": "7 resources.",
    "encoding_html": "122 resources.",
@@ -1487,6 +1489,40 @@
    "license": "AGPL-3.0",
    "license_url": "https://github.com/ebeshero/Amadis-in-Translation/blob/master/License",
    "doi": "10.5281/zenodo.10892444"
+  },
+  {
+   "title": "L'officina scrittoria di Anton Francesco Doni: Archivio multimediale di stampe e manoscritti (AFDMATS)",
+   "url": "http://www.ctl.sns.it/doni/",
+   "languages": [
+    "Italian"
+   ],
+   "document_types": [
+    "print",
+    "manuscript"
+   ],
+   "encoding": "tei",
+   "status": "lost",
+   "author": "Anton Francesco Doni",
+   "institution": "Centro di elaborazione informatica di testi e immagini nella tradizione letteraria (CTL), Scuola Normale Superiore, Pisa",
+   "editors": [
+    "Giovanna Rizzarelli",
+    "Carlo Alberto Girotto",
+    "Martyna Urbaniak"
+   ],
+   "published": 2012,
+   "years_active": {
+    "start": 2008,
+    "end": 2012
+   },
+   "region": "Italy (Venice)",
+   "countries": [
+    "IT"
+   ],
+   "period": "1551-1559",
+   "notes": "Multimedia archive of Doni's printed works and illustrated manuscripts: the Zucca (1551-1552), the Moral filosofia and Trattati (1552), the Mondi and Inferni (1552-1553), the Marmi (1552-1553) and the manuscript Attavanta (1559). The texts were encoded in TEI (P4/P5) and the images described with the Image Mapper Tool. Built in 2008-2012 under the ERC Starting Grant AFDMATS (FP7, contract 207182) led by Giovanna Rizzarelli at the CTL of the Scuola Normale Superiore, directed by Lina Bolzoni. The site no longer responds. The Wayback Machine holds the home page, interface pages and five PDFs named after the works (captures of 2017-2022), but not the TEI behind the interface, and no data deposit was found: the SNS IRIS record (hdl.handle.net/11384/14270) has no files. Status lost: the encoded texts cannot be recovered. Description after M. Urbaniak, 'Archivi digitali del CTL', Griseldaonline.",
+   "provenance": "submitted",
+   "date_added": "2026-12-01",
+   "license": "Not stated"
   },
   {
    "title": "Acta Pacis Westphalicae digital (APW digital)",
@@ -3239,6 +3275,33 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Clavius on the Web",
+   "url": "http://claviusontheweb.it/",
+   "languages": [
+    "Latin",
+    "Italian"
+   ],
+   "document_types": [
+    "manuscript"
+   ],
+   "encoding": "tei",
+   "status": "lost",
+   "author": "Christoph Clavius",
+   "institution": "Istituto di Linguistica Computazionale 'Antonio Zampolli' and Istituto di Informatica e Telematica, CNR, Pisa, with the Archivio storico della Pontificia Università Gregoriana",
+   "years_active": {
+    "start": 2012
+   },
+   "region": "Rome",
+   "countries": [
+    "IT"
+   ],
+   "period": "Late 16th to early 17th century",
+   "notes": "Web platform for the correspondence of Christoph Clavius (codices APUG 529-530, Archivio storico della Pontificia Università Gregoriana), presenting a selection of letters encoded in TEI, with tokenisation and CTS URNs, lemmatisation, a lexicon and a domain ontology linked to DBpedia and VIAF. Started in 2012 by two CNR institutes with the APUG, funded by Registro.it, and extended with Rome high schools as Clavius@School. Responsible persons in the 2013 project report (IRIS CNR): Angelo Mario Del Grosso, Emiliano Giovannetti, Silvia Piccini. The site no longer responds. The Wayback Machine holds captures of 2013-2021, including RDF and Turtle files and the API pages of 34 letters, but the letter page checked (2021) shows only a database error, so the letter texts were not captured. GitHub holds the platform's code (literarycomputinglab/ClaviusWeb, 2023) but not the TEI files, and no deposit was found in ILC4CLARIN, Zenodo or IRIS. Status lost: the encoded letters cannot be recovered.",
+   "provenance": "submitted",
+   "date_added": "2026-12-01",
+   "license": "Not stated"
   },
   {
    "title": "CODEA+ 2022 — Corpus de documentos españoles anteriores a 1900",
@@ -16040,6 +16103,29 @@
    }
   },
   {
+   "id": "anton-francesco-doni-multimedia-archive",
+   "sort_title": "l'officina scrittoria di anton francesco doni: archivio multimediale di stampe e manoscritti (afdmats)",
+   "host": "ctl.sns.it",
+   "url_display": "ctl.sns.it/doni",
+   "archived_copy": null,
+   "data_display": null,
+   "period": {
+    "raw": "1551-1559",
+    "label": "1551–1559",
+    "start": 1551,
+    "end": 1559,
+    "approx": false,
+    "kind": "range",
+    "note": null,
+    "beyond_scope": false
+   },
+   "size_band": null,
+   "figures": "none",
+   "snapshot": null,
+   "notes_display": "Multimedia archive of Doni's printed works and illustrated manuscripts: the Zucca (1551-1552), the Moral filosofia and Trattati (1552), the Mondi and Inferni (1552-1553), the Marmi (1552-1553) and the manuscript Attavanta (1559). The texts were encoded in TEI (P4/P5) and the images described with the Image Mapper Tool. Built in 2008-2012 under the ERC Starting Grant AFDMATS (FP7, contract 207182) led by Giovanna Rizzarelli at the CTL of the Scuola Normale Superiore, directed by Lina Bolzoni. The site no longer responds. The Wayback Machine holds the home page, interface pages and five PDFs named after the works (captures of 2017-2022), but not the TEI behind the interface, and no data deposit was found: the SNS IRIS record (hdl.handle.net/11384/14270) has no files. Status lost: the encoded texts cannot be recovered. Description after M. Urbaniak, 'Archivi digitali del CTL', Griseldaonline.",
+   "period_words": null
+  },
+  {
    "id": "apw-acta-pacis-westphalicae",
    "sort_title": "acta pacis westphalicae digital (apw digital)",
    "host": "apw.digitale-sammlungen.de",
@@ -19364,6 +19450,29 @@
     "undated": 0,
     "estimated_range": null
    }
+  },
+  {
+   "id": "clavius-on-the-web",
+   "sort_title": "clavius on the web",
+   "host": "claviusontheweb.it",
+   "url_display": "claviusontheweb.it",
+   "archived_copy": null,
+   "data_display": null,
+   "period": {
+    "raw": "Late 16th to early 17th century",
+    "label": "Late 16th to early 17th century",
+    "start": null,
+    "end": null,
+    "approx": false,
+    "kind": "text",
+    "note": null,
+    "beyond_scope": false
+   },
+   "size_band": null,
+   "figures": "none",
+   "snapshot": null,
+   "notes_display": "Web platform for the correspondence of Christoph Clavius (codices APUG 529-530, Archivio storico della Pontificia Università Gregoriana), presenting a selection of letters encoded in TEI, with tokenisation and CTS URNs, lemmatisation, a lexicon and a domain ontology linked to DBpedia and VIAF. Started in 2012 by two CNR institutes with the APUG, funded by Registro.it, and extended with Rome high schools as Clavius@School. Responsible persons in the 2013 project report (IRIS CNR): Angelo Mario Del Grosso, Emiliano Giovannetti, Silvia Piccini. The site no longer responds. The Wayback Machine holds captures of 2013-2021, including RDF and Turtle files and the API pages of 34 letters, but the letter page checked (2021) shows only a database error, so the letter texts were not captured. GitHub holds the platform's code (literarycomputinglab/ClaviusWeb, 2023) but not the TEI files, and no deposit was found in ILC4CLARIN, Zenodo or IRIS. Status lost: the encoded letters cannot be recovered.",
+   "period_words": null
   },
   {
    "id": "codea-plus-2022",

@@ -1,0 +1,34 @@
+{
+  "title": "L'officina scrittoria di Anton Francesco Doni: Archivio multimediale di stampe e manoscritti (AFDMATS)",
+  "url": "http://www.ctl.sns.it/doni/",
+  "languages": [
+    "Italian"
+  ],
+  "document_types": [
+    "print",
+    "manuscript"
+  ],
+  "encoding": "tei",
+  "status": "lost",
+  "author": "Anton Francesco Doni",
+  "institution": "Centro di elaborazione informatica di testi e immagini nella tradizione letteraria (CTL), Scuola Normale Superiore, Pisa",
+  "editors": [
+    "Giovanna Rizzarelli",
+    "Carlo Alberto Girotto",
+    "Martyna Urbaniak"
+  ],
+  "published": 2012,
+  "years_active": {
+    "start": 2008,
+    "end": 2012
+  },
+  "region": "Italy (Venice)",
+  "countries": [
+    "IT"
+  ],
+  "period": "1551-1559",
+  "notes": "Multimedia archive of Doni's printed works and illustrated manuscripts: the Zucca (1551-1552), the Moral filosofia and Trattati (1552), the Mondi and Inferni (1552-1553), the Marmi (1552-1553) and the manuscript Attavanta (1559). The texts were encoded in TEI (P4/P5) and the images described with the Image Mapper Tool. Built in 2008-2012 under the ERC Starting Grant AFDMATS (FP7, contract 207182) led by Giovanna Rizzarelli at the CTL of the Scuola Normale Superiore, directed by Lina Bolzoni. The site no longer responds. The Wayback Machine holds the home page, interface pages and five PDFs named after the works (captures of 2017-2022), but not the TEI behind the interface, and no data deposit was found: the SNS IRIS record (hdl.handle.net/11384/14270) has no files. Status lost: the encoded texts cannot be recovered. Description after M. Urbaniak, 'Archivi digitali del CTL', Griseldaonline.",
+  "provenance": "submitted",
+  "date_added": "2026-12-01",
+  "license": "Not stated"
+}

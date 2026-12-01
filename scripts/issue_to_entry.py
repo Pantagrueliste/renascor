@@ -44,8 +44,8 @@ ENCODING_MAP = {
 STATUS_MAP = {
     "active (currently maintained, updated, or accepting contributions)": "active",
     "archived (no longer maintained, but still online)": "archived",
-    "discontinued (no longer online, but an archived copy survives)": "discontinued",
-    "lost (no longer online, and no copy of the texts can be found)": "lost",
+    "discontinued (no longer online, but the texts survive in full in an archived copy)": "discontinued",
+    "lost (no longer online, and the texts cannot be recovered, or only in part)": "lost",
 }
 
 
