@@ -65,7 +65,7 @@ SNAPSHOT_NAME = "Renascor Corpus"
 SNAPSHOT_SCOPE = "texts harvested from each resource, duplicates included"
 PSEUDO_LANGUAGES = {"Multilingual", "Romance (other)"}
 ENCODING_ORDER = ["tei", "xml", "json", "html", "wikitext", "plain-text", "markdown", "other"]
-STATUS_ORDER = ["active", "archived", "discontinued"]
+STATUS_ORDER = ["active", "archived", "discontinued", "lost"]
 SIZE_BANDS = [(10_000_000, "10m-plus"), (1_000_000, "1m-10m"), (100_000, "100k-1m"),
               (10_000, "10k-100k"), (0, "under-10k")]
 PREFERRED_FIELDS = ["title", "url", "doi", "data_url", "data_format", "data_formats", "api_url", "institution", "editors", "published", "languages", "period",

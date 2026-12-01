@@ -93,7 +93,7 @@
 	--border: #e5e7eb; --border-strong: #cfd3d9; --control-border: #8c939e; --accent: #1a56db;
 	--accent-hover: #1544b0; --accent-soft: #edf2fd; --accent-fg: #ffffff; --focus: #1a56db;
 	--chart: #7486ab; --chart-track: #eceef1; --chart-dim: #d5dae3; --status-active: #2f8a4c; --status-archived: #80878f;
-	--status-discontinued: #b7791f; --backdrop: rgba(15, 17, 20, .38); --sticky-h: 0px;
+	--status-discontinued: #b7791f; --status-lost: #b0413e; --backdrop: rgba(15, 17, 20, .38); --sticky-h: 0px;
 	--panel: #ffffff; --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 1px 3px rgba(16, 24, 40, .04);
 	--ring: color-mix(in srgb, var(--accent) 22%, transparent); --art: #d3d9e3;
 	--font: "Metropolis", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -105,7 +105,7 @@
 		--fg-2: #c4c9d0; --muted: #9aa1ab; --faint: #646b75; --border: #262a31; --border-strong: #3a4049;
 		--control-border: #6b7380; --accent: #7ea6ff; --accent-hover: #a2bfff; --accent-soft: #19223a;
 		--accent-fg: #0d1017; --focus: #7ea6ff; --chart: #5f73a0; --chart-track: #23272e; --chart-dim: #2a2f38;
-		--status-active: #5cbf7a; --status-archived: #7d848e; --status-discontinued: #d99a45;
+		--status-active: #5cbf7a; --status-archived: #7d848e; --status-discontinued: #d99a45; --status-lost: #e07a76;
 		--backdrop: rgba(0, 0, 0, .6); --panel: #14171c; --shadow: none; --art: #262b33;
 	}
 }
@@ -352,6 +352,7 @@ a.tag:hover .tag-k { background: var(--accent-soft); color: var(--accent); }
 .st::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; vertical-align: 0; border-radius: 50%; background: var(--status-active); box-sizing: border-box; }
 .st.archived::before { background: none; border: 1.5px solid var(--status-archived); }
 .st.discontinued::before { width: 7px; height: 7px; margin: 0 7px 0 1px; border-radius: 0; background: var(--status-discontinued); transform: rotate(45deg); }
+.st.lost::before { width: 8px; height: 8px; border-radius: 0; background: linear-gradient(45deg, transparent 42%, var(--status-lost) 42%, var(--status-lost) 58%, transparent 58%), linear-gradient(-45deg, transparent 42%, var(--status-lost) 42%, var(--status-lost) 58%, transparent 58%); }
 .dl { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin: -3px -4px -3px 0; vertical-align: top; border-radius: 5px; color: var(--accent); }
 .c-enc .dl { margin-left: 1px; }
 .dl:hover { background: var(--accent-soft); }
@@ -616,7 +617,7 @@ figure { margin: 0; }
 				<div><dt>corpus texts</dt><dd data-stat="corpus_texts">226,228</dd></div>
 				<div><dt>corpus words</dt><dd data-stat="corpus_words_compact">2.19 billion</dd></div>
 			</dl>
-			<p class="fig-meta"><span class="tag"><span class="tag-k">Version</span><span class="tag-v" data-stat="version">1.7.2</span></span><span class="tag"><span class="tag-k">Data</span><span class="tag-v" data-stat="updated_long">1 December 2026</span></span><a class="tag tag-link" data-if="data_commit_short" href="https://github.com/Pantagrueliste/renascor/commit/96694338045106ca34ccbcb0d66f832a29dce166" data-href="data_commit_url" title="View this data commit on GitHub"><span class="tag-k"><svg class="ico" aria-hidden="true"><use href="#i-commit"/></svg><span class="sr-only">Data </span>Commit</span><span class="tag-v"><code data-stat="data_commit_short">9669433</code><span class="sr-only"> on GitHub</span></span></a></p>
+			<p class="fig-meta"><span class="tag"><span class="tag-k">Version</span><span class="tag-v" data-stat="version">1.7.2</span></span><span class="tag"><span class="tag-k">Data</span><span class="tag-v" data-stat="updated_long">1 December 2026</span></span><a class="tag tag-link" data-if="data_commit_short" href="https://github.com/Pantagrueliste/renascor/commit/4ef26889592eacd4555ff08aefd66321767f7b0a" data-href="data_commit_url" title="View this data commit on GitHub"><span class="tag-k"><svg class="ico" aria-hidden="true"><use href="#i-commit"/></svg><span class="sr-only">Data </span>Commit</span><span class="tag-v"><code data-stat="data_commit_short">4ef2688</code><span class="sr-only"> on GitHub</span></span></a></p>
 		</div>
 	</div>
 </header>
@@ -689,7 +690,7 @@ figure { margin: 0; }
 						<option value="texts-desc">Texts, most first</option>
 						<option value="texts-asc">Texts, fewest first</option>
 						<option value="status-asc">Status, active first</option>
-						<option value="status-desc">Status, discontinued first</option>
+						<option value="status-desc">Status, lost first</option>
 					</select></span>
 				</div>
 				<div class="ctl ctl-view">
@@ -1171,7 +1172,8 @@ The counts cover the 186 poem and item files of the manuscript, not the 288 witn
 					<details class="fold"><summary>Status</summary><div class="fold-body"><dl>
 							<dt><span class="st active">Active</span></dt><dd>Online and maintained. <span class="n" data-stat="status_active">231 resources.</span></dd>
 							<dt><span class="st archived">Archived</span></dt><dd>Still online, but no longer maintained. <span class="n" data-stat="status_archived">126 resources.</span></dd>
-							<dt><span class="st discontinued">Discontinued</span></dt><dd>No longer online; the link may lead to an archived copy. <span class="n" data-stat="status_discontinued">7 resources.</span></dd>
+							<dt><span class="st discontinued">Discontinued</span></dt><dd>No longer online, but the texts survive in an archived copy; the link may lead to it. <span class="n" data-stat="status_discontinued">7 resources.</span></dd>
+							<dt><span class="st lost">Lost</span></dt><dd>No longer online, and no copy of the texts can be found in a web archive or a data deposit; the link records the last known address. <span class="n" data-stat="status_lost">None at present.</span></dd>
 						</dl></div></details>
 					<details class="fold"><summary>Encoding</summary><div class="fold-body"><dl>
 							<dt>TEI XML</dt><dd>XML following the Text Encoding Initiative guidelines. <span class="n" data-stat="encoding_tei">173 resources.</span></dd>
@@ -1199,7 +1201,7 @@ The counts cover the 186 poem and item files of the manuscript, not the 288 witn
 					<a class="btn" href="https://github.com/Pantagrueliste/renascor/tree/main/data/entries">One JSON file per resource (GitHub)</a>
 					<a class="btn" href="https://github.com/Pantagrueliste/renascor/blob/main/schema/entry.schema.json">Schema (GitHub)</a>
 				</div>
-				<p>Data version: <span data-if="data_commit_short">commit <a href="https://github.com/Pantagrueliste/renascor/commit/96694338045106ca34ccbcb0d66f832a29dce166" data-href="data_commit_url"><span class="sr-only">Data commit </span><code data-stat="data_commit_short">9669433</code><span class="sr-only"> on GitHub</span></a> of </span><span data-stat="updated_long">1 December 2026</span>, catalogue version <span data-stat="version">1.7.2</span>. Please cite the version you used.</p></div></details>
+				<p>Data version: <span data-if="data_commit_short">commit <a href="https://github.com/Pantagrueliste/renascor/commit/4ef26889592eacd4555ff08aefd66321767f7b0a" data-href="data_commit_url"><span class="sr-only">Data commit </span><code data-stat="data_commit_short">4ef2688</code><span class="sr-only"> on GitHub</span></a> of </span><span data-stat="updated_long">1 December 2026</span>, catalogue version <span data-stat="version">1.7.2</span>. Please cite the version you used.</p></div></details>
 				</div>
 			</div>
 		</div>

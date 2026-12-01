@@ -11,8 +11,8 @@
   "released": "2026-12-01",
   "updated": "2026-12-01",
   "data_commit": {
-   "sha": "96694338045106ca34ccbcb0d66f832a29dce166",
-   "short": "9669433"
+   "sha": "4ef26889592eacd4555ff08aefd66321767f7b0a",
+   "short": "4ef2688"
   },
   "scope": {
    "from": 1450,
@@ -479,7 +479,8 @@
    "status": {
     "active": 231,
     "archived": 126,
-    "discontinued": 7
+    "discontinued": 7,
+    "lost": 0
    },
    "encoding": {
     "tei": 173,
@@ -584,8 +585,8 @@
    "updated_long": "1 December 2026",
    "updated_iso": "2026-12-01",
    "version": "1.7.2",
-   "data_commit_short": "9669433",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/96694338045106ca34ccbcb0d66f832a29dce166",
+   "data_commit_short": "4ef2688",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/4ef26889592eacd4555ff08aefd66321767f7b0a",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11g",
    "snapshot_frozen_long": "30 November 2026",
@@ -605,6 +606,7 @@
    "status_active": "231 resources.",
    "status_archived": "126 resources.",
    "status_discontinued": "7 resources.",
+   "status_lost": "None at present.",
    "encoding_tei": "173 resources.",
    "encoding_xml": "17 resources.",
    "encoding_json": "7 resources.",
