@@ -11,8 +11,8 @@
   "released": "2026-12-01",
   "updated": "2026-12-01",
   "data_commit": {
-   "sha": "f27b6cbda800685d90e8cde70f770cd8a31034c4",
-   "short": "f27b6cb"
+   "sha": "bcdeaeca7606449b9e3ab403ebde2bc615c6ed45",
+   "short": "bcdeaec"
   },
   "scope": {
    "from": 1450,
@@ -584,8 +584,8 @@
    "updated_long": "1 December 2026",
    "updated_iso": "2026-12-01",
    "version": "1.7.2",
-   "data_commit_short": "f27b6cb",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/f27b6cbda800685d90e8cde70f770cd8a31034c4",
+   "data_commit_short": "bcdeaec",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/bcdeaeca7606449b9e3ab403ebde2bc615c6ed45",
    "header_note": "Corpus totals exclude duplicate texts (November 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.11g",
    "snapshot_frozen_long": "30 November 2026",
@@ -2454,8 +2454,8 @@
   },
   {
    "title": "Das Bücherinventar der Elisabeth von Calenberg (1539): Edition und Anmerkungen",
-   "url": "http://diglib.hab.de/edoc/ed000082/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000082/tei-transcript.xml",
+   "url": "https://diglib.hab.de/edoc/ed000082/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000082/tei-transcript.xml",
    "data_format": "tei",
    "languages": [
     "German"
@@ -2476,7 +2476,7 @@
    "texts": 1,
    "notes": "Edition of the list of books in the private rooms of Duchess Elisabeth of Braunschweig-Calenberg, from the inventory handed to her chambermaid at Münden in June 1539, with transcription facsimile links, footnotes and bibliographies (published 2011 as Editiones Electronicae Guelferbytanae 7). The TEI file holds one inventory extract with 69 numbered book entries. The TEI file was last modified in 2011. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "license": "CC-BY-SA-3.0",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "provenance": "discovered",
    "date_added": "2026-10-12",
    "corpus_statistics": {
@@ -4019,8 +4019,8 @@
   },
   {
    "title": "Dasypodius' Dictionarium Latinogermanicum (1535)",
-   "url": "http://diglib.hab.de/edoc/ed000008/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000008/mets.xml",
+   "url": "https://diglib.hab.de/edoc/ed000008/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000008/mets.xml",
    "data_format": "tei",
    "languages": [
     "Latin",
@@ -4046,7 +4046,7 @@
    "texts": 1,
    "notes": "Transcription of the first edition of Dasypodius' dictionary (Strasbourg: Rihel, 1535, Strasbourg copy) with variant readings of the 1536 edition, in five TEI files (contents and preface, A-B, C-H, I-O, P-Z) and a TEI introduction, revised 30 November 2012. Last file modified 2012. The dictionary (about 6,600 entries) is counted as one text, without the 1536 variant readings. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "license": "CC-BY-SA-3.0",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "provenance": "discovered",
    "date_added": "2026-10-12",
    "corpus_statistics": {
@@ -6748,8 +6748,8 @@
    "provenance": "discovered",
    "date_added": "2026-10-12",
    "title": "Jacques de Fonteny, Livre d'Enigmes: manuscript of an early 17th-century para-emblematic sonnet sequence (HAB Wolfenbüttel)",
-   "url": "http://diglib.hab.de/edoc/ed000166/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000166/tei-transcript-fr-or.xml",
+   "url": "https://diglib.hab.de/edoc/ed000166/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000166/tei-transcript-fr-or.xml",
    "data_format": "tei",
    "languages": [
     "French"
@@ -6776,7 +6776,7 @@
    "notes": "Manuscript (HAB Cod. Guelf. 117.5 Extrav.) of sonnet riddles, each with an engraving; the edition gives an original-spelling transcription with variants, a regularised version, introduction, commentary and facsimile. Readable and downloadable without login: the TEI files tei-transcript-fr-or.xml (original spelling) and tei-transcript-fr.xml are served from the HAB server. The edition is dated 2012 and the TEI file was last modified on 2012-08-21, so it is marked archived. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "last_modified": "2012-08-21",
    "license": "CC-BY-SA-3.0-DE",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "license_note": "The METS record links the HAB's CC BY-SA 3.0 Germany notice; the TEI header itself only says 'Herzog August Bibliothek Wolfenbüttel'. Images and other layers may have separate terms.",
    "corpus_statistics": {
     "snapshot": "v2026.11g",
@@ -6924,8 +6924,8 @@
    "provenance": "discovered",
    "date_added": "2026-10-12",
    "title": "Briefe der Fruchtbringenden Gesellschaft und Beilagen: die Zeit Fürst Ludwigs von Anhalt-Köthen 1617-1650, Band 1: 1617-1626 (HAB Wolfenbüttel)",
-   "url": "http://diglib.hab.de/edoc/ed000213/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000213/mets.xml",
+   "url": "https://diglib.hab.de/edoc/ed000213/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000213/mets.xml",
    "data_format": "tei",
    "languages": [
     "German"
@@ -6952,7 +6952,7 @@
    "notes": "Electronic TEI P5 edition of the first volume of the letters and enclosures of the Fruchtbringende Gesellschaft (Fruitbearing Society), a German literary and linguistic society, from the printed edition of 1992. Readable and downloadable without login: the METS file lists each letter's TEI file (briefe/*.xml). The 91 letter files are dated 1617-1626. The online edition is dated 2014 and the files were last modified between 2015 and 2018, so it is marked archived. Later volumes (1627-1650) are not part of this record. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "last_modified": "2018-11-06",
    "license": "CC-BY-SA-3.0-DE",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "license_note": "The METS record links the HAB CC BY-SA 3.0 Germany notice as the work's rights statement; the TEI headers only carry the HAB copyright line.",
    "corpus_statistics": {
     "snapshot": "v2026.11g",
@@ -8362,7 +8362,7 @@
   },
   {
    "title": "Kritische Gesamtausgabe der Schriften und Briefe Andreas Bodensteins von Karlstadt",
-   "url": "http://diglib.hab.de/edoc/ed000216/start.htm",
+   "url": "https://diglib.hab.de/edoc/ed000216/start.htm",
    "languages": [
     "Latin",
     "German"
@@ -8396,7 +8396,7 @@
    ],
    "period": "1507-1518",
    "license": "Custom terms",
-   "license_url": "http://diglib.hab.de/rights/copyright.html",
+   "license_url": "https://diglib.hab.de/rights/copyright.html",
    "notes": "Critical edition of the writings and letters of the Wittenberg reformer Andreas Karlstadt, with a TEI transcript of each text (from printed works and manuscripts), commentary, German translations and facsimile links. The published part covers 1507 to 1518, 74 transcribed items. The TEI files are served one by one (for example texts/001/001_transcript.xml) with no bulk download, so no data link is given. The edition's files were last changed in 2017 and its METS record in April 2022. The HAB's terms allow private, scholarly use and forbid commercial use or republication. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "provenance": "discovered",
    "date_added": "2026-10-12",
@@ -8443,7 +8443,7 @@
   },
   {
    "title": "Athanasius Kircher an Herzog August den Jüngeren: Lateinische Briefe der Jahre 1650-1666 (Editiones Electronicae Guelferbytanae 1)",
-   "url": "http://diglib.hab.de/edoc/ed000005/startx.htm",
+   "url": "https://diglib.hab.de/edoc/ed000005/startx.htm",
    "languages": [
     "Latin"
    ],
@@ -8471,7 +8471,7 @@
     "start": 2003
    },
    "license": "Copyright",
-   "license_url": "http://diglib.hab.de/rights/copyright.html",
+   "license_url": "https://diglib.hab.de/rights/copyright.html",
    "notes": "Transcription of the nineteen Latin letters Athanasius Kircher sent to Duke August the Younger of Brunswick-Wolfenbüttel (Herzog August Bibliothek, BA II 351-365 and others), with line numbers, a transcription with apparatus, a German translation, commentary and source images. Published in 2003; the revision log shows the last changes in December 2012 and 2018 (link corrections), so the status is archived. HAB terms allow private scholarly use and bar commercial reuse. The counts cover the 21 letters found on the transcription page. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "provenance": "discovered",
    "date_added": "2026-10-12",
@@ -9078,9 +9078,9 @@
   },
   {
    "title": "Justus Lipsius, De Bibliothecis Syntagma (1602): digital edition",
-   "url": "http://diglib.hab.de/edoc/ed000001/start.htm",
+   "url": "https://diglib.hab.de/edoc/ed000001/start.htm",
    "doi": "10.15499/edoc/ed000001",
-   "data_url": "http://diglib.hab.de/edoc/ed000001/texts/tei-transcript.xml",
+   "data_url": "https://diglib.hab.de/edoc/ed000001/texts/tei-transcript.xml",
    "data_format": "tei",
    "languages": [
     "Latin"
@@ -9105,7 +9105,7 @@
    "texts": 1,
    "words": 5740,
    "license": "CC-BY-SA-3.0-DE",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "notes": "Transcription of Lipsius' short treatise on libraries from the 1602 Antwerp printing, shown beside facsimiles of the 1602 printing and later editions (1607-1741), with an introduction, a modern German translation and commentary. Frames-based site; the TEI files are served openly. Marked archived because the edition's files date from 2018 (start page last modified 2018-02-12) and nothing newer was found. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "provenance": "discovered",
    "date_added": "2026-10-12",
@@ -9272,8 +9272,8 @@
   },
   {
    "title": "Netzwerke der Nonnen. Edition und Erschließung der Briefsammlung aus Kloster Lüne (ca. 1460-1555)",
-   "url": "http://diglib.hab.de/edoc/ed000248/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000248/mets.xml",
+   "url": "https://diglib.hab.de/edoc/ed000248/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000248/mets.xml",
    "data_format": "tei",
    "languages": [
     "German",
@@ -9400,8 +9400,8 @@
   },
   {
    "title": "Historische Methode und Arbeitstechnik der Magdeburger Zenturien: edition of selected documents",
-   "url": "http://diglib.hab.de/edoc/ed000086/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000086/mets.xml",
+   "url": "https://diglib.hab.de/edoc/ed000086/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000086/mets.xml",
    "data_format": "tei",
    "languages": [
     "Latin",
@@ -9428,7 +9428,7 @@
    "texts": 153,
    "words": 93012,
    "license": "CC-BY-SA-3.0-DE",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "notes": "Edition of the letters, plans and reports through which Matthias Flacius and his collaborators organised the Magdeburg Centuries, the first Protestant church history. The introduction counts 154 documents from 1552 to 1568, with commentary and summaries. Each document is a separate TEI file linked from the mets.xml listing at data_url. The edition was published in 2012 and its files have not changed since (start page last modified 2012-11-21), hence archived. The counts cover 153 of the 156 listed files, since 3 files could not be downloaded. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "provenance": "discovered",
    "date_added": "2026-10-12",
@@ -10809,8 +10809,8 @@
   },
   {
    "title": "Paesi novamente retrovati - Newe unbekanthe landte: digital edition of early reports of discovery",
-   "url": "http://diglib.hab.de/edoc/ed000145/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000145/tei-transcript-pnr.xml",
+   "url": "https://diglib.hab.de/edoc/ed000145/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000145/tei-transcript-pnr.xml",
    "data_format": "tei",
    "languages": [
     "Italian",
@@ -10836,7 +10836,7 @@
    "texts": 2,
    "words": 159407,
    "license": "CC-BY-SA-3.0-DE",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "notes": "Diplomatic and normalised transcription of Paesi novamente retrovati (Vicenza, 1507), the first printed collection of voyage accounts, and of its German translation Newe unbekanthe landte (Nuremberg, 1508), with facsimiles, editorial notes, indexes of persons and places and a modern translation. Both transcriptions are TEI files (data_url shows the Italian one; the German one is tei-transcript-nul.xml in the same folder). Archived: files date from 2017-2018 (start page last modified 2017-12-11). Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "provenance": "discovered",
    "date_added": "2026-10-12",
@@ -11631,8 +11631,8 @@
   },
   {
    "title": "Protokoll des Religionskolloquiums in Vilnius am 14. Juni 1585",
-   "url": "http://diglib.hab.de/edoc/ed000004/startx.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000004/tei-transcript.xml",
+   "url": "https://diglib.hab.de/edoc/ed000004/startx.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000004/tei-transcript.xml",
    "data_format": "tei",
    "languages": [
     "Latin"
@@ -11667,7 +11667,7 @@
     "texts": 1
    },
    "count_basis": "rq-retained-rows",
-   "license_url": "http://diglib.hab.de/edoc/ed000004/startx.htm"
+   "license_url": "https://diglib.hab.de/edoc/ed000004/startx.htm"
   },
   {
    "title": "The Pulter Project: Poet in the Making",
@@ -12626,8 +12626,8 @@
   },
   {
    "title": "Rubens-online: Quellen und Dokumente zu Leben, Werk und literarischen Bezügen des Malers Peter Paul Rubens (1577-1640)",
-   "url": "http://diglib.hab.de/edoc/ed000083/startx.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000083/mets.xml",
+   "url": "https://diglib.hab.de/edoc/ed000083/startx.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000083/mets.xml",
    "data_format": "tei",
    "languages": [
     "Dutch",
@@ -12676,7 +12676,7 @@
     "texts": 328
    },
    "count_basis": "rq-retained-rows",
-   "license_url": "http://diglib.hab.de/nutzungshinweise.html"
+   "license_url": "https://diglib.hab.de/nutzungshinweise.html"
   },
   {
    "title": "RUP — Rare or Unique Poems from Manuscripts, 1500-1660 (RUP)",
@@ -13089,8 +13089,8 @@
   },
   {
    "title": "Johannes Serranus' Dictionarium Latinogermanicum (Nuremberg, 1538)",
-   "url": "http://diglib.hab.de/edoc/ed000215/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000215/tei-transcript.xml",
+   "url": "https://diglib.hab.de/edoc/ed000215/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000215/tei-transcript.xml",
    "data_format": "tei",
    "languages": [
     "Latin",
@@ -13116,7 +13116,7 @@
    "texts": 1,
    "last_modified": "2015-07-15",
    "license": "CC-BY-SA-3.0",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "notes": "Transcription of the 428-page Latin-German dictionary printed by Johann Petreius in Nuremberg in 1538 (copy: HAB, P 1084.8° Helmst.), in 23 TEI files (front matter, letters A-Z, back matter) linked to the facsimile. Published in 2015; no later change was found. The dictionary is counted as one text. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "provenance": "discovered",
    "date_added": "2026-10-12",
@@ -13615,8 +13615,8 @@
   },
   {
    "title": "Digitale Edition und Kommentierung der Tagebücher des Fürsten Christian II. von Anhalt-Bernburg (1599-1656)",
-   "url": "http://diglib.hab.de/edoc/ed000228/start.htm",
-   "data_url": "http://diglib.hab.de/edoc/ed000228/mets.xml",
+   "url": "https://diglib.hab.de/edoc/ed000228/start.htm",
+   "data_url": "https://diglib.hab.de/edoc/ed000228/mets.xml",
    "data_format": "tei",
    "languages": [
     "German",
@@ -13648,7 +13648,7 @@
    "last_modified": "2026-05-13",
    "notes": "Annotated edition of the diaries Prince Christian II wrote between 1621 and 1656 (about 17,000 manuscript pages, all done), with facsimiles, translations of foreign passages, comments, indexes and a project website (www.tagebuch-christian-ii-anhalt.de). One TEI XML file per month is served on the HAB server. The 338 monthly files hold 10,086 diary entries. Each monthly file is counted as one text. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
    "license": "CC-BY-SA-3.0",
-   "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+   "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
    "provenance": "discovered",
    "date_added": "2026-10-12",
    "corpus_statistics": {
