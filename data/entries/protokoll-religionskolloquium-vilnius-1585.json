@@ -1,7 +1,7 @@
 {
   "title": "Protokoll des Religionskolloquiums in Vilnius am 14. Juni 1585",
-  "url": "http://diglib.hab.de/edoc/ed000004/startx.htm",
-  "data_url": "http://diglib.hab.de/edoc/ed000004/tei-transcript.xml",
+  "url": "https://diglib.hab.de/edoc/ed000004/startx.htm",
+  "data_url": "https://diglib.hab.de/edoc/ed000004/tei-transcript.xml",
   "data_format": "tei",
   "languages": [
     "Latin"
@@ -36,5 +36,5 @@
     "texts": 1
   },
   "count_basis": "rq-retained-rows",
-  "license_url": "http://diglib.hab.de/edoc/ed000004/startx.htm"
+  "license_url": "https://diglib.hab.de/edoc/ed000004/startx.htm"
 }

@@ -1,7 +1,7 @@
 {
   "title": "Rubens-online: Quellen und Dokumente zu Leben, Werk und literarischen Bezügen des Malers Peter Paul Rubens (1577-1640)",
-  "url": "http://diglib.hab.de/edoc/ed000083/startx.htm",
-  "data_url": "http://diglib.hab.de/edoc/ed000083/mets.xml",
+  "url": "https://diglib.hab.de/edoc/ed000083/startx.htm",
+  "data_url": "https://diglib.hab.de/edoc/ed000083/mets.xml",
   "data_format": "tei",
   "languages": [
     "Dutch",
@@ -50,5 +50,5 @@
     "texts": 328
   },
   "count_basis": "rq-retained-rows",
-  "license_url": "http://diglib.hab.de/nutzungshinweise.html"
+  "license_url": "https://diglib.hab.de/nutzungshinweise.html"
 }

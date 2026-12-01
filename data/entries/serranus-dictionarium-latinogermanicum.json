@@ -1,7 +1,7 @@
 {
   "title": "Johannes Serranus' Dictionarium Latinogermanicum (Nuremberg, 1538)",
-  "url": "http://diglib.hab.de/edoc/ed000215/start.htm",
-  "data_url": "http://diglib.hab.de/edoc/ed000215/tei-transcript.xml",
+  "url": "https://diglib.hab.de/edoc/ed000215/start.htm",
+  "data_url": "https://diglib.hab.de/edoc/ed000215/tei-transcript.xml",
   "data_format": "tei",
   "languages": [
     "Latin",
@@ -27,7 +27,7 @@
   "texts": 1,
   "last_modified": "2015-07-15",
   "license": "CC-BY-SA-3.0",
-  "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+  "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
   "notes": "Transcription of the 428-page Latin-German dictionary printed by Johann Petreius in Nuremberg in 1538 (copy: HAB, P 1084.8° Helmst.), in 23 TEI files (front matter, letters A-Z, back matter) linked to the facsimile. Published in 2015; no later change was found. The dictionary is counted as one text. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
   "provenance": "discovered",
   "date_added": "2026-10-12",

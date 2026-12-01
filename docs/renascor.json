@@ -5,7 +5,7 @@
     "licence": "CC0-1.0",
     "version": "1.7.2",
     "data_updated": "2026-12-01",
-    "data_commit": "f27b6cbda800685d90e8cde70f770cd8a31034c4",
+    "data_commit": "f6e20972f4713a80291133dff8c3d9d8b66535d7",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.11g",
@@ -652,7 +652,7 @@
     {
       "id": "kircher-briefe-herzog-august",
       "title": "Athanasius Kircher an Herzog August den Jüngeren: Lateinische Briefe der Jahre 1650-1666 (Editiones Electronicae Guelferbytanae 1)",
-      "url": "http://diglib.hab.de/edoc/ed000005/startx.htm",
+      "url": "https://diglib.hab.de/edoc/ed000005/startx.htm",
       "institution": "Herzog August Bibliothek Wolfenbüttel (Thomas Stäcker, ed.)",
       "editors": [
         "Thomas Stäcker"
@@ -672,7 +672,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "html",
       "license": "Copyright",
-      "license_url": "http://diglib.hab.de/rights/copyright.html",
+      "license_url": "https://diglib.hab.de/rights/copyright.html",
       "status": "archived",
       "region": "Italy (Rome) to Germany (Wolfenbüttel)",
       "countries": [
@@ -1394,8 +1394,8 @@
     {
       "id": "fruchtbringende-gesellschaft-briefe-1617-1626",
       "title": "Briefe der Fruchtbringenden Gesellschaft und Beilagen: die Zeit Fürst Ludwigs von Anhalt-Köthen 1617-1650, Band 1: 1617-1626 (HAB Wolfenbüttel)",
-      "url": "http://diglib.hab.de/edoc/ed000213/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000213/mets.xml",
+      "url": "https://diglib.hab.de/edoc/ed000213/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000213/mets.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel, with the Sächsische Akademie der Wissenschaften zu Leipzig; edition by Klaus Conermann and Dieter Merzbacher",
       "editors": [
@@ -1417,7 +1417,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0-DE",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "license_note": "The METS record links the HAB CC BY-SA 3.0 Germany notice as the work's rights statement; the TEI headers only carry the HAB copyright line.",
       "status": "archived",
       "region": "Germany (Köthen, Anhalt)",
@@ -3035,8 +3035,8 @@
     {
       "id": "bucherinventar-elisabeth-von-calenberg",
       "title": "Das Bücherinventar der Elisabeth von Calenberg (1539): Edition und Anmerkungen",
-      "url": "http://diglib.hab.de/edoc/ed000082/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000082/tei-transcript.xml",
+      "url": "https://diglib.hab.de/edoc/ed000082/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000082/tei-transcript.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Eva Schlotheuber and Gabriele Haug-Moritz)",
       "languages": [
@@ -3053,7 +3053,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "status": "archived",
       "region": "Lower Saxony",
       "countries": [
@@ -3184,8 +3184,8 @@
     {
       "id": "dasypodius-dictionarium-latinogermanicum",
       "title": "Dasypodius' Dictionarium Latinogermanicum (1535)",
-      "url": "http://diglib.hab.de/edoc/ed000008/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000008/mets.xml",
+      "url": "https://diglib.hab.de/edoc/ed000008/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000008/mets.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (transcribed and edited by Jonathan West)",
       "editors": [
@@ -3207,7 +3207,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "status": "archived",
       "region": "Alsace",
       "countries": [
@@ -4151,8 +4151,8 @@
     {
       "id": "tagebuecher-christian-ii-anhalt",
       "title": "Digitale Edition und Kommentierung der Tagebücher des Fürsten Christian II. von Anhalt-Bernburg (1599-1656)",
-      "url": "http://diglib.hab.de/edoc/ed000228/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000228/mets.xml",
+      "url": "https://diglib.hab.de/edoc/ed000228/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000228/mets.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel, Sachsen-Anhalt project (transcription by Andreas Herz and others)",
       "editors": [
@@ -4178,7 +4178,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "status": "active",
       "region": "Germany, Austria and Bohemia",
       "countries": [
@@ -6946,8 +6946,8 @@
     {
       "id": "magdeburger-zenturien-methode-hab",
       "title": "Historische Methode und Arbeitstechnik der Magdeburger Zenturien: edition of selected documents",
-      "url": "http://diglib.hab.de/edoc/ed000086/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000086/mets.xml",
+      "url": "https://diglib.hab.de/edoc/ed000086/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000086/mets.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Harald Bollbuck; Editiones Electronicae Guelferbytanae 11)",
       "editors": [
@@ -6969,7 +6969,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0-DE",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "status": "archived",
       "region": "Germany (Magdeburg, Jena, Regensburg) and Central Europe",
       "countries": [
@@ -7385,8 +7385,8 @@
     {
       "id": "fonteny-livre-d-enigmes",
       "title": "Jacques de Fonteny, Livre d'Enigmes: manuscript of an early 17th-century para-emblematic sonnet sequence (HAB Wolfenbüttel)",
-      "url": "http://diglib.hab.de/edoc/ed000166/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000166/tei-transcript-fr-or.xml",
+      "url": "https://diglib.hab.de/edoc/ed000166/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000166/tei-transcript-fr-or.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel; transcription and commentary by Gerhard F. Strasser",
       "editors": [
@@ -7407,7 +7407,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0-DE",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "license_note": "The METS record links the HAB's CC BY-SA 3.0 Germany notice; the TEI header itself only says 'Herzog August Bibliothek Wolfenbüttel'. Images and other layers may have separate terms.",
       "status": "archived",
       "region": "France",
@@ -7519,8 +7519,8 @@
     {
       "id": "serranus-dictionarium-latinogermanicum",
       "title": "Johannes Serranus' Dictionarium Latinogermanicum (Nuremberg, 1538)",
-      "url": "http://diglib.hab.de/edoc/ed000215/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000215/tei-transcript.xml",
+      "url": "https://diglib.hab.de/edoc/ed000215/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000215/tei-transcript.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (Editiones Electronicae Guelferbytanae 16); transcribed by Jonathan West",
       "editors": [
@@ -7541,7 +7541,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "status": "archived",
       "region": "Nuremberg",
       "countries": [
@@ -7674,9 +7674,9 @@
     {
       "id": "lipsius-de-bibliothecis-syntagma-hab",
       "title": "Justus Lipsius, De Bibliothecis Syntagma (1602): digital edition",
-      "url": "http://diglib.hab.de/edoc/ed000001/start.htm",
+      "url": "https://diglib.hab.de/edoc/ed000001/start.htm",
       "doi": "10.15499/edoc/ed000001",
-      "data_url": "http://diglib.hab.de/edoc/ed000001/texts/tei-transcript.xml",
+      "data_url": "https://diglib.hab.de/edoc/ed000001/texts/tei-transcript.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Thomas Stäcker; Editiones Electronicae Guelferbytanae 17)",
       "editors": [
@@ -7697,7 +7697,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0-DE",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "status": "archived",
       "region": "Southern Netherlands (Antwerp)",
       "countries": [
@@ -7907,7 +7907,7 @@
     {
       "id": "karlstadt-kritische-gesamtausgabe",
       "title": "Kritische Gesamtausgabe der Schriften und Briefe Andreas Bodensteins von Karlstadt",
-      "url": "http://diglib.hab.de/edoc/ed000216/start.htm",
+      "url": "https://diglib.hab.de/edoc/ed000216/start.htm",
       "institution": "Herzog August Bibliothek Wolfenbüttel; edited by Thomas Kaufmann, Harald Bollbuck and others",
       "editors": [
         "Thomas Kaufmann",
@@ -7936,7 +7936,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "Custom terms",
-      "license_url": "http://diglib.hab.de/rights/copyright.html",
+      "license_url": "https://diglib.hab.de/rights/copyright.html",
       "status": "archived",
       "region": "Germany (Wittenberg)",
       "countries": [
@@ -9758,8 +9758,8 @@
     {
       "id": "luene-nonnenbriefe",
       "title": "Netzwerke der Nonnen. Edition und Erschließung der Briefsammlung aus Kloster Lüne (ca. 1460-1555)",
-      "url": "http://diglib.hab.de/edoc/ed000248/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000248/mets.xml",
+      "url": "https://diglib.hab.de/edoc/ed000248/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000248/mets.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel, with Universität Düsseldorf (Eva Schlotheuber), University of Oxford (Henrike Lähnemann) and Universität Bonn",
       "editors": [
@@ -10485,8 +10485,8 @@
     {
       "id": "paesi-novamente-retrovati-hab",
       "title": "Paesi novamente retrovati - Newe unbekanthe landte: digital edition of early reports of discovery",
-      "url": "http://diglib.hab.de/edoc/ed000145/start.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000145/tei-transcript-pnr.xml",
+      "url": "https://diglib.hab.de/edoc/ed000145/start.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000145/tei-transcript-pnr.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Norbert Ankenbauer; Editiones Electronicae Guelferbytanae 10)",
       "editors": [
@@ -10508,7 +10508,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-3.0-DE",
-      "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+      "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
       "status": "archived",
       "region": "Italy and Germany",
       "countries": [
@@ -11323,8 +11323,8 @@
     {
       "id": "protokoll-religionskolloquium-vilnius-1585",
       "title": "Protokoll des Religionskolloquiums in Vilnius am 14. Juni 1585",
-      "url": "http://diglib.hab.de/edoc/ed000004/startx.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000004/tei-transcript.xml",
+      "url": "https://diglib.hab.de/edoc/ed000004/startx.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000004/tei-transcript.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (Editiones Electronicae Guelferbytanae 2; transcribed by Jolanta Gelumbeckaite)",
       "editors": [
@@ -11345,7 +11345,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "Copyright",
-      "license_url": "http://diglib.hab.de/edoc/ed000004/startx.htm",
+      "license_url": "https://diglib.hab.de/edoc/ed000004/startx.htm",
       "license_note": "The edition (Editiones Electronicae Guelferbytanae 2, 2006) carries only the notice '© 2006 Herzog August Bibliothek'; the TEI file has <availability status=\"free\"> with a '(c) Herzog August Bibliothek Wolfenbüttel' note but no open licence (checked 2026-10-13).",
       "status": "archived",
       "region": "Lithuania",
@@ -12410,8 +12410,8 @@
     {
       "id": "rubens-online",
       "title": "Rubens-online: Quellen und Dokumente zu Leben, Werk und literarischen Bezügen des Malers Peter Paul Rubens (1577-1640)",
-      "url": "http://diglib.hab.de/edoc/ed000083/startx.htm",
-      "data_url": "http://diglib.hab.de/edoc/ed000083/mets.xml",
+      "url": "https://diglib.hab.de/edoc/ed000083/startx.htm",
+      "data_url": "https://diglib.hab.de/edoc/ed000083/mets.xml",
       "data_format": "tei",
       "institution": "Herzog August Bibliothek Wolfenbüttel (Editiones Electronicae Guelferbytanae 6); edited by Nils Büttner and Ulrich Heinen, prepared by Agnes Heine",
       "editors": [
@@ -12439,7 +12439,7 @@
       "count_basis": "rq-retained-rows",
       "encoding": "tei",
       "license": "CC-BY-SA-4.0",
-      "license_url": "http://diglib.hab.de/nutzungshinweise.html",
+      "license_url": "https://diglib.hab.de/nutzungshinweise.html",
       "license_note": "The edition page footer says '(c) 2011 Herzog August Bibliothek' and links the older terms (copyright.html, CC BY-SA 3.0 DE, marked outdated). The HAB's current usage notes say that data other than page images and structural files are copyrighted but, unless marked otherwise, licensed CC BY-SA (current version, legalcode 4.0); page images are public domain. Licence applied to the edition text by the library-wide rule, not by a statement on the edition itself.",
       "status": "archived",
       "region": "Antwerp, Cologne and Europe",

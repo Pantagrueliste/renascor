@@ -1,7 +1,7 @@
 {
   "title": "Das Bücherinventar der Elisabeth von Calenberg (1539): Edition und Anmerkungen",
-  "url": "http://diglib.hab.de/edoc/ed000082/start.htm",
-  "data_url": "http://diglib.hab.de/edoc/ed000082/tei-transcript.xml",
+  "url": "https://diglib.hab.de/edoc/ed000082/start.htm",
+  "data_url": "https://diglib.hab.de/edoc/ed000082/tei-transcript.xml",
   "data_format": "tei",
   "languages": [
     "German"
@@ -22,7 +22,7 @@
   "texts": 1,
   "notes": "Edition of the list of books in the private rooms of Duchess Elisabeth of Braunschweig-Calenberg, from the inventory handed to her chambermaid at Münden in June 1539, with transcription facsimile links, footnotes and bibliographies (published 2011 as Editiones Electronicae Guelferbytanae 7). The TEI file holds one inventory extract with 69 numbered book entries. The TEI file was last modified in 2011. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
   "license": "CC-BY-SA-3.0",
-  "license_url": "http://diglib.hab.de/rights/cc_by-sa.html",
+  "license_url": "https://diglib.hab.de/rights/cc_by-sa.html",
   "provenance": "discovered",
   "date_added": "2026-10-12",
   "corpus_statistics": {
