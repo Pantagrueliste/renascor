@@ -9,10 +9,10 @@
   },
   "version": "1.7.3",
   "released": "2026-12-02",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "data_commit": {
-   "sha": "c7c4c9d6d158a89890f9306081250fdee0bec3cf",
-   "short": "c7c4c9d"
+   "sha": "ba4d8d04fda54a9e80f8519edeb74ec8fa9b312f",
+   "short": "ba4d8d0"
   },
   "scope": {
    "from": 1450,
@@ -585,11 +585,11 @@
    "single_language": "278",
    "median_words": "188,234",
    "median_texts": "40",
-   "updated_long": "1 December 2026",
-   "updated_iso": "2026-12-01",
+   "updated_long": "2 December 2026",
+   "updated_iso": "2026-12-02",
    "version": "1.7.3",
-   "data_commit_short": "c7c4c9d",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/c7c4c9d6d158a89890f9306081250fdee0bec3cf",
+   "data_commit_short": "ba4d8d0",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/ba4d8d04fda54a9e80f8519edeb74ec8fa9b312f",
    "header_note": "Corpus totals exclude duplicate texts (December 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.12a",
    "snapshot_frozen_long": "2 December 2026",
