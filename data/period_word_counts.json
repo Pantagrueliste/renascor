@@ -1,10 +1,10 @@
 {
-  "snapshot": "v2026.11g",
+  "snapshot": "v2026.12a",
   "scope": [
     1450,
     1700
   ],
-  "database_sha256": "e87dfebc238a6bfed50c5e32ad0414aa227fd912e8f185a98d608d0ce1996861",
+  "database_sha256": "96cc3ed2ef0e8d9c3cfdd339457fb14c23d6aa09b1c6afd737996e0d3a6e9747",
   "decade_starts": [
     1450,
     1460,
@@ -584,8 +584,8 @@
       "texts": 3
     },
     "inferred": {
-      "words": 214301969,
-      "texts": 134191
+      "words": 214422799,
+      "texts": 134623
     },
     "inferred_per_work": {
       "words": 1462832,
@@ -20746,6 +20746,67 @@
       "undated_words": 0,
       "date_estimates": [],
       "entry": "lettres-calvin"
+    },
+    "Renascor_lettres-catherine-de-medicis-1564-1566": {
+      "words": 120830,
+      "texts": 432,
+      "decade_words": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        120502,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "estimated_decade_words": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "undated_words": 328,
+      "date_estimates": [],
+      "entry": "lettres-catherine-de-medicis-1564-1566"
     },
     "Renascor_lipsius-de-bibliothecis-syntagma-hab": {
       "words": 5740,

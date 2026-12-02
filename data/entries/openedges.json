@@ -48,11 +48,11 @@
     }
   ],
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 9692948,
     "texts": 14
   },
   "count_basis": "rq-retained-rows",
-  "notes": "The counts cover the Dutch and German Bibles of the public subset (12 within 1450-1700), not the English and Swedish Bibles in the archive. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
+  "notes": "The counts cover the Dutch and German Bibles of the public subset (12 within 1450-1700), not the English and Swedish Bibles in the archive. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
   "doi": "10.23695/fhat-dd64"
 }

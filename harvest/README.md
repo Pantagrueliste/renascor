@@ -142,3 +142,16 @@ RQ_HARVEST_TAG=renascor_2026-11g python3 harvest/dedup.py $RQ_ROOT/data/backups/
 RQ_BASE_DB=$RQ_ROOT/data/backups/corpus_master.2026-11-29.v2026.11f.sqlite RQ_HARVEST_TAG=renascor_2026-11g \
 python3 harvest/build_snapshot.py harvest/duplicates_2026-11g.json $RQ_ROOT/data/backups/corpus_master.2026-11-30.v2026.11g.sqlite
 ```
+
+## Batch renascor_2026-12a (2026-12-02)
+
+One resource: `lettres-catherine-de-medicis-1564-1566`, the letters of Catherine de Médicis during the royal tour of France (Beatrice Mundo, Université Gustave Eiffel). One page of the site holds the 433 letters; `scripts/lettres-catherine-de-medicis-1564-1566.py` fetches it in one request and keeps the address line and the paragraphs of each letter (120,988 words). Two letters have no year and are counted in the window, as part of the 1564–1566 journey.
+
+Deduplication ran against the fingerprint index of v2026.11d ([duplicates_2026-12a.json](duplicates_2026-12a.json)); the texts added since that index are not compared. No letter matches a text of another collection; one repeats another letter of the same resource and is marked `is_dup=1`. Snapshot v2026.12a is v2026.11g plus these rows: 432 unique texts and 120,830 unique words added.
+
+```bash
+RQ_HARVEST_TAG=renascor_2026-12a python3 harvest/scripts/lettres-catherine-de-medicis-1564-1566.py
+RQ_HARVEST_TAG=renascor_2026-12a python3 harvest/dedup.py $RQ_ROOT/data/backups/rq_index_v2026.11d.sqlite harvest/duplicates_2026-12a.json
+RQ_BASE_DB=$RQ_ROOT/data/backups/corpus_master.2026-11-30.v2026.11g.sqlite RQ_HARVEST_TAG=renascor_2026-12a \
+python3 harvest/build_snapshot.py harvest/duplicates_2026-12a.json $RQ_ROOT/data/backups/corpus_master.2026-12-02.v2026.12a.sqlite
+```

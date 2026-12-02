@@ -21,7 +21,7 @@
   "years_active": {
     "start": 2012
   },
-  "notes": "Collaborative site on Margaret Cavendish (1623-1673), founded by Shawn W. Moore in 2012. Besides essays and bibliographies, it publishes HTML reading editions of her printed works in original spelling, among them Philosophical Fancies (1653), The Worlds Olio (1655), Sociable Letters (1664) and The Blazing World (1668). The site does not say how the texts were made. Counts: the 10 pages carrying Cavendish's texts, without apparatus and introductions. The site returned an error page on 2026-11-29. Liza Blake's Poems and Fancies edition is a separate record. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Collaborative site on Margaret Cavendish (1623-1673), founded by Shawn W. Moore in 2012. Besides essays and bibliographies, it publishes HTML reading editions of her printed works in original spelling, among them Philosophical Fancies (1653), The Worlds Olio (1655), Sociable Letters (1664) and The Blazing World (1668). The site does not say how the texts were made. Counts: the 10 pages carrying Cavendish's texts, without apparatus and introductions. The site returned an error page on 2026-11-29. Liza Blake's Poems and Fancies edition is a separate record. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "license": "CC-BY-NC-SA-4.0",
   "license_url": "https://web.archive.org/web/20261111133421/http://digitalcavendish.org/",
   "license_note": "Site footer (Wayback copy of 11 November 2026): 'This work by the Digital Cavendish Project is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. © 2015'. Archive images are shown by permission and their holding institutions keep copyright ('Editing, Digital Editions, Texts' page). Texts derived from EEBO-TCP Phase I transcriptions rest on material the TCP released into the public domain (the project's GitHub copy is marked CC0-1.0).",
@@ -31,7 +31,7 @@
   "words": 397609,
   "texts": 10,
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 54635,
     "texts": 5
   },
