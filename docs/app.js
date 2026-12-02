@@ -21,8 +21,8 @@ const ENC_ORDER = Object.keys(ENC);
 const STATUS = {
 	active: ['Active', 'Online and maintained.'],
 	archived: ['Archived', 'Still online, but no longer maintained.'],
-	discontinued: ['Discontinued', 'No longer online, but the texts survive in an archived copy; the link may lead to it.'],
-	lost: ['Lost', 'No longer online, and no copy of the texts can be found; the link records the last known address.']
+	discontinued: ['Discontinued', 'No longer online, but its texts can be recovered in full from an archived copy; the link may lead to it.'],
+	lost: ['Lost', 'No longer online, and its texts cannot be recovered, or only in part; the link records the last known address.']
 };
 const STATUS_ORDER = Object.keys(STATUS);
 const SIZES = [

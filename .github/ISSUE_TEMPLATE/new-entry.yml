@@ -113,8 +113,8 @@ body:
       options:
         - Active (currently maintained, updated, or accepting contributions)
         - Archived (no longer maintained, but still online)
-        - Discontinued (no longer online, but an archived copy survives)
-        - Lost (no longer online, and no copy of the texts can be found)
+        - Discontinued (no longer online, but the texts survive in full in an archived copy)
+        - Lost (no longer online, and the texts cannot be recovered, or only in part)
         - I am not sure
     validations:
       required: true

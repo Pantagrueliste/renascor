@@ -3,9 +3,9 @@
     "title": "Renascor",
     "source": "https://github.com/Pantagrueliste/renascor",
     "licence": "CC0-1.0",
-    "version": "1.7.2",
+    "version": "1.7.3",
     "data_updated": "2026-12-02",
-    "data_commit": "2b956d4ad10037f0f367c04a09b40754d3589a6d",
+    "data_commit": "ba4d8d04fda54a9e80f8519edeb74ec8fa9b312f",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.12a",
@@ -20,7 +20,7 @@
       "source": "https://github.com/Pantagrueliste/renascor/blob/main/data/rq_statistics.json",
       "database_sha256": "96cc3ed2ef0e8d9c3cfdd339457fb14c23d6aa09b1c6afd737996e0d3a6e9747"
     },
-    "records": 365,
+    "records": 367,
     "fields": [
       "id",
       "title",
@@ -2001,6 +2001,34 @@
         "print"
       ],
       "notes": "CLARIN:EL resource 'Resources of early modern Greek (16th-17th century)', a set of editions of notarial deeds (Alexakis, Olokalos) and literary and deed editions (Kapianos, Visvizis, Montselese's Evgena, 1646), distributed as MS Word .doc files. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this edition, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "clavius-on-the-web",
+      "title": "Clavius on the Web",
+      "url": "http://claviusontheweb.it/",
+      "institution": "Istituto di Linguistica Computazionale 'Antonio Zampolli' and Istituto di Informatica e Telematica, CNR, Pisa, with the Archivio storico della Pontificia Università Gregoriana",
+      "languages": [
+        "Latin",
+        "Italian"
+      ],
+      "period": "Late 16th to early 17th century",
+      "encoding": "tei",
+      "license": "Not stated",
+      "status": "lost",
+      "region": "Rome",
+      "countries": [
+        "IT"
+      ],
+      "years_active": {
+        "start": 2012
+      },
+      "author": "Christoph Clavius",
+      "provenance": "submitted",
+      "date_added": "2026-12-01",
+      "document_types": [
+        "manuscript"
+      ],
+      "notes": "Web platform for the correspondence of Christoph Clavius (codices APUG 529-530, Archivio storico della Pontificia Università Gregoriana), presenting a selection of letters encoded in TEI, with tokenisation and CTS URNs, lemmatisation, a lexicon and a domain ontology linked to DBpedia and VIAF. Started in 2012 by two CNR institutes with the APUG, funded by Registro.it, and extended with Rome high schools as Clavius@School. Responsible persons in the 2013 project report (IRIS CNR): Angelo Mario Del Grosso, Emiliano Giovannetti, Silvia Piccini. The site no longer responds. The Wayback Machine holds captures of 2013-2021, including RDF and Turtle files and the API pages of 34 letters, but the letter page checked (2021) shows only a database error, so the letter texts were not captured. GitHub holds the platform's code (literarycomputinglab/ClaviusWeb, 2023) but not the TEI files, and no deposit was found in ILC4CLARIN, Zenodo or IRIS. Status lost: the encoded letters cannot be recovered."
     },
     {
       "id": "codea-plus-2022",
@@ -8036,6 +8064,41 @@
         "print"
       ],
       "notes": "Transcriptions and facsimiles of the eight known editions of the 'Künstlike Werltspröke' (seven editions) and the 'Schön rimbökelin', printed in Lübeck and later Hamburg between about 1540 and 1601, and a critical edition of 849 sayings with search and filters. The DOI belongs to the data publication in the RosDok repository (all TEI files plus the software); the TEI of each transcription is also served at /wsrb/xml_raw/. A book edition appeared at the same time. The counts cover the eight transcriptions, not the critical edition of the sayings. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it)."
+    },
+    {
+      "id": "anton-francesco-doni-multimedia-archive",
+      "title": "L'officina scrittoria di Anton Francesco Doni: Archivio multimediale di stampe e manoscritti (AFDMATS)",
+      "url": "http://www.ctl.sns.it/doni/",
+      "institution": "Centro di elaborazione informatica di testi e immagini nella tradizione letteraria (CTL), Scuola Normale Superiore, Pisa",
+      "editors": [
+        "Giovanna Rizzarelli",
+        "Carlo Alberto Girotto",
+        "Martyna Urbaniak"
+      ],
+      "published": 2012,
+      "languages": [
+        "Italian"
+      ],
+      "period": "1551-1559",
+      "encoding": "tei",
+      "license": "Not stated",
+      "status": "lost",
+      "region": "Italy (Venice)",
+      "countries": [
+        "IT"
+      ],
+      "years_active": {
+        "start": 2008,
+        "end": 2012
+      },
+      "author": "Anton Francesco Doni",
+      "provenance": "submitted",
+      "date_added": "2026-12-01",
+      "document_types": [
+        "print",
+        "manuscript"
+      ],
+      "notes": "Multimedia archive of Doni's printed works and illustrated manuscripts: the Zucca (1551-1552), the Moral filosofia and Trattati (1552), the Mondi and Inferni (1552-1553), the Marmi (1552-1553) and the manuscript Attavanta (1559). The texts were encoded in TEI (P4/P5) and the images described with the Image Mapper Tool. Built in 2008-2012 under the ERC Starting Grant AFDMATS (FP7, contract 207182) led by Giovanna Rizzarelli at the CTL of the Scuola Normale Superiore, directed by Lina Bolzoni. The site no longer responds. The Wayback Machine holds the home page, interface pages and five PDFs named after the works (captures of 2017-2022), but not the TEI behind the interface, and no data deposit was found: the SNS IRIS record (hdl.handle.net/11384/14270) has no files. Status lost: the encoded texts cannot be recovered. Description after M. Urbaniak, 'Archivi digitali del CTL', Griseldaonline."
     },
     {
       "id": "elec-dubourg",

@@ -25,7 +25,7 @@
     "url": {
       "type": "string",
       "format": "uri",
-      "description": "URL where the edition can be found. Must be a valid, resolvable URL."
+      "description": "URL where the edition can be found. Must be a valid, resolvable URL, except for lost entries, where it records the last known address."
     },
     "doi": {
       "type": "string",
@@ -115,7 +115,7 @@
         "discontinued",
         "lost"
       ],
-      "description": "active = online and maintained; archived = still online but no longer maintained; discontinued = no longer online, but the texts survive in an archived copy (the URL may point to it); lost = no longer online, and no copy of the texts can be found in a web archive or a data deposit (the URL records the last known address)."
+      "description": "active = online and maintained; archived = still online but no longer maintained; discontinued = no longer online, but its texts can be recovered in full from an archived copy or a data deposit (the URL may point to it); lost = no longer online, and its texts or encoded data cannot be recovered from a web archive or a data deposit, or only in part (the URL records the last known address)."
     },
     "provenance": {
       "type": "string",
