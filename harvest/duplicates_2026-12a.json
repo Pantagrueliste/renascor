@@ -1,0 +1,21 @@
+{
+ "lettres-catherine-de-medicis-1564-1566": {
+  "texts": 433,
+  "words": 120988,
+  "dup_texts": 1,
+  "dup_words": 158,
+  "against": {
+   "lettres-catherine-de-medicis-1564-1566": 1
+  },
+  "unique_texts": 432,
+  "unique_words": 120830,
+  "dups": [
+   {
+    "filename": "640415.LCM02.TROY.f",
+    "kind": "near",
+    "against": "lettres-catherine-de-medicis-1564-1566/640415.LCM10.TROY",
+    "words": 158
+   }
+  ]
+ }
+}

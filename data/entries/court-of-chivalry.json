@@ -23,7 +23,7 @@
     "GB-ENG",
     "GB-WLS"
   ],
-  "notes": "Records of 738 cases heard in the High Court of Chivalry in 1634-1640, mostly defamation suits, edited by Richard Cust and Andrew Hopper (University of Birmingham, 2003-2006) from papers at the College of Arms and Arundel Castle, and published on British History Online. Each case has an abstract, a calendar of documents and notes; only passages whose wording matters are transcribed, in original spelling, and Latin documents are summarised. HTML only. Counts: the transcribed passages only, recognised by their quotation marks: 1,924 passages of 20 words or more. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+  "notes": "Records of 738 cases heard in the High Court of Chivalry in 1634-1640, mostly defamation suits, edited by Richard Cust and Andrew Hopper (University of Birmingham, 2003-2006) from papers at the College of Arms and Arundel Castle, and published on British History Online. Each case has an abstract, a calendar of documents and notes; only passages whose wording matters are transcribed, in original spelling, and Latin documents are summarised. HTML only. Counts: the transcribed passages only, recognised by their quotation marks: 1,924 passages of 20 words or more. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
   "license": "CC-BY-NC",
   "license_url": "https://www.british-history.ac.uk/no-series/court-of-chivalry",
   "license_note": "The BHO landing page and the introduction pages on the project, the guide to users and the archives say: 'This free content was Born digital. CC-NC-BY.' No version of the licence is given, so the SPDX id is approximate. The BHO terms of use (https://www.british-history.ac.uk/terms) apply to other material on the site.",
@@ -33,7 +33,7 @@
   "words": 298010,
   "texts": 1924,
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 297779,
     "texts": 1923
   },

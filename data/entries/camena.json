@@ -22,9 +22,9 @@
     "end": 2008
   },
   "status": "archived",
-  "notes": "Digital library of early modern Latin printed books from the Universitätsbibliothek Mannheim, built at Heidelberg and Mannheim with DFG funding (1999-2008). Five collections: Neo-Latin poetry by German authors, historical and political works, dictionaries and handbooks, printed Latin letters, and Italian humanists. For many books only tables of contents or indexes are transcribed. The texts are keyed once, not double-keyed, and marked up in TEI-Lite; the XML of four collections is on GitHub (2016). Counts: the texts dated 1500-1699 in the Renascor Corpus harvest. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Digital library of early modern Latin printed books from the Universitätsbibliothek Mannheim, built at Heidelberg and Mannheim with DFG funding (1999-2008). Five collections: Neo-Latin poetry by German authors, historical and political works, dictionaries and handbooks, printed Latin letters, and Italian humanists. For many books only tables of contents or indexes are transcribed. The texts are keyed once, not double-keyed, and marked up in TEI-Lite; the XML of four collections is on GitHub (2016). Counts: the texts dated 1500-1699 in the Renascor Corpus harvest. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 40407820,
     "texts": 831
   },

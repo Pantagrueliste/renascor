@@ -20,7 +20,7 @@
   "period": "1531-1621",
   "notes": "Digitised emblem books of the Stirling Maxwell Collection, Glasgow University Library, with transcriptions, translations and images. The site brings together the Alciato project (about 17 editions of the Emblematum liber, 1531-1621), French Emblems at Glasgow (28 French emblem books and their Latin versions, 1536-1615) and the Italian emblem project. Text is keyed as printed, with i/j and u/v normalised. Counts: the Alciato editions, one text per emblem (3,470 texts, 200,123 words), plus the 28 French books, one text per book (503,415 words); translations and annotations are not counted.",
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 618112,
     "texts": 5214
   },
