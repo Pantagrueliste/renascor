@@ -17,7 +17,7 @@
     "US",
     "GB-ENG"
   ],
-  "notes": "Archive on Jamestown and early Virginia directed by Crandall Shifflett (Virginia Tech), funded from 1997. Its texts follow printed editions or county records: the Records of the Virginia Company of London, John Smith's works, first-hand accounts and letters of 1570-1688, laws, state papers and York County court records. Spelling follows the editions; a few accounts are modernised or translated. Two letters are in Spanish. HTML only. Counts: a partial harvest of November 2026, without Smith's third volume, translations, essays and records after 1700; some accounts recur in several series. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Archive on Jamestown and early Virginia directed by Crandall Shifflett (Virginia Tech), funded from 1997. Its texts follow printed editions or county records: the Records of the Virginia Company of London, John Smith's works, first-hand accounts and letters of 1570-1688, laws, state papers and York County court records. Spelling follows the editions; a few accounts are modernised or translated. Two letters are in Spanish. HTML only. Counts: a partial harvest of November 2026, without Smith's third volume, translations, essays and records after 1700; some accounts recur in several series. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "license": "Copyright",
   "license_url": "https://www.virtualjamestown.org/copyright.html",
   "license_note": "'The materials on the Virginia Center for Digital History website are under copyright.' They may be reproduced for research, teaching and private study with citation; publication, mirroring, reuse on a website and other uses beyond fair use need permission from the VCDH. The texts also reproduce modern editions (Barbour's Complete Works of Captain John Smith, Lewis and Loomie 1953).",
@@ -28,7 +28,7 @@
   "words": 1628051,
   "texts": 887,
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 1570552,
     "texts": 875
   },

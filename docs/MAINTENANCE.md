@@ -86,6 +86,10 @@ Snapshot v2026.11f is v2026.11e with the incremental duplicate pass for the rest
 
 Snapshot v2026.11g is v2026.11f plus the harvest of `artempire` (batch `renascor_2026-11g`, see [harvest/README.md](../harvest/README.md#batch-renascor_2026-11g-2026-11-30)). No duplicate flag of an earlier collection changes, so the recount needs no `--dedup-changed` list and only relabels the other records (`--snapshot v2026.11g`).
 
+## Snapshot v2026.12a
+
+Snapshot v2026.12a is v2026.11g plus the harvest of `lettres-catherine-de-medicis-1564-1566` (batch `renascor_2026-12a`, see [harvest/README.md](../harvest/README.md#batch-renascor_2026-12a-2026-12-02)). No duplicate flag of an earlier collection changes, so the recount only relabels the other records (`--snapshot v2026.12a`).
+
 ## Period graph
 
 The graph uses deduplicated words from the same working snapshot. Recorded harvest years, which can themselves be inferred, remain separate from newly estimated dates. Dates are not consistently composition or publication dates. Other filters select catalogue collections, including all languages in a multilingual collection.

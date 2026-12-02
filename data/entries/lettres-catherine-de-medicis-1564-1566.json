@@ -1,0 +1,42 @@
+{
+  "title": "Lettres de Catherine de Médicis, 1564-1566",
+  "url": "https://beatricemundo.com/lettresmedicis6466/",
+  "data_url": "https://github.com/beatricemundo/lettresmedicis6466",
+  "data_format": "html",
+  "languages": [
+    "French"
+  ],
+  "document_types": [
+    "manuscript"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "author": "Catherine de Médicis",
+  "institution": "Université Gustave Eiffel",
+  "editors": [
+    "Beatrice Mundo"
+  ],
+  "region": "France",
+  "countries": [
+    "FR"
+  ],
+  "period": "1563-1566",
+  "texts": 433,
+  "words": 120988,
+  "notes": "Letters written by Catherine de Médicis during the royal tour of France with Charles IX. Master's project by Beatrice Mundo, supervised by Caroline Trotot. The text comes from volumes 2 (1885) and 10 (1909) of the printed Lettres de Catherine de Médicis (La Ferrière, Baguenault de Puchesse), which keep the old spelling. Letters can be filtered by date, place and addressee; the site links to a map of the journey. One page holds all the letters; a single sample file is in TEI. Counts: all 433 letters, address lines included.",
+  "resource_statistics": {
+    "url": "https://beatricemundo.com/lettresmedicis6466/lettres.html",
+    "date": "2026-12-02",
+    "note": "Complete harvest of the page that holds the letters: 433 letters, 120,988 words."
+  },
+  "license": "Not stated",
+  "license_url": "https://beatricemundo.com/lettresmedicis6466/",
+  "license_note": "The site says its code is under the MIT licence; no statement covers the texts.",
+  "provenance": "discovered",
+  "date_added": "2026-12-02",
+  "corpus_statistics": {
+    "snapshot": "v2026.12a",
+    "words": 120830,
+    "texts": 432
+  }
+}

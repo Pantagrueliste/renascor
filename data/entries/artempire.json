@@ -22,7 +22,7 @@
   "resource_statistics": {
     "url": "https://artempire.cica.es/historic/documents/list",
     "date": "2026-11-30",
-    "note": "Complete harvest through the site's JSON service: 3,352 documents listed, 1,498 with a transcription (559,981 words), 1,494 of them dated 1450-1700 (559,450 words). Script: harvest/scripts/artempire.py."
+    "note": "Complete harvest through the site's JSON service: 3,352 documents listed, 1,498 with a transcription (559,981 words), 1,494 of them dated 1450-1700 (559,450 words)."
   },
   "license": "CC BY-NC (version not stated)",
   "license_url": "https://artempire.cica.es/",
@@ -30,7 +30,7 @@
   "provenance": "discovered",
   "date_added": "2026-11-30",
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 552289,
     "texts": 1412
   }

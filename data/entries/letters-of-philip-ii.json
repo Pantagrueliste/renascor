@@ -14,7 +14,7 @@
   "countries": [
     "ES"
   ],
-  "notes": "Letters and documents of 1591-1597, most from Philip II, to Diego de Orellana de Chaves, corregidor of the Cuatro Villas on the Cantabrian coast, chiefly on the naval war with England and France. Originals in the Harold B. Lee Library, Brigham Young University (Vault MSS 504). Each item has facsimiles, an English summary and a Spanish transcription by Kristin Richardson; spelling is kept, but the handling of abbreviations and word division varies between items. Counts: all 176 items harvested in November 2026, summaries excluded. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+  "notes": "Letters and documents of 1591-1597, most from Philip II, to Diego de Orellana de Chaves, corregidor of the Cuatro Villas on the Cantabrian coast, chiefly on the naval war with England and France. Originals in the Harold B. Lee Library, Brigham Young University (Vault MSS 504). Each item has facsimiles, an English summary and a Spanish transcription by Kristin Richardson; spelling is kept, but the handling of abbreviations and word division varies between items. Counts: all 176 items harvested in November 2026, summaries excluded. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
   "license": "Custom terms",
   "license_url": "https://lib.byu.edu/collections/letters-of-philip-ii/",
   "license_note": "The collection page states that the letters 'may not be reproduced without the express written consent of Brigham Young University'. The CONTENTdm item records give 'Public domain, Courtesy L. Tom Perry Special Collections, Harold B. Lee Library, Brigham Young University' and refer to the library's use guidelines (https://lib.byu.edu/about/copyright/special-collections/). No separate statement covers the transcriptions and summaries.",
@@ -24,7 +24,7 @@
   ],
   "texts": 176,
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 53702,
     "texts": 176
   },

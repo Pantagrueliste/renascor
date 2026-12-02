@@ -10,11 +10,11 @@
   "date_added": "2026-11-28",
   "period": "17th century",
   "region": "England",
-  "notes": "Collaborative transcription of the Admiralty court manuscripts behind the Dictionary of National Biography entries of seamen, 1650-1669, on a MediaWiki whose API is open. Harvested into the Renascor Corpus: 419 texts, 3,625,699 words (wikitext converted to plain text; in-window via the project's documented scope).\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.11g (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Collaborative transcription of the Admiralty court manuscripts behind the Dictionary of National Biography entries of seamen, 1650-1669, on a MediaWiki whose API is open. Harvested into the Renascor Corpus: 419 texts, 3,625,699 words (wikitext converted to plain text; in-window via the project's documented scope).\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "words": 3625699,
   "texts": 419,
   "corpus_statistics": {
-    "snapshot": "v2026.11g",
+    "snapshot": "v2026.12a",
     "words": 3620750,
     "texts": 184
   },

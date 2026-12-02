@@ -1,7 +1,7 @@
 {
-  "snapshot": "v2026.11g",
+  "snapshot": "v2026.12a",
   "source": "https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md",
-  "database_sha256": "e87dfebc238a6bfed50c5e32ad0414aa227fd912e8f185a98d608d0ce1996861",
+  "database_sha256": "96cc3ed2ef0e8d9c3cfdd339457fb14c23d6aa09b1c6afd737996e0d3a6e9747",
   "scope": [
     1450,
     1700
@@ -12460,6 +12460,23 @@
         1551,
         1552,
         1553
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_lettres-catherine-de-medicis-1564-1566": {
+      "texts": 433,
+      "words": 120988,
+      "corpus_texts": 432,
+      "corpus_words": 120830,
+      "languages": [
+        "French"
+      ],
+      "years": [
+        1563,
+        1564,
+        1565,
+        1566
       ],
       "restored_texts": 0,
       "restored_words": 0
