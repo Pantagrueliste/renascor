@@ -5,7 +5,7 @@
     "licence": "CC0-1.0",
     "version": "1.7.2",
     "data_updated": "2026-12-02",
-    "data_commit": "2c28f36b9f8a5e1668c18f2df250aefeef5ac742",
+    "data_commit": "49374aac525b35366a7b09ef28591df8c349638f",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.12a",
@@ -630,7 +630,7 @@
       "resource_statistics": {
         "url": "https://artempire.cica.es/historic/documents/list",
         "date": "2026-11-30",
-        "note": "Complete harvest through the site's JSON service: 3,352 documents listed, 1,498 with a transcription (559,981 words), 1,494 of them dated 1450-1700 (559,450 words). Script: harvest/scripts/artempire.py."
+        "note": "Complete harvest through the site's JSON service: 3,352 documents listed, 1,498 with a transcription (559,981 words), 1,494 of them dated 1450-1700 (559,450 words)."
       },
       "encoding": "json",
       "license": "CC BY-NC (version not stated)",
@@ -8627,7 +8627,7 @@
       "resource_statistics": {
         "url": "https://beatricemundo.com/lettresmedicis6466/lettres.html",
         "date": "2026-12-02",
-        "note": "Complete harvest of the page that holds the letters: 433 letters, 120,988 words. Script: harvest/scripts/lettres-catherine-de-medicis-1564-1566.py."
+        "note": "Complete harvest of the page that holds the letters: 433 letters, 120,988 words."
       },
       "encoding": "html",
       "license": "Not stated",

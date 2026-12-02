@@ -11,8 +11,8 @@
   "released": "2026-12-01",
   "updated": "2026-12-02",
   "data_commit": {
-   "sha": "2c28f36b9f8a5e1668c18f2df250aefeef5ac742",
-   "short": "2c28f36"
+   "sha": "49374aac525b35366a7b09ef28591df8c349638f",
+   "short": "49374aa"
   },
   "scope": {
    "from": 1450,
@@ -586,8 +586,8 @@
    "updated_long": "2 December 2026",
    "updated_iso": "2026-12-02",
    "version": "1.7.2",
-   "data_commit_short": "2c28f36",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/2c28f36b9f8a5e1668c18f2df250aefeef5ac742",
+   "data_commit_short": "49374aa",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/49374aac525b35366a7b09ef28591df8c349638f",
    "header_note": "Corpus totals exclude duplicate texts (December 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.12a",
    "snapshot_frozen_long": "2 December 2026",
@@ -1554,7 +1554,7 @@
    "resource_statistics": {
     "url": "https://artempire.cica.es/historic/documents/list",
     "date": "2026-11-30",
-    "note": "Complete harvest through the site's JSON service: 3,352 documents listed, 1,498 with a transcription (559,981 words), 1,494 of them dated 1450-1700 (559,450 words). Script: harvest/scripts/artempire.py."
+    "note": "Complete harvest through the site's JSON service: 3,352 documents listed, 1,498 with a transcription (559,981 words), 1,494 of them dated 1450-1700 (559,450 words)."
    },
    "license": "CC BY-NC (version not stated)",
    "license_url": "https://artempire.cica.es/",
@@ -9038,7 +9038,7 @@
    "resource_statistics": {
     "url": "https://beatricemundo.com/lettresmedicis6466/lettres.html",
     "date": "2026-12-02",
-    "note": "Complete harvest of the page that holds the letters: 433 letters, 120,988 words. Script: harvest/scripts/lettres-catherine-de-medicis-1564-1566.py."
+    "note": "Complete harvest of the page that holds the letters: 433 letters, 120,988 words."
    },
    "license": "Not stated",
    "license_url": "https://beatricemundo.com/lettresmedicis6466/",
