@@ -1,0 +1,41 @@
+{
+  "title": "Who Were the Nuns? A Prosopographical Study of the English Convents in Exile 1600-1800",
+  "url": "https://wwtn.history.qmul.ac.uk/",
+  "languages": [
+    "English"
+  ],
+  "document_types": [
+    "manuscript"
+  ],
+  "encoding": "other",
+  "status": "archived",
+  "institution": "Queen Mary University of London",
+  "editors": [
+    "Caroline Bowden",
+    "James E. Kelly"
+  ],
+  "region": "Southern Netherlands and France",
+  "countries": [
+    "BE",
+    "FR"
+  ],
+  "period": "1598-1700",
+  "texts": 664,
+  "words": 200084,
+  "notes": "Research project on the English nuns who lived in convents abroad, mainly in Flanders and France. Besides its database of the nuns, the site offers eleven convent texts as PDF files: annals, registers of professions and obituaries, re-edited from Catholic Record Society volumes of 1909-1925. Spelling is kept; punctuation is modern and abbreviations are expanded. Many of these records run on to about 1800. Counts: only the passages dated up to 1700, about 200,000 of 354,000 words; the cut is approximate, and the number of texts is a number of dated passages, not of documents. The database is not counted.",
+  "resource_statistics": {
+    "url": "https://wwtn.history.qmul.ac.uk/publications/",
+    "date": "2026-12-03",
+    "note": "Harvest of the eleven PDF texts of the Publications page, cut into dated passages: 664 passages dated up to 1700, 200,084 words, out of 354,222 words in all."
+  },
+  "license": "CC-BY-NC-SA-3.0",
+  "license_url": "https://wwtn.history.qmul.ac.uk/database/",
+  "license_note": "The site's Database page says: 'This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License'. The PDF texts carry no statement of their own; the site footer reads '© Who were the Nuns?'.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 199818,
+    "texts": 644
+  }
+}

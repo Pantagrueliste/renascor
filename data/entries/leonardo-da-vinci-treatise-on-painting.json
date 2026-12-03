@@ -1,0 +1,36 @@
+{
+  "title": "Leonardo da Vinci and His Treatise on Painting",
+  "url": "https://www.treatiseonpainting.org/",
+  "languages": [
+    "Italian",
+    "French"
+  ],
+  "document_types": [
+    "manuscript",
+    "print"
+  ],
+  "encoding": "html",
+  "status": "archived",
+  "author": "Leonardo da Vinci",
+  "institution": "Institute for Advanced Technology in the Humanities, University of Virginia",
+  "editors": [
+    "Francesca Fiorani"
+  ],
+  "region": "Italy and France",
+  "countries": [
+    "IT",
+    "FR"
+  ],
+  "period": "1540-1700",
+  "notes": "Digital archive of the Treatise on Painting compiled from Leonardo's notes: the Vatican Libro di pittura (about 1540), some forty later manuscript copies and the first printed editions. The site says it gives full transcriptions of the Italian and French editions of 1651 and of the English one of 1721, with selected manuscripts, cut into 1,311 numbered text units that can be compared across copies. In December 2026 the lists of manuscripts, editions and text units open, but the pages that should show the transcriptions return an error or come up empty. No texts were counted.",
+  "resource_statistics": {
+    "url": "https://www.treatiseonpainting.org/cocoon/leonardo/AllTWIDs",
+    "date": "2026-12-03",
+    "note": "The texts were not counted: the transcription pages did not open on this date."
+  },
+  "license": "Custom terms",
+  "license_url": "https://www.treatiseonpainting.org/copy.html",
+  "license_note": "The site's conditions of use say: 'Redistribution of site content is not authorized.' The page footer reads '© 2012 Rector and Visitors of the University of Virginia'.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03"
+}

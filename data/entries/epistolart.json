@@ -1,0 +1,36 @@
+{
+  "title": "EpistolART: Les correspondances artistiques à la Renaissance",
+  "url": "https://epistolart.phl-lab.uliege.be/",
+  "languages": [
+    "Italian",
+    "Latin"
+  ],
+  "document_types": [
+    "manuscript"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "institution": "Université de Liège",
+  "editors": [
+    "Paola Moreno",
+    "Dominique Allart",
+    "Annick Delfosse",
+    "Laure Fagnart"
+  ],
+  "region": "Italy",
+  "countries": [
+    "IT"
+  ],
+  "period": "14th-17th century",
+  "notes": "A new edition of the letters by and about artists that Johannes Gaye published in his Carteggio inedito d'artisti (1839-40), checked against the originals, mostly in the Florence state archives. The database holds about 900 letters, each with images, a description of the document and summaries in French and Italian. Only part of them have a transcription so far; it keeps the original spelling and line division. Many letters are earlier than 1450. No count is given: the database stopped answering after about 120 of its 1,300 record numbers had been read, and the reading was not resumed.",
+  "resource_statistics": {
+    "url": "https://epistolart.phl-lab.uliege.be/guide-pour-la-recherche/",
+    "date": "2026-12-03",
+    "note": "Not counted: the site gives no download and its database stopped answering during a page-by-page reading; the site itself speaks of about 900 letters, part of them transcribed."
+  },
+  "license": "Not stated",
+  "license_url": "https://epistolart.phl-lab.uliege.be/",
+  "license_note": "The project site shows \"© EpistolART\" in its footer; no licence is given for the texts. Beside the images the database displays: \"Toute reproduction ou duplication des images, par quelque moyen que ce soit, si ce n’est à basse résolution et à des fins d’étude personnelles, est strictement interdite.\"",
+  "provenance": "discovered",
+  "date_added": "2026-12-03"
+}

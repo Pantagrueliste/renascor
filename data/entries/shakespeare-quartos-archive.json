@@ -1,0 +1,37 @@
+{
+  "title": "Shakespeare Quartos Archive",
+  "url": "http://web.archive.org/web/20200118144704/http://quartos.org/",
+  "languages": [
+    "English"
+  ],
+  "document_types": [
+    "print"
+  ],
+  "encoding": "tei",
+  "status": "discontinued",
+  "author": "William Shakespeare",
+  "institution": "Bodleian Library, Folger Shakespeare Library and Maryland Institute for Technology in the Humanities, with partner libraries",
+  "region": "England (London)",
+  "countries": [
+    "GB-ENG"
+  ],
+  "period": "1603-1637",
+  "texts": 32,
+  "words": 927102,
+  "notes": "Project of 2008-2009 that put online images of Shakespeare's plays printed in quarto before 1642, with full transcriptions for Hamlet only. The site quartos.org was withdrawn on 15 April 2020 and now shows a holding page; the transcriptions survive in web archives. They are TEI files in the original spelling, one for each of 32 copies held by six libraries, with the handwritten notes and marks of each copy. These are 32 copies of five editions of one play (1603, 1604/1605, 1611, 1625, 1637), so the same text is counted many times. Counts: the 32 files.",
+  "resource_statistics": {
+    "url": "http://web.archive.org/web/20091121041436/http://www.quartos.org:80/XML_Orig/ham-1603-22275x-bli-c01_orig.xml",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the archived TEI files: 32 copies of the Hamlet quartos, 927,102 words."
+  },
+  "license": "CC-BY-NC-3.0",
+  "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
+  "license_note": "The header of each TEI file says: 'Available for non-commercial use, according to the terms of the Creative Commons license, attribution non-commercial', with a link to by-nc/3.0.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 804199,
+    "texts": 27
+  }
+}

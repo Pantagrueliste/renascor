@@ -1,0 +1,45 @@
+{
+  "title": "French Renaissance Paleography",
+  "url": "https://french.newberry.t-pen.org/",
+  "data_url": "https://github.com/CenterForDigitalHumanities/Newberry-French-paleography",
+  "data_format": "markdown",
+  "languages": [
+    "French"
+  ],
+  "document_types": [
+    "manuscript"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "institution": "Newberry Library, Center for Renaissance Studies; University of Toronto Libraries; Saint Louis University",
+  "editors": [
+    "Carla Zecher",
+    "Caroline Prud'Homme",
+    "Marc H. Smith"
+  ],
+  "region": "France",
+  "countries": [
+    "FR",
+    "BE",
+    "CA"
+  ],
+  "period": "1243-1696",
+  "texts": 54,
+  "words": 16014,
+  "notes": "A site for learning to read old French handwriting. It presents 107 items from the Newberry Library and other North American collections: charters, contracts, letters, accounts, poems, romances, a few from New France. Each has images and a background essay; 64 have a transcription in the original spelling, with abbreviations expanded. Every one is a partial transcription: a page or a passage, not the whole document. One letter is also given in modern spelling; that version is not counted. Counts: the 54 transcribed items dated 1450-1700.",
+  "resource_statistics": {
+    "url": "https://french.newberry.t-pen.org/transcriptions",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the site's partial transcriptions: 64 items, 18,749 words, of which 54 items and 16,014 words are dated 1450-1700."
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "license_note": "The footer says: \"French Renaissance Paleography is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\" The list of manuscripts adds, for the images: \"For rights and reproduction information please contact collections@library.utoronto.ca\".",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 16014,
+    "texts": 54
+  }
+}

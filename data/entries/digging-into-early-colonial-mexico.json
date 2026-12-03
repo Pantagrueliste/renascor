@@ -1,0 +1,46 @@
+{
+  "title": "Digging into Early Colonial Mexico: DECM Corpus",
+  "url": "https://www.lancaster.ac.uk/digging-ecm/",
+  "doi": "10.6084/m9.figshare.12048729",
+  "data_url": "https://github.com/patymurrieta/Digging-into-Early-Colonial-Mexico",
+  "data_format": "plain-text",
+  "languages": [
+    "Spanish"
+  ],
+  "document_types": [
+    "manuscript"
+  ],
+  "modernised": true,
+  "encoding": "plain-text",
+  "status": "archived",
+  "institution": "Lancaster University",
+  "editors": [
+    "Patricia Murrieta-Flores",
+    "Diego Jiménez-Badillo",
+    "Bruno Martins"
+  ],
+  "region": "New Spain (Mexico, Guatemala)",
+  "countries": [
+    "MX",
+    "GT"
+  ],
+  "period": "c. 1548-1585",
+  "texts": 14,
+  "words": 1072044,
+  "notes": "Corpus of the Relaciones Geográficas of New Spain, the answers sent from Mexico and Guatemala in 1579-1585 to a royal questionnaire, prepared for computer analysis. The text is that of the printed editions of René Acuña (ten volumes) and Mercedes de la Garza (two volumes), without the editors' notes, with the questionnaire of 1577 and the Suma de Visitas de Pueblos (c. 1548-1550). The spelling of the Relaciones is regularised; the sixteenth-century wording is kept. The files are whole volumes, not single relaciones, so the count is 14 texts. A version tagged with places and other entities also exists and is not counted.",
+  "resource_statistics": {
+    "url": "https://github.com/patymurrieta/Digging-into-Early-Colonial-Mexico/tree/master/DECM_Corpus/DECM_Machine_Ready_Corpus",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the plain-text corpus: 14 files (12 volumes of Relaciones, the Suma de Visitas and the questionnaire), 1,072,044 words."
+  },
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://github.com/patymurrieta/Digging-into-Early-Colonial-Mexico/tree/master/DECM_Corpus/DECM_Machine_Ready_Corpus",
+  "license_note": "The description of the plain-text corpus and the licence file of the repository name CC BY-SA 4.0. The description of the corpus folder one level above names CC BY-NC-SA 4.0. The project website shows 'All rights reserved' in its footer.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 1072044,
+    "texts": 14
+  }
+}

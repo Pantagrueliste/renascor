@@ -14,7 +14,7 @@
   "countries": [
     "GB-ENG"
   ],
-  "notes": "Documentary history of the search in 1588-1590 for the secret press that printed the Martin Marprelate tracts, edited by Joseph L. Black (University of Massachusetts Amherst). It gives 20 documents: letters and a proclamation, depositions and examinations, summaries of evidence and trial records, most edited from manuscripts. The tracts themselves are not included. Original spelling is kept, with u/v, i/j and long s regularised and abbreviations expanded. HTML and PDF. Counts: the 20 transcriptions, without headnotes and essays. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Documentary history of the search in 1588-1590 for the secret press that printed the Martin Marprelate tracts, edited by Joseph L. Black (University of Massachusetts Amherst). It gives 20 documents: letters and a proclamation, depositions and examinations, summaries of evidence and trial records, most edited from manuscripts. The tracts themselves are not included. Original spelling is kept, with u/v, i/j and long s regularised and abbreviations expanded. HTML and PDF. Counts: the 20 transcriptions, without headnotes and essays. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "license": "Copyright",
   "license_url": "https://people.umass.edu/marprelate/index.html",
   "license_note": "Every page carries '© University of Massachusetts Amherst'; no licence or terms of reuse are stated.",
@@ -25,7 +25,7 @@
   "words": 32588,
   "texts": 20,
   "corpus_statistics": {
-    "snapshot": "v2026.12a",
+    "snapshot": "v2026.12b",
     "words": 32588,
     "texts": 20
   },

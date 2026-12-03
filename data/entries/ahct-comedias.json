@@ -1,0 +1,43 @@
+{
+  "title": "Digital Play Texts (Association for Hispanic Classical Theater)",
+  "url": "https://www.comedias.org/digital-play-texts/",
+  "languages": [
+    "Spanish"
+  ],
+  "document_types": [
+    "print",
+    "manuscript"
+  ],
+  "modernised": true,
+  "encoding": "html",
+  "status": "active",
+  "institution": "Association for Hispanic Classical Theater",
+  "editors": [
+    "Vern Williamsen",
+    "Matthew Stroud"
+  ],
+  "region": "Spain and New Spain",
+  "countries": [
+    "ES",
+    "MX"
+  ],
+  "period": "16th-17th century",
+  "texts": 239,
+  "words": 3584533,
+  "notes": "Plays of the Spanish Golden Age put online by the Association for Hispanic Classical Theater: 240 texts by 23 authors, chiefly Tirso de Molina, Mira de Amescua, Calderón, Ruiz de Alarcón, Lope de Vega and Cervantes. Most were prepared between 1982 and 2001 by Vern Williamsen from early prints and manuscripts; they are reading texts, not critical editions. Spelling is regularised, except in five farces by López de Yanguas. The plays carry no date. Part of these texts already reached the catalogue through another corpus that drew on this site. Counts: 239 plays; the medieval Auto de los Reyes Magos and nine English translations are left out.",
+  "resource_statistics": {
+    "url": "https://www.comedias.org/digital-play-texts/",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the Spanish plays: 239 plays by authors of 1450-1700, 3,584,533 words; one medieval play and nine modern English translations are not counted."
+  },
+  "license": "Custom terms",
+  "license_url": "https://www.comedias.org/digital-play-texts/",
+  "license_note": "The texts page says: \"Users are granted the right to use and cite these texts for any academic and legitimate purpose.\" It asks to be contacted before a text is used to stage a production. The site footer reads \"Copyright © 2026 Association for Hispanic Classical Theater\".",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 3584533,
+    "texts": 239
+  }
+}

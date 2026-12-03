@@ -1,0 +1,49 @@
+{
+  "title": "Furnace and Fugue: A Digital Edition of Michael Maier's Atalanta fugiens (1618) with Scholarly Commentary",
+  "url": "https://www.furnaceandfugue.org/",
+  "doi": "10.26300/bdp.ff",
+  "data_url": "https://github.com/Brown-University-Library/atalanta-texts",
+  "data_format": "tei",
+  "languages": [
+    "Latin",
+    "English",
+    "German"
+  ],
+  "document_types": [
+    "print",
+    "manuscript"
+  ],
+  "encoding": "tei",
+  "status": "active",
+  "author": "Michael Maier",
+  "institution": "Brown University Library; University of Virginia Press",
+  "editors": [
+    "Tara Nummedal",
+    "Donna Bilak"
+  ],
+  "published": 2020,
+  "region": "Holy Roman Empire (Oppenheim); England",
+  "countries": [
+    "DE",
+    "GB-ENG"
+  ],
+  "period": "1618",
+  "texts": 107,
+  "words": 91617,
+  "notes": "Digital edition of Michael Maier's alchemical emblem book Atalanta fugiens (Oppenheim, 1618): fifty emblems, each with a motto, an image, an epigram, a discourse and a fugue for three voices. The site gives the Latin text with its German mottoes and epigrams, and a seventeenth-century English manuscript translation (Yale, Beinecke Library, Mellon MS 48), each in an original-spelling and a normalised reading, with facsimiles, recordings and modern essays. The counts cover the original-spelling text only, one text per emblem or preliminary piece: 55 from the print and 52 from the manuscript. The essays are not counted.",
+  "resource_statistics": {
+    "url": "https://github.com/Brown-University-Library/atalanta-texts",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the edition's text files, original spelling only: 107 emblems and preliminary pieces, 91,617 words (Latin and German print 39,797; English manuscript 51,820)."
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "license_url": "https://www.furnaceandfugue.org/back-matter/terms/",
+  "license_note": "The terms page of the site says: 'Licensed under the creative Commons License CC BY-NC-ND 4.0'. The headers of the text files in the repository name a Creative Commons Attribution-NonCommercial 4.0 International License.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 91617,
+    "texts": 107
+  }
+}

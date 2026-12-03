@@ -1,0 +1,45 @@
+{
+  "title": "George Thomason's Newsbooks",
+  "url": "https://www.dhi.ac.uk/newsbooks/",
+  "data_url": "https://www.dhi.ac.uk/data/newsbooks",
+  "data_format": "xml",
+  "languages": [
+    "English",
+    "French"
+  ],
+  "document_types": [
+    "print"
+  ],
+  "encoding": "xml",
+  "status": "active",
+  "institution": "Digital Humanities Institute, University of Sheffield",
+  "editors": [
+    "Michael Braddick",
+    "Marcus Nevitt",
+    "Bridgette Wessels",
+    "Keira Borrill"
+  ],
+  "region": "England (London)",
+  "countries": [
+    "GB-ENG"
+  ],
+  "period": "1648-1660",
+  "texts": 1186,
+  "words": 6213430,
+  "notes": "Re-keyed text of the weekly newsbooks that the London bookseller George Thomason collected: every issue he kept from 1649, and the whole run of Mercurius Politicus (1650-1660). The site lists 1,179 issues of 46 titles and lets readers search and browse them. The spelling of the originals is kept. The project warns that the texts were typed from poor images and may contain errors. The download gives each issue as a plain text file and as an XML file with one tagged word per element; one issue is in French. Counts: the 1,186 issue files of the download, a few more than the site lists.",
+  "resource_statistics": {
+    "url": "https://www.dhi.ac.uk/data/newsbooks",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the plain text files of the project's download: 1,186 issues, 6,213,430 words."
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "license_url": "https://www.dhi.ac.uk/newsbooks/nbcontext?about=download",
+  "license_note": "The site's download page says: 'Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)'. The record of the same dataset in the institute's data service says: 'Creative Commons Attribution-NonCommercial 4.0 International'.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 6212993,
+    "texts": 1185
+  }
+}

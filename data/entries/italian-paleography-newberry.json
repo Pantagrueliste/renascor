@@ -1,0 +1,43 @@
+{
+  "title": "Italian Paleography",
+  "url": "https://italian.newberry.t-pen.org/",
+  "data_url": "https://github.com/CenterForDigitalHumanities/Newberry-Italian-paleography",
+  "data_format": "markdown",
+  "languages": [
+    "Italian"
+  ],
+  "document_types": [
+    "manuscript"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "institution": "Newberry Library, Center for Renaissance Studies; University of Toronto Libraries; Saint Louis University",
+  "editors": [
+    "Isabella Magni",
+    "Lia Markey",
+    "Maddalena Signorini"
+  ],
+  "region": "Italy",
+  "countries": [
+    "IT"
+  ],
+  "period": "1090-1780",
+  "texts": 74,
+  "words": 27555,
+  "notes": "A site for learning to read old Italian handwriting, launched in 2019. It presents 102 documents from the Newberry Library and other American collections: letters, account books, chronicles, poems, statutes, recipes. Each has images, a background essay and, for 95 of them, a transcription of selected pages in the original spelling, with abbreviations expanded in brackets. The transcriptions are short samples, not whole books. Counts: the 74 transcribed documents dated 1450-1700; 21 others are earlier or later.",
+  "resource_statistics": {
+    "url": "https://italian.newberry.t-pen.org/transcriptions",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the site's transcriptions: 95 documents, 39,863 words, of which 74 documents and 27,555 words are dated 1450-1700."
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "license_note": "The footer says: \"Italian Paleography is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.\" The list of manuscripts adds, for the images: \"For rights and reproduction information please contact collections@library.utoronto.ca\".",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 27555,
+    "texts": 74
+  }
+}
