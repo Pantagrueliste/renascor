@@ -1,0 +1,41 @@
+{
+  "title": "Calderón Digital",
+  "url": "https://www.calderondelabarca.org/",
+  "languages": [
+    "Spanish"
+  ],
+  "document_types": [
+    "print"
+  ],
+  "modernised": true,
+  "encoding": "html",
+  "status": "active",
+  "author": "Pedro Calderón de la Barca",
+  "institution": "Grupo de Investigación Calderón, Universidade de Santiago de Compostela",
+  "editors": [
+    "Santiago Fernández Mosquera"
+  ],
+  "region": "Spain",
+  "countries": [
+    "ES"
+  ],
+  "period": "1622-1679",
+  "texts": 7,
+  "words": 128949,
+  "notes": "Site of the Calderón research group at the Universidade de Santiago de Compostela. Seven plays by Calderón can be read in full as critical editions with variants and notes, each prepared by a member of the group. Their spelling is regularised; the wording is Calderón's. A larger corpus of 35 plays, these seven included, is open to word search and concordances only, not to reading. Counts: the text of the seven plays that can be read, without variants, notes or introductions; each play is dated by the year of composition given on the site.",
+  "resource_statistics": {
+    "url": "https://www.calderondelabarca.org/ediciones_criticas",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the seven plays offered as critical editions: 128,949 words; the plays offered through search only are not counted."
+  },
+  "license": "Not stated",
+  "license_url": "https://www.calderondelabarca.org/ediciones_criticas",
+  "license_note": "The pages carry the line \"© 2018-2026 Grupo de Investigación Calderón (USC)\"; no terms of use were found on the pages consulted.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 128949,
+    "texts": 7
+  }
+}

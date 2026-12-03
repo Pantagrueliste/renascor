@@ -1,0 +1,41 @@
+{
+  "title": "The Kit Marlowe Project",
+  "url": "https://kitmarlowe.org/",
+  "data_url": "https://github.com/kmabennett/KitMarloweProject",
+  "data_format": "tei",
+  "languages": [
+    "English"
+  ],
+  "document_types": [
+    "print"
+  ],
+  "encoding": "tei",
+  "status": "active",
+  "institution": "Framingham State University",
+  "editors": [
+    "Kristen Abbott Bennett"
+  ],
+  "region": "England (London)",
+  "countries": [
+    "GB-ENG"
+  ],
+  "period": "1580-1696",
+  "texts": 19,
+  "words": 57869,
+  "notes": "Teaching site on Christopher Marlowe and his world. Its Mini-Archive holds short printed texts and excerpts transcribed by students in the original spelling: Davies's Epigrammes, parts of Meres's Palladis Tamia and of Scot's Discoverie of Witchcraft, Petowe's Hero and Leander, five of Marlowe's Ovid elegies, a verse history of Doctor Faustus (1664 and 1696), three royal proclamations, and the opening pages of the English Ortelius of 1606. Several are drafts. The counts cover these 19 transcriptions only. The plays offered for text analysis are not counted: the site says they come from the Folger's Digital Anthology and Internet Shakespeare Editions.",
+  "resource_statistics": {
+    "url": "https://kitmarlowe.org/mini-archive/",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the Mini-Archive transcriptions: 19 texts and excerpts, 57,869 words. The ten plays taken from other editions are left out."
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "license_url": "https://kitmarlowe.org/",
+  "license_note": "The footer of the site says the project is 'licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License'. The headers of several text files name a Creative Commons Attribution-ShareAlike 4.0 International License; the header of the Ortelius file names CC BY-NC-SA 4.0.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 50449,
+    "texts": 14
+  }
+}

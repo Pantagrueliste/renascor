@@ -21,7 +21,7 @@
   "years_active": {
     "start": 2016
   },
-  "notes": "Critical edition of Margaret Cavendish's Poems and Fancies (1653; revised 1664 and 1668), edited by Liza Blake with student co-editors at the University of Toronto (2019). The text is modernised in spelling and punctuation and follows the order of 1653, with notes giving the variants; there is no original-spelling text. Counts: all 304 posts (poems, prefatory epistles and bonus poems), without notes and introductions. Separate from Digital Cavendish, which links to it. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Critical edition of Margaret Cavendish's Poems and Fancies (1653; revised 1664 and 1668), edited by Liza Blake with student co-editors at the University of Toronto (2019). The text is modernised in spelling and punctuation and follows the order of 1653, with notes giving the variants; there is no original-spelling text. Counts: all 304 posts (poems, prefatory epistles and bonus poems), without notes and introductions. Separate from Digital Cavendish, which links to it. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "license": "Not stated",
   "license_note": "No licence or terms of use found on the site's pages or footer (checked 2026-11-29).",
   "document_types": [
@@ -30,7 +30,7 @@
   "words": 79488,
   "texts": 304,
   "corpus_statistics": {
-    "snapshot": "v2026.12a",
+    "snapshot": "v2026.12b",
     "words": 78653,
     "texts": 302
   },

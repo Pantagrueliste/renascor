@@ -155,3 +155,23 @@ RQ_HARVEST_TAG=renascor_2026-12a python3 harvest/dedup.py $RQ_ROOT/data/backups/
 RQ_BASE_DB=$RQ_ROOT/data/backups/corpus_master.2026-11-30.v2026.11g.sqlite RQ_HARVEST_TAG=renascor_2026-12a \
 python3 harvest/build_snapshot.py harvest/duplicates_2026-12a.json $RQ_ROOT/data/backups/corpus_master.2026-12-02.v2026.12a.sqlite
 ```
+
+## Batch renascor_2026-12b (2026-12-03)
+
+Sixteen resources found in the digital-resource reviews of *Renaissance and Reformation / Renaissance et Réforme*. Thirteen are harvested, one script each in `scripts/`: `ahct-comedias`, `calderon-digital`, `digging-into-early-colonial-mexico`, `digital-splitleaf-psalter`, `french-renaissance-paleography`, `furnace-and-fugue`, `italian-paleography-newberry`, `italian-women-writers`, `kit-marlowe-project`, `shakespeare-quartos-archive`, `tasso-in-music`, `thomason-newsbooks` and `who-were-the-nuns`. Three are catalogued without counts: `teatro-clasico-espanol-bvmc` (its pages sit behind a bot check; the script stages nothing), `leonardo-da-vinci-treatise-on-painting` (its transcription pages did not open) and `epistolart` (its database stopped answering after 118 of about 1,300 records; the 22 letters read are kept aside in `staging.partial.jsonl` and not counted).
+
+This batch uses the corpus-wide rule of 29 November 2026 rather than `dedup.py`: the new texts are added to a copy of the v2026.11d fingerprint index together with the harvests of v2026.11g and v2026.12a (`index_add_harvests.py`), `cross_dedup.py` with `RQ_ONLY_DOCS` measures the pairs that involve them in both directions, and `resolve_dups.py` applies the same policy ([dedup_resolved_2026-12b.json](dedup_resolved_2026-12b.json)). 1,321 texts (461,358 words) are marked, most of them exact repeats inside Tasso in Music (the same poem in several musical settings). Eleven texts of older collections give way to the new editions, among them five Gutenberg plays covered by comedias.org and fourteen Interregnum acts held in Thomason's newsbooks ([corrections_2026-12b.json](corrections_2026-12b.json), [dedup_changed_2026-12b.json](dedup_changed_2026-12b.json)). 86 new texts lie inside a larger aggregator text that they cover by less than half (65 Tasso poems in Biblioteca italiana volumes, 18 comedias.org plays in Estilometría files); both stay, and the overlap is listed. The texts restored for v2026.11f are not in the local index and were not compared. Snapshot v2026.12b holds 232,463 texts and 2,207,370,244 words, 5,803 texts and 13,141,385 words more than v2026.12a.
+
+```bash
+TAG=renascor_2026-12b; B=$RQ_ROOT/data/backups
+RQ_HARVEST_TAG=$TAG python3 harvest/scripts/<id>.py
+RQ_BASE_DB=$B/corpus_master.2026-12-02.v2026.12a.sqlite RQ_HARVEST_TAG=$TAG python3 harvest/build_snapshot.py empty.json prov.sqlite
+cp $B/rq_index_v2026.11d.sqlite $B/rq_index_v2026.12b.sqlite
+python3 harvest/index_add_harvests.py $B/rq_index_v2026.12b.sqlite prov.sqlite renascor_2026-11g,renascor_2026-12a,$TAG
+# new_docs.json = the index doc ids of the collections of this batch
+RQ_ONLY_DOCS=new_docs.json python3 harvest/cross_dedup.py $B/rq_index_v2026.12b.sqlite prov.sqlite $B/cross_dedup_v2026.12b.json
+python3 harvest/resolve_dups.py $B/cross_dedup_v2026.12b.json harvest/dedup_policy_2026-11-29.json harvest/dedup_resolved_2026-12b.json $B/rq_index_v2026.12b.sqlite
+# harvest/corrections_2026-12b.json = the mark_dup lists of dedup_resolved; applied after the new rows are in
+RQ_BASE_DB=prov.sqlite RQ_HARVEST_TAG=none RQ_CORRECTIONS=harvest/corrections_2026-12b.json \
+python3 harvest/build_snapshot.py empty.json $B/corpus_master.2026-12-03.v2026.12b.sqlite
+```

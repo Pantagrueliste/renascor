@@ -1,7 +1,7 @@
 {
-  "snapshot": "v2026.12a",
+  "snapshot": "v2026.12b",
   "source": "https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md",
-  "database_sha256": "96cc3ed2ef0e8d9c3cfdd339457fb14c23d6aa09b1c6afd737996e0d3a6e9747",
+  "database_sha256": "fc0d3eea686dde3d6d1027daed82d8a16f726b92ce8c4005e6411080bf96d065",
   "scope": [
     1450,
     1700
@@ -441,8 +441,8 @@
     "BibIT": {
       "texts": 974,
       "words": 29844182,
-      "corpus_texts": 901,
-      "corpus_words": 28762883,
+      "corpus_texts": 899,
+      "corpus_words": 28698837,
       "languages": [
         "Italian",
         "Latin"
@@ -3219,8 +3219,8 @@
     "EEBO_TCP_fill": {
       "texts": 24774,
       "words": 719548033,
-      "corpus_texts": 23661,
-      "corpus_words": 716017826,
+      "corpus_texts": 23638,
+      "corpus_words": 716005388,
       "languages": [
         "English"
       ],
@@ -4930,8 +4930,8 @@
     "GutenbergESr": {
       "texts": 45,
       "words": 4279929,
-      "corpus_texts": 44,
-      "corpus_words": 3893315,
+      "corpus_texts": 39,
+      "corpus_words": 3778205,
       "languages": [
         "Spanish"
       ],
@@ -5388,8 +5388,8 @@
     "InterregnumActs": {
       "texts": 954,
       "words": 1346924,
-      "corpus_texts": 873,
-      "corpus_words": 1282697,
+      "corpus_texts": 859,
+      "corpus_words": 1270660,
       "languages": [
         "English"
       ],
@@ -8373,6 +8373,18 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_ahct-comedias": {
+      "texts": 239,
+      "words": 3584533,
+      "corpus_texts": 239,
+      "corpus_words": 3584533,
+      "languages": [
+        "Spanish"
+      ],
+      "years": [],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_alciato-memorial-web-edition": {
       "texts": 198,
       "words": 8864,
@@ -9273,6 +9285,26 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_calderon-digital": {
+      "texts": 7,
+      "words": 128949,
+      "corpus_texts": 7,
+      "corpus_words": 128949,
+      "languages": [
+        "Spanish"
+      ],
+      "years": [
+        1622,
+        1626,
+        1629,
+        1633,
+        1635,
+        1640,
+        1678
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_cavendish-poems-fancies": {
       "texts": 304,
       "words": 79488,
@@ -9505,8 +9537,8 @@
     "Renascor_cordiam": {
       "texts": 7334,
       "words": 8083708,
-      "corpus_texts": 6604,
-      "corpus_words": 7064145,
+      "corpus_texts": 6601,
+      "corpus_words": 7044911,
       "languages": [
         "Spanish"
       ],
@@ -10131,6 +10163,22 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_digging-into-early-colonial-mexico": {
+      "texts": 14,
+      "words": 1072044,
+      "corpus_texts": 14,
+      "corpus_words": 1072044,
+      "languages": [
+        "Spanish"
+      ],
+      "years": [
+        1548,
+        1577,
+        1580
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_digital-cavendish": {
       "texts": 10,
       "words": 397609,
@@ -10217,6 +10265,21 @@
       ],
       "years": [
         1477
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_digital-splitleaf-psalter": {
+      "texts": 312,
+      "words": 106545,
+      "corpus_texts": 260,
+      "corpus_words": 92343,
+      "languages": [
+        "English"
+      ],
+      "years": [
+        1564,
+        1650
       ],
       "restored_texts": 0,
       "restored_words": 0
@@ -11257,6 +11320,68 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_french-renaissance-paleography": {
+      "texts": 54,
+      "words": 16014,
+      "corpus_texts": 54,
+      "corpus_words": 16014,
+      "languages": [
+        "French"
+      ],
+      "years": [
+        1480,
+        1490,
+        1492,
+        1494,
+        1514,
+        1520,
+        1521,
+        1541,
+        1550,
+        1552,
+        1555,
+        1564,
+        1571,
+        1572,
+        1574,
+        1575,
+        1577,
+        1578,
+        1579,
+        1580,
+        1581,
+        1582,
+        1584,
+        1585,
+        1589,
+        1597,
+        1599,
+        1601,
+        1604,
+        1606,
+        1610,
+        1614,
+        1616,
+        1622,
+        1630,
+        1635,
+        1638,
+        1639,
+        1642,
+        1643,
+        1645,
+        1649,
+        1650,
+        1663,
+        1665,
+        1681,
+        1682,
+        1692,
+        1696
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_fruchtbringende-gesellschaft-briefe-1617-1626": {
       "texts": 91,
       "words": 48046,
@@ -11276,6 +11401,21 @@
         1624,
         1625,
         1626
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_furnace-and-fugue": {
+      "texts": 107,
+      "words": 91617,
+      "corpus_texts": 107,
+      "corpus_words": 91617,
+      "languages": [
+        "English",
+        "Latin"
+      ],
+      "years": [
+        1618
       ],
       "restored_texts": 0,
       "restored_words": 0
@@ -11527,8 +11667,8 @@
     "Renascor_hartlib-papers": {
       "texts": 5682,
       "words": 5864428,
-      "corpus_texts": 5558,
-      "corpus_words": 5680270,
+      "corpus_texts": 5557,
+      "corpus_words": 5678375,
       "languages": [
         "Dutch",
         "English",
@@ -11874,6 +12014,118 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_italian-paleography-newberry": {
+      "texts": 74,
+      "words": 27555,
+      "corpus_texts": 74,
+      "corpus_words": 27555,
+      "languages": [
+        "Italian"
+      ],
+      "years": [
+        1450,
+        1455,
+        1460,
+        1463,
+        1466,
+        1467,
+        1469,
+        1480,
+        1481,
+        1485,
+        1494,
+        1497,
+        1500,
+        1501,
+        1502,
+        1515,
+        1516,
+        1522,
+        1530,
+        1545,
+        1547,
+        1550,
+        1559,
+        1560,
+        1562,
+        1565,
+        1570,
+        1572,
+        1578,
+        1580,
+        1581,
+        1589,
+        1595,
+        1600,
+        1603,
+        1610,
+        1615,
+        1619,
+        1621,
+        1640,
+        1641,
+        1643,
+        1649,
+        1651,
+        1661,
+        1664,
+        1665,
+        1694,
+        1695,
+        1700
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_italian-women-writers": {
+      "texts": 52,
+      "words": 880985,
+      "corpus_texts": 52,
+      "corpus_words": 880985,
+      "languages": [
+        "Italian"
+      ],
+      "years": [
+        1453,
+        1480,
+        1485,
+        1506,
+        1512,
+        1523,
+        1532,
+        1535,
+        1536,
+        1540,
+        1545,
+        1547,
+        1548,
+        1550,
+        1551,
+        1554,
+        1556,
+        1559,
+        1560,
+        1561,
+        1565,
+        1568,
+        1575,
+        1581,
+        1582,
+        1585,
+        1588,
+        1591,
+        1592,
+        1595,
+        1611,
+        1617,
+        1623,
+        1635,
+        1654,
+        1700
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_journeys-of-george-fox": {
       "texts": 213,
       "words": 82336,
@@ -12103,6 +12355,29 @@
         1664,
         1665,
         1666
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_kit-marlowe-project": {
+      "texts": 19,
+      "words": 57869,
+      "corpus_texts": 14,
+      "corpus_words": 50449,
+      "languages": [
+        "English"
+      ],
+      "years": [
+        1580,
+        1581,
+        1584,
+        1591,
+        1598,
+        1599,
+        1603,
+        1606,
+        1664,
+        1696
       ],
       "restored_texts": 0,
       "restored_words": 0
@@ -14497,6 +14772,25 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_shakespeare-quartos-archive": {
+      "texts": 32,
+      "words": 927102,
+      "corpus_texts": 27,
+      "corpus_words": 804199,
+      "languages": [
+        "English"
+      ],
+      "years": [
+        1603,
+        1604,
+        1605,
+        1611,
+        1625,
+        1637
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_sozinianische-briefwechsel": {
       "texts": 2226,
       "words": 1356281,
@@ -14893,6 +15187,87 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_tasso-in-music": {
+      "texts": 4384,
+      "words": 296282,
+      "corpus_texts": 3177,
+      "corpus_words": 220281,
+      "languages": [
+        "Italian"
+      ],
+      "years": [
+        1562,
+        1565,
+        1567,
+        1571,
+        1572,
+        1573,
+        1574,
+        1575,
+        1576,
+        1577,
+        1578,
+        1579,
+        1580,
+        1581,
+        1582,
+        1583,
+        1584,
+        1585,
+        1586,
+        1587,
+        1588,
+        1589,
+        1590,
+        1591,
+        1592,
+        1593,
+        1594,
+        1595,
+        1596,
+        1597,
+        1598,
+        1599,
+        1600,
+        1601,
+        1602,
+        1603,
+        1604,
+        1605,
+        1606,
+        1607,
+        1608,
+        1609,
+        1610,
+        1611,
+        1612,
+        1613,
+        1614,
+        1615,
+        1616,
+        1617,
+        1618,
+        1619,
+        1620,
+        1621,
+        1622,
+        1623,
+        1624,
+        1625,
+        1628,
+        1629,
+        1630,
+        1631,
+        1633,
+        1635,
+        1636,
+        1640,
+        1649,
+        1666
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university": {
       "texts": 287,
       "words": 5897424,
@@ -14970,8 +15345,8 @@
     "Renascor_textgrid-repository": {
       "texts": 14576,
       "words": 13060849,
-      "corpus_texts": 12532,
-      "corpus_words": 6619283,
+      "corpus_texts": 12530,
+      "corpus_words": 6619085,
       "languages": [
         "French",
         "German",
@@ -15095,6 +15470,33 @@
         1696,
         1697,
         1700
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
+    "Renascor_thomason-newsbooks": {
+      "texts": 1186,
+      "words": 6213430,
+      "corpus_texts": 1185,
+      "corpus_words": 6212993,
+      "languages": [
+        "English",
+        "French"
+      ],
+      "years": [
+        1648,
+        1649,
+        1650,
+        1651,
+        1652,
+        1653,
+        1654,
+        1655,
+        1656,
+        1657,
+        1658,
+        1659,
+        1660
       ],
       "restored_texts": 0,
       "restored_words": 0
@@ -15387,6 +15789,121 @@
       "restored_texts": 0,
       "restored_words": 0
     },
+    "Renascor_who-were-the-nuns": {
+      "texts": 644,
+      "words": 199818,
+      "corpus_texts": 644,
+      "corpus_words": 199818,
+      "languages": [
+        "English"
+      ],
+      "years": [
+        1580,
+        1596,
+        1597,
+        1598,
+        1599,
+        1600,
+        1601,
+        1603,
+        1604,
+        1605,
+        1608,
+        1610,
+        1611,
+        1612,
+        1613,
+        1614,
+        1615,
+        1616,
+        1617,
+        1618,
+        1619,
+        1620,
+        1621,
+        1622,
+        1623,
+        1624,
+        1625,
+        1626,
+        1627,
+        1628,
+        1629,
+        1630,
+        1631,
+        1632,
+        1633,
+        1634,
+        1635,
+        1636,
+        1637,
+        1638,
+        1639,
+        1640,
+        1641,
+        1642,
+        1643,
+        1644,
+        1645,
+        1646,
+        1647,
+        1648,
+        1649,
+        1650,
+        1651,
+        1652,
+        1653,
+        1654,
+        1655,
+        1656,
+        1657,
+        1658,
+        1659,
+        1660,
+        1661,
+        1662,
+        1663,
+        1664,
+        1665,
+        1666,
+        1667,
+        1668,
+        1669,
+        1670,
+        1671,
+        1672,
+        1673,
+        1674,
+        1675,
+        1676,
+        1677,
+        1678,
+        1679,
+        1680,
+        1681,
+        1682,
+        1683,
+        1684,
+        1685,
+        1686,
+        1687,
+        1688,
+        1689,
+        1690,
+        1691,
+        1692,
+        1693,
+        1694,
+        1695,
+        1696,
+        1697,
+        1698,
+        1699,
+        1700
+      ],
+      "restored_texts": 0,
+      "restored_words": 0
+    },
     "Renascor_winthrop-papers-digital-edition": {
       "texts": 1426,
       "words": 675450,
@@ -15535,8 +16052,8 @@
     "RhythmicCorpus_SGA": {
       "texts": 129,
       "words": 1633328,
-      "corpus_texts": 117,
-      "corpus_words": 1454447,
+      "corpus_texts": 116,
+      "corpus_words": 1439010,
       "languages": [
         "Spanish"
       ],

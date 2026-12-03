@@ -1,0 +1,41 @@
+{
+  "title": "Italian Women Writers",
+  "url": "https://www.lib.uchicago.edu/efts/IWW/",
+  "languages": [
+    "Italian"
+  ],
+  "document_types": [
+    "print",
+    "manuscript"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "institution": "University of Chicago Library",
+  "editors": [
+    "Catherine M. Mardikes",
+    "Elissa B. Weaver"
+  ],
+  "region": "Italy",
+  "countries": [
+    "IT"
+  ],
+  "period": "13th century-1945",
+  "texts": 52,
+  "words": 880985,
+  "notes": "A library of works by Italian women authors, from the Middle Ages to writers born before 1945, with biographies and a bibliography (release 3.0, 2010). Of its 310 full-text titles, 52 have a composition year between 1450 and 1700: Colonna, Stampa, d'Aragona, Franco, Fonte, Marinella, Tarabotti and others. Thirteen are transcribed from printings of the period; the rest come from editions of the 18th to 20th century or are small sets of poems gathered by the project from early anthologies. Spelling follows the edition used. Gaspara Stampa's Rime appear in two editions. Counts: these 52 titles, without the later editors' prefaces and notes.",
+  "resource_statistics": {
+    "url": "https://artflsrv04.uchicago.edu/philologic5/IWW/",
+    "date": "2026-12-03",
+    "note": "Harvest of the 52 titles with a composition year in 1450-1700, out of 310: 880,985 words."
+  },
+  "license": "Not stated",
+  "license_url": "https://www.lib.uchicago.edu/efts/IWW/",
+  "license_note": "The home page shows \"© 2010 The University of Chicago Library; release 3.0\"; no licence is given for the texts.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 880985,
+    "texts": 52
+  }
+}

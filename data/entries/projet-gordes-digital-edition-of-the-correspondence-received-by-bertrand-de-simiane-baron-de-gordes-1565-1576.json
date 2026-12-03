@@ -15,13 +15,13 @@
   "period": "1565-1576",
   "region": "France (Dauphiné)",
   "texts": 1750,
-  "notes": "Participatory digital edition of letters received by the baron de Gordes during the first French Wars of Religion: 1,771 letters and documents in 9 volumes consultable online (source: project homepage), drawn from a fonds of 7,018 letters in 31 volumes (Chantilly, Archives du domaine de Chantilly, série K). Transcriptions with facsimiles and documentary apparatus are freely accessible; no downloadable TEI files found, so encoding recorded as html. Word count not published. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nJustification: A freely accessible, actively maintained scholarly edition of transcribed 16th-century manuscript correspondence, squarely within 1450-1700 and not in the catalogue. Found via a general web search for new French-language digital editions of 16th-century correspondence.\nFound at: https://www.projetgordes.fr/1/accueil",
+  "notes": "Participatory digital edition of letters received by the baron de Gordes during the first French Wars of Religion: 1,771 letters and documents in 9 volumes consultable online (source: project homepage), drawn from a fonds of 7,018 letters in 31 volumes (Chantilly, Archives du domaine de Chantilly, série K). Transcriptions with facsimiles and documentary apparatus are freely accessible; no downloadable TEI files found, so encoding recorded as html. Word count not published. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nJustification: A freely accessible, actively maintained scholarly edition of transcribed 16th-century manuscript correspondence, squarely within 1450-1700 and not in the catalogue. Found via a general web search for new French-language digital editions of 16th-century correspondence.\nFound at: https://www.projetgordes.fr/1/accueil",
   "document_types": [
     "manuscript"
   ],
   "words": 532393,
   "corpus_statistics": {
-    "snapshot": "v2026.12a",
+    "snapshot": "v2026.12b",
     "words": 529948,
     "texts": 1741
   },

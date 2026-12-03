@@ -24,7 +24,7 @@
   "years_active": {
     "start": 2012
   },
-  "notes": "Digital archive of an Australian Research Council project (2012-15, University of Newcastle) with sections on Anne Bradstreet, Elizabeth Delaval, Mary Jacob, Lucy Russell, Elizabeth Melville, Mary Stuart and Mary Wroth. Facsimiles come with diplomatic transcriptions and, in some editions, modernisations, translations and notes. Counts: the diplomatic transcriptions only, one witness per text; image-only pages and three witnesses of 1710-1715 are left out. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12a (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Digital archive of an Australian Research Council project (2012-15, University of Newcastle) with sections on Anne Bradstreet, Elizabeth Delaval, Mary Jacob, Lucy Russell, Elizabeth Melville, Mary Stuart and Mary Wroth. Facsimiles come with diplomatic transcriptions and, in some editions, modernisations, translations and notes. Counts: the diplomatic transcriptions only, one witness per text; image-only pages and three witnesses of 1710-1715 are left out. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "license": "Copyright",
   "license_url": "https://c21ch.newcastle.edu.au/emwrn/digitalarchive",
   "license_note": "The only rights statement is the footer 'Copyright 2017-2026', with no holder named and no terms of reuse; the help page asks users to cite the handle http://hdl.handle.net/1959.13/1326860.",
@@ -36,7 +36,7 @@
   "words": 31013,
   "texts": 26,
   "corpus_statistics": {
-    "snapshot": "v2026.12a",
+    "snapshot": "v2026.12b",
     "words": 31013,
     "texts": 26
   },

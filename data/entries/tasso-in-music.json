@@ -1,0 +1,44 @@
+{
+  "title": "Tasso in Music Project",
+  "url": "https://www.tassomusic.org/",
+  "data_url": "https://github.com/TassoInMusicProject/variorum",
+  "data_format": "tei",
+  "languages": [
+    "Italian"
+  ],
+  "document_types": [
+    "print",
+    "manuscript"
+  ],
+  "encoding": "tei",
+  "status": "active",
+  "author": "Torquato Tasso",
+  "institution": "University of Massachusetts Amherst; Center for Computer Assisted Research in the Humanities, Stanford University",
+  "editors": [
+    "Emiliano Ricciardi",
+    "Craig Stuart Sapp"
+  ],
+  "region": "Italy",
+  "countries": [
+    "IT"
+  ],
+  "period": "1562-1666",
+  "texts": 4450,
+  "words": 296917,
+  "notes": "Digital edition of the musical settings of Torquato Tasso's poetry, c. 1570-1640. Beside the scores, the project transcribes each poem from its literary sources, manuscript and printed, and from the partbooks of every setting, in the original spelling, to show how the text varies. The counts are of these witness transcriptions, not of poems: 298 poems in 4,453 files, so the same short text returns many times, and each voice part of a setting is a separate file. Three witnesses with no clear date are not counted. The scores themselves are not counted.",
+  "resource_statistics": {
+    "url": "https://github.com/TassoInMusicProject/variorum",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the project's text files: 4,450 dated witness transcriptions of 298 poems, 296,917 words."
+  },
+  "license": "Not stated",
+  "license_url": "https://www.tassomusic.org/",
+  "license_note": "No licence statement was found on the site or in the repository of the texts.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 220281,
+    "texts": 3177
+  }
+}

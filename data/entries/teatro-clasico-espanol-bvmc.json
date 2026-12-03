@@ -1,0 +1,33 @@
+{
+  "title": "Teatro Clásico Español (Biblioteca Virtual Miguel de Cervantes)",
+  "url": "https://www.cervantesvirtual.com/portales/teatro_clasico_espanol/",
+  "languages": [
+    "Spanish"
+  ],
+  "document_types": [
+    "print",
+    "manuscript"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "institution": "Biblioteca Virtual Miguel de Cervantes (Universidad de Alicante)",
+  "editors": [
+    "Germán Vega García-Luengos"
+  ],
+  "region": "Spain",
+  "countries": [
+    "ES"
+  ],
+  "period": "16th-17th century",
+  "notes": "Portal of the Biblioteca Virtual Miguel de Cervantes for Spanish theatre of the 16th and 17th centuries; its scientific director is Germán Vega García-Luengos (Universidad de Valladolid). It gathers transcribed plays together with facsimiles of manuscripts and early prints. Two lists hold transcribed texts: Canon 60, sixty plays edited by the TC/12 project, and critical editions, 96 records, about half of them plays by Luis Vélez de Guevara. This is a portal within a library already listed here. Its texts were not counted, because the pages of the works cannot be read automatically.",
+  "resource_statistics": {
+    "url": "https://www.cervantesvirtual.com/portales/teatro_clasico_espanol/ediciones_criticas/",
+    "date": "2026-12-03",
+    "note": "The texts could not be counted: the pages of the works are closed to automated reading; the listing pages show 60 plays in Canon 60 and 96 records under critical editions."
+  },
+  "license": "Custom terms",
+  "license_url": "https://www.cervantesvirtual.com/marco-legal/",
+  "license_note": "Section 5 of the library's legal page (\"Uso personal\") says the user is authorised \"a visualizar, imprimir, copiar o almacenar\" the contents \"siempre que ello se efectúe para fines personales y privados del usuario, sin finalidad comercial, de distribución o difusión on-line\", and adds: \"Cualquier otra utilización requerirá la autorización expresa y por escrito de la PROPIEDAD.\"",
+  "provenance": "discovered",
+  "date_added": "2026-12-03"
+}

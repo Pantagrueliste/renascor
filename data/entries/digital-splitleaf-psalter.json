@@ -1,0 +1,43 @@
+{
+  "title": "Digital Splitleaf Psalter",
+  "url": "https://splitleaf.org/",
+  "data_url": "https://github.com/Digital-Splitleaf/splitleaf-data",
+  "data_format": "tei",
+  "languages": [
+    "English"
+  ],
+  "document_types": [
+    "print"
+  ],
+  "modernised": true,
+  "encoding": "tei",
+  "status": "active",
+  "institution": "Timothy Duguid (University of Glasgow)",
+  "editors": [
+    "Timothy Duguid"
+  ],
+  "published": 2021,
+  "region": "Scotland",
+  "countries": [
+    "GB-SCT"
+  ],
+  "period": "1564-1650",
+  "texts": 312,
+  "words": 106545,
+  "notes": "Online metrical psalter for singers: any psalm text can be set under any tune of the same metre. It gives the psalms of the Scottish psalter of 1564 (The Forme of Prayers) and of the Scottish Metrical Psalter of 1650, with two psalters of 2003 and 2004. Spelling and punctuation are regularised for singing; the wording, old words included, is that of the old psalters, and some psalms of 1564 still have their old spelling. The counts cover the psalms of 1564 and 1650 only, one text per psalm or psalm version. The tunes and the two modern psalters are not counted; one psalm of 1650 is empty.",
+  "resource_statistics": {
+    "url": "https://github.com/Digital-Splitleaf/splitleaf-data/tree/main/texts",
+    "date": "2026-12-03",
+    "note": "Complete harvest of the psalm texts of 1564 and 1650: 312 psalms and psalm versions (150 and 162), 106,545 words, counted after joining the syllables back into words."
+  },
+  "license": "CC-BY-NC-4.0",
+  "license_url": "https://splitleaf.org/",
+  "license_note": "The footer of the site says: 'The historical and descriptive content of this site is protected by Creative Commens License CC BY-NC', with a link to CC BY-NC 4.0. The headers of the text files name the same licence.",
+  "provenance": "discovered",
+  "date_added": "2026-12-03",
+  "corpus_statistics": {
+    "snapshot": "v2026.12b",
+    "words": 92343,
+    "texts": 260
+  }
+}
