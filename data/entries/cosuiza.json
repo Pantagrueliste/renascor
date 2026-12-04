@@ -25,13 +25,13 @@
     "CH"
   ],
   "period": "1483-1951",
-  "notes": "123 TEITOK documents (stats page 'action=stats', checked 2026-10-12): non-literary manuscripts edited following the CHARTA criteria (palaeographic and critical presentation, TEI XML with lemma/POS). Raw TEI XML is served per document. Part of the CHARTA network. The counts cover the 27 documents dated within 1450-1700, but 70 of the 123 documents have no date in their TEI header, so the period share is understated, and the corpus is under construction. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
+  "notes": "123 TEITOK documents (stats page 'action=stats', checked 2026-10-12): non-literary manuscripts edited following the CHARTA criteria (palaeographic and critical presentation, TEI XML with lemma/POS). Raw TEI XML is served per document. Part of the CHARTA network. The counts cover the 27 documents dated within 1450-1700, but 70 of the 123 documents have no date in their TEI header, so the period share is understated, and the corpus is under construction. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
   "license": "Creative Commons (variant not stated)",
   "license_note": "The TEI headers say 'Licencia CREATIVE COMMONS' without naming a variant. The project team confirmed the Creative Commons licence to the catalogue editor in December 2026.",
   "words": 8892,
   "texts": 27,
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 8892,
     "texts": 27
   },

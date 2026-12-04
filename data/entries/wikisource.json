@@ -39,11 +39,11 @@
   "texts": 4675,
   "period": "1450-1700",
   "status": "active",
-  "notes": "Multilingual library of volunteer transcriptions, one site per language. This record covers the texts of 1450-1700 that the Renascor Corpus took from the language sites listed: period selections, early printed Bibles, and works dated through Wikidata. Quality varies and many texts reproduce later editions. The download link leads to the full Wikimedia dumps; the selection is not published separately. Counts: 4,675 texts and 11,470,859 words as harvested; 4,232 texts and 9,733,395 words are not held by another corpus collection. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Multilingual library of volunteer transcriptions, one site per language. This record covers the texts of 1450-1700 that the Renascor Corpus took from the language sites listed: period selections, early printed Bibles, and works dated through Wikidata. Quality varies and many texts reproduce later editions. The download link leads to the full Wikimedia dumps; the selection is not published separately. Counts: 4,675 texts and 11,470,859 words as harvested; 4,232 texts and 9,733,395 words are not held by another corpus collection. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
-    "words": 9733395,
-    "texts": 4232
+    "snapshot": "v2026.12c",
+    "words": 9717020,
+    "texts": 4231
   },
   "count_basis": "rq-retained-rows-and-staging",
   "license": "Mixed",
@@ -103,8 +103,8 @@
       "language": "Spanish",
       "texts": 151,
       "words": 321970,
-      "corpus_texts": 94,
-      "corpus_words": 206727
+      "corpus_texts": 93,
+      "corpus_words": 190352
     },
     {
       "language": "Romanian",

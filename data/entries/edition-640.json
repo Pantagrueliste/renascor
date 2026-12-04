@@ -43,9 +43,9 @@
   "words": 122621,
   "texts": 1,
   "status": "active",
-  "notes": "Secrets of Craft and Nature in Renaissance France, the digital critical edition and English translation of BnF Ms. Fr. 640, a late 16th-century French artisanal manuscript. Published in 2020 by the Making and Knowing Project (Columbia University, directed by Pamela H. Smith). Each folio has a transcription, a normalised transcription and an English translation, with commentary and images from Gallica. The XML sources, in the project's own tag set, are on GitHub and Zenodo. The record making-and-knowing-project was merged here. Corpus statistics (text, word and language counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Secrets of Craft and Nature in Renaissance France, the digital critical edition and English translation of BnF Ms. Fr. 640, a late 16th-century French artisanal manuscript. Published in 2020 by the Making and Knowing Project (Columbia University, directed by Pamela H. Smith). Each folio has a transcription, a normalised transcription and an English translation, with commentary and images from Gallica. The XML sources, in the project's own tag set, are on GitHub and Zenodo. The record making-and-knowing-project was merged here. Corpus statistics (text, word and language counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 122621,
     "texts": 1
   },

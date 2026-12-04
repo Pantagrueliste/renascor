@@ -1,10 +1,10 @@
 {
-  "snapshot": "v2026.12b",
+  "snapshot": "v2026.12c",
   "scope": [
     1450,
     1700
   ],
-  "database_sha256": "fc0d3eea686dde3d6d1027daed82d8a16f726b92ce8c4005e6411080bf96d065",
+  "database_sha256": "d184f9616715ddb3c2193ebd81db87fc2e0e084d400cbb7288912f79f2323089",
   "decade_starts": [
     1450,
     1460,
@@ -476,8 +476,8 @@
       "texts": 37
     },
     "collection": {
-      "words": 5907420,
-      "texts": 5239
+      "words": 5850422,
+      "texts": 5220
     },
     "collection_assumed": {
       "words": 1301063,
@@ -504,8 +504,8 @@
       "texts": 607
     },
     "dracor_calderon_meta": {
-      "words": 2204990,
-      "texts": 156
+      "words": 2147155,
+      "texts": 152
     },
     "dracor_filename_lookup": {
       "words": 100461,
@@ -584,8 +584,8 @@
       "texts": 3
     },
     "inferred": {
-      "words": 227771215,
-      "texts": 140457
+      "words": 227207614,
+      "texts": 140423
     },
     "inferred_per_work": {
       "words": 1462832,
@@ -720,8 +720,8 @@
       "texts": 3
     },
     "ws_inferred": {
-      "words": 1199804,
-      "texts": 843
+      "words": 1183429,
+      "texts": 842
     }
   },
   "collections": {
@@ -1763,8 +1763,8 @@
       "entry": "bibaugustana"
     },
     "BibCerTxt": {
-      "words": 2259537,
-      "texts": 116,
+      "words": 2204011,
+      "texts": 113,
       "decade_words": [
         0,
         0,
@@ -1819,7 +1819,7 @@
         0,
         0
       ],
-      "undated_words": 2259537,
+      "undated_words": 2204011,
       "date_estimates": [],
       "entry": "bibcertxt"
     },
@@ -5057,8 +5057,8 @@
       "entry": "documenta-catholica-omnia"
     },
     "DraCorCalderon": {
-      "words": 2204990,
-      "texts": 156,
+      "words": 2147155,
+      "texts": 152,
       "decade_words": [
         0,
         0,
@@ -5077,9 +5077,9 @@
         0,
         0,
         14167,
-        278741,
-        418135,
-        263822,
+        272992,
+        383015,
+        246856,
         348928,
         386477,
         329434,
@@ -6460,8 +6460,8 @@
       "entry": "epistemon"
     },
     "Estilometria_SigloOro": {
-      "words": 6172990,
-      "texts": 308,
+      "words": 5841202,
+      "texts": 288,
       "decade_words": [
         0,
         0,
@@ -6479,10 +6479,10 @@
         0,
         0,
         120598,
-        5143804,
-        497530,
-        352575,
-        58483,
+        4912847,
+        428769,
+        336774,
+        42214,
         0,
         0,
         0,
@@ -15503,8 +15503,8 @@
       "entry": "a-digital-anthology-of-early-modern-english-drama-emed-folger-shakespeare-library"
     },
     "Renascor_ahct-comedias": {
-      "words": 3584533,
-      "texts": 239,
+      "words": 3367427,
+      "texts": 226,
       "decade_words": [
         0,
         0,
@@ -15559,7 +15559,7 @@
         0,
         0
       ],
-      "undated_words": 3584533,
+      "undated_words": 3367427,
       "date_estimates": [],
       "entry": "ahct-comedias"
     },
@@ -16662,8 +16662,8 @@
       "entry": "bucherinventar-elisabeth-von-calenberg"
     },
     "Renascor_calderon-digital": {
-      "words": 128949,
-      "texts": 7,
+      "words": 114242,
+      "texts": 6,
       "decade_words": [
         0,
         0,
@@ -16683,7 +16683,7 @@
         0,
         0,
         51645,
-        32396,
+        17689,
         23599,
         0,
         0,
@@ -27154,8 +27154,8 @@
       "entry": "sloveneimp"
     },
     "SonetosSiglodeOro": {
-      "words": 463611,
-      "texts": 5052,
+      "words": 462139,
+      "texts": 5036,
       "decade_words": [
         0,
         0,
@@ -27210,7 +27210,7 @@
         0,
         0
       ],
-      "undated_words": 463611,
+      "undated_words": 462139,
       "date_estimates": [],
       "entry": "sonetossiglodeoro"
     },
@@ -29472,8 +29472,8 @@
       "entry": "wikisource"
     },
     "WikisourceES_Renaissance": {
-      "words": 175896,
-      "texts": 80,
+      "words": 159521,
+      "texts": 79,
       "decade_words": [
         0,
         0,
@@ -29492,7 +29492,7 @@
         0,
         7914,
         0,
-        129894,
+        113519,
         0,
         17993,
         0,

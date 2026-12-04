@@ -18,7 +18,7 @@
     "start": 1973,
     "end": 2002
   },
-  "notes": "Transcripts of the records of the Essex parish of Earls Colne, 1375-1854, collected from 1973 by Alan Macfarlane, Sarah Harrison and their team: church court, probate, poor-law and Quaker records, manor rolls, and the diary of Ralph Josselin, vicar 1641-1683. Spelling is modernised except in proper names. The Latin series are published only in modern English translation and are not counted. HTML only. Counts: the original English series (diary, probate, Quaker and poor-law records, petitions, sermons) dated 1450-1700, from our crawl of November 2026. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
+  "notes": "Transcripts of the records of the Essex parish of Earls Colne, 1375-1854, collected from 1973 by Alan Macfarlane, Sarah Harrison and their team: church court, probate, poor-law and Quaker records, manor rolls, and the diary of Ralph Josselin, vicar 1641-1683. Spelling is modernised except in proper names. The Latin series are published only in modern English translation and are not counted. HTML only. Counts: the original English series (diary, probate, Quaker and poor-law records, petitions, sermons) dated 1450-1700, from our crawl of November 2026. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).\n\nFound at: https://earlymodernweb.org/resources/primary-sources.html",
   "license": "Copyright",
   "license_url": "https://wwwe.lib.cam.ac.uk/earls_colne/reference/copyright.htm",
   "license_note": "'Copyright © the authors, 2002 ... All rights reserved. Except for the quotation of short passages for the purposes of criticism and review, and the use of these materials in education and research, no part of this material may be reproduced ... without the prior permission of the authors.' Transcripts are used by permission of the Essex Record Office, of the Controller of HMSO for Public Record Office material, and of the owner of the Josselin diary.",
@@ -28,7 +28,7 @@
   "words": 594493,
   "texts": 4574,
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 592674,
     "texts": 4566
   },

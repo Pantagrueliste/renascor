@@ -17,7 +17,7 @@
   "countries": [
     "GB-ENG"
   ],
-  "notes": "Edition of the 1652-1653 sections of George Fox's Journal in its three versions: the Short Journal (1664), the Spence manuscript (c. 1675-8) and Thomas Ellwood's printed edition (1694). By Hilary Hinds, Alison Findlay, Meg Twycross and Clare Egan, Lancaster University. Diplomatic transcriptions in original spelling beside images of the originals. HTML only. Counts: the original-spelling text, one text per page; the three versions tell the same journeys and overlap. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Edition of the 1652-1653 sections of George Fox's Journal in its three versions: the Short Journal (1664), the Spence manuscript (c. 1675-8) and Thomas Ellwood's printed edition (1694). By Hilary Hinds, Alison Findlay, Meg Twycross and Clare Egan, Lancaster University. Diplomatic transcriptions in original spelling beside images of the originals. HTML only. Counts: the original-spelling text, one text per page; the three versions tell the same journeys and overlap. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "license": "Not stated",
   "license_note": "No terms are given for the transcriptions. Page images: 'Image copyright of the Religious Society of Friends in Britain' (e.g. https://www.lancaster.ac.uk/quakers/spence/sp_78b_img.html); photography by DIAMM (https://www.lancaster.ac.uk/quakers/project/projteam.html).",
   "document_types": [
@@ -27,7 +27,7 @@
   "words": 82336,
   "texts": 213,
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 41223,
     "texts": 129
   },

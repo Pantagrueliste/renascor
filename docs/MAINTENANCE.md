@@ -94,6 +94,10 @@ Snapshot v2026.12a is v2026.11g plus the harvest of `lettres-catherine-de-medici
 
 Snapshot v2026.12b is v2026.12a plus the harvests of batch `renascor_2026-12b` (thirteen resources from the reviews of *Renaissance and Reformation*, see [harvest/README.md](../harvest/README.md#batch-renascor_2026-12b-2026-12-03)), deduplicated with the corpus-wide rule. Some older collections lose texts to the new editions, so the recount takes `--snapshot v2026.12b --dedup-changed harvest/dedup_changed_2026-12b.json`; the curated period of rhythmiccorpus-sga was restored afterwards.
 
+## Snapshot v2026.12c
+
+Snapshot v2026.12c is v2026.12b after a second duplicate pass for batch `renascor_2026-12b`, against the texts restored for v2026.11f (see [harvest/README.md](../harvest/README.md#restored-texts-in-the-local-index-snapshot-v2026-12c-2026-12-04)). The recount takes `--snapshot v2026.12c --dedup-changed harvest/dedup_changed_2026-12c.json`; the curated period of estilometria-siglooro was restored afterwards.
+
 ## Period graph
 
 The graph uses deduplicated words from the same working snapshot. Recorded harvest years, which can themselves be inferred, remain separate from newly estimated dates. Dates are not consistently composition or publication dates. Other filters select catalogue collections, including all languages in a multilingual collection.
