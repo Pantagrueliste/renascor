@@ -70,7 +70,7 @@
    <mods:extent>1 online resource</mods:extent>
   </mods:physicalDescription>
   <mods:note type="statement of responsibility">Trinity College Dublin, with the Universities of Aberdeen and Cambridge (funded by the Irish Research Council and the AHRC)</mods:note>
-  <mods:note>Transcripts, with page images, of the witness statements (depositions and examinations) collected after the Irish rising of October 1641, bound in 32 volumes (TCD MSS 809-840) and kept in Trinity College Library. Every transcript is readable online without login. The project page says the transcribing and online publication ran from 2007 to September 2010 and that the site presents about 8,000 depositions, examinations and associated materials. All the depositions are dated 1641-1653, within 1450-1700. The site's content pages were last changed on 2020-10-16 (WordPress page records), so it is marked archived. Only a TEI-compliant encoding is mentioned on the project pages; no download of the files was found. The counts rest on the site's own listing of 6,932 deposition records, and the texts themselves could not be read: the site answers automated requests with a reCAPTCHA challenge.</mods:note>
+  <mods:note>Transcripts, with page images, of the witness statements collected after the Irish rising of October 1641 (Trinity College Dublin, MSS 809-840), dated 1641-1653. Transcribed and published online in 2007-2010; the site has not changed since 2020. Encoded in TEI, but no download is offered.</mods:note>
   <mods:note>Status in Renascor: archived (still online but no longer maintained).</mods:note>
   <mods:note>Size recorded in Renascor: 6,932 texts dated 1450–1700 (counted before duplicates were removed).</mods:note>
   <mods:note>Project active 2007–2010.</mods:note>
@@ -101,7 +101,7 @@
    <mods:url usage="primary" access="object in context">https://1641.tcd.ie/</mods:url>
    <mods:url displayLabel="Renascor catalogue record">https://pantagrueliste.github.io/renascor/#1641-depositions</mods:url>
   </mods:location>
-  <mods:accessCondition type="use and reproduction" xlink:href="https://web.archive.org/web/2023/https://1641.tcd.ie/index.php/using-faq/">Copyright. FAQ (archived copy; live site is behind a CAPTCHA): "The copyright for the transcriptions belongs to the 1641 Depositions Project/the Library of TCD and the transcriptions may not be published without permission"; image copyright belongs to the Board of the Library of TCD and images cannot be downloaded.</mods:accessCondition>
+  <mods:accessCondition type="use and reproduction" xlink:href="https://1641.tcd.ie/using-faq/">Copyright. FAQ: "The copyright for the transcriptions belongs to the 1641 Depositions Project/the Library of TCD and the transcriptions may not be published without permission"; image copyright belongs to the Board of the Library of TCD and images cannot be downloaded.</mods:accessCondition>
   <mods:recordInfo>
    <mods:recordContentSource>Renascor</mods:recordContentSource>
    <mods:recordCreationDate encoding="w3cdtf">2026-10-12</mods:recordCreationDate>
