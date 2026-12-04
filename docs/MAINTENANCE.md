@@ -9,7 +9,7 @@ python3 -m unittest discover -s tests -v
 python3 -m http.server 8000 --directory docs
 ```
 
-The build validates every entry and generates `docs/data.json`, `docs/renascor.csv`, `docs/renascor.json` and `docs/renascor.bib`. It also updates the figures, charts, static catalogue records and search metadata in `docs/index.html`, and generates `docs/sitemap.xml`. Rebuilding unchanged data is deterministic.
+The build validates every entry and generates `docs/data.json`, `docs/renascor.csv`, `docs/renascor.json` and `docs/renascor.bib`, and the library formats `docs/renascor.mrc` (MARC 21), `docs/renascor-marcxml.xml` and `docs/renascor-mods.xml` (`scripts/library_exports.py`). For these, `python3 scripts/match_institutions.py` matches the institution of new or changed entries to ROR and records the result in `data/institutions_ror.json`; check the new lines before committing. It also updates the figures, charts, static catalogue records and search metadata in `docs/index.html`, and generates `docs/sitemap.xml`. Rebuilding unchanged data is deterministic.
 
 For a scratch build:
 

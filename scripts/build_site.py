@@ -9,6 +9,9 @@ Reads every JSON file in data/entries/, validates it against the schema and writ
   docs/renascor.csv   the whole catalogue, one row per edition, every field (UTF-8, CRLF).
   docs/renascor.json  the whole catalogue as JSON, every field.
   docs/renascor.bib   the whole catalogue as BibTeX, one @misc record per edition.
+  docs/renascor.mrc, docs/renascor-marcxml.xml, docs/renascor-mods.xml
+                      the whole catalogue for library systems: MARC 21 (ISO 2709), MARCXML
+                      and MODS 3.8, one record per resource (scripts/library_exports.py).
   docs/index.html     the catalogue figures, the numbers of the methodology section and its
                       share chart are written into the page (data-stat, data-href and data-if
                       attributes, and the build: regions), so they are right without JavaScript.
@@ -36,6 +39,9 @@ from collections import Counter
 from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 from urllib.parse import urlsplit
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import library_exports  # noqa: E402  (same folder; stdlib only)
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = REPO_ROOT / "schema" / "entry.schema.json"
@@ -827,7 +833,10 @@ def seo_head(meta: dict) -> str:
              "encodingFormat": mime}
             for filename, mime in [("renascor.csv", "text/csv"),
                                    ("renascor.json", "application/json"),
-                                   ("renascor.bib", "application/x-bibtex")]
+                                   ("renascor.bib", "application/x-bibtex"),
+                                   ("renascor.mrc", "application/marc"),
+                                   ("renascor-marcxml.xml", "application/marcxml+xml"),
+                                   ("renascor-mods.xml", "application/mods+xml")]
         ],
     }
     if citation.get("doi"):
@@ -878,6 +887,9 @@ def llms_txt(meta: dict) -> str:
         f"- [Catalogue data as CSV]({SITE_URL}renascor.csv)",
         f"- [Catalogue data as JSON]({SITE_URL}renascor.json)",
         f"- [Catalogue data as BibTeX]({SITE_URL}renascor.bib)",
+        f"- [Catalogue data as MARC 21 (beta)]({SITE_URL}renascor.mrc)",
+        f"- [Catalogue data as MARCXML (beta)]({SITE_URL}renascor-marcxml.xml)",
+        f"- [Catalogue data as MODS (beta)]({SITE_URL}renascor-mods.xml)",
         f"- [Page payload (data.json)]({SITE_URL}data.json)",
         f"- [Complete catalogue as Markdown]({SITE_URL}llms-full.txt)",
         f"- [Sitemap]({SITE_URL}sitemap.xml)",
@@ -1088,7 +1100,34 @@ def public_json(entries, derived, meta) -> dict:
     }
 
 
-def write_outputs(entries, derived, meta, out_dir: Path, index_template: Path) -> list[str]:
+def load_organisations(entries, entries_dir: Path) -> dict:
+    """{eid: [{'name', 'ror'}]} from data/institutions_ror.json, only where the institution text
+    matched is still the entry's (a changed text needs scripts/match_institutions.py again)."""
+    path = entries_dir.parent / "institutions_ror.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    out = {}
+    for name, e in entries:
+        m = data.get(entry_id(name))
+        if m and m.get("institution") == e.get("institution") and m.get("organisations"):
+            out[entry_id(name)] = m["organisations"]
+    return out
+
+
+def library_files(entries, derived, meta, entries_dir: Path) -> dict[str, bytes]:
+    """MARC 21, MARCXML and MODS, in the page's default order. Warns about a language without a code."""
+    missing = library_exports.unmapped_languages(entries)
+    if missing:
+        print("Warning: no MARC language code for " + ", ".join(missing) + " (coded 'und'); "
+              "add it to LANGUAGE_CODES in scripts/library_exports.py", file=sys.stderr)
+    items = [(derived[i]["id"], entries[i][1], derived[i]) for i in default_order(derived)]
+    return library_exports.library_files(items, meta.get("countries"), SITE_URL,
+                                         load_organisations(entries, entries_dir))
+
+
+def write_outputs(entries, derived, meta, out_dir: Path, index_template: Path,
+                  entries_dir: Path = REPO_ROOT / "data" / "entries") -> list[str]:
     """Write the public outputs; returns the names of the files that changed."""
     changed = []
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -1108,6 +1147,9 @@ def write_outputs(entries, derived, meta, out_dir: Path, index_template: Path) -
     }
     for name, text in files.items():
         if write_if_changed(out_dir / name, text.encode("utf-8")):
+            changed.append(name)
+    for name, data in library_files(entries, derived, meta, entries_dir).items():
+        if write_if_changed(out_dir / name, data):
             changed.append(name)
 
     target = out_dir / "index.html"
@@ -1148,7 +1190,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         meta, derived = build_payload(entries, schema, args.entries_dir)
-        changed = write_outputs(entries, derived, meta, args.out_dir, args.index)
+        changed = write_outputs(entries, derived, meta, args.out_dir, args.index, args.entries_dir)
     except BuildError as e:
         print(f"Build failed:\n{e}", file=sys.stderr)
         return 1

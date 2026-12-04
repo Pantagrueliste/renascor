@@ -1,0 +1,3220 @@
+{
+ "1641-depositions": {
+  "institution": "Trinity College Dublin, with the Universities of Aberdeen and Cambridge (funded by the Irish Research Council and the AHRC)",
+  "organisations": [
+   {
+    "name": "Trinity College Dublin",
+    "ror": "https://ror.org/02tyrky19"
+   }
+  ]
+ },
+ "a-digital-anthology-of-early-modern-english-drama-emed-folger-shakespeare-library": {
+  "institution": "Folger Shakespeare Library",
+  "organisations": [
+   {
+    "name": "Folger Shakespeare Library",
+    "ror": "https://ror.org/0242qw425"
+   }
+  ]
+ },
+ "abacus-baroque": {
+  "institution": "Austrian Academy of Sciences (ÖAW), Austrian Centre for Digital Humanities and Cultural Heritage (ACDH-CH)",
+  "organisations": [
+   {
+    "name": "Austrian Centre for Digital Humanities",
+    "ror": "https://ror.org/028bsh698"
+   },
+   {
+    "name": "Austrian Academy of Sciences",
+    "ror": "https://ror.org/03anc3s24"
+   }
+  ]
+ },
+ "abu-french": {
+  "institution": "Association des Bibliophiles Universels (ABU); hosted by the CEDRIC team (Multimédia et Interaction Homme-Machine) at the Conservatoire national des arts et métiers",
+  "organisations": [
+   {
+    "name": "Conservatoire National des Arts et Métiers",
+    "ror": "https://ror.org/0175hh227"
+   }
+  ]
+ },
+ "adl-danish": {
+  "institution": "Det Danske Sprog- og Litteraturselskab (DSL) and the Royal Danish Library (KB)",
+  "organisations": [
+   {
+    "name": "Royal Danish Library",
+    "ror": "https://ror.org/03vvy0v27"
+   }
+  ]
+ },
+ "ahct-comedias": {
+  "institution": "Association for Hispanic Classical Theater",
+  "organisations": []
+ },
+ "alciato-memorial-web-edition": {
+  "institution": "Memorial University of Newfoundland (William Barker, Mark Feltham, Jean Guthrie)",
+  "organisations": [
+   {
+    "name": "Memorial University of Newfoundland",
+    "ror": "https://ror.org/04haebc03"
+   }
+  ]
+ },
+ "aldicam-cm": {
+  "institution": "GITHE, Universidad de Alcalá (project S2015/HUM-3443, Comunidad de Madrid / FSE)",
+  "organisations": [
+   {
+    "name": "Universidad de Alcalá",
+    "ror": "https://ror.org/04pmn0e78"
+   }
+  ]
+ },
+ "alice-thornton-books": {
+  "institution": "University of Edinburgh and King's Digital Lab, King's College London, in partnership with Durham Cathedral (AHRC grant AH/V012738/1)",
+  "organisations": [
+   {
+    "name": "University of Edinburgh",
+    "ror": "https://ror.org/01nrxwf90"
+   },
+   {
+    "name": "King's College London",
+    "ror": "https://ror.org/0220mzb33"
+   },
+   {
+    "name": "Durham Cathedral",
+    "ror": "https://ror.org/01mcf1q28"
+   }
+  ]
+ },
+ "amadiscorpus-gh": {
+  "institution": "University of Pittsburgh at Greensburg (Stacey Triplette, Elisa Beshero-Bondar) and Universidade de Santiago de Compostela (Helena Bermúdez Sabel)",
+  "organisations": [
+   {
+    "name": "Universidade de Santiago de Compostela",
+    "ror": "https://ror.org/030eybx10"
+   }
+  ]
+ },
+ "anton-francesco-doni-multimedia-archive": {
+  "institution": "Centro di elaborazione informatica di testi e immagini nella tradizione letteraria (CTL), Scuola Normale Superiore, Pisa",
+  "organisations": [
+   {
+    "name": "Scuola Normale Superiore",
+    "ror": "https://ror.org/03aydme10"
+   }
+  ]
+ },
+ "apw-acta-pacis-westphalicae": {
+  "institution": "Rheinische Friedrich-Wilhelms-Universität Bonn and Bayerische Staatsbibliothek (Bavarian State Library), Munich",
+  "organisations": [
+   {
+    "name": "University of Bonn",
+    "ror": "https://ror.org/041nas322"
+   },
+   {
+    "name": "Bavarian State Library",
+    "ror": "https://ror.org/031h71w90"
+   }
+  ]
+ },
+ "artempire": {
+  "institution": "Universidad Pablo de Olavide, Seville, with the Patronato Panamá Viejo",
+  "organisations": [
+   {
+    "name": "Universidad Pablo de Olavide",
+    "ror": "https://ror.org/02z749649"
+   }
+  ]
+ },
+ "bakfj-friedrich-johann": {
+  "institution": "Sächsische Akademie der Wissenschaften zu Leipzig (Manfred Rudersdorf, Armin Kohnle and team)",
+  "organisations": [
+   {
+    "name": "Saxon Academy of Sciences and Humanities in Leipzig",
+    "ror": "https://ror.org/03zxjdk07"
+   }
+  ]
+ },
+ "balassi-osszes-verse": {
+  "institution": "Eötvös Loránd University, Budapest (edited by Iván Horváth and Tünde Tóth; published by Gépeskönyv)",
+  "organisations": [
+   {
+    "name": "Eötvös Loránd University",
+    "ror": "https://ror.org/01jsq2704"
+   }
+  ]
+ },
+ "balkan-slavic-digital-editions": {
+  "institution": "University of Zurich, Institute of Slavic Studies (SNSF project 176378, Barbara Sonnenhauser) and Czech Academy of Sciences; hosted at LMU Munich (Ivan Šimko, Anastasia Escher)",
+  "organisations": [
+   {
+    "name": "Czech Academy of Sciences",
+    "ror": "https://ror.org/053avzc18"
+   },
+   {
+    "name": "University of Zurich",
+    "ror": "https://ror.org/02crff812"
+   },
+   {
+    "name": "Ludwig-Maximilians-Universität München",
+    "ror": "https://ror.org/05591te55"
+   }
+  ]
+ },
+ "balkanslavic-damaskini": {
+  "institution": "ZuCoSlaV project, Ivan Simko, University of Zurich, hosted at CLARIN.SI",
+  "organisations": [
+   {
+    "name": "University of Zurich",
+    "ror": "https://ror.org/02crff812"
+   },
+   {
+    "name": "Common Language Resources and Technology Infrastructure, Slovenia",
+    "ror": "https://ror.org/02z92c890"
+   }
+  ]
+ },
+ "basquekg": {
+  "institution": "armiarma.eus (Klasikoen Gordailua); Euskara Institutua, University of the Basque Country (UPV/EHU); corpus by Joseba Ezeiza",
+  "organisations": [
+   {
+    "name": "University of the Basque Country",
+    "ror": "https://ror.org/000xsnr85"
+   }
+  ]
+ },
+ "bayle-correspondance": {
+  "institution": "Université Jean Monnet Saint-Étienne, IHRIM (directed by Antony McKenna and Fabienne Vial-Bonacci)",
+  "organisations": [
+   {
+    "name": "Université Jean Monnet",
+    "ror": "https://ror.org/030bahv93"
+   }
+  ]
+ },
+ "bdpn-novohispano": {
+  "institution": "Universidad Nacional Autónoma de México (UNAM), Biblioteca Digital del Pensamiento Novohispano",
+  "organisations": [
+   {
+    "name": "Universidad Nacional Autónoma de México",
+    "ror": "https://ror.org/01tmp8f25"
+   }
+  ]
+ },
+ "bertonio-aymara": {
+  "institution": "Ludovico Bertonio (1612); digitised by ILLA-A, orthography updated by Radio San Gabriel; packaged by Amos Batto (native-dics)",
+  "organisations": []
+ },
+ "bess-of-hardwick-letters": {
+  "institution": "University of Glasgow (Alison Wiggins, ed.), with technical development by the Digital Humanities Institute, Sheffield",
+  "organisations": [
+   {
+    "name": "University of Glasgow",
+    "ror": "https://ror.org/00vtgdb53"
+   }
+  ]
+ },
+ "betamasaheft-geez": {
+  "institution": "Beta masahaft project, Hiob Ludolf Centre for Ethiopian and Eritrean Studies, Universitaet Hamburg / Akademie der Wissenschaften in Hamburg (director Alessandro Bausi)",
+  "organisations": [
+   {
+    "name": "Academy of Sciences and Humanities in Hamburg",
+    "ror": "https://ror.org/01rd01t06"
+   }
+  ]
+ },
+ "bibaugustana": {
+  "institution": "Technische Hochschule Augsburg (Prof. emer. Ulrich Harsch)",
+  "organisations": [
+   {
+    "name": "Technische Hochschule Augsburg",
+    "ror": "https://ror.org/016604a03"
+   }
+  ]
+ },
+ "bibcertxt": {
+  "institution": "Fundación Marcelino Botín / Universidad de Alicante",
+  "organisations": [
+   {
+    "name": "University of Alicante",
+    "ror": "https://ror.org/05t8bcz72"
+   }
+  ]
+ },
+ "biblioteca-italiana": {
+  "institution": "Sapienza Università di Roma, Dipartimento di Lettere e Culture Moderne (Biblioteca Italiana, dir. Beatrice Alfonzetti and Stefano Asperti)",
+  "organisations": [
+   {
+    "name": "Sapienza University of Rome",
+    "ror": "https://ror.org/02be6w209"
+   }
+  ]
+ },
+ "blotius-inventar-1576": {
+  "institution": "Österreichische Nationalbibliothek (Martin Krickl, Katharina Kaska)",
+  "organisations": [
+   {
+    "name": "Austrian National Library",
+    "ror": "https://ror.org/03dscga50"
+   }
+  ]
+ },
+ "bodleian-first-folio": {
+  "institution": "Bodleian Libraries, University of Oxford",
+  "organisations": [
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "bodley-diplomatic-correspondence": {
+  "institution": "Centre for Editing Lives and Letters (UCL), with the Bodleian Library; editor Robyn Adams",
+  "organisations": []
+ },
+ "book-of-margery-kempe-selu": {
+  "institution": "Joel Fredell, Southeastern Louisiana University",
+  "organisations": [
+   {
+    "name": "Southeastern Louisiana University",
+    "ror": "https://ror.org/0531xck41"
+   }
+  ]
+ },
+ "boschdoc": {
+  "institution": "Huygens Institute, Radboud University Nijmegen and Stadsarchief 's-Hertogenbosch (Bosch Research and Conservation Project)",
+  "organisations": [
+   {
+    "name": "Radboud University Nijmegen",
+    "ror": "https://ror.org/016xsfp80"
+   },
+   {
+    "name": "Huygens Institute for History and Culture of the Netherlands",
+    "ror": "https://ror.org/04x6kq749"
+   }
+  ]
+ },
+ "boyle-workdiaries": {
+  "institution": "Centre for Editing Lives and Letters (UCL), with Birkbeck, University of London and the Royal Society",
+  "organisations": [
+   {
+    "name": "Birkbeck, University of London",
+    "ror": "https://ror.org/02mb95055"
+   },
+   {
+    "name": "University College London",
+    "ror": "https://ror.org/02jx3x895"
+   }
+  ]
+ },
+ "briefe-adeliger-frauen": {
+  "institution": "Institut für Geschichte, Universität Wien (project funded by the FWF; contact Alexander Sperl)",
+  "organisations": [
+   {
+    "name": "University of Vienna",
+    "ror": "https://ror.org/03prydq77"
+   }
+  ]
+ },
+ "briefwisseling-constantijn-huygens": {
+  "institution": "Huygens Institute (KNAW)",
+  "organisations": [
+   {
+    "name": "Huygens Institute for History and Culture of the Netherlands",
+    "ror": "https://ror.org/04x6kq749"
+   }
+  ]
+ },
+ "bucherinventar-elisabeth-von-calenberg": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Eva Schlotheuber and Gabriele Haug-Moritz)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "bullinger-digital": {
+  "institution": "Universität Zürich (Institut für Computerlinguistik); Staatsarchiv des Kantons Zürich",
+  "organisations": [
+   {
+    "name": "Staatsarchiv des Kantons Zürich",
+    "ror": "https://ror.org/019hb2q78"
+   },
+   {
+    "name": "University of Zurich",
+    "ror": "https://ror.org/02crff812"
+   }
+  ]
+ },
+ "calderon-digital": {
+  "institution": "Grupo de Investigación Calderón, Universidade de Santiago de Compostela",
+  "organisations": [
+   {
+    "name": "Universidade de Santiago de Compostela",
+    "ror": "https://ror.org/030eybx10"
+   }
+  ]
+ },
+ "camena": {
+  "institution": "Universität Heidelberg (Germanistisches Seminar, chair of Wilhelm Kühlmann) with the Universitätsbibliothek and Rechenzentrum of the Universität Mannheim; funded by the DFG",
+  "organisations": [
+   {
+    "name": "University of Mannheim",
+    "ror": "https://ror.org/031bsb921"
+   },
+   {
+    "name": "Heidelberg University",
+    "ror": "https://ror.org/038t36y30"
+   }
+  ]
+ },
+ "campanella-atc": {
+  "institution": "ILIESI-CNR (Istituto per il Lessico Intellettuale Europeo e Storia delle Idee), Rome",
+  "organisations": []
+ },
+ "casebooks": {
+  "institution": "University of Cambridge",
+  "organisations": [
+   {
+    "name": "University of Cambridge",
+    "ror": "https://ror.org/013meh722"
+   }
+  ]
+ },
+ "cavendish-poems-fancies": {
+  "institution": "University of Toronto Mississauga (site hosted by the UTM Library); edited by Liza Blake, University of Toronto, with undergraduate co-editors",
+  "organisations": [
+   {
+    "name": "University of Toronto Mississauga",
+    "ror": "https://ror.org/01rd8cw73"
+   },
+   {
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087"
+   }
+  ]
+ },
+ "cavriana-correspondence": {
+  "institution": "Pantagrueliste (research project on Cavriana correspondence), GitHub-hosted TEI edition",
+  "organisations": []
+ },
+ "celt": {
+  "institution": "University College Cork",
+  "organisations": [
+   {
+    "name": "University College Cork",
+    "ror": "https://ror.org/03265fv13"
+   }
+  ]
+ },
+ "cervantes-la-entretenida": {
+  "institution": "King's College London, Out of the Wings project (John O'Neill, Paul Spence)",
+  "organisations": [
+   {
+    "name": "King's College London",
+    "ror": "https://ror.org/0220mzb33"
+   }
+  ]
+ },
+ "cet-teatro16c-portuguese": {
+  "institution": "Centro de Estudos de Teatro (CET), Faculdade de Letras da Universidade de Lisboa, dir. José Camões (FCT project POCTI/ELT/33464/2000)",
+  "organisations": [
+   {
+    "name": "University of Lisbon",
+    "ror": "https://ror.org/01c27hj86"
+   },
+   {
+    "name": "Centro de Estudos de Teatro",
+    "ror": "https://ror.org/05fyyyx53"
+   }
+  ]
+ },
+ "charta-corpus": {
+  "institution": "Red CHARTA, coordinated by GITHE (Universidad de Alcalá; Ricardo Pichel, Víctor Caballero Gómez)",
+  "organisations": [
+   {
+    "name": "Universidad de Alcalá",
+    "ror": "https://ror.org/04pmn0e78"
+   }
+  ]
+ },
+ "chm-mapudungun": {
+  "institution": "Angus McIntosh Centre for Historical Linguistics, University of Edinburgh (Benjamin Molineaux, Vasilis Karaiskos)",
+  "organisations": [
+   {
+    "name": "University of Edinburgh",
+    "ror": "https://ror.org/01nrxwf90"
+   }
+  ]
+ },
+ "chymistry-of-isaac-newton": {
+  "institution": "Indiana University (William R. Newman, general editor; John A. Walsh, technical editor)",
+  "organisations": [
+   {
+    "name": "Indiana University",
+    "ror": "https://ror.org/01kg8sb98"
+   }
+  ]
+ },
+ "cidtc": {
+  "institution": "Faculty of 'Artes Liberales', University of Warsaw (editions.al.uw.edu.pl)",
+  "organisations": [
+   {
+    "name": "University of Warsaw",
+    "ror": "https://ror.org/039bjqg32"
+   }
+  ]
+ },
+ "civil-war-petitions": {
+  "institution": "Universities of Oxford, Nottingham, Cardiff and Southampton (AHRC project 'Conflict, Welfare and Memory during and after the English Civil Wars, 1642-1710'); site maintained by the University of Nottingham",
+  "organisations": [
+   {
+    "name": "University of Nottingham",
+    "ror": "https://ror.org/01ee9ar58"
+   }
+  ]
+ },
+ "ckcc-epistolarium": {
+  "institution": "Huygens ING (KNAW)",
+  "organisations": [
+   {
+    "name": "Huygens Institute for History and Culture of the Netherlands",
+    "ror": "https://ror.org/04x6kq749"
+   }
+  ]
+ },
+ "clavius-on-the-web": {
+  "institution": "Istituto di Linguistica Computazionale 'Antonio Zampolli' and Istituto di Informatica e Telematica, CNR, Pisa, with the Archivio storico della Pontificia Università Gregoriana",
+  "organisations": [
+   {
+    "name": "Pontifical Gregorian University",
+    "ror": "https://ror.org/02th47404"
+   },
+   {
+    "name": "Institute of Informatics and Telematics",
+    "ror": "https://ror.org/02gdcn153"
+   }
+  ]
+ },
+ "codea-plus-2022": {
+  "institution": "GITHE (Textos para la Historia del Español), Universidad de Alcalá; coordinator Pedro Sánchez-Prieto Borja",
+  "organisations": [
+   {
+    "name": "Universidad de Alcalá",
+    "ror": "https://ror.org/04pmn0e78"
+   }
+  ]
+ },
+ "codiaje-judeospanish": {
+  "institution": "Aldina Quintana, Hebrew University of Jerusalem, with Maarten Janssen (Charles University) and Josep M. Fontana (UPF); ISF grants 473/11, 486/19",
+  "organisations": [
+   {
+    "name": "Hebrew University of Jerusalem",
+    "ror": "https://ror.org/03qxff017"
+   },
+   {
+    "name": "Charles University",
+    "ror": "https://ror.org/024d6js02"
+   }
+  ]
+ },
+ "colonia": {
+  "institution": "Linguateca / CorporaVM, corpus directed by Diana Santos",
+  "organisations": []
+ },
+ "controversia-confessio": {
+  "institution": "Akademie der Wissenschaften und der Literatur Mainz (Irene Dingel, project lead); digital edition with Herzog August Bibliothek Wolfenbüttel and Universitäts- und Landesbibliothek Darmstadt",
+  "organisations": [
+   {
+    "name": "Universitäts- und Landesbibliothek Darmstadt",
+    "ror": "https://ror.org/041ypg504"
+   },
+   {
+    "name": "Academy of Sciences and Literature",
+    "ror": "https://ror.org/01kdxra28"
+   }
+  ]
+ },
+ "coqalane": {
+  "institution": "Cyril Cano-Arnedo",
+  "organisations": []
+ },
+ "cor2-dition-num-rique-de-la-correspondance-de-pierre-corneille": {
+  "institution": "Huma-Num (consortium CORLI)",
+  "organisations": [
+   {
+    "name": "Huma-Num",
+    "ror": "https://ror.org/04ces3204"
+   }
+  ]
+ },
+ "cordiam": {
+  "institution": "Academia Mexicana de la Lengua (Concepción Company and Virginia Bertolotti, directors; search engine by A. Gelbukh and G. Sidorov)",
+  "organisations": []
+ },
+ "cordican": {
+  "institution": "Universidad de La Laguna (grupo LexHis)",
+  "organisations": [
+   {
+    "name": "Universidad de La Laguna",
+    "ror": "https://ror.org/01r9z8p25"
+   }
+  ]
+ },
+ "coreecom": {
+  "institution": "Centro de Lingüística Hispánica 'Juan M. Lope Blanch', Instituto de Investigaciones Filológicas, UNAM (Beatriz Arias Álvarez, coordinator)",
+  "organisations": []
+ },
+ "cornish-gwreansanbys": {
+  "institution": "Taklow Kernewek (David Trethewey), personal project; text from the Kernewek Kemmyn respelling of Stokes's edition (Keith Syed and Ray Edwards, KDL 2000)",
+  "organisations": []
+ },
+ "cornish-tregear": {
+  "institution": "Wikisource; text file by Keith Syed after Christopher Bice's 1969 edition (KDL reissue 1994)",
+  "organisations": []
+ },
+ "corpus-corporum": {
+  "institution": "Universität Zürich",
+  "organisations": [
+   {
+    "name": "University of Zurich",
+    "ror": "https://ror.org/02crff812"
+   }
+  ]
+ },
+ "corpus-mallorca": {
+  "institution": "HIPERTEXT research group, Universitat de les Illes Balears (director Andrés Enrique-Arias)",
+  "organisations": [
+   {
+    "name": "Universitat de les Illes Balears",
+    "ror": "https://ror.org/03e10x626"
+   }
+  ]
+ },
+ "corpus17-french": {
+  "institution": "e-ditiones (Simon Gabay), GitHub open repo",
+  "organisations": []
+ },
+ "cosuiza": {
+  "institution": "GRAFILA (Grupo de Análisis Filológico de Lausana), Section d'espagnol, Université de Lausanne; CHARTA network member",
+  "organisations": [
+   {
+    "name": "University of Lausanne",
+    "ror": "https://ror.org/019whta54"
+   }
+  ]
+ },
+ "court-depositions-sw-england": {
+  "institution": "University of Exeter (Leverhulme Trust project 'Women's Work in Rural England, 1500-1700'; Digital Humanities Lab)",
+  "organisations": [
+   {
+    "name": "University of Exeter",
+    "ror": "https://ror.org/03yghzc09"
+   },
+   {
+    "name": "Leverhulme Trust",
+    "ror": "https://ror.org/012mzw131"
+   }
+  ]
+ },
+ "court-of-chivalry": {
+  "institution": "University of Birmingham (AHRC-funded research, 2003-2006), in collaboration with the College of Arms; published on British History Online (University of London)",
+  "organisations": [
+   {
+    "name": "University of Birmingham",
+    "ror": "https://ror.org/03angcq70"
+   },
+   {
+    "name": "University of London",
+    "ror": "https://ror.org/04cw6st05"
+   }
+  ]
+ },
+ "cretangreek-snhell": {
+  "institution": "Spoudastirion Neou Ellinismou (Athens); site no longer online, archived at the Wayback Machine",
+  "organisations": []
+ },
+ "croala": {
+  "institution": "University of Zagreb",
+  "organisations": [
+   {
+    "name": "University of Zagreb",
+    "ror": "https://ror.org/00mv6sv71"
+   }
+  ]
+ },
+ "cta-ancient-texts": {
+  "institution": "Centro de Linguística da Universidade de Lisboa (CLUL), Universidade de Lisboa",
+  "organisations": [
+   {
+    "name": "University of Lisbon",
+    "ror": "https://ror.org/01c27hj86"
+   }
+  ]
+ },
+ "czech-kralice1613": {
+  "institution": "Christos Christodoulopoulos; hosted in the TextGrid Repository",
+  "organisations": []
+ },
+ "danishpostils": {
+  "institution": "Jonas Kjøller-Rasmussen, University of Copenhagen (Zenodo)",
+  "organisations": [
+   {
+    "name": "University of Copenhagen",
+    "ror": "https://ror.org/035b05819"
+   }
+  ]
+ },
+ "dasypodius-dictionarium-latinogermanicum": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (transcribed and edited by Jonathan West)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "dbnl": {
+  "institution": "Koninklijke Bibliotheek (KB, National Library of the Netherlands); partners Taalunie and Bibliothecair Erfgoed Vlaanderen",
+  "organisations": [
+   {
+    "name": "National Library of the Netherlands",
+    "ror": "https://ror.org/02w4jbg70"
+   }
+  ]
+ },
+ "deux-visages-de-l-astree": {
+  "institution": "Eglal Henein (Tufts University; died 2021); hosted since 2025 by the Université de Rouen-Normandie (Presses universitaires de Rouen et du Havre)",
+  "organisations": [
+   {
+    "name": "Université de Rouen Normandie",
+    "ror": "https://ror.org/03nhjew95"
+   },
+   {
+    "name": "Tufts University",
+    "ror": "https://ror.org/05wvpxv85"
+   }
+  ]
+ },
+ "devonshire-manuscript": {
+  "institution": "University of Victoria (editorial team led by Ray Siemens); print edition by Iter & ACMRS Press",
+  "organisations": [
+   {
+    "name": "University of Victoria",
+    "ror": "https://ror.org/04s5mat29"
+   }
+  ]
+ },
+ "diacronia-romanian": {
+  "institution": "Romanian Wikisource community",
+  "organisations": []
+ },
+ "diacu-bulgarian": {
+  "institution": "Maria Cassese et al. (GitHub repo aggregating Sofia University historical-dictionary / Cyrillomethodiana texts)",
+  "organisations": []
+ },
+ "diakorp-czech": {
+  "institution": "Kučera, Řehořková, Stluka — Institute of the Czech National Corpus (ÚČNK), Charles University, Prague; deposited on LINDAT/CLARIAH-CZ",
+  "organisations": [
+   {
+    "name": "Charles University",
+    "ror": "https://ror.org/024d6js02"
+   },
+   {
+    "name": "Czech National Corpus",
+    "ror": "https://ror.org/05e4xkm09"
+   }
+  ]
+ },
+ "dibilit-german": {
+  "institution": "Deutsches Textarchiv / BBAW (CLARIAH-DE, BMBF); source texts from Zeno.org / TextGrid Repository",
+  "organisations": []
+ },
+ "dibiphil-renaissance": {
+  "institution": "Deutsches Textarchiv (BBAW); source texts from Zeno.org's Digitale Bibliothek",
+  "organisations": []
+ },
+ "dietrich-klostertagebuch": {
+  "institution": "Abteilung für Wirtschafts-, Sozial- und Umweltgeschichte, Historisches Institut, Universität Bern",
+  "organisations": [
+   {
+    "name": "University of Bern",
+    "ror": "https://ror.org/02k7v4d05"
+   }
+  ]
+ },
+ "digging-into-early-colonial-mexico": {
+  "institution": "Lancaster University",
+  "organisations": [
+   {
+    "name": "Lancaster University",
+    "ror": "https://ror.org/04f2nsd36"
+   }
+  ]
+ },
+ "digilib-armenian": {
+  "institution": "American University of Armenia (AUA), Digital Library of Armenian Literature",
+  "organisations": [
+   {
+    "name": "American University of Armenia",
+    "ror": "https://ror.org/04dngzj56"
+   }
+  ]
+ },
+ "digital-cavendish": {
+  "institution": "Digital Cavendish Project, a scholarly collaborative founded by Shawn W. Moore (Florida SouthWestern State College), with Jacob Tootalian and Liza Blake; supported by the IDHMC at Texas A&M University and the University of South Florida",
+  "organisations": [
+   {
+    "name": "University of South Florida",
+    "ror": "https://ror.org/032db5x82"
+   },
+   {
+    "name": "Florida SouthWestern State College",
+    "ror": "https://ror.org/03g4gca53"
+   }
+  ]
+ },
+ "digital-corpus-of-moses-zacuto-s-correspondence-corpus-of-r-moses-zacuto-s-correspondence-and-lexica-of-holy-names": {
+  "institution": "Martin Luther University Halle-Wittenberg / Ben-Gurion University of the Negev (DFG-funded project)",
+  "organisations": [
+   {
+    "name": "Martin Luther University Halle-Wittenberg",
+    "ror": "https://ror.org/05gqaka33"
+   }
+  ]
+ },
+ "digital-donne": {
+  "institution": "Variorum Edition of the Poetry of John Donne (Texas A&M / University of Saskatchewan)",
+  "organisations": []
+ },
+ "digital-renaissance-editions": {
+  "institution": "University of Victoria (Internet Shakespeare Editions platform), with the University of Leeds and the University of Western Australia",
+  "organisations": [
+   {
+    "name": "The University of Western Australia",
+    "ror": "https://ror.org/047272k79"
+   },
+   {
+    "name": "University of Victoria",
+    "ror": "https://ror.org/04s5mat29"
+   }
+  ]
+ },
+ "digital-scholarly-edition-of-angelo-poliziano-s-marginal-notes-to-the-epistle-of-sappho-to-phaon": {
+  "institution": "Università di Salerno, Sapienza Università di Roma, Università di Napoli Federico II, Università di Torino, CNR-ILC",
+  "organisations": [
+   {
+    "name": "Sapienza University of Rome",
+    "ror": "https://ror.org/02be6w209"
+   }
+  ]
+ },
+ "digital-splitleaf-psalter": {
+  "institution": "Timothy Duguid (University of Glasgow)",
+  "organisations": [
+   {
+    "name": "University of Glasgow",
+    "ror": "https://ror.org/00vtgdb53"
+   }
+  ]
+ },
+ "dio": {
+  "institution": "Die Deutschen Inschriften (Akademienunion; academies of Mainz, Göttingen, Düsseldorf, Heidelberg, Leipzig, Munich), with Epigraf (Digitale Akademie, Mainz)",
+  "organisations": []
+ },
+ "dipko-schwarzenhorn-1649": {
+  "institution": "Universität Salzburg (Arno Strohmeyer) and Zentrum für Informationsmodellierung, Universität Graz (Georg Vogeler); FWF project P30091-G28",
+  "organisations": []
+ },
+ "disco-spanishsonnets": {
+  "institution": "UNED Madrid (Pablo Ruiz Fabo, Helena Bermudez Sabel, Clara Martinez Canton, Jose Calvo Tello)",
+  "organisations": []
+ },
+ "divisiekroniek-cornelius-aurelius": {
+  "institution": "Huygens Institute (transcribed by A. de Hamer, 2011)",
+  "organisations": [
+   {
+    "name": "Huygens Institute for History and Culture of the Netherlands",
+    "ror": "https://ror.org/04x6kq749"
+   }
+  ]
+ },
+ "doctrinalima1584-quechua": {
+  "institution": "Philip Jacobs (Runasimi.de)",
+  "organisations": []
+ },
+ "documenta-catholica-omnia": {
+  "institution": "Cooperatorum Veritatis Societas",
+  "organisations": []
+ },
+ "doutrina-christaa-1624-kikongo": {
+  "institution": "Académie royale des Sciences d'Outre-Mer, Brussels (Mémoires, T. XLIV-5, 1978)",
+  "organisations": []
+ },
+ "drc-romansh": {
+  "institution": "Universitaet zu Koeln (Sprachliche Informationsverarbeitung / Universitaets- und Stadtbibliothek / Data Center for the Humanities)",
+  "organisations": [
+   {
+    "name": "University of Cologne",
+    "ror": "https://ror.org/00rcxh774"
+   }
+  ]
+ },
+ "dsl-henriksmith": {
+  "institution": "Det Danske Sprog- og Litteraturselskab (DSL), Copenhagen",
+  "organisations": []
+ },
+ "dsl-salmer": {
+  "institution": "Det Danske Sprog- og Litteraturselskab (DSL), Copenhagen",
+  "organisations": []
+ },
+ "dta": {
+  "institution": "Berlin-Brandenburgische Akademie der Wissenschaften",
+  "organisations": [
+   {
+    "name": "Berlin-Brandenburg Academy of Sciences and Humanities",
+    "ror": "https://ror.org/05jgq9443"
+   }
+  ]
+ },
+ "dulwich-manor-court-rolls": {
+  "institution": "The Dulwich Society (transcriptions and translations by Patrick Darby), with Dulwich College, which digitised the rolls",
+  "organisations": []
+ },
+ "dutchdracor-kb-corpus-of-180-early-modern-dutch-plays-tei-xml": {
+  "institution": "KB — National Library of the Netherlands (KB LAB)",
+  "organisations": [
+   {
+    "name": "National Library of the Netherlands",
+    "ror": "https://ror.org/02w4jbg70"
+   }
+  ]
+ },
+ "earls-colne-records": {
+  "institution": "Earls Colne Project, Department of Social Anthropology, University of Cambridge (Alan Macfarlane, Sarah Harrison and others); hosted by Cambridge University Library",
+  "organisations": [
+   {
+    "name": "University of Cambridge",
+    "ror": "https://ror.org/013meh722"
+   }
+  ]
+ },
+ "early-americas-digital-archive": {
+  "institution": "Maryland Institute for Technology in the Humanities (MITH), University of Maryland; general editor Ralph Bauer",
+  "organisations": []
+ },
+ "early-nahuatl-library": {
+  "institution": "Wired Humanities Projects, University of Oregon (ed. Stephanie Wood)",
+  "organisations": [
+   {
+    "name": "University of Oregon",
+    "ror": "https://ror.org/0293rh119"
+   }
+  ]
+ },
+ "early-print": {
+  "institution": "Northwestern University and Washington University in St. Louis",
+  "organisations": [
+   {
+    "name": "Washington University in St. Louis",
+    "ror": "https://ror.org/01yc7t268"
+   }
+  ]
+ },
+ "early-stuart-libels": {
+  "institution": "Early Modern Literary Studies (Text Series I), funded by the Arts and Humanities Research Council; editors at Rutgers University and the University of Exeter",
+  "organisations": [
+   {
+    "name": "University of Exeter",
+    "ror": "https://ror.org/03yghzc09"
+   }
+  ]
+ },
+ "earlymoderngreek-clarinel": {
+  "institution": "University of the Aegean / Greek Language Centre / ILSP 'Athena' (CLARIN:EL infrastructure)",
+  "organisations": [
+   {
+    "name": "University of the Aegean",
+    "ror": "https://ror.org/03zsp3p94"
+   }
+  ]
+ },
+ "ebba": {
+  "institution": "University of California, Santa Barbara",
+  "organisations": [
+   {
+    "name": "University of California, Santa Barbara",
+    "ror": "https://ror.org/02t274463"
+   }
+  ]
+ },
+ "edition-640": {
+  "institution": "Making and Knowing Project, Columbia University",
+  "organisations": [
+   {
+    "name": "Columbia University",
+    "ror": "https://ror.org/00hj8s172"
+   }
+  ]
+ },
+ "eebo-text-creation-partnership": {
+  "institution": "Text Creation Partnership (Universities of Oxford, Michigan, and others)",
+  "organisations": []
+ },
+ "effectus-amoris": {
+  "institution": "ELTE BTK Magyar Irodalomtörténeti Intézet (Reneszánszkutatások Posztgraduális Központja), edited by Tóth Tünde and Béla Szegedi; published by Gépeskönyv",
+  "organisations": []
+ },
+ "egpa": {
+  "institution": "Universidade de Santiago de Compostela (HERES project; direction Ricardo Pichel, now Universidad de Alcalá) with GITHE, UNED",
+  "organisations": [
+   {
+    "name": "Universidade de Santiago de Compostela",
+    "ror": "https://ror.org/030eybx10"
+   },
+   {
+    "name": "Universidad de Alcalá",
+    "ror": "https://ror.org/04pmn0e78"
+   }
+  ]
+ },
+ "elan-crenum": {
+  "institution": "ELAN / UMR Litt&Arts (CNRS / Universite Grenoble Alpes)",
+  "organisations": [
+   {
+    "name": "Laboratoire Arts et pratiques du texte, de l’image, de l’écran et de la scène",
+    "ror": "https://ror.org/055q9jt53"
+   },
+   {
+    "name": "Université Grenoble Alpes",
+    "ror": "https://ror.org/02rx3b187"
+   }
+  ]
+ },
+ "elan-fnvr": {
+  "institution": "ELAN / UMR Litt&Arts (CNRS / Universite Grenoble Alpes), dir. Pascale Mounier",
+  "organisations": [
+   {
+    "name": "Laboratoire Arts et pratiques du texte, de l’image, de l’écran et de la scène",
+    "ror": "https://ror.org/055q9jt53"
+   },
+   {
+    "name": "Université Grenoble Alpes",
+    "ror": "https://ror.org/02rx3b187"
+   }
+  ]
+ },
+ "elan-polygrenaille": {
+  "institution": "ELAN / UMR Litt&Arts (CNRS / Universite Grenoble Alpes), dir. Cecile Lignereux and Bernard Roukhomovsky (project MoREM)",
+  "organisations": [
+   {
+    "name": "Laboratoire Arts et pratiques du texte, de l’image, de l’écran et de la scène",
+    "ror": "https://ror.org/055q9jt53"
+   },
+   {
+    "name": "Université Grenoble Alpes",
+    "ror": "https://ror.org/02rx3b187"
+   }
+  ]
+ },
+ "elec-dubourg": {
+  "institution": "École nationale des chartes (Éditions en ligne de l'École des chartes, ELEC)",
+  "organisations": [
+   {
+    "name": "École Nationale des Chartes",
+    "ror": "https://ror.org/013xvg556"
+   }
+  ]
+ },
+ "elec-edits-de-pacification": {
+  "institution": "École nationale des chartes (Éditions en ligne de l'École des chartes, ELEC), edited by students under Bernard Barbiche",
+  "organisations": [
+   {
+    "name": "École Nationale des Chartes",
+    "ror": "https://ror.org/013xvg556"
+   }
+  ]
+ },
+ "elec-eneide-saint-gelais": {
+  "institution": "École nationale des chartes – PSL (Éditions en ligne de l'École des chartes, ELEC, vol. 17; Le Miroir des classiques, directed by Frédéric Duval)",
+  "organisations": [
+   {
+    "name": "École Nationale des Chartes",
+    "ror": "https://ror.org/013xvg556"
+   }
+  ]
+ },
+ "emblem-project-utrecht": {
+  "institution": "Universiteit Utrecht",
+  "organisations": [
+   {
+    "name": "Utrecht University",
+    "ror": "https://ror.org/04pp8hn57"
+   }
+  ]
+ },
+ "emlap": {
+  "institution": "Institute of Philosophy of the Czech Academy of Sciences (TOME project) and University of West Bohemia (CCS-ZCU)",
+  "organisations": [
+   {
+    "name": "University of West Bohemia in Pilsen",
+    "ror": "https://ror.org/040t43x18"
+   }
+  ]
+ },
+ "emmo-folger": {
+  "institution": "Folger Shakespeare Library (project lead Heather Wolfe)",
+  "organisations": [
+   {
+    "name": "Folger Shakespeare Library",
+    "ror": "https://ror.org/0242qw425"
+   }
+  ]
+ },
+ "emothe": {
+  "institution": "Universitat de Valencia (proyecto ARTELOPE; founders Joan Oleza, current PI Jesus Tronch Perez)",
+  "organisations": [
+   {
+    "name": "Universitat de València",
+    "ror": "https://ror.org/043nxc105"
+   }
+  ]
+ },
+ "emroc": {
+  "institution": "Folger Shakespeare Library, in collaboration with the Wellcome Collection (hosted on FromThePage)",
+  "organisations": [
+   {
+    "name": "Wellcome Collection",
+    "ror": "https://ror.org/022awwm23"
+   },
+   {
+    "name": "Folger Shakespeare Library",
+    "ror": "https://ror.org/0242qw425"
+   }
+  ]
+ },
+ "epicat": {
+  "institution": "Departament d'Història Moderna i Contemporània, Universitat Autònoma de Barcelona (Javier Antón Pelayo)",
+  "organisations": [
+   {
+    "name": "Universitat Autònoma de Barcelona",
+    "ror": "https://ror.org/052g8jq94"
+   }
+  ]
+ },
+ "epidat": {
+  "institution": "Salomon Ludwig Steinheim-Institut für deutsch-jüdische Geschichte (Essen), with the Akademie der Wissenschaften und der Literatur | Mainz",
+  "organisations": [
+   {
+    "name": "Academy of Sciences and Literature",
+    "ror": "https://ror.org/01kdxra28"
+   },
+   {
+    "name": "Salomon Ludwig Steinheim-Institut",
+    "ror": "https://ror.org/01btqj997"
+   }
+  ]
+ },
+ "epistemon": {
+  "institution": "Centre d'études supérieures de la Renaissance (CESR), Université de Tours / CNRS (Bibliothèques Virtuelles Humanistes)",
+  "organisations": [
+   {
+    "name": "Université de Tours",
+    "ror": "https://ror.org/02wwzvj46"
+   },
+   {
+    "name": "Centre d'Etudes Supérieures de la Renaissance",
+    "ror": "https://ror.org/03cv31q28"
+   }
+  ]
+ },
+ "epistolart": {
+  "institution": "Université de Liège",
+  "organisations": [
+   {
+    "name": "University of Liège",
+    "ror": "https://ror.org/00afp2z80"
+   }
+  ]
+ },
+ "erdy-kodex": {
+  "institution": "Sermones Compilati research group, ELTE BTK, Budapest",
+  "organisations": []
+ },
+ "estilometria-siglooro": {
+  "institution": "Jero2760 (GitHub), contact Publiconsulting",
+  "organisations": []
+ },
+ "etheridge-encomium": {
+  "institution": "British Library and the Hellenic Institute, Royal Holloway, University of London",
+  "organisations": [
+   {
+    "name": "British Library",
+    "ror": "https://ror.org/05dhe8b71"
+   },
+   {
+    "name": "Royal Holloway University of London",
+    "ror": "https://ror.org/04g2vpn86"
+   }
+  ]
+ },
+ "ethicacomplementoria": {
+  "institution": "Annika Rockenberger (Herzog August Bibliothek Wolfenbüttel / University of Oslo)",
+  "organisations": [
+   {
+    "name": "University of Oslo",
+    "ror": "https://ror.org/01xtthb56"
+   }
+  ]
+ },
+ "evans-tcp": {
+  "institution": "Readex / University of Michigan",
+  "organisations": [
+   {
+    "name": "University of Michigan",
+    "ror": "https://ror.org/00jmfr291"
+   }
+  ]
+ },
+ "fabulasmitologicas": {
+  "institution": "Antonio Rojas Castro (Freie Universitaet Berlin / UNED)",
+  "organisations": []
+ },
+ "fallofconstantinople-arranz": {
+  "institution": "Isabel Arranz del Riego (Universidad Complutense de Madrid); maintained by David J. Birnbaum (University of Pittsburgh, obdurodon.org)",
+  "organisations": [
+   {
+    "name": "Universidad Complutense de Madrid",
+    "ror": "https://ror.org/02p0gd045"
+   },
+   {
+    "name": "University of Pittsburgh",
+    "ror": "https://ror.org/01an3r305"
+   }
+  ]
+ },
+ "famsi-bolles-yucatecmaya": {
+  "institution": "David Bolles for the Foundation for the Advancement of Mesoamerican Studies (FAMSI)",
+  "organisations": [
+   {
+    "name": "Foundation for the Advancement of Mesoamerican Studies",
+    "ror": "https://ror.org/012w91b90"
+   }
+  ]
+ },
+ "ferdinand-i-familienkorrespondenz": {
+  "institution": "Commission for Modern Austrian History, Universität Salzburg (Christopher F. Laferl) and ACDH-CH (Austrian Academy of Sciences)",
+  "organisations": [
+   {
+    "name": "Austrian Academy of Sciences",
+    "ror": "https://ror.org/03anc3s24"
+   }
+  ]
+ },
+ "filologiasarda-sardinian": {
+  "institution": "Centro di Studi Filologici Sardi (Cagliari)",
+  "organisations": []
+ },
+ "florentinecodex-nahuatl": {
+  "institution": "Valery A. Berthoud F. (editor of the Zenodo deposit)",
+  "organisations": []
+ },
+ "folger-shakespeare": {
+  "institution": "Folger Shakespeare Library, Washington, DC",
+  "organisations": [
+   {
+    "name": "Folger Shakespeare Library",
+    "ror": "https://ror.org/0242qw425"
+   }
+  ]
+ },
+ "fonteny-livre-d-enigmes": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel; transcription and commentary by Gerhard F. Strasser",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "fornsvenska-swedish": {
+  "institution": "Fornsvenska textbanken, Lund University (Nordlund); compiled by Lars-Olof Delsing",
+  "organisations": [
+   {
+    "name": "Lund University",
+    "ror": "https://ror.org/012a77v79"
+   }
+  ]
+ },
+ "foxe-acts-monuments-online": {
+  "institution": "Digital Humanities Institute (formerly Humanities Research Institute), University of Sheffield; a British Academy project (directors David Loades and Mark Greengrass)",
+  "organisations": [
+   {
+    "name": "University of Sheffield",
+    "ror": "https://ror.org/05krs5044"
+   },
+   {
+    "name": "British Academy",
+    "ror": "https://ror.org/0302b4677"
+   }
+  ]
+ },
+ "fran-slovenian16c": {
+  "institution": "Inštitut za slovenski jezik Frana Ramovša ZRC SAZU (ISJFR ZRC SAZU); ed. Kozma Ahačič; Založba ZRC",
+  "organisations": [
+   {
+    "name": "Fran Ramovš Institute of the Slovenian Language",
+    "ror": "https://ror.org/04jfcs144"
+   }
+  ]
+ },
+ "freem": {
+  "institution": "Simon Gabay (University of Geneva) with Inria Paris (ALMAnaCH)",
+  "organisations": [
+   {
+    "name": "University of Geneva",
+    "ror": "https://ror.org/01swzsf04"
+   }
+  ]
+ },
+ "french-renaissance-paleography": {
+  "institution": "Newberry Library, Center for Renaissance Studies; University of Toronto Libraries; Saint Louis University",
+  "organisations": [
+   {
+    "name": "Newberry Library",
+    "ror": "https://ror.org/00wxk2s46"
+   },
+   {
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087"
+   }
+  ]
+ },
+ "fruchtbringende-gesellschaft-briefe-1617-1626": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel, with the Sächsische Akademie der Wissenschaften zu Leipzig; edition by Klaus Conermann and Dieter Merzbacher",
+  "organisations": [
+   {
+    "name": "Saxon Academy of Sciences and Humanities in Leipzig",
+    "ror": "https://ror.org/03zxjdk07"
+   },
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "fuerstinnenkorrespondenz": {
+  "institution": "Friedrich-Schiller-Universitaet Jena (Rosemarie Luehr, Vera Fasshauer, Daniela Prutscher, Henry Seidel), published in the LAUDATIO repository",
+  "organisations": [
+   {
+    "name": "Friedrich Schiller University Jena",
+    "ror": "https://ror.org/05qpz1x62"
+   }
+  ]
+ },
+ "furnace-and-fugue": {
+  "institution": "Brown University Library; University of Virginia Press",
+  "organisations": [
+   {
+    "name": "University of Virginia",
+    "ror": "https://ror.org/0153tk833"
+   },
+   {
+    "name": "Brown University",
+    "ror": "https://ror.org/05gq02987"
+   }
+  ]
+ },
+ "galileo-ms-gal-72": {
+  "institution": "Biblioteca Nazionale Centrale, Florence; Istituto e Museo di Storia della Scienza, Florence; Max Planck Institute for the History of Science, Berlin",
+  "organisations": [
+   {
+    "name": "Max Planck Institute for the History of Science",
+    "ror": "https://ror.org/0492sjc74"
+   },
+   {
+    "name": "Museo Galileo",
+    "ror": "https://ror.org/056m1n765"
+   }
+  ]
+ },
+ "galileo-opere-favaro": {
+  "institution": "Italian Wikisource community (Wikimedia Foundation)",
+  "organisations": [
+   {
+    "name": "Wikimedia Foundation",
+    "ror": "https://ror.org/032q98j12"
+   }
+  ]
+ },
+ "gams-baselrecords": {
+  "institution": "Universität Basel (Departement Geschichte) and Universität Graz (ZIM-ACDH); edited by Susanna Burghartz",
+  "organisations": [
+   {
+    "name": "University of Basel",
+    "ror": "https://ror.org/02s6k3f65"
+   }
+  ]
+ },
+ "ganjoorpersian": {
+  "institution": "Ganjoor project (independent, volunteer-run)",
+  "organisations": []
+ },
+ "gemi-midwifery": {
+  "institution": "University of Nottingham (Richard J. Whitt), deposited at the Oxford Text Archive (ota:2562)",
+  "organisations": [
+   {
+    "name": "University of Nottingham",
+    "ror": "https://ror.org/01ee9ar58"
+   }
+  ]
+ },
+ "germanc": {
+  "institution": "University of Manchester (Martin Durrell, Paul Bennett, Silke Scheible, Richard J. Whitt; Astrid Ensslin for the newspaper pilot), deposited at the Oxford Text Archive (ota:2544)",
+  "organisations": [
+   {
+    "name": "University of Manchester",
+    "ror": "https://ror.org/027m9bs27"
+   }
+  ]
+ },
+ "glasgowemblems": {
+  "institution": "University of Glasgow (Glasgow University Library, Stirling Maxwell Collection; Stirling Maxwell Centre for Emblem Studies)",
+  "organisations": [
+   {
+    "name": "University of Glasgow",
+    "ror": "https://ror.org/00vtgdb53"
+   }
+  ]
+ },
+ "gondomar-galician": {
+  "institution": "Instituto da Lingua Galega, Universidade de Santiago de Compostela (ILG-USC)",
+  "organisations": [
+   {
+    "name": "Universidade de Santiago de Compostela",
+    "ror": "https://ror.org/030eybx10"
+   }
+  ]
+ },
+ "gongora-soledades": {
+  "institution": "Antonio Rojas Castro (ed.); Cologne Center for eHumanities (CCeH), Universität zu Köln",
+  "organisations": [
+   {
+    "name": "University of Cologne",
+    "ror": "https://ror.org/00rcxh774"
+   },
+   {
+    "name": "Cologne Center for eHumanities",
+    "ror": "https://ror.org/05sp8y667"
+   }
+  ]
+ },
+ "gongoraobra-obvil": {
+  "institution": "Labex OBVIL (Sorbonne Universite), dir. Mercedes Blanco; TEI files on gongoradigital GitHub",
+  "organisations": [
+   {
+    "name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52"
+   }
+  ]
+ },
+ "grand-tour-digital-tei-dataset-of-early-modern-travel-testimonies-grand-tour-tei": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "grotius-correspondence-huygens": {
+  "institution": "Huygens Instituut (KNAW); edition of P.C. Molhuysen, B.L. Meulenbroek, P.P. Witkam, H.J.M. Nellen and C.M. Ridderikhoff",
+  "organisations": [
+   {
+    "name": "Huygens Institute for History and Culture of the Netherlands",
+    "ror": "https://ror.org/04x6kq749"
+   }
+  ]
+ },
+ "guicciardini-storia-italia": {
+  "institution": "Paola Moreno (Université de Liège) with Élise Leclerc (Université Grenoble Alpes) and Samantha Saïdi (ENS de Lyon)",
+  "organisations": [
+   {
+    "name": "University of Liège",
+    "ror": "https://ror.org/00afp2z80"
+   },
+   {
+    "name": "Université Grenoble Alpes",
+    "ror": "https://ror.org/02rx3b187"
+   }
+  ]
+ },
+ "gutorglyn-welsh": {
+  "institution": "Canolfan Uwchefrydiau Cymreig a Cheltaidd (University of Wales Centre for Advanced Welsh and Celtic Studies)",
+  "organisations": [
+   {
+    "name": "University of Wales",
+    "ror": "https://ror.org/01se4f844"
+   }
+  ]
+ },
+ "h15corpus": {
+  "institution": "Universidad de Sevilla, proyecto Historia15 (Lola Pons Rodríguez and Eva Bravo-García, directors)",
+  "organisations": [
+   {
+    "name": "Universidad de Sevilla",
+    "ror": "https://ror.org/03yxnpp24"
+   }
+  ]
+ },
+ "hainhofer-grosses-stammbuch": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (edition by Sabine Jagodzinski; Wolfenbütteler Digitale Editionen no. 6)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "hamletworks": {
+  "institution": "Bernice W. Kliman (Nassau Community College, SUNY) and the hamletworks.org editors; webmaster Jeffery Triggs",
+  "organisations": [
+   {
+    "name": "Nassau Community College",
+    "ror": "https://ror.org/05v0vas53"
+   }
+  ]
+ },
+ "hartlib-papers": {
+  "institution": "University of Sheffield, Digital Humanities Institute (Mark Greengrass, Michael Leslie and others)",
+  "organisations": [
+   {
+    "name": "University of Sheffield",
+    "ror": "https://ror.org/05krs5044"
+   }
+  ]
+ },
+ "hearth-tax-digital": {
+  "institution": "British Academy Hearth Tax Research Project, University of Roehampton (Andrew Wareham) and Universität Graz (Georg Vogeler)",
+  "organisations": [
+   {
+    "name": "University of Roehampton",
+    "ror": "https://ror.org/043071f54"
+   },
+   {
+    "name": "British Academy",
+    "ror": "https://ror.org/0302b4677"
+   }
+  ]
+ },
+ "henslowe-alleyn-digitisation-project": {
+  "institution": "Dulwich College, with King's Digital Lab, King's College London",
+  "organisations": [
+   {
+    "name": "King's College London",
+    "ror": "https://ror.org/0220mzb33"
+   }
+  ]
+ },
+ "hexenverhoer-sigs": {
+  "institution": "DFG project SiGS / Universities of Muenster, Cologne and Hamburg (Renata Szczepaniak, Klaus-Michael Koepcke, Fabian Barteld, Stefan Hartmann et al.); published in LAUDATIO (HU Berlin)",
+  "organisations": [
+   {
+    "name": "Humboldt-Universität zu Berlin",
+    "ror": "https://ror.org/01hcx6992"
+   }
+  ]
+ },
+ "histcorp-swedish": {
+  "institution": "Eva Pettersson (Uppsala University) & Beata Megyesi (Stockholm University), Swedish CLARIN",
+  "organisations": [
+   {
+    "name": "Uppsala University",
+    "ror": "https://ror.org/048a87296"
+   },
+   {
+    "name": "Stockholm University",
+    "ror": "https://ror.org/05f0yaq80"
+   }
+  ]
+ },
+ "histoire-des-albigeois": {
+  "institution": "Andrea Tondi; École pratique des hautes études, Université Paris Sciences et Lettres, with the Università di Siena (thesis defended 2019)",
+  "organisations": [
+   {
+    "name": "Université Paris Sciences et Lettres",
+    "ror": "https://ror.org/013cjyk83"
+   },
+   {
+    "name": "École Pratique des Hautes Études",
+    "ror": "https://ror.org/046b3cj80"
+   }
+  ]
+ },
+ "hooke-folio-online": {
+  "institution": "AHRC Centre for Editing Lives and Letters, Queen Mary University of London (Robyn Adams, project leader)",
+  "organisations": []
+ },
+ "hortus-sanitatis-de-piscibus": {
+  "institution": "Université de Caen Normandie (Catherine Jacquemard, Brigitte Gauvin, Marie-Agnès Lucas-Avenel), Presses universitaires de Caen",
+  "organisations": [
+   {
+    "name": "Université de Caen Normandie",
+    "ror": "https://ror.org/051kpcy16"
+   }
+  ]
+ },
+ "huarochiri-quechua-full": {
+  "institution": "Biblioteca Digital Curt Nimuendajú / etnolinguistica.org",
+  "organisations": []
+ },
+ "icepahc-icelandic": {
+  "institution": "Joel C. Wallenberg (York), Anton Karl Ingason & Einar Freyr Sigurðsson (Árni Magnússon Institute/HI, Iceland), Eiríkur Rögnvaldsson; version 2024.03",
+  "organisations": []
+ },
+ "imp-slovene": {
+  "institution": "Tomaž Erjavec, Jožef Stefan Institute (IJS), Ljubljana; funded by EU FP7 IMPACT",
+  "organisations": []
+ },
+ "impactes-originalimprint": {
+  "institution": "Universidad de Alicante and Fundación Biblioteca Virtual Miguel de Cervantes (IMPACT project)",
+  "organisations": [
+   {
+    "name": "University of Alicante",
+    "ror": "https://ror.org/05t8bcz72"
+   }
+  ]
+ },
+ "inscriptiones-alborum-amicorum": {
+  "institution": "University of Szeged, University Library (Miklós Latzkovits, Lajos Adamik, László Bujtás and others)",
+  "organisations": [
+   {
+    "name": "University of Szeged",
+    "ror": "https://ror.org/01pnej532"
+   }
+  ]
+ },
+ "internet-shakespeare-editions": {
+  "institution": "Internet Shakespeare Editions Inc., University of Victoria (founder Michael Best)",
+  "organisations": [
+   {
+    "name": "University of Victoria",
+    "ror": "https://ror.org/04s5mat29"
+   }
+  ]
+ },
+ "interregnum-acts": {
+  "institution": "Institute of Historical Research (British History Online)",
+  "organisations": [
+   {
+    "name": "Institute of Historical Research",
+    "ror": "https://ror.org/04e8nyq62"
+   }
+  ]
+ },
+ "italian-paleography-newberry": {
+  "institution": "Newberry Library, Center for Renaissance Studies; University of Toronto Libraries; Saint Louis University",
+  "organisations": [
+   {
+    "name": "Newberry Library",
+    "ror": "https://ror.org/00wxk2s46"
+   },
+   {
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087"
+   }
+  ]
+ },
+ "italian-women-writers": {
+  "institution": "University of Chicago Library",
+  "organisations": [
+   {
+    "name": "University of Chicago",
+    "ror": "https://ror.org/024mw5h28"
+   }
+  ]
+ },
+ "izbornyk-ukrainian": {
+  "institution": "Izbornyk project (site author 'Maksym', Kyiv)",
+  "organisations": []
+ },
+ "journeys-of-george-fox": {
+  "institution": "Department of English and Creative Writing, Lancaster University",
+  "organisations": [
+   {
+    "name": "Lancaster University",
+    "ror": "https://ror.org/04f2nsd36"
+   }
+  ]
+ },
+ "kaiserin-eleonora-magdalena-korrespondenz": {
+  "institution": "Institut für die Erforschung der Habsburgermonarchie und des Balkanraumes (IHB) and Austrian Centre for Digital Humanities, Österreichische Akademie der Wissenschaften (FWF project P 34651; ed. Katrin Keller, Ines Peper, Anna Spitzbart, Dorota Vargová)",
+  "organisations": [
+   {
+    "name": "Austrian Academy of Sciences",
+    "ror": "https://ror.org/03anc3s24"
+   },
+   {
+    "name": "Austrian Centre for Digital Humanities",
+    "ror": "https://ror.org/028bsh698"
+   }
+  ]
+ },
+ "karlstadt-kritische-gesamtausgabe": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel; edited by Thomas Kaufmann, Harald Bollbuck and others",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "kirchenbuch-groeben": {
+  "institution": "Evangelische Kirchengemeinde Gröben (EKBO)",
+  "organisations": []
+ },
+ "kircher-briefe-herzog-august": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (Thomas Stäcker, ed.)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "kirishitan-japanese": {
+  "institution": "National Institute for Japanese Language and Linguistics (NINJAL)",
+  "organisations": [
+   {
+    "name": "National Institute for Japanese Language and Linguistics",
+    "ror": "https://ror.org/02caqc891"
+   }
+  ]
+ },
+ "kit-marlowe-project": {
+  "institution": "Framingham State University",
+  "organisations": [
+   {
+    "name": "Framingham State University",
+    "ror": "https://ror.org/02mp2w060"
+   }
+  ]
+ },
+ "koenigsfelden-urkunden-akten": {
+  "institution": "Historisches Seminar, Universität Zürich (Simon Teuscher, Colette Halter-Pernet, Tobias Hodel); owner Staatsarchiv Aargau",
+  "organisations": [
+   {
+    "name": "University of Zurich",
+    "ror": "https://ror.org/02crff812"
+   }
+  ]
+ },
+ "korba-polish": {
+  "institution": "Instytut Języka Polskiego, Polska Akademia Nauk (IJP PAN)",
+  "organisations": [
+   {
+    "name": "Polish Academy of Sciences",
+    "ror": "https://ror.org/01dr6c206"
+   }
+  ]
+ },
+ "kronieken-dutch": {
+  "institution": "Chronicling Novelty project (Leiden University and Vrije Universiteit Amsterdam; NWO-funded)",
+  "organisations": []
+ },
+ "ladam-chronique-abregee": {
+  "institution": "Benedetta Salvati; École nationale des chartes, Université Paris Sciences et Lettres, with the Université de Lausanne (thesis defended 2024)",
+  "organisations": [
+   {
+    "name": "University of Lausanne",
+    "ror": "https://ror.org/019whta54"
+   },
+   {
+    "name": "École Nationale des Chartes",
+    "ror": "https://ror.org/013xvg556"
+   },
+   {
+    "name": "Université Paris Sciences et Lettres",
+    "ror": "https://ror.org/013cjyk83"
+   }
+  ]
+ },
+ "lampeter-english": {
+  "institution": "Josef Schmied, Claudia Claridge & Rainer Siemund (Chemnitz University of Technology); Oxford Text Archive",
+  "organisations": [
+   {
+    "name": "Chemnitz University of Technology",
+    "ror": "https://ror.org/00a208s56"
+   }
+  ]
+ },
+ "lazarraga-manuscript": {
+  "institution": "Monumenta Linguae Vasconum research group, UPV/EHU (Gidor Bilbao, Joseba A. Lakarra and others)",
+  "organisations": []
+ },
+ "leibniz-briefportal": {
+  "institution": "Akademie der Wissenschaften zu Göttingen with the Gottfried Wilhelm Leibniz Bibliothek Hannover (Leibniz-Archiv)",
+  "organisations": [
+   {
+    "name": "Gottfried Wilhelm Leibniz Bibliothek",
+    "ror": "https://ror.org/03bbqn881"
+   }
+  ]
+ },
+ "leibniz-reihe-viii": {
+  "institution": "Leibniz-Edition Berlin (Berlin-Brandenburgische Akademie der Wissenschaften) and TELOTA",
+  "organisations": [
+   {
+    "name": "Berlin-Brandenburg Academy of Sciences and Humanities",
+    "ror": "https://ror.org/05jgq9443"
+   }
+  ]
+ },
+ "leme": {
+  "institution": "University of Toronto",
+  "organisations": [
+   {
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087"
+   }
+  ]
+ },
+ "leonardo-da-vinci-treatise-on-painting": {
+  "institution": "Institute for Advanced Technology in the Humanities, University of Virginia",
+  "organisations": [
+   {
+    "name": "University of Virginia",
+    "ror": "https://ror.org/0153tk833"
+   }
+  ]
+ },
+ "letradas": {
+  "institution": "GITHE, Universidad de Alcalá (contact Belén Almeida Cabrejas; project PID2022-141561OB-I00)",
+  "organisations": [
+   {
+    "name": "Universidad de Alcalá",
+    "ror": "https://ror.org/04pmn0e78"
+   }
+  ]
+ },
+ "letters-of-philip-ii": {
+  "institution": "Harold B. Lee Library, Brigham Young University (L. Tom Perry Special Collections)",
+  "organisations": [
+   {
+    "name": "Brigham Young University",
+    "ror": "https://ror.org/047rhhm47"
+   }
+  ]
+ },
+ "letters-of-william-herle": {
+  "institution": "AHRC Centre for Editing Lives and Letters, Queen Mary University of London (Robyn Adams, editor; Alison Wiggins, director)",
+  "organisations": []
+ },
+ "lettres-calvin": {
+  "institution": "Yanet Hernández Pedraza (doctoral candidate, Université de Montréal)",
+  "organisations": [
+   {
+    "name": "Université de Montréal",
+    "ror": "https://ror.org/0161xgx34"
+   }
+  ]
+ },
+ "lettres-catherine-de-medicis-1564-1566": {
+  "institution": "Université Gustave Eiffel",
+  "organisations": [
+   {
+    "name": "Université Gustave Eiffel",
+    "ror": "https://ror.org/03x42jk29"
+   }
+  ]
+ },
+ "liberliber": {
+  "institution": "Associazione Culturale Liber Liber (Progetto Manuzio)",
+  "organisations": []
+ },
+ "lipsius-de-bibliothecis-syntagma-hab": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Thomas Stäcker; Editiones Electronicae Guelferbytanae 17)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "litteraturbanken-swedish": {
+  "institution": "Svenska Akademien / Språkbanken Text, University of Gothenburg",
+  "organisations": [
+   {
+    "name": "University of Gothenburg",
+    "ror": "https://ror.org/01tm6cn81"
+   },
+   {
+    "name": "Swedish Academy",
+    "ror": "https://ror.org/00fq8a754"
+   },
+   {
+    "name": "Språkbanken Text",
+    "ror": "https://ror.org/03xfh2n14"
+   }
+  ]
+ },
+ "london-lives-1690-1800": {
+  "institution": "Universities of Hertfordshire and Sheffield (Digital Humanities Institute)",
+  "organisations": []
+ },
+ "lope-dama-boba": {
+  "institution": "PROLOPE (Universitat Autònoma de Barcelona) and CRR-MM, Università di Bologna; edited by Marco Presotto",
+  "organisations": [
+   {
+    "name": "University of Bologna",
+    "ror": "https://ror.org/01111rn36"
+   },
+   {
+    "name": "Universitat Autònoma de Barcelona",
+    "ror": "https://ror.org/052g8jq94"
+   }
+  ]
+ },
+ "lotto-libro-spese-diverse": {
+  "institution": "Francesco De Carolis; Università di Bologna (doctoral thesis, 2015)",
+  "organisations": [
+   {
+    "name": "University of Bologna",
+    "ror": "https://ror.org/01111rn36"
+   }
+  ]
+ },
+ "luene-nonnenbriefe": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel, with Universität Düsseldorf (Eva Schlotheuber), University of Oxford (Henrike Lähnemann) and Universität Bonn",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   },
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "luther-sermon-ablass-gnade-taylor": {
+  "institution": "Taylor Institution Library and Faculty of Medieval and Modern Languages, University of Oxford",
+  "organisations": [
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "machyn-provisioners-chronicle": {
+  "institution": "University of Michigan Library / Michigan Publishing (editors Richard W. Bailey, Marilyn Miller and Colette Moore)",
+  "organisations": [
+   {
+    "name": "University of Michigan",
+    "ror": "https://ror.org/00jmfr291"
+   },
+   {
+    "name": "Michigan Publishing",
+    "ror": "https://ror.org/005g7fs66"
+   }
+  ]
+ },
+ "magdeburger-zenturien-methode-hab": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Harald Bollbuck; Editiones Electronicae Guelferbytanae 11)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "malory-project": {
+  "institution": "Takako Kato (University of Leicester), Nick Hayward (Loyola University Chicago); Digital Archive Research Centre, Keio University",
+  "organisations": [
+   {
+    "name": "Keio University",
+    "ror": "https://ror.org/02kn6nx58"
+   },
+   {
+    "name": "University of Leicester",
+    "ror": "https://ror.org/04h699437"
+   },
+   {
+    "name": "Loyola University Chicago",
+    "ror": "https://ror.org/04b6x2g63"
+   }
+  ]
+ },
+ "mambrino": {
+  "institution": "Stefano Bazzaco et al., University of Verona (PRIN 2017 'Mapping Chivalry'; 'Inclusive Humanities' Dept. of Foreign Languages, University of Verona)",
+  "organisations": [
+   {
+    "name": "University of Verona",
+    "ror": "https://ror.org/039bp8j42"
+   }
+  ]
+ },
+ "map-of-early-modern-london": {
+  "institution": "University of Victoria",
+  "organisations": [
+   {
+    "name": "University of Victoria",
+    "ror": "https://ror.org/04s5mat29"
+   }
+  ]
+ },
+ "marprelate-press": {
+  "institution": "University of Massachusetts Amherst (Joseph L. Black)",
+  "organisations": [
+   {
+    "name": "University of Massachusetts Amherst",
+    "ror": "https://ror.org/0072zz521"
+   }
+  ]
+ },
+ "mary-wroth-poetry": {
+  "institution": "La Trobe University (English program), funded by an Australian Research Council Discovery Grant; edited by Paul Salzman",
+  "organisations": [
+   {
+    "name": "La Trobe University",
+    "ror": "https://ror.org/01rxfrp27"
+   }
+  ]
+ },
+ "material-cultures-womens-writing": {
+  "institution": "Early Modern Women Research Network, University of Newcastle (Australia), Centre for 21st Century Humanities; ARC Discovery Project DP120101036 (2012-15)",
+  "organisations": [
+   {
+    "name": "University of Newcastle Australia",
+    "ror": "https://ror.org/00eae9z71"
+   }
+  ]
+ },
+ "maurolico-opera-mathematica": {
+  "institution": "Dipartimento di Matematica, Università di Pisa (Maurolico research group)",
+  "organisations": [
+   {
+    "name": "University of Pisa",
+    "ror": "https://ror.org/03ad39j10"
+   }
+  ]
+ },
+ "mazarinades": {
+  "institution": "Projet ANTONOMAZ, Sorbonne Université (Karine Abiven)",
+  "organisations": [
+   {
+    "name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52"
+   }
+  ]
+ },
+ "mek": {
+  "institution": "National Széchényi Library (OSZK), Budapest",
+  "organisations": [
+   {
+    "name": "National Széchényi Library",
+    "ror": "https://ror.org/02ye9h922"
+   }
+  ]
+ },
+ "memis-slovenia": {
+  "institution": "ZRC SAZU, Inštitut za kulturno zgodovino (Gregor Pobežin); hosted by CLARIN.SI",
+  "organisations": [
+   {
+    "name": "Institute of Cultural History",
+    "ror": "https://ror.org/03zexf287"
+   },
+   {
+    "name": "Common Language Resources and Technology Infrastructure, Slovenia",
+    "ror": "https://ror.org/02z92c890"
+   }
+  ]
+ },
+ "mer-des-histoires-1488": {
+  "institution": "École nationale des chartes – PSL (supported by the LabEx Hastec)",
+  "organisations": [
+   {
+    "name": "École Nationale des Chartes",
+    "ror": "https://ror.org/013xvg556"
+   }
+  ]
+ },
+ "mercuregalant": {
+  "institution": "LabEx OBVIL (Sorbonne) & IReMus (CNRS, dir. Anne Piéjus, Nathalie Berton-Blivet), with Huma-Num",
+  "organisations": [
+   {
+    "name": "Huma-Num",
+    "ror": "https://ror.org/04ces3204"
+   }
+  ]
+ },
+ "mercurius-baumbank": {
+  "institution": "Ulrike Demske, Professur Geschichte und Variation der deutschen Sprache, Universität Potsdam; hosted in the LAUDATIO repository (Humboldt-Universität zu Berlin)",
+  "organisations": [
+   {
+    "name": "University of Potsdam",
+    "ror": "https://ror.org/03bnmw459"
+   },
+   {
+    "name": "Humboldt-Universität zu Berlin",
+    "ror": "https://ror.org/01hcx6992"
+   }
+  ]
+ },
+ "milton-reading-room": {
+  "institution": "Dartmouth College (Thomas H. Luxon, general editor)",
+  "organisations": [
+   {
+    "name": "Dartmouth College",
+    "ror": "https://ror.org/049s0rh22"
+   }
+  ]
+ },
+ "mini-lazarillo": {
+  "institution": "Department of Latin American and Iberian Cultures, Columbia University (Susanna Allés Torrent and students)",
+  "organisations": [
+   {
+    "name": "Columbia University",
+    "ror": "https://ror.org/00hj8s172"
+   }
+  ]
+ },
+ "mitteldeutsche-selbstzeugnisse": {
+  "institution": "Thüringer Universitäts- und Landesbibliothek Jena, with Hans Medick and Norbert Winnige (Göttingen)",
+  "organisations": [
+   {
+    "name": "Thüringer Universitäts- und Landesbibliothek",
+    "ror": "https://ror.org/0493yt138"
+   }
+  ]
+ },
+ "montaigne-project": {
+  "institution": "The ARTFL Project, University of Chicago (online edition by Philippe Desan)",
+  "organisations": [
+   {
+    "name": "University of Chicago",
+    "ror": "https://ror.org/024mw5h28"
+   }
+  ]
+ },
+ "mpese": {
+  "institution": "University of Birmingham and University of Bristol, with the British Library (AHRC-funded)",
+  "organisations": [
+   {
+    "name": "University of Bristol",
+    "ror": "https://ror.org/0524sp257"
+   },
+   {
+    "name": "British Library",
+    "ror": "https://ror.org/05dhe8b71"
+   }
+  ]
+ },
+ "muysccubun-muisca": {
+  "institution": "Muysc cubun research group, founded and maintained by Diego F. Gómez, with Muisca communities (Suba, Chía), Colombia",
+  "organisations": []
+ },
+ "nachlassinventar-ferdinand-ii-1596": {
+  "institution": "Kunsthistorisches Museum Wien (repository)",
+  "organisations": [
+   {
+    "name": "KHM-Museumsverband",
+    "ror": "https://ror.org/03h82yz49"
+   }
+  ]
+ },
+ "narragonien-digital": {
+  "institution": "Universität Würzburg (Brigitte Burrichter, Joachim Hamm; project 2014-2021)",
+  "organisations": []
+ },
+ "newton-project": {
+  "institution": "University of Oxford",
+  "organisations": [
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "noscemus": {
+  "institution": "Universität Innsbruck",
+  "organisations": [
+   {
+    "name": "Universität Innsbruck",
+    "ror": "https://ror.org/054pv6659"
+   }
+  ]
+ },
+ "obvil-french": {
+  "institution": "LabEx OBVIL, Sorbonne Université",
+  "organisations": [
+   {
+    "name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52"
+   }
+  ]
+ },
+ "obvil-hainetheatre": {
+  "institution": "LabEx OBVIL (Sorbonne Université)",
+  "organisations": [
+   {
+    "name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52"
+   }
+  ]
+ },
+ "occitan-1000ans": {
+  "institution": "Université Paul-Valéry Montpellier 3 (Université Ouverte des Humanités; SUN / DSIN)",
+  "organisations": []
+ },
+ "occitan-wikisource": {
+  "institution": "Occitan Wikisource community (Wikimedia)",
+  "organisations": [
+   {
+    "name": "Wikimedia Foundation",
+    "ror": "https://ror.org/032q98j12"
+   }
+  ]
+ },
+ "ode-corderegraspanish": {
+  "institution": "Universidad de Granada (Miguel Calderón Campos & M.ª Teresa García-Godoy)",
+  "organisations": [
+   {
+    "name": "Universidad de Granada",
+    "ror": "https://ror.org/04njjy449"
+   }
+  ]
+ },
+ "old-bailey-online": {
+  "institution": "Digital Humanities Institute, University of Sheffield (with the Universities of Hertfordshire and Sheffield and the Open University)",
+  "organisations": [
+   {
+    "name": "University of Sheffield",
+    "ror": "https://ror.org/05krs5044"
+   },
+   {
+    "name": "The Open University",
+    "ror": "https://ror.org/05mzfcs16"
+   }
+  ]
+ },
+ "old-hungarian-corpus": {
+  "institution": "Research Institute for Linguistics, Hungarian Academy of Sciences (MGTSZ)",
+  "organisations": [
+   {
+    "name": "Hungarian Academy of Sciences",
+    "ror": "https://ror.org/02ks8qq67"
+   }
+  ]
+ },
+ "open-source-shakespeare": {
+  "institution": "George Mason University",
+  "organisations": [
+   {
+    "name": "George Mason University",
+    "ror": "https://ror.org/02jqj7156"
+   }
+  ]
+ },
+ "openedges": {
+  "institution": "University of Gothenburg (Språkbanken)",
+  "organisations": [
+   {
+    "name": "University of Gothenburg",
+    "ror": "https://ror.org/01tm6cn81"
+   },
+   {
+    "name": "Språkbanken",
+    "ror": "https://ror.org/05qhvy459"
+   }
+  ]
+ },
+ "openiti": {
+  "institution": "Open Islamicate Texts Initiative",
+  "organisations": []
+ },
+ "osta": {
+  "institution": "Hispanic Seminary of Medieval Studies (HSMS); Francisco Gago Jover (College of the Holy Cross) & F. Javier Pueyo Mena",
+  "organisations": [
+   {
+    "name": "College of the Holy Cross",
+    "ror": "https://ror.org/05dwp6855"
+   }
+  ]
+ },
+ "otomi-mission": {
+  "institution": "Éditions SUP-INFOR (Marc Thouvenot); paleographies by David Charles Wright Carr",
+  "organisations": []
+ },
+ "paesi-novamente-retrovati-hab": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (edited by Norbert Ankenbauer; Editiones Electronicae Guelferbytanae 10)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "passiusalmar-icelandic": {
+  "institution": "RÚV (Ríkisútvarpið); Stofnun Árna Magnússonar á Íslandi; Landsbókasafn Íslands – Háskólabókasafn",
+  "organisations": []
+ },
+ "patin-correspondance-complete": {
+  "institution": "Bibliothèque interuniversitaire de santé / Université Paris Cité (Numérabilis); edited by Loïc Capron",
+  "organisations": [
+   {
+    "name": "Université Paris Cité",
+    "ror": "https://ror.org/05f82e368"
+   },
+   {
+    "name": "Bibliothèque Interuniversitaire de Santé",
+    "ror": "https://ror.org/02bmcpa10"
+   }
+  ]
+ },
+ "pensees-de-pascal-edition": {
+  "institution": "Gilles Proust and Dominique Descotes (hosted at Clermont Université, with BnF images)",
+  "organisations": []
+ },
+ "perseus-digital-library": {
+  "institution": "Tufts University",
+  "organisations": [
+   {
+    "name": "Tufts University",
+    "ror": "https://ror.org/05wvpxv85"
+   }
+  ]
+ },
+ "philipp-hainhofer-reiseberichte-sammlungsbeschreibungen-1594-1636-annotated-digital-edition": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (DFG long-term project; research data archived at arthistoricum.net@heiDATA, Universität Heidelberg)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "philological-museum-library-of-humanistic-texts": {
+  "institution": "The Shakespeare Institute, University of Birmingham (editor Dana F. Sutton, University of California, Irvine)",
+  "organisations": [
+   {
+    "name": "University of Birmingham",
+    "ror": "https://ror.org/03angcq70"
+   },
+   {
+    "name": "University of California, Irvine",
+    "ror": "https://ror.org/04gyf1771"
+   }
+  ]
+ },
+ "phrygius-early-latin-poetry": {
+  "institution": "Peter Sjökvist; Uppsala University (Studia Latina Upsaliensia 31, 2007)",
+  "organisations": [
+   {
+    "name": "Uppsala University",
+    "ror": "https://ror.org/048a87296"
+   }
+  ]
+ },
+ "plymouth-colony-archive": {
+  "institution": "Plymouth Colony Archive Project (Patricia Scott Deetz, James Deetz and Christopher Fennell), begun at the University of Virginia, now hosted at the University of Illinois",
+  "organisations": [
+   {
+    "name": "University of Illinois Urbana-Champaign",
+    "ror": "https://ror.org/047426m28"
+   },
+   {
+    "name": "University of Virginia",
+    "ror": "https://ror.org/0153tk833"
+   }
+  ]
+ },
+ "poeti-d-italia-in-lingua-latina": {
+  "institution": "Università Ca' Foscari Venezia, Università di Padova, Università di Trieste, Università di Verona (MQDQ project; PRIN 1999 and 2001)",
+  "organisations": [
+   {
+    "name": "University of Padua",
+    "ror": "https://ror.org/00240q980"
+   },
+   {
+    "name": "Ca' Foscari University of Venice",
+    "ror": "https://ror.org/04yzxz566"
+   }
+  ]
+ },
+ "polemicagongorina-obvil": {
+  "institution": "La Polémica Gongorina project (Mercedes Blanco et al.), LabEx OBVIL, Sorbonne Université; TEI encoding under gongoradigital",
+  "organisations": [
+   {
+    "name": "Sorbonne Université",
+    "ror": "https://ror.org/02en5vm52"
+   }
+  ]
+ },
+ "porzio-congiurabaroni": {
+  "institution": "Cristiano Amendola (KU Leuven), within PRIN 2022 \"HISTORIALE MARE\" (PI Fulvio Delle Donne, Università di Napoli Federico II)",
+  "organisations": [
+   {
+    "name": "KU Leuven",
+    "ror": "https://ror.org/05f950310"
+   }
+  ]
+ },
+ "postscriptum": {
+  "institution": "Centro de Linguística da Universidade de Lisboa (CLUL)",
+  "organisations": [
+   {
+    "name": "University of Lisbon",
+    "ror": "https://ror.org/01c27hj86"
+   }
+  ]
+ },
+ "power-of-petitioning": {
+  "institution": "Birkbeck, University of London, and University College London (AHRC grant AH/S001654/1); transcriptions published on British History Online (University of London)",
+  "organisations": [
+   {
+    "name": "University College London",
+    "ror": "https://ror.org/02jx3x895"
+   }
+  ]
+ },
+ "ppchy-yiddish": {
+  "institution": "Beatrice Santorini (Penn Parsed Corpora of Historical Yiddish)",
+  "organisations": []
+ },
+ "progetto-pico": {
+  "institution": "Brown University (Department of Italian Studies) and University of Bologna",
+  "organisations": [
+   {
+    "name": "University of Bologna",
+    "ror": "https://ror.org/01111rn36"
+   }
+  ]
+ },
+ "project-gutenberg": {
+  "institution": "Project Gutenberg Literary Archive Foundation",
+  "organisations": []
+ },
+ "projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576": {
+  "institution": "Université Sorbonne Paris Nord (PLÉIADE) with University of Sheffield, Institut de France and Archives du château de Chantilly",
+  "organisations": [
+   {
+    "name": "Université Sorbonne Paris Nord",
+    "ror": "https://ror.org/0199hds37"
+   },
+   {
+    "name": "University of Sheffield",
+    "ror": "https://ror.org/05krs5044"
+   },
+   {
+    "name": "Institut de France",
+    "ror": "https://ror.org/02cjet079"
+   }
+  ]
+ },
+ "protokoll-religionskolloquium-vilnius-1585": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (Editiones Electronicae Guelferbytanae 2; transcribed by Jolanta Gelumbeckaite)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "pulter-project": {
+  "institution": "Northwestern University (Media and Design Studio) and Brock University, with the Brotherton Library, University of Leeds",
+  "organisations": [
+   {
+    "name": "University of Leeds",
+    "ror": "https://ror.org/024mrxd33"
+   },
+   {
+    "name": "Brock University",
+    "ror": "https://ror.org/056am2717"
+   }
+  ]
+ },
+ "qhod": {
+  "institution": "QhoD project (PI Arno Strohmeyer), Institute for Habsburg and Balkan Studies (IHB), Austrian Academy of Sciences (OEAW); technical editor Stephan Kurz; TEI publishing via ACDH-CH/ZIM Graz (GAMS)",
+  "organisations": [
+   {
+    "name": "Austrian Academy of Sciences",
+    "ror": "https://ror.org/03anc3s24"
+   },
+   {
+    "name": "Institute for Habsburg and Balkan Studies",
+    "ror": "https://ror.org/02x2v5f35"
+   }
+  ]
+ },
+ "queens-men-editions": {
+  "institution": "Queen's Men Editions (general editors Helen Ostovich and Peter Cockett; text editor Andrew Griffin, from 2026 Janelle Jenstad), published by the University of Victoria's LEMDO platform",
+  "organisations": [
+   {
+    "name": "University of Victoria",
+    "ror": "https://ror.org/04s5mat29"
+   }
+  ]
+ },
+ "records-parliaments-scotland": {
+  "institution": "Scottish Parliament Project, School of History, University of St Andrews",
+  "organisations": [
+   {
+    "name": "University of St Andrews",
+    "ror": "https://ror.org/02wn5qz54"
+   },
+   {
+    "name": "Scottish Parliament",
+    "ror": "https://ror.org/05fhfab69"
+   }
+  ]
+ },
+ "reed-english": {
+  "institution": "Records of Early English Drama (REED), University of Toronto",
+  "organisations": [
+   {
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087"
+   }
+  ]
+ },
+ "ref-enhg": {
+  "institution": "Ruhr-Universität Bochum; Martin-Luther-Universität Halle-Wittenberg; Universität Potsdam",
+  "organisations": [
+   {
+    "name": "University of Potsdam",
+    "ror": "https://ror.org/03bnmw459"
+   },
+   {
+    "name": "Ruhr University Bochum",
+    "ror": "https://ror.org/04tsk2644"
+   },
+   {
+    "name": "Martin Luther University Halle-Wittenberg",
+    "ror": "https://ror.org/05gqaka33"
+   }
+  ]
+ },
+ "regensburger-wappen-portraetbuecher": {
+  "institution": "Zentrum für Informationsmodellierung, Universität Graz, with the Stadtarchiv Regensburg (EuroMACHS class of 2012; transcription by Carina Kargl)",
+  "organisations": []
+ },
+ "regi-magyar-exemplumadatbazis": {
+  "institution": "ELTE BTK Magyar Irodalomtörténeti Intézet, Régi Magyar Irodalom Tanszék (edited by Bartók Zsófia Ágnes; OTKA PD 137996)",
+  "organisations": []
+ },
+ "rejestr-kontrybucji-poznan-1561": {
+  "institution": "Lublin Historical Database (LHDB), Catholic University of Lublin; Bogumił Szady, tagging by Łukasz Poznański",
+  "organisations": [
+   {
+    "name": "John Paul II Catholic University of Lublin",
+    "ror": "https://ror.org/04qyefj88"
+   }
+  ]
+ },
+ "relationen-vom-russischen-hof": {
+  "institution": "Deutsches Historisches Institut Moskau (editors Lorenz Erren and Franziska Schedewie)",
+  "organisations": []
+ },
+ "religionsfrieden-quellenedition": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel and Universitäts- und Landesbibliothek Darmstadt (edited by Irene Dingel)",
+  "organisations": [
+   {
+    "name": "Universitäts- und Landesbibliothek Darmstadt",
+    "ror": "https://ror.org/041ypg504"
+   }
+  ]
+ },
+ "renascence-editions": {
+  "institution": "Risa Stephanie Bear, University of Oregon (hosted by Luminarium)",
+  "organisations": [
+   {
+    "name": "University of Oregon",
+    "ror": "https://ror.org/0293rh119"
+   }
+  ]
+ },
+ "renlowgerman": {
+  "institution": "Universität Hamburg (DFG project; Prof. Ingrid Schröder / Prof. Robert Langhanke)",
+  "organisations": [
+   {
+    "name": "Universität Hamburg",
+    "ror": "https://ror.org/00g30e956"
+   }
+  ]
+ },
+ "renumar": {
+  "institution": "Centre d'études supérieures de la Renaissance (CESR), Université de Tours, with the MSH Val de Loire (XTF) and the IRHT (TELMA)",
+  "organisations": [
+   {
+    "name": "Université de Tours",
+    "ror": "https://ror.org/02wwzvj46"
+   },
+   {
+    "name": "Centre d'Etudes Supérieures de la Renaissance",
+    "ror": "https://ror.org/03cv31q28"
+   },
+   {
+    "name": "Maison des Sciences sociales et des Humanités Val de Loire",
+    "ror": "https://ror.org/03v4gsj38"
+   }
+  ]
+ },
+ "representative-poetry-online": {
+  "institution": "Department of English and Library, University of Toronto (Ian Lancashire, editor)",
+  "organisations": [
+   {
+    "name": "University of Toronto",
+    "ror": "https://ror.org/03dbr7087"
+   }
+  ]
+ },
+ "rhythmiccorpus-sga": {
+  "institution": "Universitat Autònoma de Barcelona (Álvaro Cuéllar)",
+  "organisations": [
+   {
+    "name": "Universitat Autònoma de Barcelona",
+    "ror": "https://ror.org/052g8jq94"
+   }
+  ]
+ },
+ "rialc-catalan": {
+  "institution": "Università degli Studi di Napoli Federico II (dir. Costanzo Di Girolamo, with Lola Badia)",
+  "organisations": [
+   {
+    "name": "University of Naples Federico II",
+    "ror": "https://ror.org/05290cv24"
+   }
+  ]
+ },
+ "richard-brome-online": {
+  "institution": "Royal Holloway, University of London and Digital Humanities Institute, Sheffield (general editor Richard Cave)",
+  "organisations": [
+   {
+    "name": "Royal Holloway University of London",
+    "ror": "https://ror.org/04g2vpn86"
+   },
+   {
+    "name": "University of Sheffield",
+    "ror": "https://ror.org/05krs5044"
+   }
+  ]
+ },
+ "rimay-janos-ifjukori-versgyujtemenye": {
+  "institution": "ELTE BTK Magyar Irodalomtörténeti Intézet, Reneszánszkutatások Posztgraduális Központja (CHER) and BÖIP Tartalomipari Laboratórium; edited by Tóth Tünde",
+  "organisations": []
+ },
+ "rin-conde": {
+  "institution": "CRISCO EA4255 / MRSH, Université de Caen Normandie (Pierre Larrivée, Mathieu Goux; with Université de Rouen), funded by the Région Normandie RIN programme",
+  "organisations": [
+   {
+    "name": "Université de Caen Normandie",
+    "ror": "https://ror.org/051kpcy16"
+   },
+   {
+    "name": "Université de Rouen Normandie",
+    "ror": "https://ror.org/03nhjew95"
+   }
+  ]
+ },
+ "roboredo-kikongo-sermon": {
+  "institution": "John Thornton, Boston University (African Texts)",
+  "organisations": [
+   {
+    "name": "Boston University",
+    "ror": "https://ror.org/05qwgg493"
+   }
+  ]
+ },
+ "ropsalt-romanian": {
+  "institution": "roPSALT project, Alexandru Ioan Cuza University of Iasi (Ana-Maria Ginsac, project lead; files published by Alex Moruz); funded by UEFISCDI",
+  "organisations": [
+   {
+    "name": "Alexandru Ioan Cuza University",
+    "ror": "https://ror.org/022kvet57"
+   }
+  ]
+ },
+ "rostocker-urgichten": {
+  "institution": "Martin-Luther-Universität Halle-Wittenberg (Katrin Moeller and Andreas Müller); source: Stadtarchiv Rostock",
+  "organisations": [
+   {
+    "name": "Martin Luther University Halle-Wittenberg",
+    "ror": "https://ror.org/05gqaka33"
+   }
+  ]
+ },
+ "royal-society-transactions": {
+  "institution": "Saarland University (SFB 1102, Project B1 'Information Density and Scientific Literacy in English'; Fischer, Knappen, Menzel, Teich)",
+  "organisations": [
+   {
+    "name": "Saarland University",
+    "ror": "https://ror.org/01jdpyv68"
+   }
+  ]
+ },
+ "rubens-online": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (Editiones Electronicae Guelferbytanae 6); edited by Nils Büttner and Ulrich Heinen, prepared by Agnes Heine",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "rup-folger": {
+  "institution": "Jessica Edmondes (Folger Shakespeare Library fellowship)",
+  "organisations": [
+   {
+    "name": "Folger Shakespeare Library",
+    "ror": "https://ror.org/0242qw425"
+   }
+  ]
+ },
+ "russian-national-corpus": {
+  "institution": "Vinogradov Institute of the Russian Language, RAS (Russian National Corpus), with HSE University and Lomonosov Moscow State University",
+  "organisations": [
+   {
+    "name": "Lomonosov Moscow State University",
+    "ror": "https://ror.org/010pmpe69"
+   }
+  ]
+ },
+ "russian-ulozhenie1649": {
+  "institution": "Russian Wikisource community",
+  "organisations": []
+ },
+ "salamanca": {
+  "institution": "Academy of Sciences and Literature | Mainz; Max Planck Institute for Legal History and Legal Theory (Frankfurt); Goethe University Frankfurt",
+  "organisations": [
+   {
+    "name": "Goethe University Frankfurt",
+    "ror": "https://ror.org/04cvxnb49"
+   },
+   {
+    "name": "Academy of Sciences and Literature",
+    "ror": "https://ror.org/01kdxra28"
+   },
+   {
+    "name": "Max Planck Institute for Legal History and Legal Theory",
+    "ror": "https://ror.org/00jpzvz45"
+   }
+  ]
+ },
+ "sandrart-teutsche-academie": {
+  "institution": "Sandrart.net project (Thomas Kirchner, Alessandro Nova, Carsten Blüm, Anna Schreurs and Thorsten Wübbena), Frankfurt, Florence and Heidelberg",
+  "organisations": []
+ },
+ "scudery-artamene-grand-cyrus": {
+  "institution": "Université de Fribourg (Claude Bourqui, Alexandre Gefen and Barbara Selmeci; original site 2002-2019, Université de Neuchâtel)",
+  "organisations": [
+   {
+    "name": "University of Fribourg",
+    "ror": "https://ror.org/022fs9h90"
+   },
+   {
+    "name": "University of Neuchâtel",
+    "ror": "https://ror.org/00vasag41"
+   }
+  ]
+ },
+ "selbstzeugnisse-hab": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "senie-latvian": {
+  "institution": "AiLab IMCS UL (Artificial Intelligence Laboratory, Institute of Mathematics and Computer Science, University of Latvia) and Latvian Language Institute, University of Latvia",
+  "organisations": [
+   {
+    "name": "University of Latvia",
+    "ror": "https://ror.org/05g3mes96"
+   }
+  ]
+ },
+ "sermo": {
+  "institution": "Universite de Neuchatel (Carine Skupien Dekens; SNSF grant 105212_160030)",
+  "organisations": [
+   {
+    "name": "University of Neuchâtel",
+    "ror": "https://ror.org/00vasag41"
+   }
+  ]
+ },
+ "serranus-dictionarium-latinogermanicum": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel (Editiones Electronicae Guelferbytanae 16); transcribed by Jonathan West",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "shakespeare-mit": {
+  "institution": "Jeremy Hylton; operated by The Tech (MIT), hosted by MIT IS&T",
+  "organisations": []
+ },
+ "shakespeare-quartos-archive": {
+  "institution": "Bodleian Library, Folger Shakespeare Library and Maryland Institute for Technology in the Humanities, with partner libraries",
+  "organisations": [
+   {
+    "name": "Folger Shakespeare Library",
+    "ror": "https://ror.org/0242qw425"
+   }
+  ]
+ },
+ "smi-italianmusic": {
+  "institution": "Center for the History of Music Theory and Literature (CHMTL), Indiana University Bloomington",
+  "organisations": [
+   {
+    "name": "Indiana University Bloomington",
+    "ror": "https://ror.org/02k40bc56"
+   }
+  ]
+ },
+ "sonetossiglodeoro": {
+  "institution": "Universidad de Alicante (Borja Navarro-Colorado; ADSO project, Fundacion BBVA)",
+  "organisations": [
+   {
+    "name": "University of Alicante",
+    "ror": "https://ror.org/05t8bcz72"
+   }
+  ]
+ },
+ "sozinianische-briefwechsel": {
+  "institution": "Technische Hochschule Mittelhessen (THM); DFG project 324518514",
+  "organisations": [
+   {
+    "name": "Technische Hochschule Mittelhessen",
+    "ror": "https://ror.org/02qdc9985"
+   }
+  ]
+ },
+ "spxvi-polish16c": {
+  "institution": "Instytut Badań Literackich PAN, Pracownia Słownika Polszczyzny XVI wieku",
+  "organisations": []
+ },
+ "ssrq-swisslaw": {
+  "institution": "Law Sources Foundation of the Swiss Jurists' Society (SSRQ), editorial office at the Universität Zürich (Historisches Seminar)",
+  "organisations": [
+   {
+    "name": "University of Zurich",
+    "ror": "https://ror.org/02crff812"
+   }
+  ]
+ },
+ "st-galler-missiven": {
+  "institution": "Stadtarchiv und Vadianische Sammlung der Ortsbürgergemeinde St. Gallen",
+  "organisations": []
+ },
+ "stationers-register-online": {
+  "institution": "Giles Bergel (Oxford), Ian Gadd (Bath Spa) with James Cummings and Pip Willcox; supported by CREATe, University of Glasgow",
+  "organisations": [
+   {
+    "name": "University of Glasgow",
+    "ror": "https://ror.org/00vtgdb53"
+   }
+  ]
+ },
+ "statutes-realm": {
+  "institution": "Institute of Historical Research (British History Online)",
+  "organisations": [
+   {
+    "name": "Institute of Historical Research",
+    "ror": "https://ror.org/04e8nyq62"
+   }
+  ]
+ },
+ "statuto-di-paganico": {
+  "institution": "Archivio di Stato di Grosseto and Pro Loco di Paganico (edited by Silvia Cappelli and Franca Doccini; introduction by Mario Ascheri)",
+  "organisations": []
+ },
+ "svea-pommern": {
+  "institution": "Universität Greifswald (Geographisches Institut) with the Landesarchiv Greifswald and Universität Rostock (Stefan Kroll)",
+  "organisations": [
+   {
+    "name": "University of Rostock",
+    "ror": "https://ror.org/03zdwsf69"
+   },
+   {
+    "name": "Universität Greifswald",
+    "ror": "https://ror.org/00r1edq15"
+   }
+  ]
+ },
+ "tagebuecher-christian-ii-anhalt": {
+  "institution": "Herzog August Bibliothek Wolfenbüttel, Sachsen-Anhalt project (transcription by Andreas Herz and others)",
+  "organisations": [
+   {
+    "name": "Herzog August Library",
+    "ror": "https://ror.org/02y5mkh60"
+   }
+  ]
+ },
+ "tasso-in-music": {
+  "institution": "University of Massachusetts Amherst; Center for Computer Assisted Research in the Humanities, Stanford University",
+  "organisations": [
+   {
+    "name": "Stanford University",
+    "ror": "https://ror.org/00f54p054"
+   },
+   {
+    "name": "University of Massachusetts Amherst",
+    "ror": "https://ror.org/0072zz521"
+   }
+  ]
+ },
+ "tbso-gh": {
+  "institution": "David Merino Recalde (personal research project)",
+  "organisations": []
+ },
+ "teatro-clasico-espanol-bvmc": {
+  "institution": "Biblioteca Virtual Miguel de Cervantes (Universidad de Alicante)",
+  "organisations": [
+   {
+    "name": "University of Alicante",
+    "ror": "https://ror.org/05t8bcz72"
+   }
+  ]
+ },
+ "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university": {
+  "institution": "APEX, De Montfort University (Gabriel Egan); texts supplied by Hugh Craig",
+  "organisations": [
+   {
+    "name": "De Montfort University",
+    "ror": "https://ror.org/0312pnr83"
+   }
+  ]
+ },
+ "testaments-of-culhuacan": {
+  "institution": "Sarah L. Cline and Miguel León-Portilla; UCLA Latin American Center Publications (Nahuatl Studies Series 1, 1984); PDF hosted by the UCSB Department of History",
+  "organisations": []
+ },
+ "textgrid-repository": {
+  "institution": "TextGrid Consortium (German universities and research institutions)",
+  "organisations": []
+ },
+ "the-holinshed-project-parallel-old-spelling-digital-edition-of-the-1577-and-1587-chronicles": {
+  "institution": "University of Oxford (Centre for Editing Lives and Letters / Faculty of English)",
+  "organisations": [
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "thomason-newsbooks": {
+  "institution": "Digital Humanities Institute, University of Sheffield",
+  "organisations": [
+   {
+    "name": "University of Sheffield",
+    "ror": "https://ror.org/05krs5044"
+   }
+  ]
+ },
+ "ticha-zapotec": {
+  "institution": "Haverford College (Brook Danielle Lillehaugen, project lead), with the University of Florida and UNAM; Zapotec Advisory Board",
+  "organisations": [
+   {
+    "name": "University of Florida",
+    "ror": "https://ror.org/02y3ad647"
+   },
+   {
+    "name": "Haverford College",
+    "ror": "https://ror.org/04fnrxr62"
+   }
+  ]
+ },
+ "tinctoris-theoretical-works": {
+  "institution": "Early Music Theory (website founded by Ronald Woodley, 2013); funded by the AHRC",
+  "organisations": []
+ },
+ "titus": {
+  "institution": "Goethe-Universität Frankfurt",
+  "organisations": []
+ },
+ "tmi-smi-italian": {
+  "institution": "Department of Information and Computing Sciences, Utrecht University (TMI); Center for the History of Music Theory and Literature, Indiana University (SMI)",
+  "organisations": [
+   {
+    "name": "Indiana University",
+    "ror": "https://ror.org/01kg8sb98"
+   },
+   {
+    "name": "Utrecht University",
+    "ror": "https://ror.org/04pp8hn57"
+   }
+  ]
+ },
+ "tmk": {
+  "institution": "Research Institute for Linguistics, Budapest (Novák, Gugán, Varga, Dömötör)",
+  "organisations": []
+ },
+ "tml": {
+  "institution": "Center for the History of Music Theory and Literature, Indiana University (original TML); adapted as TMLr by Caleb Mutch",
+  "organisations": [
+   {
+    "name": "Indiana University",
+    "ror": "https://ror.org/01kg8sb98"
+   }
+  ]
+ },
+ "translatoscope-neolat": {
+  "institution": "UMR Litt&Arts, Universite Grenoble Alpes (Malika Bastin-Hammou; ELAN project)",
+  "organisations": [
+   {
+    "name": "Université Grenoble Alpes",
+    "ror": "https://ror.org/02rx3b187"
+   },
+   {
+    "name": "Laboratoire Arts et pratiques du texte, de l’image, de l’écran et de la scène",
+    "ror": "https://ror.org/055q9jt53"
+   }
+  ]
+ },
+ "travel-journal-martin-lister": {
+  "institution": "Faculty of History, University of Oxford (Anna Marie Roos; British Academy Small Grant SG101650)",
+  "organisations": [
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "tychobrahe-portuguese": {
+  "institution": "Instituto de Estudos da Linguagem (IEL), Universidade Estadual de Campinas (UNICAMP), with IME-USP",
+  "organisations": [
+   {
+    "name": "Universidade Estadual de Campinas (UNICAMP)",
+    "ror": "https://ror.org/04wffgt70"
+   }
+  ]
+ },
+ "ula-corpus-documentos-coloniales-merida": {
+  "institution": "Grupo de Lingüística Hispánica, Universidad de Los Andes, Mérida (Enrique Obediente Sosa, ed.)",
+  "organisations": []
+ },
+ "unav-documentos-privados-antiguos": {
+  "institution": "Facultad de Filosofía y Letras, Universidad de Navarra (Cristina Tabernero Sala, Concepción Martínez Pasamar et al.); CHARTA network member",
+  "organisations": [
+   {
+    "name": "Universidad de Navarra",
+    "ror": "https://ror.org/02rxc7m23"
+   }
+  ]
+ },
+ "urfehdebuecher-basel-x": {
+  "institution": "Universität Basel (Susanna Burghartz, Sonia Calvi) and Zentrum für Informationsmodellierung, Universität Graz (Georg Vogeler)",
+  "organisations": [
+   {
+    "name": "University of Basel",
+    "ror": "https://ror.org/02s6k3f65"
+   }
+  ]
+ },
+ "vakk-estonian": {
+  "institution": "University of Tartu (research group on Old Literary Estonian, Chair of Estonian)",
+  "organisations": [
+   {
+    "name": "University of Tartu",
+    "ror": "https://ror.org/03z77qz90"
+   }
+  ]
+ },
+ "vallerius-music-theory": {
+  "institution": "Peter Sjökvist; Uppsala University (Studia Latina Upsaliensia 33, 2012)",
+  "organisations": [
+   {
+    "name": "Uppsala University",
+    "ror": "https://ror.org/048a87296"
+   }
+  ]
+ },
+ "van-der-goes-ystroom": {
+  "institution": "Huygens ING (KNAW), edited by Jan Bloemendal with Boukje Thijs and student contributors",
+  "organisations": [
+   {
+    "name": "Huygens Institute for History and Culture of the Netherlands",
+    "ror": "https://ror.org/04x6kq749"
+   }
+  ]
+ },
+ "vasto-varchi-storia-fiorentina": {
+  "institution": "DH.ARC, Università di Bologna, with Concordia University (Montréal) and CarisBo",
+  "organisations": [
+   {
+    "name": "University of Bologna",
+    "ror": "https://ror.org/01111rn36"
+   }
+  ]
+ },
+ "venetian-inscriptions-cyprus": {
+  "institution": "Ca' Foscari University of Venice (Lorenzo Calvelli) and The Cyprus Institute (STARC)",
+  "organisations": []
+ },
+ "verse-miscellanies-online": {
+  "institution": "University of Reading and University of Oxford (hosted by the Bodleian Libraries)",
+  "organisations": [
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "vespasianoletters": {
+  "institution": "Digital Humanities Advanced Research Centre (/DH.arc), Università di Bologna (Francesca Tomasi)",
+  "organisations": [
+   {
+    "name": "University of Bologna",
+    "ror": "https://ror.org/01111rn36"
+   }
+  ]
+ },
+ "vietnamese-derhodes": {
+  "institution": "Vietnamese Wikisource community (proofread transcription of the Congregatio de Propaganda Fide editio princeps)",
+  "organisations": []
+ },
+ "virtual-jamestown": {
+  "institution": "Virginia Tech, the University of Virginia and the Virginia Center for Digital History (Crandall Shifflett, project director)",
+  "organisations": [
+   {
+    "name": "University of Virginia",
+    "ror": "https://ror.org/0153tk833"
+   },
+   {
+    "name": "Virginia Tech",
+    "ror": "https://ror.org/02smfhw86"
+   }
+  ]
+ },
+ "vks-oldliteraryfinnish": {
+  "institution": "Kotus (Institute for the Languages of Finland), via Kielipankki (Language Bank of Finland)",
+  "organisations": [
+   {
+    "name": "Institute for the Languages of Finland",
+    "ror": "https://ror.org/00gbs4x54"
+   }
+  ]
+ },
+ "vokabular": {
+  "institution": "Institute of the Czech Language, Czech Academy of Sciences, Department of Language Development",
+  "organisations": [
+   {
+    "name": "Czech Academy of Sciences",
+    "ror": "https://ror.org/053avzc18"
+   }
+  ]
+ },
+ "wandering-jews-chronicle": {
+  "institution": "Bodleian Libraries, University of Oxford (editor Giles Bergel; design InfoDev, Oxford IT Services)",
+  "organisations": [
+   {
+    "name": "University of Oxford",
+    "ror": "https://ror.org/052gg0110"
+   }
+  ]
+ },
+ "wathay-ferenc-osszes-muve": {
+  "institution": "Eötvös Loránd University (ELTE), Budapest; edited by Csilla Tóth and Tünde Tóth",
+  "organisations": [
+   {
+    "name": "Eötvös Loránd University",
+    "ror": "https://ror.org/01jsq2704"
+   }
+  ]
+ },
+ "weinsberg-gedenkbuecher": {
+  "institution": "Abteilung für Geschichte der Frühen Neuzeit und Rheinische Landesgeschichte, Universität Bonn, with the Historisches Archiv der Stadt Köln",
+  "organisations": [
+   {
+    "name": "Historical Archive of the City of Cologne",
+    "ror": "https://ror.org/04nsfpy51"
+   }
+  ]
+ },
+ "welshhcwl": {
+  "institution": "University of Cambridge, Linguistics Dept. (David Willis)",
+  "organisations": [
+   {
+    "name": "University of Cambridge",
+    "ror": "https://ror.org/013meh722"
+   }
+  ]
+ },
+ "who-were-the-nuns": {
+  "institution": "Queen Mary University of London",
+  "organisations": []
+ },
+ "win-lowgermanincunabula": {
+  "institution": "Georg-August-Universität Göttingen (Heike Sahm, Marco Coniglio, Chiara De Bastiani, Anabel Recker, Jan Christian Schaffert; PRO*Niedersachsen)",
+  "organisations": [
+   {
+    "name": "University of Göttingen",
+    "ror": "https://ror.org/01y9bpm73"
+   }
+  ]
+ },
+ "winthrop-papers-digital-edition": {
+  "institution": "Massachusetts Historical Society",
+  "organisations": [
+   {
+    "name": "Massachusetts Historical Society",
+    "ror": "https://ror.org/00y5f4k61"
+   }
+  ]
+ },
+ "wolfenbuettelpostil-lithuanian": {
+  "institution": "Goethe-Universitaet Frankfurt (Jolanta Gelumbeckaite) and Universitaet zu Koeln (Oyvind Eide); DFG 443985248; Wolfenbuettel ms. Cod. Guelf. 11.2 Aug. 2 at the HAB",
+  "organisations": [
+   {
+    "name": "University of Cologne",
+    "ror": "https://ror.org/00rcxh774"
+   }
+  ]
+ },
+ "wolnelektury": {
+  "institution": "Fundacja Wolne Lektury",
+  "organisations": []
+ },
+ "wsrb-mittelniederdeutsche-spruchsammlungen": {
+  "institution": "Universität Rostock (Franz-Josef Holznagel, Annika Bostelmann, Doreen Brandt, Hellmut Braun, Anne Gessing; DFG project 287283426)",
+  "organisations": [
+   {
+    "name": "University of Rostock",
+    "ror": "https://ror.org/03zdwsf69"
+   }
+  ]
+ },
+ "zlatyfond-slovak": {
+  "institution": "Petit Press (daily SME) with the Institute of Slovak Literature, Slovak Academy of Sciences",
+  "organisations": [
+   {
+    "name": "Slovak Academy of Sciences",
+    "ror": "https://ror.org/03h7qq074"
+   },
+   {
+    "name": "Institute of Slovak Literature of the Slovak Academy of Sciences",
+    "ror": "https://ror.org/02d2p5z18"
+   }
+  ]
+ },
+ "zrinyi-adriai-tengernek-syrenaja": {
+  "institution": "ELTE BTK Régi Magyar Irodalomtörténeti Tanszék (Gépeskönyv series); edited by Orlovszky Géza, Budapest 1998",
+  "organisations": []
+ },
+ "zwingli-briefe": {
+  "institution": "Institut für Schweizerische Reformationsgeschichte, Universität Zürich",
+  "organisations": [
+   {
+    "name": "University of Zurich",
+    "ror": "https://ror.org/02crff812"
+   }
+  ]
+ }
+}
