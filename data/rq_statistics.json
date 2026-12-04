@@ -1,7 +1,7 @@
 {
-  "snapshot": "v2026.12b",
+  "snapshot": "v2026.12c",
   "source": "https://github.com/Pantagrueliste/renascor/blob/main/docs/MAINTENANCE.md",
-  "database_sha256": "fc0d3eea686dde3d6d1027daed82d8a16f726b92ce8c4005e6411080bf96d065",
+  "database_sha256": "d184f9616715ddb3c2193ebd81db87fc2e0e084d400cbb7288912f79f2323089",
   "scope": [
     1450,
     1700
@@ -429,8 +429,8 @@
     "BibCerTxt": {
       "texts": 116,
       "words": 2259537,
-      "corpus_texts": 116,
-      "corpus_words": 2259537,
+      "corpus_texts": 113,
+      "corpus_words": 2204011,
       "languages": [
         "Spanish"
       ],
@@ -2486,8 +2486,8 @@
     "DraCorCalderon": {
       "texts": 182,
       "words": 2640246,
-      "corpus_texts": 156,
-      "corpus_words": 2204990,
+      "corpus_texts": 152,
+      "corpus_words": 2147155,
       "languages": [
         "Spanish"
       ],
@@ -3957,8 +3957,8 @@
     "Estilometria_SigloOro": {
       "texts": 371,
       "words": 7188629,
-      "corpus_texts": 308,
-      "corpus_words": 6172990,
+      "corpus_texts": 288,
+      "corpus_words": 5841202,
       "languages": [
         "Spanish"
       ],
@@ -8376,8 +8376,8 @@
     "Renascor_ahct-comedias": {
       "texts": 239,
       "words": 3584533,
-      "corpus_texts": 239,
-      "corpus_words": 3584533,
+      "corpus_texts": 226,
+      "corpus_words": 3367427,
       "languages": [
         "Spanish"
       ],
@@ -9288,8 +9288,8 @@
     "Renascor_calderon-digital": {
       "texts": 7,
       "words": 128949,
-      "corpus_texts": 7,
-      "corpus_words": 128949,
+      "corpus_texts": 6,
+      "corpus_words": 114242,
       "languages": [
         "Spanish"
       ],
@@ -16468,8 +16468,8 @@
     "SonetosSiglodeOro": {
       "texts": 5078,
       "words": 466011,
-      "corpus_texts": 5052,
-      "corpus_words": 463611,
+      "corpus_texts": 5036,
+      "corpus_words": 462139,
       "languages": [
         "Spanish"
       ],
@@ -17678,8 +17678,8 @@
     "WikisourceES_Renaissance": {
       "texts": 114,
       "words": 245836,
-      "corpus_texts": 80,
-      "corpus_words": 175896,
+      "corpus_texts": 79,
+      "corpus_words": 159521,
       "languages": [
         "Spanish"
       ],

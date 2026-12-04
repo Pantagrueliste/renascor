@@ -18,7 +18,7 @@
     "US",
     "GB-ENG"
   ],
-  "notes": "Site on Plymouth Colony (1620-1691), begun in 1998 by Patricia Scott Deetz, James Deetz and Christopher Fennell, now hosted at the University of Illinois. It transcribes wills and probate inventories in original spelling from the manuscript volumes, and laws and court records from the printed edition of 1861. The narratives (Mourt's Relation, Bradford's history) are given only in modern spelling. HTML only. Counts: 24 wills, 135 inventories and 9 pages of laws, patents and court records; essays and modernised narratives are left out. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Site on Plymouth Colony (1620-1691), begun in 1998 by Patricia Scott Deetz, James Deetz and Christopher Fennell, now hosted at the University of Illinois. It transcribes wills and probate inventories in original spelling from the manuscript volumes, and laws and court records from the printed edition of 1861. The narratives (Mourt's Relation, Bradford's history) are given only in modern spelling. HTML only. Counts: 24 wills, 135 inventories and 9 pages of laws, patents and court records; essays and modernised narratives are left out. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "license": "Copyright",
   "license_url": "http://www.histarch.illinois.edu/plymouth/index.html",
   "license_note": "Home page: '© 1998-2026 Copyright and All Rights Reserved by Patricia Scott Deetz, Christopher Fennell and J. Eric Deetz'; the index of wills and inventories: '© 2001 Copyright and All Rights Reserved. by Patricia Scott Deetz' (http://www.histarch.illinois.edu/plymouth/willsindex00.html). No reuse terms are given.",
@@ -29,7 +29,7 @@
   "words": 153274,
   "texts": 168,
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 150959,
     "texts": 166
   },

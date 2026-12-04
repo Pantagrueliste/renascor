@@ -27,11 +27,11 @@
   "texts": 1906,
   "period": "1451-1700",
   "status": "active",
-  "notes": "The Neo-Latin plays (NeoLatDraCor, 21 of the texts) are not on the production platform dracor.org; they are served at staging.dracor.org and in the GitHub repository dracor-org/neolatdracor (https://github.com/dracor-org/neolatdracor). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "The Neo-Latin plays (NeoLatDraCor, 21 of the texts) are not on the production platform dracor.org; they are served at staging.dracor.org and in the GitHub repository dracor-org/neolatdracor (https://github.com/dracor-org/neolatdracor). Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
-    "words": 10111991,
-    "texts": 872
+    "snapshot": "v2026.12c",
+    "words": 10054156,
+    "texts": 868
   },
   "count_basis": "rq-retained-rows",
   "license": "Mixed",
@@ -56,8 +56,8 @@
       "language": "Spanish",
       "texts": 182,
       "words": 2640246,
-      "corpus_texts": 156,
-      "corpus_words": 2204990
+      "corpus_texts": 152,
+      "corpus_words": 2147155
     },
     {
       "language": "Dutch",

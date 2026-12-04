@@ -14,9 +14,9 @@
   "words": 62023,
   "texts": 3,
   "period": "1599-1599",
-  "notes": "Archive of Italian-language texts on music theory and aesthetics from the fifteenth to the nineteenth century, modelled on the Thesaurus Musicarum Latinarum; its sixteenth- and early seventeenth-century part includes Aaron, Zarlino, Bottrigari, Artusi and Doni. Texts are plain ASCII, following the source's spelling with abbreviations expanded. Started in 1998 at Indiana University by Andreas Giger; directed since 2019 by Giuliano Di Bacco. In 2026 the address redirects to a page saying the archive is unavailable after an outage and is being moved to a new server. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Archive of Italian-language texts on music theory and aesthetics from the fifteenth to the nineteenth century, modelled on the Thesaurus Musicarum Latinarum; its sixteenth- and early seventeenth-century part includes Aaron, Zarlino, Bottrigari, Artusi and Doni. Texts are plain ASCII, following the source's spelling with abbreviations expanded. Started in 1998 at Indiana University by Andreas Giger; directed since 2019 by Giuliano Di Bacco. In 2026 the address redirects to a page saying the archive is unavailable after an outage and is being moved to a new server. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 62023,
     "texts": 3
   },

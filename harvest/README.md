@@ -175,3 +175,17 @@ python3 harvest/resolve_dups.py $B/cross_dedup_v2026.12b.json harvest/dedup_poli
 RQ_BASE_DB=prov.sqlite RQ_HARVEST_TAG=none RQ_CORRECTIONS=harvest/corrections_2026-12b.json \
 python3 harvest/build_snapshot.py empty.json $B/corpus_master.2026-12-03.v2026.12b.sqlite
 ```
+
+## Restored texts in the local index (snapshot v2026.12c, 2026-12-04)
+
+The texts restored for v2026.11f had been compared on another machine, with its own copy of the fingerprint index, so the local index used for later batches did not hold them. `add_restored_docs.py` adds them to the local index of v2026.12b (15,064 texts), and the texts of batch `renascor_2026-12b` are compared again with the same rule ([dedup_resolved_2026-12c.json](dedup_resolved_2026-12c.json)). 58 more texts (694,809 words) are marked: older copies of comedias.org plays in Estilometría, DraCor Calderón, BibCerTxt and Wikisource give way to the editor's text, and 13 comedias.org plays already held in BibCerTxt are marked in turn ([corrections_2026-12c.json](corrections_2026-12c.json), [dedup_changed_2026-12c.json](dedup_changed_2026-12c.json)). Snapshot v2026.12c holds 232,405 texts and 2,206,675,435 words. Later batches compare against this complete index.
+
+```bash
+B=$RQ_ROOT/data/backups
+python3 harvest/add_restored_docs.py $B/rq_index_v2026.12b.sqlite restored_docs.json \
+  RESTORED.jsonl RESTORED_COMPLEMENT.jsonl   # the staging records of the restored texts (see above)
+RQ_ONLY_DOCS=new_docs.json python3 harvest/cross_dedup.py $B/rq_index_v2026.12b.sqlite $B/corpus_master.2026-12-03.v2026.12b.sqlite $B/cross_dedup_v2026.12c.json
+python3 harvest/resolve_dups.py $B/cross_dedup_v2026.12c.json harvest/dedup_policy_2026-11-29.json harvest/dedup_resolved_2026-12c.json $B/rq_index_v2026.12b.sqlite
+RQ_BASE_DB=$B/corpus_master.2026-12-03.v2026.12b.sqlite RQ_HARVEST_TAG=none RQ_CORRECTIONS=harvest/corrections_2026-12c.json \
+python3 harvest/build_snapshot.py empty.json $B/corpus_master.2026-12-04.v2026.12c.sqlite
+```

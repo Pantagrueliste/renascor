@@ -1,0 +1,12 @@
+{
+ "comment": "Corpus collections whose duplicate flags snapshot v2026.12c changed (second pass for batch renascor_2026-12b, 4 Dec 2026).",
+ "collections": [
+  "BibCerTxt",
+  "DraCorCalderon",
+  "Estilometria_SigloOro",
+  "Renascor_ahct-comedias",
+  "Renascor_calderon-digital",
+  "SonetosSiglodeOro",
+  "WikisourceES_Renaissance"
+ ]
+}

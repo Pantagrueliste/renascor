@@ -10,11 +10,11 @@
   "date_added": "2026-11-28",
   "period": "1577 and 1673 editions",
   "region": "England",
-  "notes": "Poly-Olbion of Michael Drayton (1577 and 1673 printed editions, University of Exeter), a WordPress edition with a REST API but no TEI. Harvested into the Renascor Corpus: 30 texts, 142,903 words.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
+  "notes": "Poly-Olbion of Michael Drayton (1577 and 1673 printed editions, University of Exeter), a WordPress edition with a REST API but no TEI. Harvested into the Renascor Corpus: 30 texts, 142,903 words.\n\nCorpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this resource in November 2026, duplicates included; they may cover only part of it).",
   "words": 142903,
   "texts": 30,
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 3521,
     "texts": 1
   },

@@ -1,0 +1,1664 @@
+{
+ "method": "Decide which copy of each duplicate text the Renascor Corpus keeps (owner rules of 29 Nov 2026).\n\n    python3 harvest/resolve_dups.py CROSS_DEDUP.json POLICY.json OUT.json [INDEX.sqlite]\n\nInput: the pairs measured by cross_dedup.py. Rules:\n- Interchangeable copies (exact, or each holding at least 80% of the other's sampled shingles) form groups; one\n  text per group is kept: the editor's version before an aggregator's (POLICY \"aggregators\", by catalogue\n  record), then the richest encoding of the record (TEI > XML > JSON > HTML > wikitext > plain text > other),\n  then the most complete text (more words). The others are marked is_dup.\n- A text whose content lies inside a larger text (80% of its shingles in it, not the reverse) is marked is_dup:\n  its words are already counted in the larger text, which cannot be dropped without losing the rest.\n  Exception, the editor's version always stays: when editor's texts lie inside an aggregator's text, the\n  aggregator's text is marked if the editor's texts cover at least POLICY \"cover_threshold\" of it; otherwise\n  both are kept and the overlap is listed as residual double counting (\"review_editor_inside_aggregator\").\n- A document that stands for a whole raw file of a collection is never compared with rows of its own\n  collection (it is the same text), and cannot be marked itself.\nPOLICY \"within_resource\" says what to do with duplicates inside one catalogue record: mark (as across records),\nexact_only (only exact copies, so that near-identical reprints stay) or keep.\nCatalogue sizes are not affected (they count each resource before deduplication).",
+ "aggregators": [
+  "abu-french",
+  "biblioteca-italiana",
+  "charta-corpus",
+  "cordiam",
+  "corpus-corporum",
+  "dbnl",
+  "dibilit-german",
+  "digital-cavendish",
+  "documenta-catholica-omnia",
+  "dracor",
+  "dutchdracor-kb-corpus-of-180-early-modern-dutch-plays-tei-xml",
+  "early-americas-digital-archive",
+  "estilometria-siglooro",
+  "freem",
+  "impactes-originalimprint",
+  "izbornyk-ukrainian",
+  "mek",
+  "open-source-shakespeare",
+  "openedges",
+  "openiti",
+  "project-gutenberg",
+  "renascence-editions",
+  "representative-poetry-online",
+  "rhythmiccorpus-sga",
+  "royal-society-transactions",
+  "sefaria",
+  "shakespeare-mit",
+  "tei-xml-transcriptions-of-318-early-modern-play-editions-hugh-craig-set-apex-de-montfort-university",
+  "textgrid-repository",
+  "wikisource"
+ ],
+ "marked_texts": 58,
+ "marked_words": 694809,
+ "by_collection": {
+  "Estilometria_SigloOro": {
+   "texts": 20,
+   "words": 331788
+  },
+  "Renascor_ahct-comedias": {
+   "texts": 13,
+   "words": 217106
+  },
+  "DraCorCalderon": {
+   "texts": 4,
+   "words": 57835
+  },
+  "BibCerTxt": {
+   "texts": 3,
+   "words": 55526
+  },
+  "WikisourceES_Renaissance": {
+   "texts": 1,
+   "words": 16375
+  },
+  "Renascor_calderon-digital": {
+   "texts": 1,
+   "words": 14707
+  },
+  "SonetosSiglodeOro": {
+   "texts": 16,
+   "words": 1472
+  }
+ },
+ "flows": [
+  {
+   "marked": "Estilometria_SigloOro",
+   "kept": "Renascor_ahct-comedias",
+   "why": "copy",
+   "words": 299300
+  },
+  {
+   "marked": "Renascor_ahct-comedias",
+   "kept": "BibCerTxt",
+   "why": "copy",
+   "words": 184447
+  },
+  {
+   "marked": "BibCerTxt",
+   "kept": "Renascor_ahct-comedias",
+   "why": "copy",
+   "words": 35985
+  },
+  {
+   "marked": "DraCorCalderon",
+   "kept": "Renascor_ahct-comedias",
+   "why": "inside",
+   "words": 34299
+  },
+  {
+   "marked": "Renascor_ahct-comedias",
+   "kept": "BibCerTxt",
+   "why": "inside",
+   "words": 32659
+  },
+  {
+   "marked": "Estilometria_SigloOro",
+   "kept": "Renascor_ahct-comedias",
+   "why": "inside",
+   "words": 32488
+  },
+  {
+   "marked": "BibCerTxt",
+   "kept": "Renascor_ahct-comedias",
+   "why": "inside",
+   "words": 19541
+  },
+  {
+   "marked": "DraCorCalderon",
+   "kept": "Renascor_calderon-digital",
+   "why": "inside",
+   "words": 17787
+  },
+  {
+   "marked": "WikisourceES_Renaissance",
+   "kept": "Renascor_ahct-comedias",
+   "why": "copy",
+   "words": 16375
+  },
+  {
+   "marked": "Renascor_calderon-digital",
+   "kept": "EMOTHE",
+   "why": "copy",
+   "words": 14707
+  },
+  {
+   "marked": "DraCorCalderon",
+   "kept": "Renascor_ahct-comedias",
+   "why": "copy",
+   "words": 5749
+  },
+  {
+   "marked": "SonetosSiglodeOro",
+   "kept": "Renascor_ahct-comedias",
+   "why": "inside",
+   "words": 1472
+  }
+ ],
+ "aggregator_texts_covered_by_editor_texts": 0,
+ "review_editor_inside_aggregator": [
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "averiguelo-vargas",
+    18384
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Tirso_todoesdarenunacosa.txt",
+    71981
+   ],
+   "covered": 0.942
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "desde-toledo-a-madrid",
+    16247
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Tirso_todoesdarenunacosa.txt",
+    71981
+   ],
+   "covered": 0.942
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "todo-es-dar-en-una-cosa",
+    18734
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Tirso_todoesdarenunacosa.txt",
+    71981
+   ],
+   "covered": 0.942
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "don-gil-de-las-calzas-verdes",
+    18293
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Tirso_dongildelascalzasverdes.txt",
+    18961
+   ],
+   "covered": 0.75
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "la-moza-de-cantaro",
+    14290
+   ],
+   "inside": [
+    "GutenbergESr",
+    "pg23206.txt",
+    35100
+   ],
+   "covered": 0.33
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "los-tellos-de-meneses-parte-segunda-valor-fortuna-y-lealtad-de-los-tel",
+    14844
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Lope_valorfortunaylealtaddelostellosdemeneses.txt",
+    15485
+   ],
+   "covered": 0.78
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "con-quien-vengo-vengo",
+    18488
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_conquienvengovengo.txt",
+    161446
+   ],
+   "covered": 0.219
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "el-castillo-de-lindabridis",
+    19413
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_conquienvengovengo.txt",
+    161446
+   ],
+   "covered": 0.219
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "el-escondido-y-la-tapada",
+    17401
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elescondidoylatapada.txt",
+    123863
+   ],
+   "covered": 0.945
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "luis-perez-el-gallego",
+    15532
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elescondidoylatapada.txt",
+    123863
+   ],
+   "covered": 0.945
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "el-magico-prodigioso",
+    17227
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elescondidoylatapada.txt",
+    123863
+   ],
+   "covered": 0.945
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "las-manos-blancas-no-ofenden",
+    23387
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elescondidoylatapada.txt",
+    123863
+   ],
+   "covered": 0.945
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "las-tres-justicias-en-una",
+    16443
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elescondidoylatapada.txt",
+    123863
+   ],
+   "covered": 0.945
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "las-armas-de-la-hermosura",
+    20355
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elescondidoylatapada.txt",
+    123863
+   ],
+   "covered": 0.945
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "las-cadenas-del-demonio",
+    14351
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elescondidoylatapada.txt",
+    123863
+   ],
+   "covered": 0.945
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "nadie-fie-su-secreto",
+    15729
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_nadie.txt",
+    44610
+   ],
+   "covered": 0.317
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/Ber.xml",
+    124
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/S85.xml",
+    121
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0026/C.xml",
+    73
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0026/E1.xml",
+    69
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0026/S141.xml",
+    75
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0026/S145.xml",
+    62
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0026/S169.xml",
+    61
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0026/S27.xml",
+    56
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0026/S70.xml",
+    57
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0160/S141.xml",
+    296
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0160/S169.xml",
+    279
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0160/S85.xml",
+    294
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0164/C.xml",
+    116
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0164/Mi.xml",
+    109
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0164/S85.xml",
+    105
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0165/S169.xml",
+    50
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0165/S22.xml",
+    46
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0165/Trm0165b-Canto.xml",
+    47
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0165/Ts2.xml",
+    50
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0362/S22.xml",
+    95
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0362/S35.xml",
+    94
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0362/Ts2.xml",
+    107
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0378/S23.xml",
+    121
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0378/S69.xml",
+    124
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0379/S141.xml",
+    154
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0379/S28.xml",
+    154
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0389/A3.xml",
+    98
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0395/S141.xml",
+    115
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0395/S30.xml",
+    93
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0395/Trm0395b-Canto.xml",
+    92
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0395/Trm0395c-Alto.xml",
+    90
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0395/Trm0395c-Canto.xml",
+    91
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0395/Trm0395c-Tenore.xml",
+    82
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0612/S20.xml",
+    107
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0612/S29.xml",
+    108
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0612/S33.xml",
+    111
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0707/Trm0707a-Quinto.xml",
+    109
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0929/S174.xml",
+    82
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0939/S27.xml",
+    112
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0939/S70.xml",
+    112
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1050/Mi.xml",
+    130
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1050/S141.xml",
+    132
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1050/S28.xml",
+    132
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1050/S85.xml",
+    129
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000099.txt",
+    220667
+   ],
+   "covered": 0.011
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/Brn.xml",
+    119
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/S11.xml",
+    100
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/S141.xml",
+    121
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/S15.xml",
+    100
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/S29.xml",
+    100
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/S33.xml",
+    107
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/S4.xml",
+    105
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/Trm0003b-Tenore.xml",
+    87
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0028/P3.xml",
+    103
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0028/S20.xml",
+    101
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0028/S29.xml",
+    118
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0038/Trm0038a-Alto.xml",
+    92
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0038/Trm0038a-Basso.xml",
+    91
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0038/Trm0038a-Canto.xml",
+    92
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0038/Trm0038a-Tenore.xml",
+    86
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0088/S11.xml",
+    101
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0088/S4.xml",
+    106
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0088/S8.xml",
+    101
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1688/J4.xml",
+    103
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1688/Rv.xml",
+    106
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1688/S105.xml",
+    112
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm1688/Trm1688b-Quinto.xml",
+    101
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001390.txt",
+    6028
+   ],
+   "covered": 0.132
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0003/C.xml",
+    108
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000682.txt",
+    19325
+   ],
+   "covered": 0.022
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0048/Ts1.xml",
+    69
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000682.txt",
+    19325
+   ],
+   "covered": 0.022
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0612/C.xml",
+    148
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000682.txt",
+    19325
+   ],
+   "covered": 0.022
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0257/A3.xml",
+    67
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001315.txt",
+    9499
+   ],
+   "covered": 0.013
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0366/S35.xml",
+    110
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000935.txt",
+    64298
+   ],
+   "covered": 0.005
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0549/S169.xml",
+    99
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000935.txt",
+    64298
+   ],
+   "covered": 0.005
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0549/Trm0549a-Basso.xml",
+    84
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000935.txt",
+    64298
+   ],
+   "covered": 0.005
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0549/Trm0549a-Canto.xml",
+    93
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000935.txt",
+    64298
+   ],
+   "covered": 0.005
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0549/Trm0549a-Quinto.xml",
+    92
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000935.txt",
+    64298
+   ],
+   "covered": 0.005
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Trm0549/Trm0549a-Tenore.xml",
+    86
+   ],
+   "inside": [
+    "BibIT",
+    "bibit000935.txt",
+    64298
+   ],
+   "covered": 0.005
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1581B.xml",
+    761
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1582C.xml",
+    763
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1582P.xml",
+    762
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1584O.xml",
+    762
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1588S.xml",
+    760
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1590B.xml",
+    760
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1600C.xml",
+    757
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1617P.xml",
+    762
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg12052/G-1625S.xml",
+    761
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg20134/G-1581B.xml",
+    50
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg20134/Tsg20134a-Quinto.xml",
+    55
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_tasso-in-music",
+    "Tsg20134/Tsg20134a-Tenore.xml",
+    46
+   ],
+   "inside": [
+    "BibIT",
+    "bibit001501.txt",
+    111544
+   ],
+   "covered": 0.007
+  },
+  {
+   "text": [
+    "Renascor_italian-women-writers",
+    "A0004-T002.txt",
+    7250
+   ],
+   "inside": [
+    "GutenbergIT",
+    "pg6938.txt",
+    39871
+   ],
+   "covered": 0.15
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "famoso-entremes-getafe",
+    1708
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Hurtado_getafe.txt",
+    1698
+   ],
+   "covered": 0.78
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "entre-bobos-anda-el-juego",
+    10732
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "RojasZorrilla_entrebobosandaeljuego.txt",
+    16327
+   ],
+   "covered": 0.57
+  },
+  {
+   "text": [
+    "Renascor_calderon-digital",
+    "galan_fantasma",
+    17744
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elgalanfantasma.txt",
+    216129
+   ],
+   "covered": 0.159
+  },
+  {
+   "text": [
+    "Renascor_ahct-comedias",
+    "amado-y-aborrecido",
+    20550
+   ],
+   "inside": [
+    "Estilometria_SigloOro",
+    "Calderon_elgalanfantasma.txt",
+    216129
+   ],
+   "covered": 0.159
+  }
+ ],
+ "mark_dup": [
+  {
+   "collection": "BibCerTxt",
+   "filenames": [
+    "el-perro-del-hortelano-2011.txt",
+    "fortunas-de-andromeda-y-perseo-2015.txt",
+    "la-huerta-de-juan-fernandez-2013.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "DraCorCalderon",
+   "filenames": [
+    "dracor_cal_argenis-y-poliarco.xml",
+    "dracor_cal_el-divino-jason-attributed.xml",
+    "dracor_cal_la-vida-es-sueno.xml",
+    "dracor_cal_no-siempre-lo-peor-es-cierto.xml"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "Estilometria_SigloOro",
+   "filenames": [
+    "estilom_Amescua_elesclavodeldemonio.txt",
+    "estilom_Claramonte_laestrelladesevilla.txt",
+    "estilom_GuillendeCastro_elcondealarcos.txt",
+    "estilom_GuillendeCastro_lasmocedadesdelcidparteprimera.txt",
+    "estilom_Lope_amorpleitoydesafio.txt",
+    "estilom_Lope_delmontesale.txt",
+    "estilom_Lope_elcaballerodeolmedo.txt",
+    "estilom_Lope_elremedioenladesdicha.txt",
+    "estilom_Lope_elvillanoensurincon.txt",
+    "estilom_Lope_ladiscordiaenloscasados.txt",
+    "estilom_Lope_lasbizarriasdebelisa.txt",
+    "estilom_Lope_lasferiasdemadrid.txt",
+    "estilom_Lope_peribanezyelcomendadordeocana.txt",
+    "estilom_Moreto_eldesdenconeldesden.txt",
+    "estilom_Tirso_amarporsenas.txt",
+    "estilom_Tirso_elcondenadopordesconfiado.txt",
+    "estilom_Tirso_elvergonzosoenpalacio.txt",
+    "estilom_Velez_reinardespuesdemorir.txt",
+    "estilom_Virues_lagransemiramis.txt",
+    "estilom_Zayas_latraicionenlaamistad.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "Renascor_ahct-comedias",
+   "filenames": [
+    "amar-por-razon-de-estado",
+    "celos-con-celos-se-curan",
+    "del-enemigo-el-primer-consejo",
+    "dona-beatriz-de-silva",
+    "el-arbol-del-mejor-fruto",
+    "el-castigo-del-penseque",
+    "el-cobarde-mas-valiente",
+    "festejo-de-los-empenos-de-una-casa",
+    "la-dama-boba",
+    "la-dama-duende",
+    "la-gallega-mari-hernandez",
+    "mananas-de-abril-y-mayo",
+    "noche-de-san-juan"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "Renascor_calderon-digital",
+   "filenames": [
+    "secreto_agravio"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "SonetosSiglodeOro",
+   "filenames": [
+    "Cervantes_52.txt",
+    "JuanaInesDeLaCruz_70.txt",
+    "LopeDeVega_1222.txt",
+    "LopeDeVega_805.txt",
+    "MiraDeAmescua_14.txt",
+    "MiraDeAmescua_16.txt",
+    "MiraDeAmescua_19.txt",
+    "MiraDeAmescua_24.txt",
+    "MiraDeAmescua_30.txt",
+    "MiraDeAmescua_9.txt",
+    "ReyDeArtieda_10.txt",
+    "TirsoDeMolina_14.txt",
+    "TirsoDeMolina_16.txt",
+    "TirsoDeMolina_24.txt",
+    "TirsoDeMolina_40.txt",
+    "TirsoDeMolina_49.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "WikisourceES_Renaissance",
+   "filenames": [
+    "WS_es_El_melanc_lico.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  }
+ ],
+ "comment": "Second pass for batch renascor_2026-12b (4 Dec 2026): the texts restored for v2026.11f were added to the local index (add_restored_docs.py); cross_dedup.py with RQ_ONLY_DOCS on the batch's texts, resolve_dups.py with the policy of 29 November 2026. mark_dup keeps only the texts not already marked in v2026.12b."
+}

@@ -17,9 +17,9 @@
   "words": 5030539,
   "texts": 116,
   "institution": "Centre d'études supérieures de la Renaissance (CESR), Université de Tours / CNRS (Bibliothèques Virtuelles Humanistes)",
-  "notes": "Text database of the Bibliothèques Virtuelles Humanistes programme at the Centre d'Études Supérieures de la Renaissance, Université de Tours. It offers Renaissance literary texts, manuscripts and archival documents transcribed with their original layout, spelling and punctuation and encoded in XML-TEI. It includes the Montaigne corpus of the MONLOE project: the Exemplaire de Bordeaux, the 1580 Essais, the translation of Sebond, La Boétie's Servitude volontaire, letters and family archives. Counts: 70 texts from the BVH site and 46 printed texts from an older TEI copy on GitHub (tei-fr, 2015); the two share no text. Corpus statistics (text, word and language counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this edition, duplicates included; they may cover only part of it).",
+  "notes": "Text database of the Bibliothèques Virtuelles Humanistes programme at the Centre d'Études Supérieures de la Renaissance, Université de Tours. It offers Renaissance literary texts, manuscripts and archival documents transcribed with their original layout, spelling and punctuation and encoded in XML-TEI. It includes the Montaigne corpus of the MONLOE project: the Exemplaire de Bordeaux, the 1580 Essais, the translation of Sebond, La Boétie's Servitude volontaire, letters and family archives. Counts: 70 texts from the BVH site and 46 printed texts from an older TEI copy on GitHub (tei-fr, 2015); the two share no text. Corpus statistics (text, word and language counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this edition, duplicates included; they may cover only part of it).",
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 5030539,
     "texts": 116
   },

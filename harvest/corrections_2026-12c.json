@@ -1,0 +1,105 @@
+{
+ "comment": "Texts marked is_dup on snapshot v2026.12b to make v2026.12c (harvest/dedup_resolved_2026-12c.json).",
+ "mark_dup": [
+  {
+   "collection": "BibCerTxt",
+   "filenames": [
+    "el-perro-del-hortelano-2011.txt",
+    "fortunas-de-andromeda-y-perseo-2015.txt",
+    "la-huerta-de-juan-fernandez-2013.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "DraCorCalderon",
+   "filenames": [
+    "dracor_cal_argenis-y-poliarco.xml",
+    "dracor_cal_el-divino-jason-attributed.xml",
+    "dracor_cal_la-vida-es-sueno.xml",
+    "dracor_cal_no-siempre-lo-peor-es-cierto.xml"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "Estilometria_SigloOro",
+   "filenames": [
+    "estilom_Amescua_elesclavodeldemonio.txt",
+    "estilom_Claramonte_laestrelladesevilla.txt",
+    "estilom_GuillendeCastro_elcondealarcos.txt",
+    "estilom_GuillendeCastro_lasmocedadesdelcidparteprimera.txt",
+    "estilom_Lope_amorpleitoydesafio.txt",
+    "estilom_Lope_delmontesale.txt",
+    "estilom_Lope_elcaballerodeolmedo.txt",
+    "estilom_Lope_elremedioenladesdicha.txt",
+    "estilom_Lope_elvillanoensurincon.txt",
+    "estilom_Lope_ladiscordiaenloscasados.txt",
+    "estilom_Lope_lasbizarriasdebelisa.txt",
+    "estilom_Lope_lasferiasdemadrid.txt",
+    "estilom_Lope_peribanezyelcomendadordeocana.txt",
+    "estilom_Moreto_eldesdenconeldesden.txt",
+    "estilom_Tirso_amarporsenas.txt",
+    "estilom_Tirso_elcondenadopordesconfiado.txt",
+    "estilom_Tirso_elvergonzosoenpalacio.txt",
+    "estilom_Velez_reinardespuesdemorir.txt",
+    "estilom_Virues_lagransemiramis.txt",
+    "estilom_Zayas_latraicionenlaamistad.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "Renascor_ahct-comedias",
+   "filenames": [
+    "amar-por-razon-de-estado",
+    "celos-con-celos-se-curan",
+    "del-enemigo-el-primer-consejo",
+    "dona-beatriz-de-silva",
+    "el-arbol-del-mejor-fruto",
+    "el-castigo-del-penseque",
+    "el-cobarde-mas-valiente",
+    "festejo-de-los-empenos-de-una-casa",
+    "la-dama-boba",
+    "la-dama-duende",
+    "la-gallega-mari-hernandez",
+    "mananas-de-abril-y-mayo",
+    "noche-de-san-juan"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "Renascor_calderon-digital",
+   "filenames": [
+    "secreto_agravio"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "SonetosSiglodeOro",
+   "filenames": [
+    "Cervantes_52.txt",
+    "JuanaInesDeLaCruz_70.txt",
+    "LopeDeVega_1222.txt",
+    "LopeDeVega_805.txt",
+    "MiraDeAmescua_14.txt",
+    "MiraDeAmescua_16.txt",
+    "MiraDeAmescua_19.txt",
+    "MiraDeAmescua_24.txt",
+    "MiraDeAmescua_30.txt",
+    "MiraDeAmescua_9.txt",
+    "ReyDeArtieda_10.txt",
+    "TirsoDeMolina_14.txt",
+    "TirsoDeMolina_16.txt",
+    "TirsoDeMolina_24.txt",
+    "TirsoDeMolina_40.txt",
+    "TirsoDeMolina_49.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  },
+  {
+   "collection": "WikisourceES_Renaissance",
+   "filenames": [
+    "WS_es_El_melanc_lico.txt"
+   ],
+   "reason": "duplicate pass against the restored texts, 4 Dec 2026"
+  }
+ ]
+}

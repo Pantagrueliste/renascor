@@ -29,13 +29,13 @@
   "period": "10th-19th century (sources of 1450-1700 among them)",
   "license": "CC-BY-SA-4.0",
   "license_url": "https://www.punco.slavistik.lmu.de/petka-about.html",
-  "notes": "Corpus of Balkan Slavic texts from the 10th to the 19th century collected for the study of linguistic change, with English translations, morphological and syntactic annotation, search and facsimiles. Sources within 1450-1700 include Vuković's Zbornik za putnike (1536), 17th-century damaskini, Šimun Kozičić and letters of Wallachian princes. Texts are read in the web interface; search results export as CSV or CoNLL-U, and the 23 Damaskini texts are deposited at CLARIN.SI (11356/1441). Counts: the 13 texts dated within 1450-1700; several dates are approximate. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12b (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
+  "notes": "Corpus of Balkan Slavic texts from the 10th to the 19th century collected for the study of linguistic change, with English translations, morphological and syntactic annotation, search and facsimiles. Sources within 1450-1700 include Vuković's Zbornik za putnike (1536), 17th-century damaskini, Šimun Kozičić and letters of Wallachian princes. Texts are read in the web interface; search results export as CSV or CoNLL-U, and the 23 Damaskini texts are deposited at CLARIN.SI (11356/1441). Counts: the 13 texts dated within 1450-1700; several dates are approximate. Corpus statistics (text and word counts) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this resource in October 2026, duplicates included; they may cover only part of it).",
   "provenance": "discovered",
   "date_added": "2026-10-12",
   "words": 24058,
   "texts": 13,
   "corpus_statistics": {
-    "snapshot": "v2026.12b",
+    "snapshot": "v2026.12c",
     "words": 24058,
     "texts": 13
   },
