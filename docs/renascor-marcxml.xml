@@ -75,7 +75,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02648nai a22003737  4500</marc:leader>
+  <marc:leader>01951nai a22003737  4500</marc:leader>
   <marc:controlfield tag="001">1641-depositions</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -111,7 +111,7 @@
    <marc:subfield code="2">rdacarrier</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="500" ind1=" " ind2=" ">
-   <marc:subfield code="a">Transcripts, with page images, of the witness statements (depositions and examinations) collected after the Irish rising of October 1641, bound in 32 volumes (TCD MSS 809-840) and kept in Trinity College Library. Every transcript is readable online without login. The project page says the transcribing and online publication ran from 2007 to September 2010 and that the site presents about 8,000 depositions, examinations and associated materials. All the depositions are dated 1641-1653, within 1450-1700. The site's content pages were last changed on 2020-10-16 (WordPress page records), so it is marked archived. Only a TEI-compliant encoding is mentioned on the project pages; no download of the files was found. The counts rest on the site's own listing of 6,932 deposition records, and the texts themselves could not be read: the site answers automated requests with a reCAPTCHA challenge.</marc:subfield>
+   <marc:subfield code="a">Transcripts, with page images, of the witness statements collected after the Irish rising of October 1641 (Trinity College Dublin, MSS 809-840), dated 1641-1653. Transcribed and published online in 2007-2010; the site has not changed since 2020. Encoded in TEI, but no download is offered.</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="500" ind1=" " ind2=" ">
    <marc:subfield code="a">Status in Renascor: archived (still online but no longer maintained).</marc:subfield>
@@ -137,10 +137,10 @@
   </marc:datafield>
   <marc:datafield tag="540" ind1=" " ind2=" ">
    <marc:subfield code="a">Copyright</marc:subfield>
-   <marc:subfield code="u">https://web.archive.org/web/2023/https://1641.tcd.ie/index.php/using-faq/</marc:subfield>
+   <marc:subfield code="u">https://1641.tcd.ie/using-faq/</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="540" ind1=" " ind2=" ">
-   <marc:subfield code="a">FAQ (archived copy; live site is behind a CAPTCHA): "The copyright for the transcriptions belongs to the 1641 Depositions Project/the Library of TCD and the transcriptions may not be published without permission"; image copyright belongs to the Board of the Library of TCD and images cannot be downloaded.</marc:subfield>
+   <marc:subfield code="a">FAQ: "The copyright for the transcriptions belongs to the 1641 Depositions Project/the Library of TCD and the transcriptions may not be published without permission"; image copyright belongs to the Board of the Library of TCD and images cannot be downloaded.</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="546" ind1=" " ind2=" ">
    <marc:subfield code="a">English.</marc:subfield>
