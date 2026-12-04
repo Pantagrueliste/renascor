@@ -61,11 +61,26 @@
       "@type": "DataDownload",
       "contentUrl": "https://pantagrueliste.github.io/renascor/renascor.bib",
       "encodingFormat": "application/x-bibtex"
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://pantagrueliste.github.io/renascor/renascor.mrc",
+      "encodingFormat": "application/marc"
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://pantagrueliste.github.io/renascor/renascor-marcxml.xml",
+      "encodingFormat": "application/marcxml+xml"
+    },
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://pantagrueliste.github.io/renascor/renascor-mods.xml",
+      "encodingFormat": "application/mods+xml"
     }
   ],
   "identifier": "https://doi.org/10.5281/zenodo.23345610",
   "sameAs": "https://doi.org/10.5281/zenodo.23345610",
-  "dateModified": "2026-12-03"
+  "dateModified": "2026-12-04"
 }</script>
 <!-- /build:seo -->
 <meta name="color-scheme" content="light dark">
@@ -383,6 +398,7 @@ a.tag:hover .tag-k { background: var(--accent-soft); color: var(--accent); }
 .strip .me { position: absolute; top: 0; width: 3px; height: 18px; margin-left: -1px; border-radius: 1px; background: var(--accent); }
 .strip-axis { position: relative; height: 16px; font-size: 12px; line-height: 16px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .strip-axis span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.beta { padding: 0 5px; border: 1px solid var(--border-strong); border-radius: 4px; color: var(--muted); font-size: 11px; font-weight: 500; line-height: 16px; }
 .btn { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px; font-size: 14px; font-weight: 600; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--bg); color: var(--fg); cursor: pointer; white-space: nowrap; }
 .btn:hover { border-color: var(--fg-2); text-decoration: none; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
@@ -617,7 +633,7 @@ figure { margin: 0; }
 				<div><dt>corpus texts</dt><dd data-stat="corpus_texts">232,405</dd></div>
 				<div><dt>corpus words</dt><dd data-stat="corpus_words_compact">2.21 billion</dd></div>
 			</dl>
-			<p class="fig-meta"><span class="tag"><span class="tag-k">Version</span><span class="tag-v" data-stat="version">1.7.3</span></span><span class="tag"><span class="tag-k">Data</span><span class="tag-v" data-stat="updated_long">3 December 2026</span></span><a class="tag tag-link" data-if="data_commit_short" href="https://github.com/Pantagrueliste/renascor/commit/f1591057b7192e7b7edb5608552f2a2b2279955c" data-href="data_commit_url" title="View this data commit on GitHub"><span class="tag-k"><svg class="ico" aria-hidden="true"><use href="#i-commit"/></svg><span class="sr-only">Data </span>Commit</span><span class="tag-v"><code data-stat="data_commit_short">f159105</code><span class="sr-only"> on GitHub</span></span></a></p>
+			<p class="fig-meta"><span class="tag"><span class="tag-k">Version</span><span class="tag-v" data-stat="version">1.7.3</span></span><span class="tag"><span class="tag-k">Data</span><span class="tag-v" data-stat="updated_long">4 December 2026</span></span><a class="tag tag-link" data-if="data_commit_short" href="https://github.com/Pantagrueliste/renascor/commit/46d39f2a0c80aaa1b31458deea9cf6e6630b3c7b" data-href="data_commit_url" title="View this data commit on GitHub"><span class="tag-k"><svg class="ico" aria-hidden="true"><use href="#i-commit"/></svg><span class="sr-only">Data </span>Commit</span><span class="tag-v"><code data-stat="data_commit_short">46d39f2</code><span class="sr-only"> on GitHub</span></span></a></p>
 		</div>
 	</div>
 </header>
@@ -1217,10 +1233,13 @@ The counts cover the 186 poem and item files of the manuscript, not the 288 witn
 					<a class="btn" href="renascor.csv" download><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Full catalogue (CSV)</a>
 					<a class="btn" href="renascor.json" download><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Full catalogue (JSON)</a>
 					<a class="btn" href="renascor.bib" download><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Full catalogue (BibTeX)</a>
+					<a class="btn" href="renascor.mrc" download><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Full catalogue (MARC 21) <span class="beta">beta</span></a>
+					<a class="btn" href="renascor-marcxml.xml" download><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Full catalogue (MARCXML) <span class="beta">beta</span></a>
+					<a class="btn" href="renascor-mods.xml" download><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Full catalogue (MODS) <span class="beta">beta</span></a>
 					<a class="btn" href="https://github.com/Pantagrueliste/renascor/tree/main/data/entries">One JSON file per resource (GitHub)</a>
 					<a class="btn" href="https://github.com/Pantagrueliste/renascor/blob/main/schema/entry.schema.json">Schema (GitHub)</a>
 				</div>
-				<p>Data version: <span data-if="data_commit_short">commit <a href="https://github.com/Pantagrueliste/renascor/commit/f1591057b7192e7b7edb5608552f2a2b2279955c" data-href="data_commit_url"><span class="sr-only">Data commit </span><code data-stat="data_commit_short">f159105</code><span class="sr-only"> on GitHub</span></a> of </span><span data-stat="updated_long">3 December 2026</span>, catalogue version <span data-stat="version">1.7.3</span>. Please cite the version you used.</p></div></details>
+				<p>Data version: <span data-if="data_commit_short">commit <a href="https://github.com/Pantagrueliste/renascor/commit/46d39f2a0c80aaa1b31458deea9cf6e6630b3c7b" data-href="data_commit_url"><span class="sr-only">Data commit </span><code data-stat="data_commit_short">46d39f2</code><span class="sr-only"> on GitHub</span></a> of </span><span data-stat="updated_long">4 December 2026</span>, catalogue version <span data-stat="version">1.7.3</span>. Please cite the version you used.</p></div></details>
 				</div>
 			</div>
 		</div>
@@ -1257,7 +1276,7 @@ The counts cover the 186 poem and item files of the manuscript, not the 288 witn
 
 <footer class="site-foot">
 	<div class="wrap">
-		<span>Renascor <span data-stat="version">1.7.3</span> · data of <span data-stat="updated_long">3 December 2026</span></span>
+		<span>Renascor <span data-stat="version">1.7.3</span> · data of <span data-stat="updated_long">4 December 2026</span></span>
 		<span>Data <a href="https://github.com/Pantagrueliste/renascor/blob/main/LICENSE-DATA">CC0 1.0</a> · Code <a href="https://github.com/Pantagrueliste/renascor/blob/main/LICENSE">MIT</a> · <a href="#accessibility">Accessibility</a></span>
 		<span>Maintained by Clément Godbarge, Lecturer in Digital Humanities, University of St Andrews</span>
 		<span class="right"><a href="https://github.com/Pantagrueliste/renascor">github.com/Pantagrueliste/renascor</a></span>

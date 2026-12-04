@@ -2,7 +2,7 @@
 
 > Renascor is an open catalogue of freely accessible digital editions and text collections of written documents from 1450 to 1700 (manuscripts, printed works, correspondence, inscriptions). Each record describes the project behind a collection: scope, period, languages, format, licence and access links. The catalogue metadata is licensed CC0 1.0.
 
-Version 1.7.3, data updated 2026-12-03: 383 catalogued resources in 70 languages.
+Version 1.7.3, data updated 2026-12-04: 383 catalogued resources in 70 languages.
 
 ## Catalogue
 
@@ -10,6 +10,9 @@ Version 1.7.3, data updated 2026-12-03: 383 catalogued resources in 70 languages
 - [Catalogue data as CSV](https://pantagrueliste.github.io/renascor/renascor.csv)
 - [Catalogue data as JSON](https://pantagrueliste.github.io/renascor/renascor.json)
 - [Catalogue data as BibTeX](https://pantagrueliste.github.io/renascor/renascor.bib)
+- [Catalogue data as MARC 21 (beta)](https://pantagrueliste.github.io/renascor/renascor.mrc)
+- [Catalogue data as MARCXML (beta)](https://pantagrueliste.github.io/renascor/renascor-marcxml.xml)
+- [Catalogue data as MODS (beta)](https://pantagrueliste.github.io/renascor/renascor-mods.xml)
 - [Page payload (data.json)](https://pantagrueliste.github.io/renascor/data.json)
 - [Complete catalogue as Markdown](https://pantagrueliste.github.io/renascor/llms-full.txt)
 - [Sitemap](https://pantagrueliste.github.io/renascor/sitemap.xml)

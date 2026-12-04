@@ -12,6 +12,7 @@ on:
       - 'data/entries/**'
       - 'docs/**'
       - 'scripts/build_site.py'
+      - 'scripts/library_exports.py'
       - 'schema/**'
       - 'CITATION.cff'
       - '.github/workflows/pages.yml'

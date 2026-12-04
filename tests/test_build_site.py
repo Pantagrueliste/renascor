@@ -411,7 +411,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(code, 0, err)
         self.assertIn("Built site: 3 entries", out)
         for name in ("data.json", "renascor.csv", "renascor.json", "renascor.bib", "index.html", "app.js",
-                     "llms.txt", "llms-full.txt"):
+                     "llms.txt", "llms-full.txt", "renascor.mrc", "renascor-marcxml.xml", "renascor-mods.xml"):
             self.assertTrue((self.out / name).exists(), name)
         before = {p.name: p.read_bytes() for p in self.out.iterdir()}
         code, out, _ = self.run_build()
@@ -460,7 +460,8 @@ class BuildTests(unittest.TestCase):
         for download in dataset["distribution"]:
             self.assertTrue((self.out / download["contentUrl"].removeprefix(bs.SITE_URL)).exists())
         self.assertEqual({d["encodingFormat"] for d in dataset["distribution"]},
-                         {"text/csv", "application/json", "application/x-bibtex"})
+                         {"text/csv", "application/json", "application/x-bibtex", "application/marc",
+                          "application/marcxml+xml", "application/mods+xml"})
         self.assertTrue(dataset["isAccessibleForFree"])
         for name in ("alpha", "beta", "gamma"):
             self.assertIn(f'<article id="{name}">', page)
