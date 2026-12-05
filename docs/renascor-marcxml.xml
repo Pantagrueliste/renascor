@@ -821,11 +821,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>01848nai a22003377  4500</marc:leader>
+  <marc:leader>01869nai a22003497  4500</marc:leader>
   <marc:controlfield tag="001">algunas-cosas-de-hern-n-cort-s-y-m-xico-a-digital-edition-version-1-0</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261130cuuuu9999xx k| w o     0   |2spa d</marc:controlfield>
+  <marc:controlfield tag="008">261130c20269999xx k| w o     0   |2spa d</marc:controlfield>
   <marc:datafield tag="024" ind1="7" ind2=" ">
    <marc:subfield code="a">10.5281/zenodo.24430605</marc:subfield>
    <marc:subfield code="2">doi</marc:subfield>
@@ -836,6 +836,9 @@
   </marc:datafield>
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">Algunas cosas de Hernán Cortés y México: A Digital Scholarly Edition</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2026</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -1058,11 +1061,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02483nai a22003857  4500</marc:leader>
+  <marc:leader>02504nai a22003977  4500</marc:leader>
   <marc:controlfield tag="001">amadiscorpus-gh</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007duuuuuuuuxx || w o     0   |2spa d</marc:controlfield>
+  <marc:controlfield tag="008">261007d2015uuuuxx || w o     0   |2spa d</marc:controlfield>
   <marc:datafield tag="024" ind1="7" ind2=" ">
    <marc:subfield code="a">10.5281/zenodo.10892444</marc:subfield>
    <marc:subfield code="2">doi</marc:subfield>
@@ -1073,6 +1076,9 @@
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">Amadis in Translation (Digital Amadis)</marc:subfield>
    <marc:subfield code="c">University of Pittsburgh at Greensburg (Stacey Triplette, Elisa Beshero-Bondar) and Universidade de Santiago de Compostela (Helena Bermúdez Sabel)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2015</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -1335,7 +1341,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02424nai a22003497  4500</marc:leader>
+  <marc:leader>02468nai a22003617  4500</marc:leader>
   <marc:controlfield tag="001">campanella-atc</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -1407,6 +1413,11 @@
   </marc:datafield>
   <marc:datafield tag="720" ind1="2" ind2=" ">
    <marc:subfield code="a">ILIESI-CNR (Istituto per il Lessico Intellettuale Europeo e Storia delle Idee), Rome</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Eugenio Canone</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://www.iliesi.cnr.it/ATC</marc:subfield>
@@ -3826,17 +3837,20 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>01196nai a22002897  4500</marc:leader>
+  <marc:leader>01217nai a22003017  4500</marc:leader>
   <marc:controlfield tag="001">brievenalsbuit</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007cuuuu9999xx k| w o     0   |2dut d</marc:controlfield>
+  <marc:controlfield tag="008">261007c20139999xx k| w o     0   |2dut d</marc:controlfield>
   <marc:datafield tag="045" ind1="2" ind2=" ">
    <marc:subfield code="b">d1661</marc:subfield>
    <marc:subfield code="b">d1675</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">BrievenAlsBuit</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2013</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -4199,11 +4213,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02466nai a22003617  4500</marc:leader>
+  <marc:leader>02487nai a22003737  4500</marc:leader>
   <marc:controlfield tag="001">casebooks</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007duuuuuuuuxx || w o     0   |2eng d</marc:controlfield>
+  <marc:controlfield tag="008">261007d2011uuuuxx || w o     0   |2eng d</marc:controlfield>
   <marc:datafield tag="045" ind1="2" ind2=" ">
    <marc:subfield code="b">d1596</marc:subfield>
    <marc:subfield code="b">d1640</marc:subfield>
@@ -4211,6 +4225,9 @@
   <marc:datafield tag="245" ind1="0" ind2="4">
    <marc:subfield code="a">The Casebooks Project</marc:subfield>
    <marc:subfield code="c">University of Cambridge</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2011</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -5717,11 +5734,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02138nai a22003857  4500</marc:leader>
+  <marc:leader>02159nai a22003977  4500</marc:leader>
   <marc:controlfield tag="001">cordican</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261105cuuuu9999xx k| w o     0   |2spa d</marc:controlfield>
+  <marc:controlfield tag="008">261105c20229999xx k| w o     0   |2spa d</marc:controlfield>
   <marc:datafield tag="043" ind1=" " ind2=" ">
    <marc:subfield code="c">es</marc:subfield>
   </marc:datafield>
@@ -5732,6 +5749,9 @@
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">CORDICan — Corpus Documental de las Islas Canarias</marc:subfield>
    <marc:subfield code="c">Universidad de La Laguna (grupo LexHis)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2022</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -6402,11 +6422,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02032nai a22003857  4500</marc:leader>
+  <marc:leader>02053nai a22003977  4500</marc:leader>
   <marc:controlfield tag="001">patin-correspondance-complete</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261012duuuuuuuuxx || w o     0   |2fre d</marc:controlfield>
+  <marc:controlfield tag="008">261012d2015uuuuxx || w o     0   |2fre d</marc:controlfield>
   <marc:datafield tag="041" ind1="0" ind2=" ">
    <marc:subfield code="a">fre</marc:subfield>
    <marc:subfield code="a">lat</marc:subfield>
@@ -6421,6 +6441,9 @@
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">Correspondance complète et autres écrits de Guy Patin</marc:subfield>
    <marc:subfield code="c">Bibliothèque interuniversitaire de santé / Université Paris Cité (Numérabilis); edited by Loïc Capron</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2015</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -6504,7 +6527,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02192nai a22003857  4500</marc:leader>
+  <marc:leader>02287nai a22004097  4500</marc:leader>
   <marc:controlfield tag="001">bayle-correspondance</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -6593,6 +6616,16 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">Université Jean Monnet</marc:subfield>
    <marc:subfield code="1">https://ror.org/030bahv93</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Antony McKenna</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Fabienne Vial-Bonacci</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://bayle-correspondance.univ-st-etienne.fr/</marc:subfield>
@@ -6960,11 +6993,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02497nai a22003977  4500</marc:leader>
+  <marc:leader>02518nai a22004097  4500</marc:leader>
   <marc:controlfield tag="001">court-of-chivalry</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261128cuuuu9999xx k| w o     0   |2eng d</marc:controlfield>
+  <marc:controlfield tag="008">261128c20069999xx k| w o     0   |2eng d</marc:controlfield>
   <marc:datafield tag="043" ind1=" " ind2=" ">
    <marc:subfield code="c">gb-eng</marc:subfield>
    <marc:subfield code="c">gb-wls</marc:subfield>
@@ -6976,6 +7009,9 @@
   <marc:datafield tag="245" ind1="0" ind2="4">
    <marc:subfield code="a">The Court of Chivalry 1634-1640</marc:subfield>
    <marc:subfield code="c">University of Birmingham (AHRC-funded research, 2003-2006), in collaboration with the College of Arms; published on British History Online (University of London)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2006</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -7065,17 +7101,20 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02071nai a22003497  4500</marc:leader>
+  <marc:leader>02092nai a22003617  4500</marc:leader>
   <marc:controlfield tag="001">elan-crenum</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007cuuuu9999xx k| w o     0   |2fre d</marc:controlfield>
+  <marc:controlfield tag="008">261007c20219999xx k| w o     0   |2fre d</marc:controlfield>
   <marc:datafield tag="045" ind1="0" ind2=" ">
    <marc:subfield code="b">d1515</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">CreNum - Edition numerique de la Chronique francaise de Guillaume Cretin</marc:subfield>
    <marc:subfield code="c">ELAN / UMR Litt&amp;Arts (CNRS / Universite Grenoble Alpes)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2021</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -8332,11 +8371,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02092nai a22003137  4500</marc:leader>
+  <marc:leader>02294nai a22003737  4500</marc:leader>
   <marc:controlfield tag="001">diacu-bulgarian</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007cuuuu9999xx k| w o     0   |2bul d</marc:controlfield>
+  <marc:controlfield tag="008">261007c20259999xx k| w o     0   |2bul d</marc:controlfield>
   <marc:datafield tag="045" ind1="2" ind2=" ">
    <marc:subfield code="b">d1450</marc:subfield>
    <marc:subfield code="b">d1650</marc:subfield>
@@ -8344,6 +8383,9 @@
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">DIACU — A dataset for the DIAchronic analysis of Church Slavonic</marc:subfield>
    <marc:subfield code="c">Maria Cassese et al. (GitHub repo aggregating Sofia University historical-dictionary / Cyrillomethodiana texts)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2025</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -8396,6 +8438,26 @@
   </marc:datafield>
   <marc:datafield tag="720" ind1="2" ind2=" ">
    <marc:subfield code="a">Maria Cassese et al. (GitHub repo aggregating Sofia University historical-dictionary / Cyrillomethodiana texts)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Maria Cassese</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Giovanni Puccetti</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Marianna Napolitano</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Andrea Esuli</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://github.com/MariaCassese/DIACU</marc:subfield>
@@ -8663,7 +8725,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>01837nai a22003017  4500</marc:leader>
+  <marc:leader>01964nai a22003377  4500</marc:leader>
   <marc:controlfield tag="001">dibiphil-renaissance</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -8724,6 +8786,21 @@
   </marc:datafield>
   <marc:datafield tag="720" ind1="2" ind2=" ">
    <marc:subfield code="a">Deutsches Textarchiv (BBAW); source texts from Zeno.org's Digitale Bibliothek</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Matthias Boenig</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Susanne Haaf</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Marius Hug</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://github.com/deutschestextarchiv/DiBiPhil</marc:subfield>
@@ -18195,11 +18272,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02429nai a22003977  4500</marc:leader>
+  <marc:leader>02450nai a22004097  4500</marc:leader>
   <marc:controlfield tag="001">italian-paleography-newberry</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261203cuuuu9999xx k| w o     0   |2ita d</marc:controlfield>
+  <marc:controlfield tag="008">261203c20199999xx k| w o     0   |2ita d</marc:controlfield>
   <marc:datafield tag="043" ind1=" " ind2=" ">
    <marc:subfield code="c">it</marc:subfield>
   </marc:datafield>
@@ -18210,6 +18287,9 @@
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">Italian Paleography</marc:subfield>
    <marc:subfield code="c">Newberry Library, Center for Renaissance Studies; University of Toronto Libraries; Saint Louis University</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2019</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -18900,17 +18980,20 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02604nai a22003377  4500</marc:leader>
+  <marc:leader>02625nai a22003497  4500</marc:leader>
   <marc:controlfield tag="001">tinctoris-theoretical-works</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261012cuuuu9999xx k| w o     0   |2lat d</marc:controlfield>
+  <marc:controlfield tag="008">261012c20139999xx k| w o     0   |2lat d</marc:controlfield>
   <marc:datafield tag="043" ind1=" " ind2=" ">
    <marc:subfield code="c">it</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">Johannes Tinctoris: Complete Theoretical Works (Early Music Theory)</marc:subfield>
    <marc:subfield code="c">Early Music Theory (website founded by Ronald Woodley, 2013); funded by the AHRC</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2013</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -19442,11 +19525,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02326nai a22003617  4500</marc:leader>
+  <marc:leader>02347nai a22003737  4500</marc:leader>
   <marc:controlfield tag="001">kit-marlowe-project</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261203cuuuu9999xx k| w o     0   |2eng d</marc:controlfield>
+  <marc:controlfield tag="008">261203c20189999xx k| w o     0   |2eng d</marc:controlfield>
   <marc:datafield tag="043" ind1=" " ind2=" ">
    <marc:subfield code="c">gb-eng</marc:subfield>
   </marc:datafield>
@@ -19457,6 +19540,9 @@
   <marc:datafield tag="245" ind1="0" ind2="4">
    <marc:subfield code="a">The Kit Marlowe Project</marc:subfield>
    <marc:subfield code="c">Framingham State University</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2018</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -20460,7 +20546,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02121nai a22003617  4500</marc:leader>
+  <marc:leader>02163nai a22003737  4500</marc:leader>
   <marc:controlfield tag="001">cervantes-la-entretenida</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -20540,6 +20626,11 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">King's College London</marc:subfield>
    <marc:subfield code="1">https://ror.org/0220mzb33</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">John O'Neill</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://entretenida.outofthewings.org/index.html</marc:subfield>
@@ -23031,7 +23122,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02743nai a22003977  4500</marc:leader>
+  <marc:leader>02784nai a22004097  4500</marc:leader>
   <marc:controlfield tag="001">malory-project</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -23124,6 +23215,11 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">Loyola University Chicago</marc:subfield>
    <marc:subfield code="1">https://ror.org/04b6x2g63</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Takako Kato</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">http://www.maloryproject.com/</marc:subfield>
@@ -23659,7 +23755,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02086nai a22003377  4500</marc:leader>
+  <marc:leader>02128nai a22003497  4500</marc:leader>
   <marc:controlfield tag="001">mary-wroth-poetry</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -23733,6 +23829,11 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">La Trobe University</marc:subfield>
    <marc:subfield code="1">https://ror.org/01rxfrp27</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Paul Salzman</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://wroth.latrobe.edu.au/</marc:subfield>
@@ -24500,7 +24601,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>01767nai a22003257  4500</marc:leader>
+  <marc:leader>01811nai a22003377  4500</marc:leader>
   <marc:controlfield tag="001">montaigne-project</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -24570,6 +24671,11 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">University of Chicago</marc:subfield>
    <marc:subfield code="1">https://ror.org/024mw5h28</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Philippe Desan</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://artfl-project.uchicago.edu/montaigne-project</marc:subfield>
@@ -25034,7 +25140,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02661nai a22003257  4500</marc:leader>
+  <marc:leader>02748nai a22003497  4500</marc:leader>
   <marc:controlfield tag="001">newton-project</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -25103,6 +25209,16 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">University of Oxford</marc:subfield>
    <marc:subfield code="1">https://ror.org/052gg0110</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Rob Iliffe</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Scott Mandelbrote</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://www.newtonproject.ox.ac.uk/</marc:subfield>
@@ -26489,11 +26605,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02254nai a22003257  4500</marc:leader>
+  <marc:leader>02275nai a22003377  4500</marc:leader>
   <marc:controlfield tag="001">postscriptum</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007duuuuuuuuxx || w o     0   |2por d</marc:controlfield>
+  <marc:controlfield tag="008">261007d2014uuuuxx || w o     0   |2por d</marc:controlfield>
   <marc:datafield tag="041" ind1="0" ind2=" ">
    <marc:subfield code="a">por</marc:subfield>
    <marc:subfield code="a">spa</marc:subfield>
@@ -26505,6 +26621,9 @@
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">P.S. Post Scriptum (Arquivo Digital de Escrita Quotidiana)</marc:subfield>
    <marc:subfield code="c">Centro de Linguística da Universidade de Lisboa (CLUL)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2014</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -26763,17 +26882,20 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>01440nai a22002897  4500</marc:leader>
+  <marc:leader>01723nai a22003737  4500</marc:leader>
   <marc:controlfield tag="001">pceec2</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007cuuuu9999xx k| w o     0   |2eng d</marc:controlfield>
+  <marc:controlfield tag="008">261007c20229999xx k| w o     0   |2eng d</marc:controlfield>
   <marc:datafield tag="045" ind1="2" ind2=" ">
    <marc:subfield code="b">d1462</marc:subfield>
    <marc:subfield code="b">d1679</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">PCEEC2</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2022</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -26820,6 +26942,36 @@
   </marc:datafield>
   <marc:datafield tag="655" ind1=" " ind2="4">
    <marc:subfield code="a">Manuscripts</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Ann Taylor</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Arja Nurmi</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Anthony Warner</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Susan Pintzuk</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Terttu Nevalainen</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Beatrice Santorini</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://github.com/beatrice57/pceec2</marc:subfield>
@@ -27912,11 +28064,11 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02110nai a22003257  4500</marc:leader>
+  <marc:leader>02179nai a22003497  4500</marc:leader>
   <marc:controlfield tag="001">ppchy-yiddish</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007cuuuu9999xx k| w o     0   |2yid d</marc:controlfield>
+  <marc:controlfield tag="008">261007c20219999xx k| w o     0   |2yid d</marc:controlfield>
   <marc:datafield tag="045" ind1="2" ind2=" ">
    <marc:subfield code="b">d1478</marc:subfield>
    <marc:subfield code="b">d1697</marc:subfield>
@@ -27924,6 +28076,9 @@
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">PPCHY Yiddish</marc:subfield>
    <marc:subfield code="c">Beatrice Santorini (Penn Parsed Corpora of Historical Yiddish)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2021</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>
@@ -27979,6 +28134,11 @@
   </marc:datafield>
   <marc:datafield tag="720" ind1="2" ind2=" ">
    <marc:subfield code="a">Beatrice Santorini (Penn Parsed Corpora of Historical Yiddish)</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Beatrice Santorini</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://github.com/beatrice57/penn-parsed-corpus-of-historical-yiddish</marc:subfield>
@@ -28171,7 +28331,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02327nai a22003497  4500</marc:leader>
+  <marc:leader>02501nai a22003977  4500</marc:leader>
   <marc:controlfield tag="001">progetto-pico</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -28249,6 +28409,26 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">University of Bologna</marc:subfield>
    <marc:subfield code="1">https://ror.org/01111rn36</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Pier Cesare Bori</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Massimo Riva</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Michael Papio</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Elena Niccoli</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://web.archive.org/web/20250913124312/https://www.brown.edu/Departments/Italian_Studies/pico/</marc:subfield>
@@ -28350,7 +28530,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02332nai a22003377  4500</marc:leader>
+  <marc:leader>02421nai a22003617  4500</marc:leader>
   <marc:controlfield tag="001">projet-gordes-digital-edition-of-the-correspondence-received-by-bertrand-de-simiane-baron-de-gordes-1565-1576</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -28426,6 +28606,16 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">Institut de France</marc:subfield>
    <marc:subfield code="1">https://ror.org/02cjet079</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Mark Greengrass</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Thierry Rentet</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://www.projetgordes.fr/</marc:subfield>
@@ -28962,7 +29152,7 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>02166nai a22003257  4500</marc:leader>
+  <marc:leader>02214nai a22003377  4500</marc:leader>
   <marc:controlfield tag="001">reed-english</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
@@ -29032,6 +29222,11 @@
   <marc:datafield tag="710" ind1="2" ind2=" ">
    <marc:subfield code="a">University of Toronto</marc:subfield>
    <marc:subfield code="1">https://ror.org/03dbr7087</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="720" ind1="1" ind2=" ">
+   <marc:subfield code="a">Sally-Beth MacLean</marc:subfield>
+   <marc:subfield code="e">editor</marc:subfield>
+   <marc:subfield code="4">edt</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="856" ind1="4" ind2="0">
    <marc:subfield code="u">https://ereed.org</marc:subfield>
@@ -33830,17 +34025,20 @@
   </marc:datafield>
  </marc:record>
  <marc:record>
-  <marc:leader>01482nai a22002897  4500</marc:leader>
+  <marc:leader>01503nai a22003017  4500</marc:leader>
   <marc:controlfield tag="001">theatreclassique</marc:controlfield>
   <marc:controlfield tag="006">m     o  d        </marc:controlfield>
   <marc:controlfield tag="007">cr |||||||||||</marc:controlfield>
-  <marc:controlfield tag="008">261007cuuuu9999xx k| w o     0   |2fre d</marc:controlfield>
+  <marc:controlfield tag="008">261007c20079999xx k| w o     0   |2fre d</marc:controlfield>
   <marc:datafield tag="045" ind1="2" ind2=" ">
    <marc:subfield code="b">d1659</marc:subfield>
    <marc:subfield code="b">d1697</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="245" ind1="0" ind2="0">
    <marc:subfield code="a">Théâtre Classique</marc:subfield>
+  </marc:datafield>
+  <marc:datafield tag="264" ind1=" " ind2="1">
+   <marc:subfield code="c">2007</marc:subfield>
   </marc:datafield>
   <marc:datafield tag="300" ind1=" " ind2=" ">
    <marc:subfield code="a">1 online resource</marc:subfield>

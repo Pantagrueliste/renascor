@@ -5,7 +5,7 @@
     "licence": "CC0-1.0",
     "version": "1.7.3",
     "data_updated": "2026-12-04",
-    "data_commit": "46d39f2a0c80aaa1b31458deea9cf6e6630b3c7b",
+    "data_commit": "1fefb4fb0cbd1a0fbabdb34d161b13dac05b0be0",
     "corpus_statistics": {
       "name": "Renascor Corpus",
       "snapshot": "v2026.12c",
@@ -381,6 +381,7 @@
       "editors": [
         "David Farnsworth"
       ],
+      "published": 2026,
       "languages": [
         "Spanish"
       ],
@@ -474,6 +475,7 @@
         "Madison Bredice",
         "Syd Bauman"
       ],
+      "published": 2015,
       "languages": [
         "Spanish"
       ],
@@ -570,6 +572,9 @@
       "data_url": "https://www.iliesi.cnr.it/ATC/xml/Aforismi.xml",
       "data_format": "tei",
       "institution": "ILIESI-CNR (Istituto per il Lessico Intellettuale Europeo e Storia delle Idee), Rome",
+      "editors": [
+        "Eugenio Canone"
+      ],
       "languages": [
         "Italian",
         "Latin"
@@ -1586,6 +1591,7 @@
       "url": "https://brievenalsbuit.ivdnt.org",
       "data_url": "https://brievenalsbuit.ivdnt.org/blacklab-server/BaB/docs/",
       "data_format": "tei",
+      "published": 2013,
       "languages": [
         "Dutch"
       ],
@@ -1777,6 +1783,7 @@
         "Robert Ralley",
         "John Young"
       ],
+      "published": 2011,
       "languages": [
         "English"
       ],
@@ -2373,6 +2380,7 @@
         "Ana Viña",
         "Roberto González Zalacain"
       ],
+      "published": 2022,
       "languages": [
         "Spanish"
       ],
@@ -2628,6 +2636,7 @@
       "editors": [
         "Loïc Capron"
       ],
+      "published": 2015,
       "languages": [
         "French",
         "Latin"
@@ -2664,6 +2673,10 @@
       "title": "Correspondance de Pierre Bayle (édition électronique)",
       "url": "https://bayle-correspondance.univ-st-etienne.fr/",
       "institution": "Université Jean Monnet Saint-Étienne, IHRIM (directed by Antony McKenna and Fabienne Vial-Bonacci)",
+      "editors": [
+        "Antony McKenna",
+        "Fabienne Vial-Bonacci"
+      ],
       "languages": [
         "French",
         "Latin"
@@ -2844,6 +2857,7 @@
         "Richard Cust",
         "Andrew Hopper"
       ],
+      "published": 2006,
       "languages": [
         "English"
       ],
@@ -2888,6 +2902,7 @@
         "Ellen Delvallée",
         "Antoine Brix"
       ],
+      "published": 2021,
       "languages": [
         "French"
       ],
@@ -3453,6 +3468,13 @@
       "data_url": "https://github.com/MariaCassese/DIACU/tree/main/data",
       "data_format": "json",
       "institution": "Maria Cassese et al. (GitHub repo aggregating Sofia University historical-dictionary / Cyrillomethodiana texts)",
+      "editors": [
+        "Maria Cassese",
+        "Giovanni Puccetti",
+        "Marianna Napolitano",
+        "Andrea Esuli"
+      ],
+      "published": 2025,
       "languages": [
         "Bulgarian"
       ],
@@ -3584,6 +3606,11 @@
       "data_url": "https://github.com/deutschestextarchiv/DiBiPhil/tree/main/data",
       "data_format": "tei",
       "institution": "Deutsches Textarchiv (BBAW); source texts from Zeno.org's Digitale Bibliothek",
+      "editors": [
+        "Matthias Boenig",
+        "Susanne Haaf",
+        "Marius Hug"
+      ],
       "languages": [
         "German"
       ],
@@ -7748,6 +7775,7 @@
         "Lia Markey",
         "Maddalena Signorini"
       ],
+      "published": 2019,
       "languages": [
         "Italian"
       ],
@@ -8032,6 +8060,7 @@
       "title": "Johannes Tinctoris: Complete Theoretical Works (Early Music Theory)",
       "url": "http://earlymusictheory.org/Tinctoris/texts/",
       "institution": "Early Music Theory (website founded by Ronald Woodley, 2013); funded by the AHRC",
+      "published": 2013,
       "languages": [
         "Latin"
       ],
@@ -8256,6 +8285,7 @@
       "editors": [
         "Kristen Abbott Bennett"
       ],
+      "published": 2018,
       "languages": [
         "English"
       ],
@@ -8631,6 +8661,9 @@
       "title": "La entretenida by Miguel de Cervantes: A Digital, Annotated Edition and an English Translation",
       "url": "https://entretenida.outofthewings.org/index.html",
       "institution": "King's College London, Out of the Wings project (John O'Neill, Paul Spence)",
+      "editors": [
+        "John O'Neill"
+      ],
       "languages": [
         "Spanish"
       ],
@@ -9651,6 +9684,9 @@
       "title": "The Malory Project: Winchester Manuscript and Caxton's Morte Darthur (1485)",
       "url": "http://www.maloryproject.com/",
       "institution": "Takako Kato (University of Leicester), Nick Hayward (Loyola University Chicago); Digital Archive Research Centre, Keio University",
+      "editors": [
+        "Takako Kato"
+      ],
       "languages": [
         "English"
       ],
@@ -9912,6 +9948,9 @@
       "title": "Mary Wroth's Poetry: An Electronic Edition",
       "url": "https://wroth.latrobe.edu.au/",
       "institution": "La Trobe University (English program), funded by an Australian Research Council Discovery Grant; edited by Paul Salzman",
+      "editors": [
+        "Paul Salzman"
+      ],
       "languages": [
         "English"
       ],
@@ -10233,6 +10272,9 @@
       "title": "The Montaigne Project",
       "url": "https://artfl-project.uchicago.edu/montaigne-project",
       "institution": "The ARTFL Project, University of Chicago (online edition by Philippe Desan)",
+      "editors": [
+        "Philippe Desan"
+      ],
       "languages": [
         "French"
       ],
@@ -10438,6 +10480,10 @@
       "data_url": "https://www.newtonproject.ox.ac.uk/texts/browse-all-texts/by-category",
       "data_format": "tei",
       "institution": "University of Oxford",
+      "editors": [
+        "Rob Iliffe",
+        "Scott Mandelbrote"
+      ],
       "languages": [
         "English",
         "Latin"
@@ -11068,6 +11114,7 @@
       "data_url": "http://teitok.clul.ul.pt/postscriptum/index.php?action=downloads",
       "data_format": "tei",
       "institution": "Centro de Linguística da Universidade de Lisboa (CLUL)",
+      "published": 2014,
       "languages": [
         "Portuguese",
         "Spanish"
@@ -11190,6 +11237,15 @@
       "url": "https://github.com/beatrice57/pceec2",
       "data_url": "https://github.com/beatrice57/pceec2",
       "data_format": "other",
+      "editors": [
+        "Ann Taylor",
+        "Arja Nurmi",
+        "Anthony Warner",
+        "Susan Pintzuk",
+        "Terttu Nevalainen",
+        "Beatrice Santorini"
+      ],
+      "published": 2022,
       "languages": [
         "English"
       ],
@@ -11663,6 +11719,10 @@
       "data_url": "https://github.com/beatrice57/penn-parsed-corpus-of-historical-yiddish/tree/main/data",
       "data_format": "other",
       "institution": "Beatrice Santorini (Penn Parsed Corpora of Historical Yiddish)",
+      "editors": [
+        "Beatrice Santorini"
+      ],
+      "published": 2021,
       "languages": [
         "Yiddish"
       ],
@@ -11762,6 +11822,12 @@
       "title": "Progetto Pico / Pico Project: Oratio de hominis dignitate (Brown University and University of Bologna)",
       "url": "https://web.archive.org/web/20250913124312/https://www.brown.edu/Departments/Italian_Studies/pico/",
       "institution": "Brown University (Department of Italian Studies) and University of Bologna",
+      "editors": [
+        "Pier Cesare Bori",
+        "Massimo Riva",
+        "Michael Papio",
+        "Elena Niccoli"
+      ],
       "languages": [
         "Latin"
       ],
@@ -11922,6 +11988,10 @@
       "title": "Projet Gordes: digital edition of the correspondence received by Bertrand de Simiane, baron de Gordes (1565-1576)",
       "url": "https://www.projetgordes.fr/",
       "institution": "Université Sorbonne Paris Nord (PLÉIADE) with University of Sheffield, Institut de France and Archives du château de Chantilly",
+      "editors": [
+        "Mark Greengrass",
+        "Thierry Rentet"
+      ],
       "languages": [
         "French"
       ],
@@ -12185,6 +12255,9 @@
       "data_url": "https://github.com/REEDProject/Collections",
       "data_format": "tei",
       "institution": "Records of Early English Drama (REED), University of Toronto",
+      "editors": [
+        "Sally-Beth MacLean"
+      ],
       "languages": [
         "English",
         "Italian",
@@ -14099,6 +14172,7 @@
       "url": "http://www.theatre-classique.fr/",
       "data_url": "http://www.theatre-classique.fr/pages/programmes/PageEdition.php",
       "data_format": "xml",
+      "published": 2007,
       "languages": [
         "French"
       ],

@@ -11,6 +11,9 @@
   "status": "archived",
   "author": "Miguel de Cervantes",
   "institution": "King's College London, Out of the Wings project (John O'Neill, Paul Spence)",
+  "editors": [
+    "John O'Neill"
+  ],
   "region": "Spain",
   "countries": [
     "ES"

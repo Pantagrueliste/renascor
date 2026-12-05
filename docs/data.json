@@ -11,8 +11,8 @@
   "released": "2026-12-02",
   "updated": "2026-12-04",
   "data_commit": {
-   "sha": "46d39f2a0c80aaa1b31458deea9cf6e6630b3c7b",
-   "short": "46d39f2"
+   "sha": "1fefb4fb0cbd1a0fbabdb34d161b13dac05b0be0",
+   "short": "1fefb4f"
   },
   "scope": {
    "from": 1450,
@@ -604,8 +604,8 @@
    "updated_long": "4 December 2026",
    "updated_iso": "2026-12-04",
    "version": "1.7.3",
-   "data_commit_short": "46d39f2",
-   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/46d39f2a0c80aaa1b31458deea9cf6e6630b3c7b",
+   "data_commit_short": "1fefb4f",
+   "data_commit_url": "https://github.com/Pantagrueliste/renascor/commit/1fefb4fb0cbd1a0fbabdb34d161b13dac05b0be0",
    "header_note": "Corpus totals exclude duplicate texts (December 2026 working count). Individual collection sizes include overlaps and may be partial.",
    "snapshot_version": "v2026.12c",
    "snapshot_frozen_long": "4 December 2026",
@@ -1453,7 +1453,8 @@
    "data_format": "plain-text",
    "editors": [
     "David Farnsworth"
-   ]
+   ],
+   "published": 2026
   },
   {
    "title": "Alice Thornton's Books",
@@ -1536,6 +1537,7 @@
     "Madison Bredice",
     "Syd Bauman"
    ],
+   "published": 2015,
    "period": "1547-1547",
    "words": 97420,
    "texts": 35,
@@ -1893,6 +1895,10 @@
    "status": "active",
    "author": "Pierre Bayle",
    "institution": "Université Jean Monnet Saint-Étienne, IHRIM (directed by Antony McKenna and Fabienne Vial-Bonacci)",
+   "editors": [
+    "Antony McKenna",
+    "Fabienne Vial-Bonacci"
+   ],
    "region": "France and the Dutch Republic",
    "countries": [
     "FR",
@@ -2524,6 +2530,7 @@
   {
    "title": "BrievenAlsBuit",
    "url": "https://brievenalsbuit.ivdnt.org",
+   "published": 2013,
    "data_url": "https://brievenalsbuit.ivdnt.org/blacklab-server/BaB/docs/",
    "data_format": "tei",
    "languages": [
@@ -2765,6 +2772,9 @@
    "license_url": "https://www.iliesi.cnr.it/ATC/copyright.php",
    "license_note": "Copyright page: all materials (texts, images, code) are the exclusive property of ILIESI; reproduction or distribution needs explicit authorisation, but contents may be saved or copied unmodified for personal or study use with the credit \"copyright ILIESI, Italia\".",
    "institution": "ILIESI-CNR (Istituto per il Lessico Intellettuale Europeo e Storia delle Idee), Rome",
+   "editors": [
+    "Eugenio Canone"
+   ],
    "doi": "10.26335/atc",
    "language_counts": [
     {
@@ -2797,6 +2807,7 @@
     "Robert Ralley",
     "John Young"
    ],
+   "published": 2011,
    "status": "archived",
    "languages": [
     "English"
@@ -2965,6 +2976,9 @@
    "status": "archived",
    "author": "Miguel de Cervantes",
    "institution": "King's College London, Out of the Wings project (John O'Neill, Paul Spence)",
+   "editors": [
+    "John O'Neill"
+   ],
    "region": "Spain",
    "countries": [
     "ES"
@@ -3662,6 +3676,7 @@
     "Ana Viña",
     "Roberto González Zalacain"
    ],
+   "published": 2022,
    "region": "Canary Islands",
    "countries": [
     "ES"
@@ -3983,6 +3998,7 @@
     "Richard Cust",
     "Andrew Hopper"
    ],
+   "published": 2006,
    "period": "1634-1640",
    "years_active": {
     "start": 2002,
@@ -4395,6 +4411,13 @@
    "period": "1450-1650",
    "notes": "DIACU v1.0 (GitHub repo live 200, description 'A dataset for the DIAchronic analysis of Church Slavonic, version 1.0') aggregates documents from Old Church Slavonic to Ruthenian, including 15th-century Bulgarian manuscripts distributed by Sofia University's historical dictionary / Cyrillomethodiana collections, matching the Late-15th-c. Bulgarian homilies of the collection (Homilia Domini nostri Iesu Christi de quid et quo..., Vita Hilarionis Moglen...). 3 texts retained. The data are distributed as a single JSON file (data/DIACU_1.0.json, about 22.8 MB, 652 documents), whose Content fields hold plain text. No explicit licence in repo metadata. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this edition, duplicates included; they may cover only part of it).",
    "institution": "Maria Cassese et al. (GitHub repo aggregating Sofia University historical-dictionary / Cyrillomethodiana texts)",
+   "editors": [
+    "Maria Cassese",
+    "Giovanni Puccetti",
+    "Marianna Napolitano",
+    "Andrea Esuli"
+   ],
+   "published": 2025,
    "last_modified": "2025-06-12",
    "corpus_statistics": {
     "snapshot": "v2026.12c",
@@ -4492,6 +4515,11 @@
    "period": "1530-1612",
    "notes": "Companion corpus of the Deutsches Textarchiv (BBAW), curated from the philosophical writings of Directmedia's Digitale Bibliothek on Zeno.org and encoded in DTABf/TEI; licence CC BY-SA 4.0. The whole corpus covers the 15th to 20th centuries; this entry covers its early modern texts, e.g. Böhme's 'Aurora oder Morgenröte im Aufgang' (1612) and Paracelsus treatises. The corpus can be searched at https://ddc.dwds.de/dstar/dibiphil/. Corpus statistics (text, word and language counts, period) derived from the Renascor Corpus snapshot v2026.12c (texts harvested from this edition, duplicates included; they may cover only part of it).",
    "institution": "Deutsches Textarchiv (BBAW); source texts from Zeno.org's Digitale Bibliothek",
+   "editors": [
+    "Matthias Boenig",
+    "Susanne Haaf",
+    "Marius Hug"
+   ],
    "last_modified": "2023-11-22",
    "corpus_statistics": {
     "snapshot": "v2026.12c",
@@ -5975,6 +6003,7 @@
     "Ellen Delvallée",
     "Antoine Brix"
    ],
+   "published": 2021,
    "corpus_statistics": {
     "snapshot": "v2026.12c",
     "words": 80220,
@@ -8655,6 +8684,7 @@
     "Lia Markey",
     "Maddalena Signorini"
    ],
+   "published": 2019,
    "region": "Italy",
    "countries": [
     "IT"
@@ -8999,6 +9029,7 @@
    "editors": [
     "Kristen Abbott Bennett"
    ],
+   "published": 2018,
    "region": "England (London)",
    "countries": [
     "GB-ENG"
@@ -10042,6 +10073,9 @@
    "author": "Sir Thomas Malory",
    "date": "1469-1485",
    "institution": "Takako Kato (University of Leicester), Nick Hayward (Loyola University Chicago); Digital Archive Research Centre, Keio University",
+   "editors": [
+    "Takako Kato"
+   ],
    "region": "England",
    "countries": [
     "GB-ENG"
@@ -10240,6 +10274,9 @@
    "provenance": "discovered",
    "date_added": "2026-11-28",
    "institution": "La Trobe University (English program), funded by an Australian Research Council Discovery Grant; edited by Paul Salzman",
+   "editors": [
+    "Paul Salzman"
+   ],
    "period": "c. 1610-1621",
    "region": "England",
    "countries": [
@@ -10660,6 +10697,9 @@
    "encoding": "html",
    "status": "active",
    "institution": "The ARTFL Project, University of Chicago (online edition by Philippe Desan)",
+   "editors": [
+    "Philippe Desan"
+   ],
    "provenance": "discovered",
    "date_added": "2026-11-28",
    "period": "1580-1592",
@@ -10862,6 +10902,10 @@
    "provenance": "submitted",
    "date_added": "2026-10-07",
    "institution": "University of Oxford",
+   "editors": [
+    "Rob Iliffe",
+    "Scott Mandelbrote"
+   ],
    "languages": [
     "English",
     "Latin"
@@ -11487,6 +11531,7 @@
    "editors": [
     "Loïc Capron"
    ],
+   "published": 2015,
    "region": "France (Paris)",
    "countries": [
     "FR"
@@ -11509,6 +11554,15 @@
   {
    "title": "PCEEC2",
    "url": "https://github.com/beatrice57/pceec2",
+   "editors": [
+    "Ann Taylor",
+    "Arja Nurmi",
+    "Anthony Warner",
+    "Susan Pintzuk",
+    "Terttu Nevalainen",
+    "Beatrice Santorini"
+   ],
+   "published": 2022,
    "data_url": "https://github.com/beatrice57/pceec2",
    "data_format": "other",
    "languages": [
@@ -11917,6 +11971,7 @@
    "provenance": "submitted",
    "date_added": "2026-10-07",
    "institution": "Centro de Linguística da Universidade de Lisboa (CLUL)",
+   "published": 2014,
    "languages": [
     "Portuguese",
     "Spanish"
@@ -12028,6 +12083,10 @@
    "license": "CC-BY-NC-SA-4.0",
    "license_url": "https://github.com/beatrice57/penn-parsed-corpus-of-historical-yiddish",
    "institution": "Beatrice Santorini (Penn Parsed Corpora of Historical Yiddish)",
+   "editors": [
+    "Beatrice Santorini"
+   ],
+   "published": 2021,
    "license_note": "README: files 'distributed under Creative Commons License Attribution-NonCommercial-ShareAlike 4.0' (LICENSE.rst)."
   },
   {
@@ -12042,6 +12101,12 @@
    "encoding": "html",
    "status": "discontinued",
    "institution": "Brown University (Department of Italian Studies) and University of Bologna",
+   "editors": [
+    "Pier Cesare Bori",
+    "Massimo Riva",
+    "Michael Papio",
+    "Elena Niccoli"
+   ],
    "author": "Giovanni Pico della Mirandola",
    "date": "1486 (text of the 1496 Bologna edition)",
    "period": "1486-1496",
@@ -12202,6 +12267,10 @@
    "license_url": "https://www.projetgordes.fr/",
    "license_note": "The letters (1565-1576 Chantilly manuscripts) are in the public domain; the project site states no open licence for its transcriptions and documentary apparatus, so the edition layer remains copyrighted.",
    "institution": "Université Sorbonne Paris Nord (PLÉIADE) with University of Sheffield, Institut de France and Archives du château de Chantilly",
+   "editors": [
+    "Mark Greengrass",
+    "Thierry Rentet"
+   ],
    "period": "1565-1576",
    "region": "France (Dauphiné)",
    "texts": 1750,
@@ -12500,7 +12569,10 @@
      ]
     }
    ],
-   "institution": "Records of Early English Drama (REED), University of Toronto"
+   "institution": "Records of Early English Drama (REED), University of Toronto",
+   "editors": [
+    "Sally-Beth MacLean"
+   ]
   },
   {
    "title": "Referenzkorpus Frühneuhochdeutsch (ReF; Reference Corpus of Early New High German)",
@@ -14546,6 +14618,7 @@
   {
    "title": "Théâtre Classique",
    "url": "http://www.theatre-classique.fr/",
+   "published": 2007,
    "data_url": "http://www.theatre-classique.fr/pages/programmes/PageEdition.php",
    "data_format": "xml",
    "languages": [
@@ -14670,6 +14743,7 @@
    "author": "Johannes Tinctoris",
    "date": "1470s-1480s",
    "institution": "Early Music Theory (website founded by Ronald Woodley, 2013); funded by the AHRC",
+   "published": 2013,
    "words": 46508,
    "texts": 11,
    "region": "Naples and Northern Europe (treatises written at the Aragonese court of Naples)",

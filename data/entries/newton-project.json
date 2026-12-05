@@ -6,6 +6,10 @@
   "provenance": "submitted",
   "date_added": "2026-10-07",
   "institution": "University of Oxford",
+  "editors": [
+    "Rob Iliffe",
+    "Scott Mandelbrote"
+  ],
   "languages": [
     "English",
     "Latin"

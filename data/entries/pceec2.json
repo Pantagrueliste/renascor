@@ -1,6 +1,15 @@
 {
   "title": "PCEEC2",
   "url": "https://github.com/beatrice57/pceec2",
+  "editors": [
+    "Ann Taylor",
+    "Arja Nurmi",
+    "Anthony Warner",
+    "Susan Pintzuk",
+    "Terttu Nevalainen",
+    "Beatrice Santorini"
+  ],
+  "published": 2022,
   "data_url": "https://github.com/beatrice57/pceec2",
   "data_format": "other",
   "languages": [

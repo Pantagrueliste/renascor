@@ -1,6 +1,7 @@
 {
   "title": "Théâtre Classique",
   "url": "http://www.theatre-classique.fr/",
+  "published": 2007,
   "data_url": "http://www.theatre-classique.fr/pages/programmes/PageEdition.php",
   "data_format": "xml",
   "languages": [
