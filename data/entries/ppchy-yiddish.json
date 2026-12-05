@@ -28,5 +28,9 @@
   "license": "CC-BY-NC-SA-4.0",
   "license_url": "https://github.com/beatrice57/penn-parsed-corpus-of-historical-yiddish",
   "institution": "Beatrice Santorini (Penn Parsed Corpora of Historical Yiddish)",
+  "editors": [
+    "Beatrice Santorini"
+  ],
+  "published": 2021,
   "license_note": "README: files 'distributed under Creative Commons License Attribution-NonCommercial-ShareAlike 4.0' (LICENSE.rst)."
 }

@@ -12,6 +12,10 @@
   "license_url": "https://www.projetgordes.fr/",
   "license_note": "The letters (1565-1576 Chantilly manuscripts) are in the public domain; the project site states no open licence for its transcriptions and documentary apparatus, so the edition layer remains copyrighted.",
   "institution": "Université Sorbonne Paris Nord (PLÉIADE) with University of Sheffield, Institut de France and Archives du château de Chantilly",
+  "editors": [
+    "Mark Greengrass",
+    "Thierry Rentet"
+  ],
   "period": "1565-1576",
   "region": "France (Dauphiné)",
   "texts": 1750,

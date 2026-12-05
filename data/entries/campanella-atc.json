@@ -28,6 +28,9 @@
   "license_url": "https://www.iliesi.cnr.it/ATC/copyright.php",
   "license_note": "Copyright page: all materials (texts, images, code) are the exclusive property of ILIESI; reproduction or distribution needs explicit authorisation, but contents may be saved or copied unmodified for personal or study use with the credit \"copyright ILIESI, Italia\".",
   "institution": "ILIESI-CNR (Istituto per il Lessico Intellettuale Europeo e Storia delle Idee), Rome",
+  "editors": [
+    "Eugenio Canone"
+  ],
   "doi": "10.26335/atc",
   "language_counts": [
     {

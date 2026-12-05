@@ -596,6 +596,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2026</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -817,6 +818,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2015</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -976,6 +978,13 @@
   </mods:titleInfo>
   <mods:name type="corporate">
    <mods:namePart>ILIESI-CNR (Istituto per il Lessico Intellettuale Europeo e Storia delle Idee), Rome</mods:namePart>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Eugenio Canone</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
@@ -2721,6 +2730,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2013</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -3023,6 +3033,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2011</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -4074,6 +4085,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2022</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -4541,6 +4553,7 @@
   <mods:genre>Manuscripts</mods:genre>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2015</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -4603,6 +4616,20 @@
   <mods:name type="corporate">
    <mods:namePart>Université Jean Monnet</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/030bahv93</mods:nameIdentifier>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Antony McKenna</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Fabienne Vial-Bonacci</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
@@ -4971,6 +4998,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2006</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -5048,6 +5076,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2021</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -5951,10 +5980,39 @@
   <mods:name type="corporate">
    <mods:namePart>Maria Cassese et al. (GitHub repo aggregating Sofia University historical-dictionary / Cyrillomethodiana texts)</mods:namePart>
   </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Maria Cassese</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Giovanni Puccetti</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Marianna Napolitano</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Andrea Esuli</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2025</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -6172,6 +6230,27 @@
   </mods:titleInfo>
   <mods:name type="corporate">
    <mods:namePart>Deutsches Textarchiv (BBAW); source texts from Zeno.org's Digitale Bibliothek</mods:namePart>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Matthias Boenig</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Susanne Haaf</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Marius Hug</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
@@ -13064,6 +13143,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2019</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -13561,6 +13641,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2013</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -13938,6 +14019,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2018</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -14687,6 +14769,13 @@
   <mods:name type="corporate">
    <mods:namePart>King's College London</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/0220mzb33</mods:nameIdentifier>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>John O'Neill</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
@@ -16613,6 +16702,13 @@
    <mods:namePart>Loyola University Chicago</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/04b6x2g63</mods:nameIdentifier>
   </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Takako Kato</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:genre>Printed works</mods:genre>
@@ -17015,6 +17111,13 @@
   <mods:name type="corporate">
    <mods:namePart>La Trobe University</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/01rxfrp27</mods:nameIdentifier>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Paul Salzman</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
@@ -17604,6 +17707,13 @@
    <mods:namePart>University of Chicago</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/024mw5h28</mods:nameIdentifier>
   </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Philippe Desan</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
@@ -18018,6 +18128,20 @@
   <mods:name type="corporate">
    <mods:namePart>University of Oxford</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/052gg0110</mods:nameIdentifier>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Rob Iliffe</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Scott Mandelbrote</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
@@ -19015,6 +19139,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2014</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -19200,9 +19325,52 @@
   <mods:titleInfo>
    <mods:title>PCEEC2</mods:title>
   </mods:titleInfo>
+  <mods:name type="personal">
+   <mods:namePart>Ann Taylor</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Arja Nurmi</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Anthony Warner</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Susan Pintzuk</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Terttu Nevalainen</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Beatrice Santorini</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2022</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -19987,10 +20155,18 @@
   <mods:name type="corporate">
    <mods:namePart>Beatrice Santorini (Penn Parsed Corpora of Historical Yiddish)</mods:namePart>
   </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Beatrice Santorini</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2021</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>
@@ -20152,6 +20328,34 @@
    <mods:namePart>University of Bologna</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/01111rn36</mods:nameIdentifier>
   </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Pier Cesare Bori</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Massimo Riva</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Michael Papio</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Elena Niccoli</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
@@ -20310,6 +20514,20 @@
   <mods:name type="corporate">
    <mods:namePart>Institut de France</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/02cjet079</mods:nameIdentifier>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Mark Greengrass</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Thierry Rentet</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
@@ -20753,6 +20971,13 @@
   <mods:name type="corporate">
    <mods:namePart>University of Toronto</mods:namePart>
    <mods:nameIdentifier type="ror">https://ror.org/03dbr7087</mods:nameIdentifier>
+  </mods:name>
+  <mods:name type="personal">
+   <mods:namePart>Sally-Beth MacLean</mods:namePart>
+   <mods:role>
+    <mods:roleTerm type="code" authority="marcrelator">edt</mods:roleTerm>
+    <mods:roleTerm type="text" authority="marcrelator">editor</mods:roleTerm>
+   </mods:role>
   </mods:name>
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Manuscripts</mods:genre>
@@ -24345,6 +24570,7 @@
   <mods:typeOfResource>text</mods:typeOfResource>
   <mods:genre>Printed works</mods:genre>
   <mods:originInfo eventType="publication">
+   <mods:dateIssued encoding="w3cdtf" keyDate="yes">2007</mods:dateIssued>
    <mods:issuance>integrating resource</mods:issuance>
   </mods:originInfo>
   <mods:language>

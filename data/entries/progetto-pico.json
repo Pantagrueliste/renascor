@@ -10,6 +10,12 @@
   "encoding": "html",
   "status": "discontinued",
   "institution": "Brown University (Department of Italian Studies) and University of Bologna",
+  "editors": [
+    "Pier Cesare Bori",
+    "Massimo Riva",
+    "Michael Papio",
+    "Elena Niccoli"
+  ],
   "author": "Giovanni Pico della Mirandola",
   "date": "1486 (text of the 1496 Bologna edition)",
   "period": "1486-1496",

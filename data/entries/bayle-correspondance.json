@@ -13,6 +13,10 @@
   "status": "active",
   "author": "Pierre Bayle",
   "institution": "Université Jean Monnet Saint-Étienne, IHRIM (directed by Antony McKenna and Fabienne Vial-Bonacci)",
+  "editors": [
+    "Antony McKenna",
+    "Fabienne Vial-Bonacci"
+  ],
   "region": "France and the Dutch Republic",
   "countries": [
     "FR",
