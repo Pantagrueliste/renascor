@@ -1,0 +1,23 @@
+{
+  "title": "Methodus — base d'éditions de manuels de rhétorique (XVIe–XVIIIe siècle)",
+  "url": "https://methodus.elan-numerique.fr/",
+  "languages": [
+    "French",
+    "Latin"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-12-07",
+  "institution": "ELAN, Litt&Arts (UMR 5316), Université Grenoble Alpes",
+  "period": "16th–18th century (catalogue-relevant subset: 16th–17th-century manuals)",
+  "region": "France",
+  "years_active": {
+    "start": 2025,
+    "end": "ongoing"
+  },
+  "notes": "Database of integral digital editions of rhetoric manuals produced between the 16th and 18th centuries, in Latin or French, each edition enriched with a scholarly notice and modern definitions of rhetorical terms; only the 16th–17th-century portion falls within 1450–1700. Online launch announced for 2025. Encoding recorded as html: the site presents HTML editions and no downloadable TEI/XML files were located in this run, so the underlying encoding is unverified. Text and word counts not published.\n\nJustification: A freely accessible collection of editorial full texts of Renaissance-era printed manuals (16th-century subset within 1450–1700), not in the catalogue — ELAN's other editions (FNVR, POLY-GRENAILLE, CreNum) are catalogued but Methodus is not. Found via the ELAN (Litt&Arts, Université Grenoble Alpes) project listing while searching for new 2026 French digital edition projects.\nFound at: https://www.elan-numerique.fr/",
+  "document_types": [
+    "print"
+  ]
+}
