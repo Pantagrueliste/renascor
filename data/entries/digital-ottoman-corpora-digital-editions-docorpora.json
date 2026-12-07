@@ -1,0 +1,17 @@
+{
+  "title": "Digital Ottoman Corpora — Digital Editions (DOCORPORA)",
+  "url": "https://www.digitalottomancorpora.org/digitaleditions",
+  "languages": [
+    "Ottoman Turkish"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-12-07",
+  "institution": "Digital Ottoman Corpora (DOCORPORA)",
+  "notes": "Open-access platform publishing selected Ottoman Turkish works with facsimiles paired with transcriptions. Only works dated 1450–1700 would fall in the catalogue window; such texts qualify through documented European–Ottoman diplomatic, trade and missionary contacts (cf. the catalogued QhoD edition of Habsburg–Ottoman sources). Two points need human verification: the date range of the published works is not stated on the page, and it is unclear whether transcriptions preserve Ottoman script or use modern Turkish orthography (a modern-language version would be excluded). No downloadable files located; counts not published.\n\nJustification: A freely accessible digital edition venture pairing facsimiles with transcribed Ottoman Turkish texts; Ottoman works from 1450–1700 arise from documented contacts between European societies and the Ottoman world and are in scope in any language. Found via a general web search for new 2026 digital edition projects on non-European texts connected to Europe.\nFound at: https://www.digitalottomancorpora.org/digitaleditions",
+  "document_types": [
+    "manuscript",
+    "print"
+  ]
+}
