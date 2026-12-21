@@ -1,0 +1,24 @@
+{
+  "title": "Early Colonial Andes digital text corpus (ECA corpus)",
+  "url": "https://www.jeremymikecz.com/corpus.html",
+  "languages": [
+    "Spanish",
+    "Quechua"
+  ],
+  "encoding": "tei",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-12-21",
+  "institution": "Jeremy Mikecz (independent historian of the 16th–17th-century Andes; personal academic website)",
+  "period": "16th–17th century",
+  "region": "Andes (Spanish colonial Peru, Ecuador, Quito)",
+  "years_active": {
+    "start": 2021,
+    "end": "ongoing"
+  },
+  "notes": "Corpus of 16th–17th-century Andean colonial texts: Relaciones Geográficas questionnaire responses (1577, 1604, 1648), chronicles (Garcilaso de la Vega, Martín de Murúa, Cieza de León, Guaman Poma), document anthologies (Colección de documentos inéditos, Gobernantes del Perú), cosmographers (López de Velasco, Vázquez de Espinoza) and town-council (cabildo) records of Cusco, Lima, Quito and Huamanga. Texts are OCR of scans manually checked and corrected, then structured in XML/TEI (author states 100% manual checking of the encoding) with named-entity annotation; Quechua appears in some included sources (e.g. Guaman Poma). Target of ~200 volumes / ~50,000 pages stated, but the actual published count is not verified, so no texts/words counts are given; no downloadable file link was verified, so encoding is taken from the project's own description. Hosted on the author's personal website — stability and editorial standing should be confirmed by a human reviewer.\n\nJustification: Found via a general web search for digital editions of 16th-century colonial contact texts. A corrected, TEI-structured full-text corpus of Spanish–Andean colonial documents squarely within 1450–1700, documenting the documented European–Indigenous colonial encounter in the Andes, freely accessible and not in the catalogue.\nFound at: https://www.jeremymikecz.com/corpus.html",
+  "document_types": [
+    "manuscript",
+    "print"
+  ]
+}
