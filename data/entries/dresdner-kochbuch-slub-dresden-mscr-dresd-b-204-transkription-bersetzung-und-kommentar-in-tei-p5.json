@@ -1,0 +1,26 @@
+{
+  "title": "Dresdner Kochbuch (SLUB Dresden, Mscr.Dresd.B.204): Transkription, Übersetzung und Kommentar in TEI-P5",
+  "url": "https://zenodo.org/records/25392783",
+  "languages": [
+    "German"
+  ],
+  "encoding": "tei",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-12-21",
+  "institution": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden (holding library; depositor not stated on the record)",
+  "period": "16th century",
+  "region": "Germany (Saxony)",
+  "texts": 1,
+  "years_active": {
+    "start": 2026,
+    "end": "ongoing"
+  },
+  "notes": "Complete TEI-P5 transcription of the 16th-century German cookbook manuscript Mscr.Dresd.B.204 (329 recipes in sixteen chapters plus the manuscript's own index), with a modern German translation, ingredients linked to Wikidata and annotated reading decisions; deposited on Zenodo in December 2026. No dedicated project website was found, so the Zenodo record is the stable access point. Single-manuscript edition, but a full scholarly edition (diplomatic text, translation, commentary), so it is proposed despite the single-work caveat; word count not published.\n\nJustification: Found via a Zenodo search (records dated September–December 2026) for TEI editions of 16th-century manuscripts. A project-released, human-keyed TEI-P5 full-text edition of a Renaissance-era manuscript squarely within 1450–1700, freely downloadable with a stable DOI and not in the catalogue (EMROC, the catalogued recipe-book collection, covers Folger holdings, not this manuscript).\nFound at: https://zenodo.org/records/25392783",
+  "doi": "10.5281/zenodo.25392783",
+  "document_types": [
+    "manuscript"
+  ],
+  "data_url": "https://zenodo.org/records/25392783",
+  "data_format": "tei"
+}
