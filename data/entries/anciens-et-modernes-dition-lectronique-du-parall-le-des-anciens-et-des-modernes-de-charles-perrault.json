@@ -1,0 +1,18 @@
+{
+  "title": "Anciens et modernes: édition électronique du Parallèle des Anciens et des Modernes de Charles Perrault",
+  "url": "https://parallele-anciens-modernes.huma-num.fr/",
+  "languages": [
+    "French"
+  ],
+  "encoding": "html",
+  "status": "active",
+  "provenance": "discovered",
+  "date_added": "2026-12-28",
+  "institution": "IHRIM UMR 5317 (CNRS, Université Jean Monnet Saint-Étienne), hosted on Huma-Num (TGIR CNRS)",
+  "period": "1688-1697",
+  "region": "France",
+  "notes": "Digital scholarly edition of Perrault's four-volume Parallèle (Coignard, 1688, 1690, 1692, 1696-1697), transcribed from the original print editions with a documented editorial protocol, annotations and carton detection; the text is encoded in XML-TEI and managed in a BaseX database but no downloadable TEI files were found, so the published format is recorded as HTML. Single work, but a full critical edition with scholarly apparatus, so it qualifies despite the single-author caveat. First presented as in progress at Humanistica 2021; exact first-publication year of the site not verified.\n\nJustification: A freely accessible, actively maintained TEI-based digital edition of a major late-17th-century French printed work (within 1450-1700), not present in the catalogue; found via a general web search for French digital edition projects hosted on Huma-Num and verified on the project site and its HAL publications.\nFound at: https://parallele-anciens-modernes.huma-num.fr/",
+  "document_types": [
+    "print"
+  ]
+}
