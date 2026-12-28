@@ -1,0 +1,21 @@
+{
+  "title": "DISCOMPOSE Dataset (transcriptions of early modern disaster texts)",
+  "url": "https://zenodo.org/records/10569676",
+  "languages": [
+    "Italian",
+    "Spanish"
+  ],
+  "encoding": "other",
+  "status": "archived",
+  "provenance": "discovered",
+  "date_added": "2026-12-28",
+  "period": "16th-18th century (partial overlap with 1450-1700)",
+  "notes": "Zenodo dataset of transcriptions, summaries and metadata of texts and images on disasters dated to the 16th-18th centuries, collected from European, North American and Latin American libraries and archives; only the 16th-17th-century portion falls within the catalogue window. No dedicated project website was located, so the Zenodo record is the access point. The transcription method (human-keyed or corrected OCR vs raw OCR) and the exact file formats are not stated on the record and could not be verified within this run's search budget; document types (print vs manuscript) also unverified.\n\nJustification: A project-released dataset of transcribed 16th-18th-century disaster texts in Italian, Spanish and other languages, freely downloadable from Zenodo with a stable DOI and not in the catalogue; found via a Zenodo search for recent deposits of transcribed early modern texts. Relevance depends on the transcriptions being editorially corrected rather than raw OCR, which the human reviewer should verify.\nFound at: https://zenodo.org/records/10569676",
+  "doi": "10.5281/zenodo.10569676",
+  "document_types": [
+    "print",
+    "manuscript"
+  ],
+  "data_url": "https://zenodo.org/records/10569676",
+  "data_format": "other"
+}
